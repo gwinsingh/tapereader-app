@@ -1,10 +1,10 @@
 {
   "title": "Investor styles",
-  "summary": "How 30 well-known investors, fund managers and finance personalities actually invest or trade, one profile each, with a primer per style for the background.",
+  "summary": "How 36 well-known investors, traders, fund managers and finance personalities actually invest or trade, one profile each, with a primer per style for the background.",
   "intro": [
-    "Thirty names, from fund managers with decades of audited returns to television personalities and convicted fraudsters. Each profile answers the same questions: where the returns came from, how ideas are found and sized, how losses are handled, what the record really is, and what an individual can and cannot take from it.",
+    "Thirty-six names, from fund managers with decades of audited returns to television personalities and convicted fraudsters. Each profile answers the same questions: where the returns came from, how ideas are found and sized, how losses are handled, what the record really is, and what an individual can and cannot take from it.",
     "Names are grouped by style so the background is learned once. Each style has a primer that explains its instruments and vocabulary from zero. The profiles then assume only the primer.",
-    "Every profile ends with the same section: what carries over to long-term investing, to swing trading over days and weeks, and to day trading. A ranking of all 30, with stated criteria, comes last, once every record has been checked."
+    "Every profile ends with the same section: what carries over to long-term investing, to swing trading over days and weeks, and to day trading. A ranking of all 36, with stated criteria, comes last, once every record has been checked."
   ],
   "method": "investor-styles-method",
   "vault": "Studies/30 Investor Styles",
@@ -21,6 +21,10 @@
       "members": [ { "name": "David Tepper", "post": "david-tepper", "depth": "full" } ] },
     { "id": "contrarian", "title": "Contrarian and short-selling", "blurb": "Betting against a crowded view, including betting on prices to fall.", "primer": "hedge-fund-equity-primer",
       "members": [ { "name": "Michael Burry", "post": "michael-burry", "depth": "full" } ] },
+    { "id": "momentum", "title": "Speculators, trend followers and short-term traders", "blurb": "Buying strength, cutting losses fast and letting price decide.", "primer": "trend-following-primer",
+      "members": [ { "name": "Jesse Livermore", "post": "jesse-livermore", "depth": "full" }, { "name": "Paul Tudor Jones", "post": "paul-tudor-jones", "depth": "full" }, { "name": "William O'Neil", "post": "william-oneil", "depth": "full" }, { "name": "Linda Raschke", "post": "linda-raschke", "depth": "short" } ] },
+    { "id": "options", "title": "Options and volatility", "blurb": "Mispriced options, bet sizing by formula, and the hidden risk in selling insurance.", "background": "options-primer",
+      "members": [ { "name": "Ed Thorp", "post": "ed-thorp", "depth": "full" }, { "name": "Karen Bruton", "post": "karen-bruton", "depth": "short" } ] },
     { "id": "thematic", "title": "Thematic growth funds", "blurb": "Public funds built around one idea about the future, bought through an ETF.", "primer": "funds-and-etfs-primer",
       "members": [ { "name": "Cathie Wood", "post": "cathie-wood", "depth": "full" } ] },
     { "id": "venture", "title": "Venture capital and angel investing", "blurb": "Stakes in young private companies, where a few winners pay for all the losers.", "primer": "venture-primer",

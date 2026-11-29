@@ -65,7 +65,10 @@ function loadPosts(opts) {
   opts = opts || {};
   const dir = path.join(ROOT, "posts");
   const posts = fs.readdirSync(dir).filter((f) => /\.md$/.test(f) && f[0] !== "_").map((f) => {
-    const { meta, body } = frontmatter(fs.readFileSync(path.join(dir, f), "utf8"), f);
+    // opts.only (a slug): also load that one draft, and skip other files that do not parse (several writers at once)
+    let parsed;
+    try { parsed = frontmatter(fs.readFileSync(path.join(dir, f), "utf8"), f); } catch (e) { if (opts.only && f.indexOf(opts.only + ".md") < 0) return null; throw e; }
+    const { meta, body } = parsed;
     const nm = /^(\d{4}-\d{2}-\d{2})-(.+)\.md$/.exec(f);
     if (!nm) throw new Error(`${f}: name the file YYYY-MM-DD-some-slug.md`);
     ["title", "summary"].forEach((k) => { if (!meta[k]) throw new Error(`${f}: front matter needs "${k}"`); });
@@ -75,7 +78,7 @@ function loadPosts(opts) {
       file: f, slug: meta.slug || nm[2], date, dateText: fmtDate(date), updatedText: meta.updated ? fmtDate(meta.updated) : "",
       tags: [].concat(meta.tags || []), body, words, minutes: Math.max(1, Math.round(words / 220)),
     });
-  }).filter((p) => opts.drafts || !p.draft);
+  }).filter((p) => p && (opts.drafts || !p.draft || p.slug === opts.only));
   posts.sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : (a.order || 0) - (b.order || 0) || a.slug.localeCompare(b.slug)));
   return posts;
 }

@@ -17,9 +17,15 @@ const BASE = site.base;
 const esc = fig.esc;
 const problems = [];
 
-const posts = loadPosts({ drafts: args.indexOf("--drafts") >= 0 });
+//   node scripts/blog/build.js --check --only <slug>   validate one post (draft or not) against the published ones; writes nothing
+const CHECK = args.indexOf("--check") >= 0;
+const ONLY = args.indexOf("--only") >= 0 ? args[args.indexOf("--only") + 1] : "";
+const notes = [];
+const posts = loadPosts({ drafts: args.indexOf("--drafts") >= 0, only: ONLY });
 const bySlug = {};
 posts.forEach((p) => { if (bySlug[p.slug]) problems.push(`two posts share the slug "${p.slug}"`); bySlug[p.slug] = p; });
+const planned = {};
+Object.keys(site.series).forEach((id) => seriesOrder(site.series[id]).forEach((slug) => { planned[slug] = 1; }));
 if (bySlug.archive) problems.push('a post has the slug "archive", which is the address of the list of all notes');
 
 // collections (the shelf on the home page): every published post sits in exactly one
@@ -65,7 +71,13 @@ marked.use({
     },
     link(href, title, text) {
       const ext = /^https?:\/\//.test(href);
-      if (!ext && href.indexOf(BASE + "/") === 0) ctx.links.push(href);
+      if (!ext && href.indexOf(BASE + "/") === 0) {
+        // a link to a part of a series that is planned but not published yet is shown as plain text; it turns into a
+        // link by itself on the first build after that part is published
+        const target = href.slice(BASE.length + 1).split("#")[0].replace(/\/$/, "");
+        if (!bySlug[target] && planned[target]) { if (CHECK) notes.push(`${ctx.file}: link to ${href} is plain text until that post is published`); return text; }
+        ctx.links.push(href);
+      }
       return `<a href="${esc(href)}"${title ? ` title="${esc(title)}"` : ""}${ext ? ' target="_blank" rel="noopener"' : ""}>${text}</a>`;
     },
     table(header, body) {
@@ -196,7 +208,9 @@ function latestLines(max) {
   });
   return groups.slice(0, max).map((g) => {
     const links = g.posts.map((p) => `<a href="${url(p.slug)}">${esc(g.posts.length > 1 ? shortTitle(p) : p.title)}</a>`);
-    const list = links.length > 1 ? links.slice(0, -1).join(", ") + " and " + links[links.length - 1] : links[0];
+    const more = links.length > 6 ? links.length - 5 : 0;
+    if (more) links.splice(5);
+    const list = more ? links.join(", ") + ` and <a href="${colUrl(g.col)}">${more} more</a>` : links.length > 1 ? links.slice(0, -1).join(", ") + " and " + links[links.length - 1] : links[0];
     const lead = g.posts.length > 1 ? `<span>${g.posts.length} new ${g.col && g.col.series ? "parts" : "notes"}:</span> ` : "";
     return `<li><time datetime="${g.date}">${g.dateText}</time><div>${g.col ? `<a class="lc" href="${colUrl(g.col)}">${esc(g.col.title)}</a>` : ""}<p>${lead}${list}</p></div></li>`;
   }).join("");
@@ -268,7 +282,7 @@ shelf.filter((c) => !c.series).forEach((c) => {
 Object.keys(site.series).forEach((id) => {
   const s = site.series[id], st = seriesStats(s);
   const groups = s.groups.map((g) => {
-    const primer = bySlug[g.primer];
+    const primer = bySlug[g.primer], background = bySlug[g.background];
     const members = g.members.map((m) => {
       const p = bySlug[m.post];
       return `<li class="${p ? "done" : "todo"}">${p ? `<a href="${url(p.slug)}">${esc(m.name)}</a>` : `<span>${esc(m.name)}</span>`}<small>${p ? p.dateText : m.depth === "full" ? "planned · full profile" : "planned · short profile"}</small></li>`;
@@ -276,7 +290,7 @@ Object.keys(site.series).forEach((id) => {
     return `<section class="group" id="${g.id}">
   <h3>${esc(g.title)}</h3>
   <p>${esc(g.blurb)}</p>
-  <div class="primer ${primer ? "done" : "todo"}">${primer ? `<a href="${url(primer.slug)}">Primer: ${esc(primer.title)}</a>` : "<span>Primer: planned</span>"}</div>
+  ${g.primer ? `<div class="primer ${primer ? "done" : "todo"}">${primer ? `<a href="${url(primer.slug)}">Primer: ${esc(primer.title)}</a>` : "<span>Primer: planned</span>"}</div>` : background ? `<div class="primer done"><a href="${url(background.slug)}">Background: ${esc(background.title)}</a></div>` : ""}
   <ul>${members}</ul>
 </section>`;
   }).join("");
@@ -289,7 +303,7 @@ Object.keys(site.series).forEach((id) => {
   <div class="prog wide" role="img" aria-label="${st.done.length} of ${st.total} parts published"><i style="width:${Math.max(1, (st.done.length / st.total) * 100).toFixed(1)}%"></i></div>
   <p class="progtext">${st.done.length} of ${st.total} parts published: ${st.membersDone} of ${st.members} profiles and ${st.done.length - st.membersDone} of ${st.total - st.members} primers.${s.method && bySlug[s.method] ? ` <a href="${url(s.method)}">How each profile is researched</a>.` : ""}</p>
 </section>
-<h2 class="sect">The map: 30 names by style</h2>
+<h2 class="sect">The map: ${st.members} names by style</h2>
 <div class="groups">${groups}</div>
 <h2 class="sect">Published so far, in reading order</h2>
 <section class="list">${published.map((p) => postRow(p, true)).join("")}</section>
@@ -342,7 +356,11 @@ ${p.link ? linkBox : ""}
   out[`${p.slug}.html`] = page({ title: p.title, path: url(p.slug), description: p.summary, article: true, body, cls: "article" });
   r.links.forEach((href) => {
     const target = href.slice(BASE.length + 1).split("#")[0].replace(/\/$/, "");
-    if (target && !out[target + ".html"] && !bySlug[target] && !/^(tags|series|collections)(\/|$)/.test(target)) problems.push(`${p.file}: link to ${href} has no page`);
+    if (target && !out[target + ".html"] && !bySlug[target] && !/^(tags|series|collections)(\/|$)/.test(target)) {
+      // while checking one draft, a link to a planned part of a series is only noted: it may be published in the same round
+      const planned = CHECK && Object.keys(site.series).some((id) => seriesOrder(site.series[id]).indexOf(target) >= 0);
+      (planned ? notes : problems).push(`${p.file}: link to ${href} has no page${planned ? " yet (fine only if that post is published in the same round)" : ""}`);
+    }
   });
 });
 
@@ -353,6 +371,16 @@ ${p.link ? linkBox : ""}
 })();
 
 // ---------------------------------------------------------------- write
+if (CHECK) {
+  const mine = (list) => (ONLY ? list.filter((m) => m.indexOf(ONLY + ".md") >= 0) : list);
+  const p = ONLY && bySlug[ONLY];
+  if (ONLY && !p) { console.error(`No post with the slug "${ONLY}" in posts/`); process.exit(1); }
+  if (p) console.log(`${p.file}: ${p.words} words, ${rendered[p.slug].figs} figures, ${p.minutes} min read`);
+  if (mine(notes).length) console.log("Notes:\n- " + mine(notes).join("\n- "));
+  if (mine(problems).length) { console.error("Problems to fix:\n- " + mine(problems).join("\n- ")); process.exit(1); }
+  console.log("Check passed. Nothing was written.");
+  process.exit(0);
+}
 if (problems.length && args.indexOf("--loose") >= 0) {
   // preview only: never publish a loose build
   console.warn("Built anyway (--loose). Still to fix before publishing:\n- " + problems.join("\n- "));

@@ -1,79 +1,82 @@
 {
-  "count": 18,
+  "count": 24,
   "posts": [
     {
-      "title": "From $500 to $1 million in ten trading days: a Reddit options run, read off NVDA's chart",
-      "slug": "nvda-options-500-to-1-million",
-      "date": "2026-11-27",
-      "dateText": "27 Nov 2026",
-      "summary": "A Reddit account went from about $2,600 to $1,021,075 between 11 and 25 November 2026 by buying cheap, short-dated NVDA options with a fifth to a half of the account each time; four overnight gaps produced 81% of the profit shown, and the last position was worth $740,000 at 9:32 am and $95,000 by the close.",
-      "tags": [
-        "analysis",
-        "options",
-        "technical"
-      ]
-    },
-    {
-      "title": "Options for someone who trades stocks: a primer",
-      "slug": "options-primer",
-      "date": "2026-11-27",
-      "dateText": "27 Nov 2026",
-      "summary": "An option is a rented, expiring, leveraged position in a stock; the huge gains in screenshots come from buying cheap options that expire soon, in size, just before a move larger than the market had priced in, and the same recipe loses the whole stake on most other days.",
-      "tags": [
-        "primer",
-        "options",
-        "research"
-      ]
-    },
-    {
-      "title": "Making room for luck: a reading of the Luck Field Manual, with the evidence checked",
-      "slug": "making-room-for-luck",
-      "date": "2026-11-24",
-      "dateText": "24 Nov 2026",
-      "summary": "A popular 33-rule guide says luck can be engineered; its ideas reduce to three jobs (meet more chances, survive the bad ones, notice the good ones), the research behind them is strong for some rules and thin for others, and the advice only works where a failed attempt is cheap.",
-      "tags": [
-        "reading-notes",
-        "research"
-      ]
-    },
-    {
-      "title": "Hedge funds, concentrated bets and short selling: a primer on big positions, public pressure and the cost of being early",
-      "slug": "hedge-fund-equity-primer",
-      "date": "2026-11-24",
-      "dateText": "24 Nov 2026",
-      "summary": "A hedge fund is a private partnership that may borrow, sell short and put most of its money into a few positions, and the record shows that these freedoms produced a handful of famous results while the average fund, after fees, trailed both a plain index fund and a 60/40 portfolio over the last ten and twenty years.",
+      "title": "Funds, ETFs and stock pickers: a primer on fees, flows and the gap between a fund's return and its investors' return",
+      "slug": "funds-and-etfs-primer",
+      "date": "2026-11-29",
+      "dateText": "29 Nov 2026",
+      "summary": "A fund's published return is not what its investors earned and a list of stock picks is not a portfolio, and the record shows that fees, the timing of investors' money and small samples explain most of the distance between the claims made for funds and pickers and the result of a cheap index fund.",
       "tags": [
         "research",
         "primer",
         "investor-styles",
-        "activist",
-        "short-selling"
+        "funds"
       ]
     },
     {
-      "title": "Bill Ackman: ten positions and capital that cannot leave",
-      "slug": "bill-ackman",
-      "date": "2026-11-24",
-      "dateText": "24 Nov 2026",
-      "summary": "Ackman's audited record is about 16% a year since 2004 from roughly ten large positions and a few cheap hedges, but it includes four losing years in a row, and the listed fund has trailed the S&P 500 since its own launch in 2012.",
+      "title": "Venture capital and angel investing: a primer on the power law, paper gains and what an individual can reach",
+      "slug": "venture-primer",
+      "date": "2026-11-29",
+      "dateText": "29 Nov 2026",
+      "summary": "In venture capital about two thirds of investments lose money and a few percent pay for all the rest, the average fund has roughly matched public share indexes after fees, and most of what an individual can actually reach (angel deals, crowdfunding, SPACs, recent IPOs) has done worse than that.",
+      "tags": [
+        "research",
+        "primer",
+        "investor-styles",
+        "venture-capital"
+      ]
+    },
+    {
+      "title": "Tim Draper: one purchase held, one forecast missed four times",
+      "slug": "tim-draper",
+      "date": "2026-11-29",
+      "dateText": "29 Nov 2026",
+      "summary": "Draper's record is a few documented early stakes of his firms (Hotmail, Baidu, Tesla) and one bitcoin purchase that he says he has kept for twelve years through three falls of more than 70%, with no fund return ever published; of his dated bitcoin forecasts, one came true about two months late and the $250,000 target has missed four deadlines.",
       "tags": [
         "research",
         "profile",
         "investor-styles",
-        "activist"
+        "venture-capital"
       ]
     },
     {
-      "title": "Michael Burry: the price of being early",
-      "slug": "michael-burry",
-      "date": "2026-11-24",
-      "dateText": "24 Nov 2026",
-      "summary": "Burry's one documented record (2000 to mid-2008, about 26% a year after fees, known from investor letters) came from reading documents nobody else read and from bets whose loss was capped at a premium; since 2008 no returns have been published, and his public market warnings since 2019 were followed by a higher index far more often than by a lower one.",
+      "title": "Ashton Kutcher: the edge was the invitation",
+      "slug": "ashton-kutcher",
+      "date": "2026-11-29",
+      "dateText": "29 Nov 2026",
+      "summary": "Kutcher's only published return is a mostly paper figure from 2016 (about $30m reported as $250m, from the partners' own books), and it and the later filings show the same pattern, a few companies making nearly all the gain, reached through access that fame gave him and that an individual does not have.",
       "tags": [
         "research",
         "profile",
         "investor-styles",
-        "short-selling"
+        "venture-capital"
+      ]
+    },
+    {
+      "title": "Alexis Ohanian: early cheques, and the price paid for a good idea",
+      "slug": "alexis-ohanian",
+      "date": "2026-11-29",
+      "dateText": "29 Nov 2026",
+      "summary": "The wins tied to Ohanian's name came from entries that were both early and cheap (a $300,000 Coinbase stake in a $7m fund, a soccer team started for a few million dollars), the losses from the same kind of idea bought near a peak, and no net return of any fund he has run has been published.",
+      "tags": [
+        "research",
+        "profile",
+        "investor-styles",
+        "venture-capital"
+      ]
+    },
+    {
+      "title": "Kevin O'Leary: paid first, whatever happens next",
+      "slug": "kevin-oleary",
+      "date": "2026-11-29",
+      "dateText": "29 Nov 2026",
+      "summary": "The one O'Leary product that can be measured, a dividend ETF, returned about 10.8% a year from July 2015 to November 2026 against 13.4% for an S&P 500 fund, while his largest paydays (a company sale, fund fees, royalties, a $15m crypto endorsement) were collected before anyone knew how the investment would turn out.",
+      "tags": [
+        "research",
+        "profile",
+        "investor-styles",
+        "venture-capital"
       ]
     }
   ],
@@ -81,30 +84,30 @@
     {
       "id": "investor-styles",
       "title": "Investor styles",
-      "summary": "How 30 well-known investors, fund managers and finance personalities actually invest or trade, one profile each, with a primer per style for the background.",
+      "summary": "How 36 well-known investors, traders, fund managers and finance personalities actually invest or trade, one profile each, with a primer per style for the background.",
       "href": "/blog/series/investor-styles",
       "series": true,
-      "count": 13,
-      "updated": "24 Nov 2026",
+      "count": 19,
+      "updated": "29 Nov 2026",
       "progress": {
-        "done": 12,
-        "total": 40
+        "done": 18,
+        "total": 47
       },
       "latest": [
         {
-          "title": "Hedge fund primer",
-          "slug": "hedge-fund-equity-primer",
-          "dateText": "24 Nov"
+          "title": "Funds and ETFs primer",
+          "slug": "funds-and-etfs-primer",
+          "dateText": "29 Nov"
         },
         {
-          "title": "Bill Ackman",
-          "slug": "bill-ackman",
-          "dateText": "24 Nov"
+          "title": "Venture capital primer",
+          "slug": "venture-primer",
+          "dateText": "29 Nov"
         },
         {
-          "title": "Michael Burry",
-          "slug": "michael-burry",
-          "dateText": "24 Nov"
+          "title": "Tim Draper",
+          "slug": "tim-draper",
+          "dateText": "29 Nov"
         }
       ]
     },

@@ -30,7 +30,8 @@ function convert(p) {
   // links: another post that is also in the vault becomes a wikilink; everything else on the site becomes a full address
   md = md.replace(/\[([^\]]+)\]\((\/blog\/([a-z0-9-]+))(#[^)]*)?\)/g, (m, text, href, slug) => {
     const t = bySlug[slug];
-    return t && t.vault ? `[[${noteName(t)}|${text}]]` : `[${text}](${site.url}${href})`;
+    // a post that is not published yet (a planned part of a series) stays plain text, as on the site
+    return t && t.vault ? `[[${noteName(t)}|${text}]]` : t ? `[${text}](${site.url}${href})` : text;
   });
   md = md.replace(/\]\((\/(?:blog|studies)[^)]*)\)/g, (m, href) => `](${site.url}${href})`);
   const s = p.series && site.series[p.series];
