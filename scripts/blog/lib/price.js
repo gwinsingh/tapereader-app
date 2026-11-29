@@ -82,7 +82,15 @@ function load(s) {
   ["symbol", "from", "to"].forEach((k) => { if (!s[k]) throw new Error(`price: "${k}" is missing`); });
   const f = fileFor(s);
   if (!fs.existsSync(f)) throw new Error(`price: no stored bars for ${s.symbol} ${s.interval || "1d"} ${s.from} to ${s.to}. Fetch them first: node scripts/blog/research/trader-styles/chart.js --fetch <the post file>`);
-  return JSON.parse(fs.readFileSync(f, "utf8"));
+  const D = JSON.parse(fs.readFileSync(f, "utf8"));
+  // "dateShift": ["1985-10-28", 1] moves every daily bar dated before that day by one day: for a source that stamps a
+  // stretch of old closes a day early. The chart, its marks and the helper's listings then use the true dates.
+  if (s.dateShift) {
+    const before = s.dateShift[0], days = +s.dateShift[1];
+    D.bars.forEach((b) => { if (b[0] < before) b[0] = new Date(Date.parse(b[0] + "T00:00:00Z") + days * 864e5).toISOString().slice(0, 10); });
+    D.dateShift = s.dateShift;
+  }
+  return D;
 }
 
 // ---------- formatting
@@ -277,4 +285,4 @@ function resolve(s) {
   };
 }
 
-module.exports = { resolve, fileFor, BARS, INTRADAY, IVNAME, keyLabel, ema, sma };
+module.exports = { resolve, load, fileFor, BARS, INTRADAY, IVNAME, keyLabel, ema, sma };

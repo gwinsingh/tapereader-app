@@ -569,7 +569,7 @@ For a long-term index investor almost everything here is context. The 200-day co
 
 ### Review: the journal, the model book and the process grade
 
-Three habits recur in the profiles, and each answers a problem from Part 2.
+Three habits appear in several of the profiles, though not in all of them, and each answers a problem from Part 2.
 
 - **The journal** is a record of every trade: the setup, the entry, the stop, the size, the exit, the result in R, a chart, and whether the plan was followed. Without it the win rate, the payoff and the cost per trade are guesses.
 - **The model book** is a collection of past charts of one setup, failures included, marked up by hand. It is how a trader learns what the setup looks like before the outcome is known. The hindsight warning on the charts above applies to every model book.

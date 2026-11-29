@@ -148,7 +148,8 @@ const pad = (v, w) => String(v).padStart(w);
 const fx = (v, dp) => (v == null ? "" : v.toFixed(dp));
 
 function describe(s, file) {
-  const D = JSON.parse(fs.readFileSync(file, "utf8"));
+  const D = price.load(s);
+  if (D.dateShift) console.log(`  (dates before ${D.dateShift[0]} are shifted by ${D.dateShift[1]} day as the figure asks; the stored file keeps the source's stamps)`);
   const t = price.resolve(s);
   const idxOf = {}; t.x.forEach((lab, i) => { idxOf[lab] = i; });
   console.log(`\nFigure ${s._n || "?"}: ${t.title}`);

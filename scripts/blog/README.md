@@ -111,6 +111,9 @@ both themes. Intraday charts get EMA 9, EMA 20 and VWAP.
 - `ma`: for example `["sma10", "sma40"]` on a weekly chart; `volume: false` drops the volume panel; `compare: "^GSPC"`
   adds a panel with the price divided by that index (first bar = 100); `log` is chosen by itself when the high is 2.5
   times the low; an average far from the bars is cut off unless `fit: "all"`.
+- `"dateShift": ["1985-10-28", 1]` moves every daily bar dated before that day by one day. Yahoo stamps the dollar
+  index's closes before 28 October 1985 a day early (Sundays appear); with the shift the chart and its marks use the
+  true dates. The stored file keeps the source's stamps.
 - Stock prices are shown as they traded at the time (later share splits are undone); the chart's note says so.
   Before 1962 the S&P 500 has closing prices only and is drawn as a line. Delisted companies have no data.
 - **Drawn examples.** `"drawn": { "bars": 90, "seed": 11, "path": [[1, 40], [28, 52], [40, 47.5], [90, 63]], "volPath":

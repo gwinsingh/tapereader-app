@@ -173,7 +173,7 @@ function line(s) {
   const marks = (s.marks || []).map((m) => {
     const i = s.x.map(String).indexOf(String(m[0]));
     if (i < 0) return "";
-    const right = px(i) > 70;
+    const right = px(i) > 50;
     markCount += 1;
     return `<div class="mk${right ? " r" : ""}${markCount % 2 === 0 ? " up" : ""}" style="left:${r2(px(i))}%"><span>${inl(m[1])}</span></div>`;
   }).join("");

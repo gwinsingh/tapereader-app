@@ -103,7 +103,7 @@ Checked 24 November 2026. Every number below has a URL. `(computed)` = arithmeti
 
 - **HFRI Fund Weighted Composite**, % per year: 2005 9.30; 2006 12.89; 2007 9.96; 2008 −19.03; 2009 19.98; 2010 10.25; 2011 −5.25; 2012 6.36; 2013 9.13; 2014 2.98; 2015 −1.12; 2016 5.44; 2017 8.59; 2018 −4.75; 2019 10.45; 2020 11.83; 2021 10.16; 2022 −4.14; 2023 8.12. 2024: +9.8 (HFR commentary Jan 2025, https://www.hfr.com/media/market-commentary/hedge-fund-assets-surge-to-record-as-trump-administration-takes-office/; seen in search summary). 2025: +12.6 (Hedgeweek 9 Jan 2026 citing HFR, https://hedgeweek.com/news/hedge-funds-post-strongest-annual-gains-since-2009-says-hfr). 2026 Jan–Sep: +6.88 (HFR special report Oct 2026, https://mondovisione.com/_assets/files/Hedge-Funds-and-U.S.-Presidential-Politics---2026-Midterm-Edition.pdf).
 - **HFRI Equity Hedge (Total)**: 2015 −0.97; 2016 5.47; 2017 13.29; 2018 −7.14; 2019 13.71; 2020 17.89; 2021 11.67; 2022 −10.13; 2023 11.37; 2025 17.34 (UBS). 2024: 12.0 to 12.3 (HFR / press).
-- **HFRI ED: Activist**: 2013 16.05; 2014 6.57; 2015 1.15; 2016 10.38; 2017 5.45; 2018 −10.42; 2019 17.26; 2020 10.31; 2021 16.09; 2022 −8.16; 2023 18.07.
+- **HFRI ED: Activist**: 2013 16.05; 2014 6.57; 2015 1.15; 2016 10.38; 2017 5.45; 2018 −10.42; 2019 17.26; 2020 10.31; 2021 16.09; 2022 −16.37 (corrected 29 Nov 2026; −8.16 was the row of the Event-Driven asset-weighted index, see credit-primer.review.md); 2023 18.07.
 - **HFRI EH: Short Bias**: 2013 −18.60; 2014 −3.89; 2015 −1.58; 2016 +1.22; 2017 −9.75 (the index does not appear in the guide's tables after 2017).
 - HFR industry facts: 562 launches and about 287 liquidations in 2025 (406 liquidations in 2024); industry capital about $5.16tn at start of 2026 (Hedgeweek 27 Mar 2026 citing HFR, https://hedgeweek.com/news/hedge-fund-launches-hit-four-year-high-as-investors-position-for-volatility). Average fees 4Q25: management 1.33%, incentive 15.83% (HFR release March 2026, seen in search summary only: not verified at source).
 - Top and bottom deciles of HFRI funds in 2025: +62.7% and −12.8% (Hedgeweek 9 Jan 2026).
@@ -155,7 +155,7 @@ Checked 24 November 2026. Every number below has a URL. `(computed)` = arithmeti
 
 - Annualised from calendar-year returns: HFRI FWC 2016–2025 6.64% (×1.90); 2006–2025 5.34% (×2.83). S&P 500 fund (SPY) 2016–2025 14.72% (×3.95); 2006–2025 10.91% (×7.93). 60/40 fund (VBINX) 2016–2025 9.37% (×2.45); 2006–2025 7.93% (×4.60). HFRI Equity Hedge 10 years to Dec 2025: 8.11% (UBS, not computed).
 - $100 from end 2005 to end 2025: HFRI FWC $283; SPY $793; VBINX $460.
-- HFRI Activist 2014–2023: 6.23% a year (×1.83); SPY same years 11.92% (×3.08); HFRI FWC same years 4.59%.
+- HFRI Activist 2014–2023: 5.24% a year (×1.67); SPY same years 11.92% (×3.08); HFRI FWC same years 4.59%.
 - HFRI Short Bias 2013–2017: −6.80% a year (−29.7% in total); SPY same years +15.68% a year (+107.2%).
 - Fees, "2 and 20", management fee on opening assets, performance fee on the gain left after it, above the high-water mark: 10% gross year on $100 → fee $2.00 + $1.60 = $3.60; investor keeps $6.40 (64% of the gross gain). +30% then −20% gross: year 1 $130 → fees $2.00 + $5.60 → $122.40; year 2 gross $97.92 → fee $2.448 → $95.47. Gross two-year result +4.0%; investor −4.5%; fees $10.05. Recovery needed to regain the high-water mark: 122.40 ÷ 95.47 = +28.2%.
 - Ten years at 10% gross: gross $259.37; index fund at 0.05% a year $258.08; "2 and 20" $185.96; average fees 1.33% and 15.83% $202.25.

@@ -2,6 +2,7 @@
 title: "Hedge funds, concentrated bets and short selling: a primer on big positions, public pressure and the cost of being early"
 date: 2026-11-24
 order: 11
+updated: 2026-11-29
 tags: [research, primer, investor-styles, activist, short-selling]
 series: investor-styles
 short: Hedge fund primer
@@ -332,10 +333,10 @@ Outcomes for 2025, by Barclays' count (same review): activists won 120 board sea
  "x": ["2013", "2014", "2015", "2016", "2017", "2018", "2019", "2020", "2021", "2022", "2023"],
  "xName": "Year",
  "series": [
-  {"name": "Activist funds", "values": [16.05, 6.57, 1.15, 10.38, 5.45, -10.42, 17.26, 10.31, 16.09, -8.16, 18.07]},
+  {"name": "Activist funds", "values": [16.05, 6.57, 1.15, 10.38, 5.45, -10.42, 17.26, 10.31, 16.09, -16.37, 18.07]},
   {"name": "S&P 500 fund", "values": [32.31, 13.46, 1.23, 12.0, 21.71, -4.57, 31.22, 18.33, 28.73, -18.18, 26.18]}
  ],
- "note": "Over the ten years 2014 to 2023 the activist index returned 6.2% a year and the index fund 11.9% a year (calculated here from the yearly figures). The activist index beat the fund in one year of the eleven, 2022, by losing less. Later years of the index were not found.",
+ "note": "Over the ten years 2014 to 2023 the activist index returned 5.2% a year and the index fund 11.9% a year (calculated here from the yearly figures). The activist index beat the fund in one year of the eleven, 2022, by losing less. Later years of the index were not found. Corrected on 29 November 2026: the first version showed −8.16% for 2022, which is the figure of a neighbouring index in the source table; the activist index lost 16.37%, and the ten-year rate changes from 6.2% to 5.2%.",
  "source": "HFR Media Reference Guide, 9 September 2024; totalrealreturns.com for the index fund",
  "sourceUrl": "https://mondovisione.com/_assets/files/HFR-Media-Reference-Guide-2024.09.09.pdf"
 }

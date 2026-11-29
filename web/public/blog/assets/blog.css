@@ -519,3 +519,8 @@ table.t th:last-child, table.t td:last-child { padding-right: 0; }
   .tape.das .lv span { white-space: normal; max-width: 58vw; text-align: right; line-height: 1.15; }
   .tape .sp span { white-space: normal; max-width: 38vw; line-height: 1.15; }
 }
+@media (max-width: 560px) {
+  .line .mk span { white-space: normal; width: max-content; max-width: 40vw; top: auto; bottom: calc(100% + 3px); line-height: 1.15; }
+  .line .mk.up span { bottom: calc(100% + 30px); }
+  .line .plot:has(.mk) { margin-top: 66px; }
+}
