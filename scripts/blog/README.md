@@ -118,14 +118,18 @@ Styles`, `Studies/40 Options`, `Studies/50 Reading Notes`.
 ## How it is served
 
 `web/next.config.mjs` (on `main`) maps `/blog` → `/blog/index.html`, `/blog/<slug>` → `/blog/<slug>.html`, and the same
-for `/blog/tags/<tag>`, `/blog/series/<id>` and `/blog/collections/<id>` (`/blog/archive` is served by the slug rule). The home page shows the latest notes (`web/components/BlogSection.tsx`).
+for `/blog/tags/<tag>`, `/blog/series/<id>` and `/blog/collections/<id>` (`/blog/archive` is served by the slug rule). The home page of the site shows the same collection cards
+(`web/components/BlogSection.tsx`, fed by `collections` in `web/lib/blog-latest.json`).
 
 Studies with their own pages stay under `web/public/studies/` and get a dated post with a `link:`:
 `/studies/market-drops` (built by `scripts/marketdrops`) and `/studies/ai-buildout-atlas` (a copy of `docs/` from the
 private repository `gwinsingh/ai-buildout-atlas`; to refresh it, copy `docs/` again and run `publish.sh --studies`).
 
 To test the Next side locally (home page, clean addresses), run the dev server bound to this laptop only, so Windows
-does not raise a firewall prompt: `next dev -H 127.0.0.1 -p 3111`.
+does not raise a firewall prompt: `next dev -H 127.0.0.1 -p 3111`. Next 15 needs Node 18 or newer and the laptop
+has Node 16 on the path, so use the Node 20 binary at `~/tapereader-worktrees/node20bin/node.exe`, started from
+`web/` (Tailwind finds its files relative to the working folder; from elsewhere the page comes out unstyled). The
+preview entry `site-main` in the workspace `.claude/launch.json` does this for the worktree.
 
 ## The investor-styles series
 

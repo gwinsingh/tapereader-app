@@ -76,5 +76,98 @@
         "short-selling"
       ]
     }
+  ],
+  "collections": [
+    {
+      "id": "investor-styles",
+      "title": "Investor styles",
+      "summary": "How 30 well-known investors, fund managers and finance personalities actually invest or trade, one profile each, with a primer per style for the background.",
+      "href": "/blog/series/investor-styles",
+      "series": true,
+      "count": 13,
+      "updated": "24 Nov 2026",
+      "progress": {
+        "done": 12,
+        "total": 40
+      },
+      "latest": [
+        {
+          "title": "Hedge fund primer",
+          "slug": "hedge-fund-equity-primer",
+          "dateText": "24 Nov"
+        },
+        {
+          "title": "Bill Ackman",
+          "slug": "bill-ackman",
+          "dateText": "24 Nov"
+        },
+        {
+          "title": "Michael Burry",
+          "slug": "michael-burry",
+          "dateText": "24 Nov"
+        }
+      ]
+    },
+    {
+      "id": "market-studies",
+      "title": "Market studies",
+      "summary": "Longer studies with their own pages and charts: how market drops unfold and end, and where the money in the AI build-out goes.",
+      "href": "/blog/collections/market-studies",
+      "series": false,
+      "count": 2,
+      "updated": "20 Nov 2026",
+      "progress": null,
+      "latest": [
+        {
+          "title": "Anatomy of a drop",
+          "slug": "anatomy-of-a-drop",
+          "dateText": "20 Nov"
+        },
+        {
+          "title": "AI Buildout Atlas",
+          "slug": "ai-buildout-atlas",
+          "dateText": "25 Sep"
+        }
+      ]
+    },
+    {
+      "id": "options",
+      "title": "Options",
+      "summary": "Calls and puts from zero: how they are priced, how their prices follow the stock, and case studies read off the chart.",
+      "href": "/blog/collections/options",
+      "series": false,
+      "count": 2,
+      "updated": "27 Nov 2026",
+      "progress": null,
+      "latest": [
+        {
+          "title": "$500 to $1 million on NVDA options",
+          "slug": "nvda-options-500-to-1-million",
+          "dateText": "27 Nov"
+        },
+        {
+          "title": "Options primer",
+          "slug": "options-primer",
+          "dateText": "27 Nov"
+        }
+      ]
+    },
+    {
+      "id": "reading-notes",
+      "title": "Reading notes",
+      "summary": "Notes on texts worth reading: what each one says, in other words, and how its claims hold up when checked.",
+      "href": "/blog/collections/reading-notes",
+      "series": false,
+      "count": 1,
+      "updated": "24 Nov 2026",
+      "progress": null,
+      "latest": [
+        {
+          "title": "Making room for luck",
+          "slug": "making-room-for-luck",
+          "dateText": "24 Nov"
+        }
+      ]
+    }
   ]
 }

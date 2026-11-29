@@ -381,6 +381,16 @@ const published = posts.filter((p) => !p.draft);
 fs.writeFileSync(path.join(ROOT, "..", "..", "web", "lib", "blog-latest.json"), JSON.stringify({
   count: published.length,
   posts: published.slice(0, 6).map((p) => ({ title: p.title, slug: p.slug, date: p.date, dateText: p.dateText, summary: p.summary, tags: p.tags })),
+  // the shelf, for the collection cards on the home page of the Next app (web/components/BlogSection.tsx)
+  collections: shelf.map((c) => {
+    const s = c.series && site.series[c.series], st = s && seriesStats(s);
+    const own = c.posts.filter((p) => !p.draft);
+    return {
+      id: c.id, title: c.title, summary: c.summary, href: colUrl(c), series: !!s, count: own.length, updated: own[0].dateText,
+      progress: st ? { done: st.done.length, total: st.total } : null,
+      latest: own.slice(0, 3).map((p) => ({ title: shortTitle(p), slug: p.slug, dateText: p.dateText.replace(/ \d{4}$/, "") })),
+    };
+  }).filter((c) => c.count),
 }, null, 2) + "\n");
 const figs = posts.reduce((a, p) => a + rendered[p.slug].figs, 0);
 console.log(`Built ${posts.length} posts (${figs} figures), ${Object.keys(out).length} files → ${path.relative(process.cwd(), OUT)}`);
