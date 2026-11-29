@@ -1,6 +1,76 @@
 {
-  "count": 25,
+  "count": 31,
   "posts": [
+    {
+      "title": "Jesse Livermore: probe small, add to winners, sit through the move",
+      "slug": "jesse-livermore",
+      "date": "2026-11-29",
+      "dateText": "29 Nov 2026",
+      "summary": "Livermore's rules (wait for a pivotal price, test it with a small position, add only to winners, never to losers, hold until the market warns) are clear enough to write down and partly supported by later research, but the sums attached to his name have no checkable record, and the documents of his own time show two bankruptcies and an estate of under $10,000.",
+      "tags": [
+        "research",
+        "profile",
+        "trader-styles",
+        "momentum",
+        "technical"
+      ]
+    },
+    {
+      "title": "Linda Raschke: a few short-term patterns, a written plan and small stops",
+      "slug": "linda-raschke",
+      "date": "2026-11-29",
+      "dateText": "29 Nov 2026",
+      "summary": "Raschke trades a handful of short-term chart patterns by discretion, with small fixed stops and a plan written the night before; her record rests on her own statements and the named setups have never been tested in a journal, so the parts worth taking are the routine, the time stop and the habit of getting smaller.",
+      "tags": [
+        "research",
+        "profile",
+        "trader-styles",
+        "technical",
+        "momentum"
+      ]
+    },
+    {
+      "title": "Mark Minervini: a tightening base, a close stop and size that follows results",
+      "slug": "mark-minervini",
+      "date": "2026-11-29",
+      "dateText": "29 Nov 2026",
+      "summary": "Minervini buys strong growth stocks as a base of shrinking pullbacks ends, risks a few percent per trade and lets his own running win rate, average gain and average loss set the next stop; the contest organiser confirms two first places (1997 and 2021) and the +334.8% of 2021, the 155% of 1997 and the 220% a year of the 1990s are his own figures, and the chart pattern itself has never been tested in print.",
+      "tags": [
+        "research",
+        "profile",
+        "trader-styles",
+        "momentum",
+        "technical"
+      ]
+    },
+    {
+      "title": "Paul Tudor Jones: defence first, five to one, out under the 200-day line",
+      "slug": "paul-tudor-jones",
+      "date": "2026-11-29",
+      "dateText": "29 Nov 2026",
+      "summary": "Jones's method is a set of rules for losing less (a stop fixed before entry, a time stop, smaller size after losses, a cap on the monthly loss) around trades that aim for five times their risk; the famous returns of the 1980s rest on an interview and press reports, and the 200-day rule he recommends has made falls smaller without adding return.",
+      "tags": [
+        "research",
+        "profile",
+        "trader-styles",
+        "global-macro",
+        "technical"
+      ]
+    },
+    {
+      "title": "Steve Cohen: right a little over half the time, and fast to cut",
+      "slug": "steve-cohen",
+      "date": "2026-11-29",
+      "dateText": "29 Nov 2026",
+      "summary": "Cohen's reported record (about 29% a year after very high fees from 1992 to 2013) rested on short-term trading around news, a reflex for cutting losing positions and, later, hundreds of managers under loss limits; the loss rules and the review habits can be copied, the information flow and the scale cannot, and his first firm pleaded guilty to fraud over insider trading by its employees, while Cohen himself was not criminally charged.",
+      "tags": [
+        "research",
+        "profile",
+        "trader-styles",
+        "technical",
+        "quant"
+      ]
+    },
     {
       "title": "Trading styles primer: setups, stops, size and what the evidence says",
       "slug": "trading-styles-primer",
@@ -13,71 +83,6 @@
         "trader-styles",
         "momentum",
         "technical"
-      ]
-    },
-    {
-      "title": "Funds, ETFs and stock pickers: a primer on fees, flows and the gap between a fund's return and its investors' return",
-      "slug": "funds-and-etfs-primer",
-      "date": "2026-11-29",
-      "dateText": "29 Nov 2026",
-      "summary": "A fund's published return is not what its investors earned and a list of stock picks is not a portfolio, and the record shows that fees, the timing of investors' money and small samples explain most of the distance between the claims made for funds and pickers and the result of a cheap index fund.",
-      "tags": [
-        "research",
-        "primer",
-        "investor-styles",
-        "funds"
-      ]
-    },
-    {
-      "title": "Venture capital and angel investing: a primer on the power law, paper gains and what an individual can reach",
-      "slug": "venture-primer",
-      "date": "2026-11-29",
-      "dateText": "29 Nov 2026",
-      "summary": "In venture capital about two thirds of investments lose money and a few percent pay for all the rest, the average fund has roughly matched public share indexes after fees, and most of what an individual can actually reach (angel deals, crowdfunding, SPACs, recent IPOs) has done worse than that.",
-      "tags": [
-        "research",
-        "primer",
-        "investor-styles",
-        "venture-capital"
-      ]
-    },
-    {
-      "title": "Tim Draper: one purchase held, one forecast missed four times",
-      "slug": "tim-draper",
-      "date": "2026-11-29",
-      "dateText": "29 Nov 2026",
-      "summary": "Draper's record is a few documented early stakes of his firms (Hotmail, Baidu, Tesla) and one bitcoin purchase that he says he has kept for twelve years through three falls of more than 70%, with no fund return ever published; of his dated bitcoin forecasts, one came true about two months late and the $250,000 target has missed four deadlines.",
-      "tags": [
-        "research",
-        "profile",
-        "investor-styles",
-        "venture-capital"
-      ]
-    },
-    {
-      "title": "Ashton Kutcher: the edge was the invitation",
-      "slug": "ashton-kutcher",
-      "date": "2026-11-29",
-      "dateText": "29 Nov 2026",
-      "summary": "Kutcher's only published return is a mostly paper figure from 2016 (about $30m reported as $250m, from the partners' own books), and it and the later filings show the same pattern, a few companies making nearly all the gain, reached through access that fame gave him and that an individual does not have.",
-      "tags": [
-        "research",
-        "profile",
-        "investor-styles",
-        "venture-capital"
-      ]
-    },
-    {
-      "title": "Alexis Ohanian: early cheques, and the price paid for a good idea",
-      "slug": "alexis-ohanian",
-      "date": "2026-11-29",
-      "dateText": "29 Nov 2026",
-      "summary": "The wins tied to Ohanian's name came from entries that were both early and cheap (a $300,000 Coinbase stake in a $7m fund, a soccer team started for a few million dollars), the losses from the same kind of idea bought near a peak, and no net return of any fund he has run has been published.",
-      "tags": [
-        "research",
-        "profile",
-        "investor-styles",
-        "venture-capital"
       ]
     }
   ],
@@ -118,16 +123,26 @@
       "summary": "How ten well-known traders actually trade: the setups, the entry and the stop, how size is chosen, how winners are added to and gains are kept, with charts of real examples.",
       "href": "/blog/series/trader-styles",
       "series": true,
-      "count": 1,
+      "count": 7,
       "updated": "29 Nov 2026",
       "progress": {
-        "done": 1,
+        "done": 7,
         "total": 11
       },
       "latest": [
         {
-          "title": "Trading styles primer",
-          "slug": "trading-styles-primer",
+          "title": "Jesse Livermore",
+          "slug": "jesse-livermore",
+          "dateText": "29 Nov"
+        },
+        {
+          "title": "Linda Raschke",
+          "slug": "linda-raschke",
+          "dateText": "29 Nov"
+        },
+        {
+          "title": "Mark Minervini",
+          "slug": "mark-minervini",
           "dateText": "29 Nov"
         }
       ]
