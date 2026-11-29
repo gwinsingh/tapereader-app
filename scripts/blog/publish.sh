@@ -22,6 +22,8 @@ for f in "$WT"/scripts/blog/posts/*.md; do
     rm -f "$f" "$WT/scripts/blog/research/investor-styles/$slug.facts.md" "$WT/scripts/blog/research/investor-styles/$slug.review.md"
   fi
 done
+# working notes stay local: run ledgers, plans and reviewers' leads quote the author's instructions and budget
+rm -f "$WT"/scripts/blog/research/*/RUN.md "$WT"/scripts/blog/research/*/PLAN.md "$WT"/scripts/blog/research/*/LEADS.md
 # fact-sheet stubs of posts that do not exist yet
 for f in "$WT"/scripts/blog/research/investor-styles/*.facts.md; do
   slug="$(basename "$f" .facts.md)"
