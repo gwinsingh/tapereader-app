@@ -66,7 +66,8 @@ Body: ordinary Markdown (headings from `##`, tables, lists, links). Two addition
 | `compare` | `cols` [{title, tag?, items[]}] |
 | `quadrant` | `xAxis` [left, right], `yAxis` [top, bottom], `cells` [TL, TR, BL, BR] each [title, text] |
 | `tiles` | `tiles` [[value, label, small note?]] |
-| `tape` | Candles and lines on one clock, in stacked panels with one crosshair. `x` [label per bar], `ticks` [[index, label]], `sessions` [[start index, name]], `panels` [{name, desc, unit, height, `candles` [[o,h,l,c]], `lines` [{name, values, c, area}], `levels` [[value, text]], min, max}], `marks` [[index, "buy"/"sell"/"note", text, when?]] (lettered badges with a key under the chart) |
+| `tape` | Candles and lines on one clock, in stacked panels with one crosshair. `x` [label per bar], `ticks` [[index, label]], `sessions` [[start index, name]], `panels` [{name, desc, unit, height, `candles` [[o,h,l,c]], `lines` [{name, values, c, area}], `levels` [[value, text]], min, max}], `marks` [[index, "buy"/"sell"/"note", text, when?, price?]] (lettered badges with a key under the chart; a price adds a ring at that price). Also: `look: "das"` (white up bars, black down bars, grey averages on a light panel), panel `bars` [values] (columns from zero, as for volume), panel `tight` and `log`, levels with a start and end index, `spans` [[from index, to index, text]] |
+| `price` | A price chart built from stored real bars, in the trading-screen look (see "Price charts" below). `symbol`, `from`, `to`, `interval`, `name`, `marks` [[date, "buy"/"sell"/"note", text, ring?]], `levels`, `spans`, `ma`, `volume`, `compare`, `log`, `fit`; or `drawn` for an invented series |
 | `scatter` | `points` [[x, y, group, label?]], `groups` [names], `xName`, `yName`, `xUnit`, `yUnit`, `reverseX`, `notes` [[x, y, text, "l"?]] |
 | `explorer` | An option pricer with three sliders (Black-Scholes). `type` call/put, `strike`, `contracts`, `cost`, `underlying`, `price` {min, max, value}, `days` {max, value}, `iv` {min, max, value}, `presets` [[label, price, days, iv]], `ymax` |
 
@@ -74,6 +75,55 @@ Body: ordinary Markdown (headings from `##`, tables, lists, links). Two addition
 
 `unit` examples: `"%"`, `"$bn"`, `"x"`. Charts carry a hover read-out and a "Show the numbers" table. In the vault each
 figure becomes its title and a table.
+
+## Price charts (figure kind `price`)
+
+A price chart in a post is a small spec; the numbers are not typed. The bars are downloaded once from the Yahoo Finance
+chart endpoint into `bars/` and the build draws the chart from that copy, so the build needs no network and every mark
+can be checked against the stored bars. The look is the trading-screen one: white up bars, black down bars, EMA 9 and
+EMA 20, SMA 50 and SMA 200 in greys from dark to light, volume underneath with its 50-bar average, on a light panel in
+both themes. Intraday charts get EMA 9, EMA 20 and VWAP.
+
+```
+{ "kind": "price", "title": "…", "sub": "…", "note": "…",
+  "symbol": "^GSPC", "name": "S&P 500", "from": "1987-06-01", "to": "1987-12-31", "interval": "1d",
+  "marks": [["1987-08-25", "note", "Record close at {c}.", "c"], ["1987-10-19", "sell", "{chg} in one session."]],
+  "levels": [["l@1987-10-20", "Low of 20 October, {l@1987-10-20}", "1987-10-20", "1987-12-31"]],
+  "spans": [["1987-10-14", "1987-10-19", "four sessions"]] }
+```
+
+- `interval`: `1d` (default), `1wk`, `1mo`, `60m`, `30m`, `15m`, `5m`, `1m`. Weekly and monthly bars are built from daily
+  ones. Yahoo has 5-, 15- and 30-minute bars for the last 60 days only, 60-minute bars for two years.
+- `marks`: `[date, "buy" | "sell" | "note", text, ring?]`. The date must be a bar of the chart (`"YYYY-MM-DD"`, or
+  `"YYYY-MM-DD HH:MM"` New York time on an intraday chart; any day of the week or month on weekly and monthly charts).
+  `ring` puts a ring at a price: `"o"`, `"h"`, `"l"`, `"c"` of that bar, or a number. Keep marks in time order.
+- **Numbers come from the bars.** In a mark's text: `{o}` `{h}` `{l}` `{c}` (prices of that bar), `{chg}` (change from the
+  previous close), `{v}` (volume), `{vx}` (volume as a multiple of its 50-bar average). Anywhere (title, sub, note,
+  level and span texts too): `{c@DATE}` and the same for the other fields, `{move:D1,D2}` (signed change between two
+  closes), `{size:D1,D2}` (the same without a sign), `{hi:D1,D2}` and `{lo:D1,D2}` (highest high and lowest low of the
+  stretch), `{bars:D1,D2}` (number of bars between).
+- `levels`: `[value, text, from?, to?]`; the value is a number, `"h@DATE"`, `"l@DATE"`, `"c@DATE"`, `"o@DATE"`, or
+  arithmetic on those, so a target in R is not typed: `"h@D + 2 * (h@D - l@D)"` is twice the bar's range above its
+  high. The same expression prints as a price in any text as `{=h@D + 2 * (h@D - l@D)}`. `{vx}` is not available on
+  intraday charts. On a weekly chart the default averages are 9, 20, 50 and 200 weeks; `"ma": ["sma10", "sma40"]`
+  gives the weekly counterparts of the 50- and 200-day lines.
+  `spans`: `[from, to, text]` shades a stretch of bars (a base, a pullback).
+- `ma`: for example `["sma10", "sma40"]` on a weekly chart; `volume: false` drops the volume panel; `compare: "^GSPC"`
+  adds a panel with the price divided by that index (first bar = 100); `log` is chosen by itself when the high is 2.5
+  times the low; an average far from the bars is cut off unless `fit: "all"`.
+- Stock prices are shown as they traded at the time (later share splits are undone); the chart's note says so.
+  Before 1962 the S&P 500 has closing prices only and is drawn as a line. Delisted companies have no data.
+- **Drawn examples.** `"drawn": { "bars": 90, "seed": 11, "path": [[1, 40], [28, 52], [40, 47.5], [90, 63]], "volPath":
+  [[1, 1], [34, 0.6]] }` in place of symbol and dates makes an invented series along the path. Marks then use bar
+  numbers. The build refuses a drawn chart whose title does not say "Illustration, not real prices".
+
+The helper (`research/trader-styles/chart.js`, run from `tapereader-app`):
+
+```
+node scripts/blog/research/trader-styles/chart.js --bars AAPL 2004-06-01 2004-12-31 [1wk]   # list bars: find dates and prices
+node scripts/blog/research/trader-styles/chart.js --fetch scripts/blog/posts/<file>.md      # store the bars a post needs, list its marks
+node scripts/blog/research/trader-styles/chart.js --check scripts/blog/posts/<file>.md      # reviewer: marks against bars (--refetch compares with a new download)
+```
 
 ## Collections (the shelf on the home page)
 
@@ -106,6 +156,7 @@ Styles`, `Studies/40 Options`, `Studies/50 Reading Notes`.
 | `posts/*.md` | The posts |
 | `build.js` | Markdown → pages in `web/public/blog/`, plus `web/lib/blog-latest.json` for the home page. Stops on broken links, bad figures, unknown tags |
 | `lib/figures.js` | The figure kinds: HTML for the site, tables for the vault |
+| `lib/price.js`, `bars/` | The `price` figure: stored bars (one file per symbol, interval and window) turned into a chart |
 | `lib/posts.js` | Front matter, post loading, series order |
 | `site/assets/` | `blog.css` (theme, light and dark), `blog.js` (theme switch, tag filter, chart read-outs) |
 | `site/img/` | Images for posts, served at `/blog/img/` (keep them small; none so far) |

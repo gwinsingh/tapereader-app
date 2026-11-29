@@ -1,8 +1,11 @@
 // Figures for blog posts. A post holds a fenced block ```figure with a JSON spec; render() turns it into HTML
 // (charts are HTML/CSS with percentage positions, so text keeps its size on a phone) and toMarkdown() turns the
 // same spec into plain text and tables for the Obsidian copy of the post.
-// Kinds: bar, hbar, line, stack, timeline, flow, compare, quadrant, tiles, and for market data tape, scatter, explorer.
+// Kinds: bar, hbar, line, stack, timeline, flow, compare, quadrant, tiles, and for market data tape, price, scatter, explorer.
+// "price" is a tape built from stored bars (lib/price.js): the post holds symbol, dates and marks, not the numbers.
 // See README.md for the fields of each.
+
+const price = require("./price");
 
 const esc = (s) => String(s == null ? "" : s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 // inline emphasis inside figure text: **bold** and `code` only
@@ -244,11 +247,23 @@ function tiles(s) {
 // ======================================================================= market figures
 // ---------- tape: candles and lines on one shared clock, in stacked panels (price on top, another series underneath).
 // x [label per bar], ticks [[index, label]], sessions [[start index, name]], marks [[index, "buy"|"sell"|"note", text]],
-// panels [{name, desc?, unit, height?, candles? [[o,h,l,c]|null], lines? [{name, values, dash?, c?, area?}], levels? [[value, text]], min?, max?, dp?}]
+// panels [{name, desc?, unit, height?, candles? [[o,h,l,c]|null], bars? [value|null] (columns from zero, coloured by the first panel's
+//   candles), lines? [{name, values, dash?, c?, area?}], levels? [[value, text, from index?, to index?]], min?, max?, dp?}]
+// marks may carry a price as a fifth item (a ring at that price); spans [[from index, to index, text]] shade a stretch of bars.
+// "look": "das" draws it like a trading screen: white up bars, black down bars, grey averages, on a light panel in both themes.
+const lineClass = (k) => (typeof k === "number" ? "s" + k : String(k));
 function tape(s) {
+  if (s.drawn && !/Illustration, not real prices/.test(s.title || "")) throw new Error('a drawn chart must carry "Illustration, not real prices" in its title');
   const n = s.x.length;
+  const first = s.panels[0];
+  const upAt = (i) => {
+    const c = first.candles && first.candles[i];
+    if (c) return c[3] >= c[0];
+    const v = first.lines && first.lines[0] && first.lines[0].values;
+    return !v || i === 0 || v[i] == null || v[i - 1] == null || v[i] >= v[i - 1];
+  };
   const cx = (i) => ((i + 0.5) / n) * 100;
-  const marks = (s.marks || []).map((m, k) => ({ i: m[0], type: m[1] || "note", text: m[2], when: m[3] || s.x[m[0]], letter: String.fromCharCode(97 + k) }));
+  const marks = (s.marks || []).map((m, k) => ({ i: m[0], type: m[1] || "note", text: m[2], when: m[3] || s.x[m[0]], price: m[4], letter: String.fromCharCode(97 + k) }));
   const starts = {};
   (s.sessions || []).forEach((q) => { starts[q[0]] = 1; });
   const rowsLast = [];
@@ -269,12 +284,28 @@ function tape(s) {
     (p.candles || []).forEach((c) => { if (c) vals.push(c[1], c[2]); });
     (p.lines || []).forEach((l) => l.values.forEach((v) => { if (v != null) vals.push(v); }));
     (p.levels || []).forEach((l) => vals.push(l[0]));
+    (p.bars || []).forEach((v) => { if (v != null) vals.push(v); });
+    if (pi === 0) marks.forEach((m) => { if (m.price != null) vals.push(m.price); });
     let lo = Math.min.apply(null, vals), hi = Math.max.apply(null, vals);
+    // a tight candle panel is scaled to its bars, levels and marks; an average far from price may add at most a quarter
+    // of that range on either side and is cut off beyond it ("fit": "all" keeps every line in view)
+    if (p.tight && p.candles && p.fit !== "all") {
+      const core = [];
+      p.candles.forEach((c) => { if (c) core.push(c[1], c[2]); });
+      (p.levels || []).forEach((l) => core.push(l[0]));
+      if (pi === 0) marks.forEach((m) => { if (m.price != null) core.push(m.price); });
+      const cl = Math.min.apply(null, core), ch = Math.max.apply(null, core), room = (ch - cl) * 0.25;
+      lo = Math.max(lo, cl - room); hi = Math.min(hi, ch + room);
+    }
     const pad = (hi - lo) * 0.05;
     lo = p.min != null ? p.min : lo - pad;
     hi = p.max != null ? p.max : hi + pad;
-    const sc = nice(lo, hi, p.ticks || 4);
-    const py = (v) => ((v - sc.lo) / (sc.hi - sc.lo)) * 100;
+    // "tight": the axis ends where the data ends (plus the padding) and round values are only gridlines, so a price chart
+    // is not squeezed toward zero. "log": equal distances are equal percentage moves.
+    let sc = nice(lo, hi, p.ticks || 4);
+    if (p.tight) sc = { lo, hi, ticks: nice(lo, hi, p.ticks || 5).ticks.filter((v) => v >= lo && v <= hi) };
+    const tr = p.log && sc.lo > 0 ? Math.log : (v) => v;
+    const py = (v) => ((tr(v) - tr(sc.lo)) / (tr(sc.hi) - tr(sc.lo))) * 100;
     const grid = sc.ticks.map((t) => `<div class="g" style="bottom:${r2(py(t))}%"><span>${fmt(t, unit, false)}</span></div>`).join("");
     const bw = (100 / n) * 0.62;
     const candles = (p.candles || []).map((c, i) => {
@@ -282,6 +313,11 @@ function tape(s) {
       const up = c[3] >= c[0], x = cx(i), cls = up ? "up" : "dn";
       const yT = 100 - py(Math.max(c[0], c[3])), yB = 100 - py(Math.min(c[0], c[3]));
       return `<line class="wk ${cls}" x1="${r2(x)}" x2="${r2(x)}" y1="${r2(100 - py(c[1]))}" y2="${r2(100 - py(c[2]))}"/><rect class="bd ${cls}" x="${r2(x - bw / 2)}" y="${r2(yT)}" width="${r2(bw)}" height="${r2(Math.max(yB - yT, 0.25))}"/>`;
+    }).join("");
+    const cols = (p.bars || []).map((v, i) => {
+      if (v == null) return "";
+      const y = 100 - py(v), y0 = 100 - py(Math.max(sc.lo, 0));
+      return `<rect class="vb ${upAt(i) ? "up" : "dn"}" x="${r2(cx(i) - bw / 2)}" y="${r2(y)}" width="${r2(bw)}" height="${r2(Math.max(y0 - y, 0.4))}"/>`;
     }).join("");
     const lines = (p.lines || []).map((l) => {
       const k = l.c || ++colour;
@@ -296,14 +332,21 @@ function tape(s) {
       l._k = k;
       const dOf = (g) => g.map((q, j) => (j ? "L" : "M") + r2(q[0]) + " " + r2(q[1])).join("");
       const base = 100 - Math.max(0, Math.min(100, py(Math.max(sc.lo, 0))));
-      const area = l.area ? segs.map((g) => `<path class="ar s${k}" d="${dOf(g)}L${r2(g[g.length - 1][0])} ${r2(base)}L${r2(g[0][0])} ${r2(base)}Z"/>`).join("") : "";
-      return `${area}<path class="ln s${k}${l.dash ? " dash" : ""}" d="${segs.map(dOf).join("")}"/>`;
+      const area = l.area ? segs.map((g) => `<path class="ar ${lineClass(k)}" d="${dOf(g)}L${r2(g[g.length - 1][0])} ${r2(base)}L${r2(g[0][0])} ${r2(base)}Z"/>`).join("") : "";
+      return `${area}<path class="ln ${lineClass(k)}${l.dash ? " dash" : ""}" d="${segs.map(dOf).join("")}"/>`;
     }).join("");
-    const levels = (p.levels || []).map((l) => `<div class="lv" style="bottom:${r2(py(l[0]))}%"><span>${inl(l[1])}</span></div>`).join("");
+    // two levels close together: the lower one carries its label under its line, so the labels do not sit on each other
+    const lvY = (p.levels || []).map((l) => py(l[0]));
+    const levels = (p.levels || []).map((l, k) => {
+      const below = lvY.some((y, j) => j !== k && y > lvY[k] && y - lvY[k] < 9);
+      return `<div class="lv${below ? " below" : ""}" style="bottom:${r2(lvY[k])}%${l[2] != null ? `;left:${r2((l[2] / n) * 100)}%;right:${r2(100 - (((l[3] == null ? n - 1 : l[3]) + 1) / n) * 100)}%` : ""}"><span>${inl(l[1])}</span></div>`;
+    }).join("");
+    const spans = pi === 0 ? (s.spans || []).map((q) => `<div class="sp" style="left:${r2((q[0] / n) * 100)}%;width:${r2(((q[1] - q[0] + 1) / n) * 100)}%">${q[2] ? `<span>${inl(q[2])}</span>` : ""}</div>`).join("") : "";
+    const rings = pi === 0 ? marks.filter((m) => m.price != null).map((m) => `<i class="tr ${m.type}" style="left:${r2(cx(m.i))}%;bottom:${r2(py(m.price))}%"></i>`).join("") : "";
     const tm = marks.map((m) => `<div class="tm ${m.type}" style="left:${r2(cx(m.i))}%">${pi === 0 ? `<b class="tb ${m.type}" style="top:${-24 - m.row * 21}px" data-tip="${esc(m.when + ": " + m.text.replace(/\*\*/g, ""))}" tabindex="0">${m.letter}</b>` : ""}</div>`).join("");
-    const key = (p.candles ? `<span><i class="cdl up"></i>up bar</span><span><i class="cdl dn"></i>down bar</span>` : "") + (p.lines || []).map((l) => `<span><i class="sw ln s${l._k}"></i>${esc(l.name)}</span>`).join("");
-    payload.p.push({ n: p.short || p.name, u: unit, d: dp, c: p.candles || null, l: (p.lines || []).map((l) => ({ n: l.name, k: l._k, v: l.values })) });
-    return `<div class="tp"><div class="tpn"><b>${inl(p.name)}</b>${p.desc ? `<span>${inl(p.desc)}</span>` : ""}<em>${key}</em></div><div class="plot" style="--h:${p.height || 220}px${pi === 0 && badgeRows ? `;margin-top:${12 + badgeRows * 21}px` : ""}">${grid}${dividers}${levels}${tm}<svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">${candles}${lines}</svg><div class="cross" hidden></div></div></div>`;
+    const key = (p.candles ? `<span><i class="cdl up"></i>up bar</span><span><i class="cdl dn"></i>down bar</span>` : "") + (p.lines || []).map((l) => `<span><i class="sw ln ${lineClass(l._k)}"></i>${esc(l.name)}</span>`).join("");
+    payload.p.push({ n: p.short || p.name, u: unit, d: dp, c: p.candles || null, b: p.bars || null, l: (p.lines || []).map((l) => ({ n: l.name, k: l._k, v: l.values })) });
+    return `<div class="tp"><div class="tpn"><b>${inl(p.name)}</b>${p.desc ? `<span>${inl(p.desc)}</span>` : ""}<em>${key}</em></div><div class="plot" style="--h:${p.height || 220}px${pi === 0 && badgeRows ? `;margin-top:${12 + badgeRows * 21}px` : ""}">${grid}${spans}${dividers}${levels}${tm}<svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">${cols}${candles}${lines}</svg>${rings}<div class="cross" hidden></div></div></div>`;
   }).join("");
   const xs = (s.ticks || []).map((t) => `<span style="left:${r2(cx(t[0]))}%">${esc(t[1])}</span>`).join("");
   const sess = sessions.length
@@ -318,11 +361,11 @@ function tape(s) {
   const table = marks.length
     ? dataTable(["Mark", "When", "What"].concat(s.panels.map((p) => p.short || p.name)), marks.map((m) => [m.letter, m.when, m.text.replace(/\*\*/g, "")].concat(s.panels.map((p) => {
         const c = p.candles && p.candles[m.i];
-        const v = c ? c[3] : p.lines && p.lines[0] && p.lines[0].values[m.i];
+        const v = c ? c[3] : p.bars ? p.bars[m.i] : p.lines && p.lines[0] && p.lines[0].values[m.i];
         return v == null ? "–" : fmt(v, p.unit || "", false, p.dp == null ? 2 : p.dp);
       }))))
     : "";
-  return `<div class="chart tape" data-tape="${esc(JSON.stringify(payload))}">${panels}<div class="xaxis">${xs}</div>${sess}</div>${keyList}${table}`;
+  return `<div class="chart tape${s.look === "das" ? " das" : ""}" data-tape="${esc(JSON.stringify(payload))}">${panels}<div class="xaxis">${xs}</div>${sess}</div>${keyList}${table}`;
 }
 
 // ---------- scatter: one dot per observation. points [[x, y, group index, label?]], groups [names], xName, yName, xUnit, yUnit,
@@ -398,9 +441,10 @@ ${slider("v", "Implied volatility", s.iv, "the size of move the market is pricin
 </div>${dataTable(t.head, t.rows)}`;
 }
 
-const KINDS = { bar, hbar, line, stack, timeline, flow, compare, quadrant, tiles, tape, scatter, explorer };
+const KINDS = { bar, hbar, line, stack, timeline, flow, compare, quadrant, tiles, tape, price: (s) => tape(price.resolve(s)), scatter, explorer };
 
 function render(spec, n) {
+  if (spec.kind === "price") spec = price.resolve(spec);
   const fn = KINDS[spec.kind];
   if (!fn) throw new Error(`unknown figure kind "${spec.kind}" (use: ${Object.keys(KINDS).join(", ")})`);
   const cap = `<figcaption><span class="fn">Figure ${n}</span><b>${inl(spec.title || "")}</b>${spec.sub ? `<span class="fs">${inl(spec.sub)}</span>` : ""}</figcaption>`;
@@ -415,6 +459,7 @@ function mdTable(head, rows) {
   return `| ${head.map(cell).join(" | ")} |\n|${head.map((h, i) => (i ? "---:" : "---")).join("|")}|\n${rows.map((r) => `| ${r.map(cell).join(" | ")} |`).join("\n")}`;
 }
 function toMarkdown(spec, n) {
+  if (spec.kind === "price") spec = price.resolve(spec);
   const unit = spec.unit == null ? (spec.kind === "stack" ? "%" : "") : spec.unit;
   let body = "";
   if (spec.kind === "bar" || spec.kind === "line") {

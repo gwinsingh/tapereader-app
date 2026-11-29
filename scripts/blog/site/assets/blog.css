@@ -377,6 +377,7 @@ table.t th:last-child, table.t td:last-child { padding-right: 0; }
 .tape .sd { position: absolute; top: 0; bottom: 0; border-left: 1px solid var(--axis); z-index: 1; }
 .tape .lv { position: absolute; left: 0; right: 0; height: 0; border-top: 1px dashed var(--muted); z-index: 1; }
 .tape .lv span { position: absolute; right: 2px; bottom: 3px; font: 11px/1 var(--sans); color: var(--ink2); background: var(--surface); padding: 1px 3px; border-radius: 2px; }
+.tape .lv.below span { bottom: auto; top: 3px; }
 .tape .tm { position: absolute; top: 0; bottom: 0; border-left: 1px dashed var(--muted); z-index: 1; }
 .tape .tm.sell { border-left-style: dotted; }
 .tb { display: inline-grid; place-items: center; width: 18px; height: 18px; border-radius: 50%; font: 700 11px/1 var(--sans); background: var(--line); color: var(--ink); }
@@ -390,6 +391,40 @@ table.t th:last-child, table.t td:last-child { padding-right: 0; }
 .tkey li { display: flex; gap: 8px; align-items: flex-start; }
 .tkey .tb { flex: none; margin-top: 1px; }
 .tkey time { font-weight: 650; color: var(--ink); margin-right: 6px; }
+.tape .vb { stroke-width: 1px; vector-effect: non-scaling-stroke; fill: var(--s1); stroke: var(--s1); opacity: 0.55; }
+.tape .sp { position: absolute; top: 0; bottom: 0; background: var(--wash); border-left: 1px solid var(--axis); border-right: 1px solid var(--axis); z-index: 0; }
+.tape .sp span { position: absolute; left: 4px; bottom: 4px; font: 600 11px/1.2 var(--sans); color: var(--ink2); white-space: nowrap; }
+.tape .tr { position: absolute; width: 12px; height: 12px; border-radius: 50%; border: 2px solid var(--accent); transform: translate(-50%, 50%); z-index: 3; pointer-events: none; }
+/* the "das" look: a trading-screen chart. White up bars, black down bars, moving averages in greys from dark (fast) to
+   light (slow), volume underneath. The plot is a light panel in both themes, so the bars keep their colours. */
+.tape.das { --paper: #ffffff; --p-ink: #111111; --p-ink2: #4a4944; --p-grid: #efeeea; --p-rule: #8d8b84; }
+:root[data-theme="dark"] .tape.das { --paper: #f1f0ec; --p-grid: #dfded8; }
+@media (prefers-color-scheme: dark) { :root:where(:not([data-theme="light"])) .tape.das { --paper: #f1f0ec; --p-grid: #dfded8; } }
+.tape.das .plot { background: var(--paper); box-shadow: 0 0 0 1px var(--axis); }
+.tape.das .plot .g { border-top-color: var(--p-grid); }
+.tape.das .plot svg { overflow: hidden; }
+.tape.das .wk, .tape.das .bd, .tape.das .vb { stroke: var(--p-ink); opacity: 1; }
+.tape.das .bd.up, .tape.das .vb.up { fill: #ffffff; }
+.tape.das .bd.dn, .tape.das .vb.dn { fill: var(--p-ink); }
+.tape.das path.ma1 { stroke: #464646; stroke-width: 1.3px; } .tape.das path.ma2 { stroke: #808080; stroke-width: 1.3px; }
+.tape.das path.ma3 { stroke: #b0b0b0; stroke-width: 1.9px; } .tape.das path.ma4 { stroke: #d0d0d0; stroke-width: 2.8px; }
+.tape.das path.px { stroke: var(--p-ink); stroke-width: 1.5px; }
+.tape.das path.i9 { stroke: #111111; stroke-width: 1.2px; } .tape.das path.i20 { stroke: #0080ff; stroke-width: 1.2px; }
+.tape.das path.i50 { stroke: #9e9e9e; stroke-width: 1.8px; } .tape.das path.i200 { stroke: #a9b9f5; stroke-width: 1.8px; }
+.tape.das path.vwap { stroke: #1e3fbf; stroke-width: 2.6px; }
+.sw.ma1 { background: #464646; } .sw.ma2 { background: #808080; } .sw.ma3 { background: #b0b0b0; } .sw.ma4 { background: #d0d0d0; }
+.sw.px, .sw.i9 { background: #111111; } .sw.i20 { background: #0080ff; } .sw.i50 { background: #9e9e9e; } .sw.i200 { background: #a9b9f5; } .sw.vwap { background: #1e3fbf; }
+.tape.das .tpn em .sw.ln { height: 3px; box-shadow: 0 0 0 3px var(--paper); margin: 0 3px; }
+.tape.das .cdl { border-color: var(--p-ink); background: #ffffff; box-shadow: 0 0 0 2px var(--paper); margin: 0 2px; }
+.tape.das .cdl.dn { background: var(--p-ink); }
+.tape.das .lv { border-top-color: var(--p-rule); }
+.tape.das .lv span { background: var(--paper); color: var(--p-ink2); white-space: nowrap; }
+.tape.das .tm { border-left-color: var(--p-rule); }
+.tape.das .sd { border-left-color: #c9c8c1; }
+.tape.das .cross { background: var(--p-ink2); }
+.tape.das .sp { background: rgba(42, 120, 214, 0.09); border-color: rgba(42, 120, 214, 0.35); }
+.tape.das .sp span { color: #1c4f8f; }
+.tape.das .tr { border-color: #1e3fbf; }
 
 .yn { font: 11.5px/1 var(--sans); color: var(--muted); margin: 2px 0 0 44px; }
 .xn { text-align: center; font: 11.5px/1.3 var(--sans); color: var(--muted); margin: 0 0 0 44px; }

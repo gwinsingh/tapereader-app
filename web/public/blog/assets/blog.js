@@ -116,12 +116,14 @@
       data.p.forEach(function (p) {
         var c = p.c && p.c[i];
         if (c) {
+          html += '<div class="r"><span>' + p.n + " open</span><b>" + money(c[0], p.u, p.d) + "</b></div>";
           html += '<div class="r"><span>' + p.n + " close</span><b>" + money(c[3], p.u, p.d) + "</b></div>";
           html += '<div class="r"><span>low to high</span><b>' + money(c[2], p.u, p.d) + " – " + money(c[1], p.u, p.d) + "</b></div>";
         }
+        if (p.b && p.b[i] != null) html += '<div class="r"><span>' + p.n + "</span><b>" + money(p.b[i], p.u, p.d) + "</b></div>";
         p.l.forEach(function (l) {
           if (l.v[i] == null) return;
-          html += '<div class="r"><span><i class="sw s' + l.k + '"></i>' + l.n + "</span><b>" + money(l.v[i], p.u, p.d) + "</b></div>";
+          html += '<div class="r"><span><i class="sw ' + (typeof l.k === "number" ? "s" + l.k : l.k) + '"></i>' + l.n + "</span><b>" + money(l.v[i], p.u, p.d) + "</b></div>";
         });
       });
       tip.innerHTML = html;

@@ -414,7 +414,7 @@ fs.writeFileSync(path.join(ROOT, "..", "..", "web", "lib", "blog-latest.json"), 
     const s = c.series && site.series[c.series], st = s && seriesStats(s);
     const own = c.posts.filter((p) => !p.draft);
     return {
-      id: c.id, title: c.title, summary: c.summary, href: colUrl(c), series: !!s, count: own.length, updated: own[0].dateText,
+      id: c.id, title: c.title, summary: c.summary, href: colUrl(c), series: !!s, count: own.length, updated: own[0] ? own[0].dateText : "",
       progress: st ? { done: st.done.length, total: st.total } : null,
       latest: own.slice(0, 3).map((p) => ({ title: shortTitle(p), slug: p.slug, dateText: p.dateText.replace(/ \d{4}$/, "") })),
     };

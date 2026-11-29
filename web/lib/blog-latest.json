@@ -1,6 +1,20 @@
 {
-  "count": 24,
+  "count": 25,
   "posts": [
+    {
+      "title": "Trading styles primer: setups, stops, size and what the evidence says",
+      "slug": "trading-styles-primer",
+      "date": "2026-11-29",
+      "dateText": "29 Nov 2026",
+      "summary": "A trading method is a short list of rules for entry, stop, size and exit, its result is set by how often it wins and how large the wins are against the losses, and the published evidence supports a few broad families (momentum, trend, collecting option premium) far better than any single chart pattern or the average day trader.",
+      "tags": [
+        "research",
+        "primer",
+        "trader-styles",
+        "momentum",
+        "technical"
+      ]
+    },
     {
       "title": "Funds, ETFs and stock pickers: a primer on fees, flows and the gap between a fund's return and its investors' return",
       "slug": "funds-and-etfs-primer",
@@ -65,19 +79,6 @@
         "investor-styles",
         "venture-capital"
       ]
-    },
-    {
-      "title": "Kevin O'Leary: paid first, whatever happens next",
-      "slug": "kevin-oleary",
-      "date": "2026-11-29",
-      "dateText": "29 Nov 2026",
-      "summary": "The one O'Leary product that can be measured, a dividend ETF, returned about 10.8% a year from July 2015 to November 2026 against 13.4% for an S&P 500 fund, while his largest paydays (a company sale, fund fees, royalties, a $15m crypto endorsement) were collected before anyone knew how the investment would turn out.",
-      "tags": [
-        "research",
-        "profile",
-        "investor-styles",
-        "venture-capital"
-      ]
     }
   ],
   "collections": [
@@ -107,6 +108,26 @@
         {
           "title": "Tim Draper",
           "slug": "tim-draper",
+          "dateText": "29 Nov"
+        }
+      ]
+    },
+    {
+      "id": "trader-styles",
+      "title": "Trader styles",
+      "summary": "How ten well-known traders actually trade: the setups, the entry and the stop, how size is chosen, how winners are added to and gains are kept, with charts of real examples.",
+      "href": "/blog/series/trader-styles",
+      "series": true,
+      "count": 1,
+      "updated": "29 Nov 2026",
+      "progress": {
+        "done": 1,
+        "total": 11
+      },
+      "latest": [
+        {
+          "title": "Trading styles primer",
+          "slug": "trading-styles-primer",
           "dateText": "29 Nov"
         }
       ]

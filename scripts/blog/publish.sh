@@ -19,7 +19,7 @@ for f in "$WT"/scripts/blog/posts/*.md; do
   case "$f" in *figure-test.md) continue;; esac
   if grep -q '^draft: true' "$f"; then
     slug="$(basename "$f" .md | sed 's/^[0-9]\{4\}-[0-9]\{2\}-[0-9]\{2\}-//')"
-    rm -f "$f" "$WT/scripts/blog/research/investor-styles/$slug.facts.md" "$WT/scripts/blog/research/investor-styles/$slug.review.md"
+    rm -f "$f" "$WT"/scripts/blog/research/*/"$slug".facts.md "$WT"/scripts/blog/research/*/"$slug".review.md
   fi
 done
 # working notes stay local: run ledgers, plans and reviewers' leads quote the author's instructions and budget
@@ -28,6 +28,12 @@ rm -f "$WT"/scripts/blog/research/*/RUN.md "$WT"/scripts/blog/research/*/PLAN.md
 for f in "$WT"/scripts/blog/research/investor-styles/*.facts.md; do
   slug="$(basename "$f" .facts.md)"
   ls "$WT"/scripts/blog/posts/*-"$slug".md >/dev/null 2>&1 || ls "$SRC"/scripts/blog/posts/*-"$slug".md >/dev/null 2>&1 || case "$slug" in ackman|buffett|burry|dalio|druckenmiller|griffin|lynch|simons|macro-primer|quant-primer|value-primer) ;; *) rm -f "$f";; esac
+done
+# trader-styles: fact sheets and review logs go public only with their post
+for f in "$WT"/scripts/blog/research/trader-styles/*.facts.md "$WT"/scripts/blog/research/trader-styles/*.review.md; do
+  [ -e "$f" ] || continue
+  slug="$(basename "$f" | sed 's/.facts.md$//; s/.review.md$//')"
+  ls "$WT"/scripts/blog/posts/*-"$slug".md >/dev/null 2>&1 || rm -f "$f"
 done
 # built pages and the file the home page reads
 rm -rf "$WT/web/public/blog"; cp -r "$SRC/web/public/blog" "$WT/web/public/blog"
