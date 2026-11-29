@@ -28,18 +28,18 @@ Status: `todo` → `writing` → `written` → `reviewing` → `reviewed` → `l
 |---|---|---|---|---|---|---|
 | A | 14 | credit-primer | primer | credit | 10 Primers/Credit and Distressed Debt — Primer | written |
 | A | 15 | david-tepper | full | credit | 20 Profiles/David Tepper | written |
-| A | 23 | funds-and-etfs-primer | primer | funds | 10 Primers/Funds and ETFs — Primer | reviewed |
+| A | 23 | funds-and-etfs-primer | primer | funds | 10 Primers/Funds and ETFs — Primer | live |
 | A | 24 | cathie-wood | full | funds | 20 Profiles/Cathie Wood | written |
-| A | 25 | venture-primer | primer | venture-capital | 10 Primers/Venture Capital — Primer | reviewing |
+| A | 25 | venture-primer | primer | venture-capital | 10 Primers/Venture Capital — Primer | live |
 | A | 26 | peter-thiel | full | venture-capital | 20 Profiles/Peter Thiel | written |
 | A | 27 | marc-andreessen | full | venture-capital | 20 Profiles/Marc Andreessen | written |
 | B | 28 | masayoshi-son | full | venture-capital | 20 Profiles/Masayoshi Son | written |
-| B | 29 | tim-draper | short | venture-capital | 20 Profiles/Tim Draper | reviewing |
-| B | 30 | ashton-kutcher | short | venture-capital | 20 Profiles/Ashton Kutcher | reviewed |
-| B | 31 | alexis-ohanian | short | venture-capital | 20 Profiles/Alexis Ohanian | reviewed |
+| B | 29 | tim-draper | short | venture-capital | 20 Profiles/Tim Draper | live |
+| B | 30 | ashton-kutcher | short | venture-capital | 20 Profiles/Ashton Kutcher | live |
+| B | 31 | alexis-ohanian | short | venture-capital | 20 Profiles/Alexis Ohanian | live |
 | B | 32 | chamath-palihapitiya | short | venture-capital | 20 Profiles/Chamath Palihapitiya | written |
 | B | 33 | mark-cuban | short | venture-capital | 20 Profiles/Mark Cuban | written |
-| B | 34 | kevin-oleary | short | venture-capital | 20 Profiles/Kevin O'Leary | reviewed |
+| B | 34 | kevin-oleary | short | venture-capital | 20 Profiles/Kevin O'Leary | live |
 | C | 35 | crypto-primer | primer | crypto | 10 Primers/Crypto — Primer | todo (stopped early; fact-sheet stub may exist) |
 | C | 36 | anthony-pompliano | short | crypto | 20 Profiles/Anthony Pompliano | todo (stopped early; fact-sheet stub may exist) |
 | C | 37 | real-estate-primer | primer | real-estate | 10 Primers/Real Estate and Financial Education — Primer | todo (stopped early; fact-sheet stub may exist) |
@@ -77,3 +77,4 @@ The series now counts 36 names, 11 primers, 47 parts.
 - 28 Nov 23:10 (real clock; the times above were guessed and run about 40 minutes ahead): the user reported the weekly Fable limit at about 93% used after the fan-out to 20 agents. Extra usage is off, so the run stops when the limit is reached. Action taken: stopped the six wave C authors (barely started) and the reviewers of peter-thiel and mark-cuban (just started). Still running: authors credit-primer, david-tepper, cathie-wood, marc-andreessen (posts nearly complete); reviewers ashton-kutcher, kevin-oleary, alexis-ohanian, funds-and-etfs-primer, venture-primer, tim-draper. Written, not yet reviewed: masayoshi-son, chamath-palihapitiya, peter-thiel, mark-cuban. Not started: jim-cramer, waves D and E, ranking. Measured cost: an author used 0.28M to 0.51M tokens (about 0.39M on average over ten posts). No new agents until the user decides how to spend what is left. Nothing published yet; all drafts carry `draft: true`.
 - 28 Nov 23:30: authors done: marc-andreessen, david-tepper, credit-primer (reviews not started; waiting for the user's answer on the limit). TO CHECK in a live post: the credit-primer author says the published hedge-fund-equity-primer shows the HFRI Activist index for 2022 as -8.16% while compounding the months gives -16.37% (row labels shifted in HFR's table).
 - 28 Nov 23:25: reviewed and ready: ashton-kutcher, kevin-oleary, alexis-ohanian, funds-and-etfs-primer. build.js now shows a link to a planned, unpublished part as plain text, so reviewed posts can be published before their siblings.
+- 28 Nov 23:45: LIVE (commit 78911f8, then f7b9bc3): funds-and-etfs-primer, venture-primer, tim-draper, ashton-kutcher, alexis-ohanian, kevin-oleary. Strict build 24 posts; figure overflow script clean; vault written and in sync. Series shows 18 of 47 parts. publish.sh now leaves drafts, their fact sheets and review logs out of the public repository (commit 78911f8 briefly included eight unreviewed drafts; they remain in git history). NEXT when budget allows: reviewers for peter-thiel, mark-cuban, masayoshi-son, chamath-palihapitiya, marc-andreessen, david-tepper, credit-primer, cathie-wood (author hand-back leads are in the session transcript; each fact sheet ends with a Not verified block); then jim-cramer, wave C restart, waves D and E, ranking. Also check the hedge-fund-equity-primer HFRI Activist 2022 figure.

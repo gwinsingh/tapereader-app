@@ -133,6 +133,8 @@ preview entry `site-main` in the workspace `.claude/launch.json` does this for t
 
 ## The investor-styles series
 
+**State on 2026-11-28 (late):** 18 of 47 parts live: the series was widened to 36 names and 11 primers, and an overnight run added the funds-and-ETFs primer, the venture primer, Tim Draper, Ashton Kutcher, Alexis Ohanian and Kevin O'Leary. Eight more posts are written as drafts and wait for review. The run method (one author agent per post, then an independent reviewer; briefs in `research/investor-styles/BRIEF.md` and `REVIEW.md`) and the status of every post are in `research/investor-styles/RUN.md`: resume there. Twenty agents at once used roughly a third of a weekly Fable allowance in half an hour; run about six at a time and estimate the cost first (about 0.4M tokens per written post, 0.3M per review).
+
 **State on 2026-11-24:** 12 of 40 parts live (global macro: primer, Stan Druckenmiller, Ray Dalio; value: primer,
 Warren Buffett, Peter Lynch; quant: primer, Jim Simons, Ken Griffin; activist and contrarian: the hedge fund primer,
 Bill Ackman, Michael Burry) plus the method post. Next group: distressed debt (the credit primer, David Tepper), which

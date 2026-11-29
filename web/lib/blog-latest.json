@@ -84,14 +84,14 @@
     {
       "id": "investor-styles",
       "title": "Investor styles",
-      "summary": "How 36 well-known investors, traders, fund managers and finance personalities actually invest or trade, one profile each, with a primer per style for the background.",
+      "summary": "How 30 well-known investors, fund managers and finance personalities actually invest or trade, one profile each, with a primer per style for the background.",
       "href": "/blog/series/investor-styles",
       "series": true,
       "count": 19,
       "updated": "29 Nov 2026",
       "progress": {
         "done": 18,
-        "total": 47
+        "total": 40
       },
       "latest": [
         {

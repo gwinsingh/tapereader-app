@@ -1,0 +1,18 @@
+{
+  "title": "Trader styles",
+  "summary": "How ten well-known traders actually trade: the setups, the entry and the stop, how size is chosen, how winners are added to and gains are kept, with charts of real examples.",
+  "intro": [
+    "Ten traders, from a speculator of the 1900s to option specialists of the 2000s. Each profile is written as a trading review: what the trader looks for on a chart, what triggers the entry, where the stop goes, how large the position is, when more is added, how the trade is closed, and what the trader does after a run of losses.",
+    "The methods are shown on price charts of real examples wherever the data exists. Each profile ends with a one-page playbook of the method and with hypotheses that can be tested on a trade log or on price history.",
+    "A trader's published record is often thinner than a fund manager's. Each profile says plainly what can be checked and what rests on the trader's own account. The method is described either way, because a clearly stated rule can be tested without knowing what it earned its author."
+  ],
+  "vault": "Studies/35 Trader Styles",
+  "groups": [
+    { "id": "trend", "title": "Trend and momentum", "blurb": "Buying strength out of a base, adding as the trend proves itself, and cutting losses small.", "primer": "trading-styles-primer",
+      "members": [ { "name": "Jesse Livermore", "post": "jesse-livermore", "depth": "full" }, { "name": "William O'Neil", "post": "william-oneil", "depth": "full" }, { "name": "Mark Minervini", "post": "mark-minervini", "depth": "full" } ] },
+    { "id": "discretionary", "title": "Discretionary and short-term trading", "blurb": "Reading the tape and the news, trading around a view for hours to weeks, and defending capital first.", "background": "trading-styles-primer",
+      "members": [ { "name": "Paul Tudor Jones", "post": "paul-tudor-jones", "depth": "full" }, { "name": "Linda Raschke", "post": "linda-raschke", "depth": "full" }, { "name": "Steve Cohen", "post": "steve-cohen", "depth": "full" }, { "name": "George Soros", "post": "george-soros", "depth": "full" } ] },
+    { "id": "options", "title": "Options and volatility", "blurb": "Mispriced options, bet sizing by formula, buying crash insurance and the hidden risk in selling it.", "background": "options-primer",
+      "members": [ { "name": "Ed Thorp", "post": "ed-thorp", "depth": "full" }, { "name": "Mark Spitznagel", "post": "mark-spitznagel", "depth": "full" }, { "name": "Karen Bruton", "post": "karen-bruton", "depth": "full" } ] }
+  ]
+}
