@@ -137,7 +137,7 @@ series map at `/blog/series/<id>`) or a plain list (`{ "id", "title", "summary" 
 `/blog/collections/<id>`, and posts join it with `collection: <id>`). A new topic needs one new entry there; a
 collection with no posts is not shown. `/blog/archive` keeps the full dated list with the tag filter. Post addresses do
 not depend on the collection, so a post can be moved without breaking links. Vault folders so far: `Studies/30 Investor
-Styles`, `Studies/40 Options`, `Studies/50 Reading Notes`.
+Styles`, `Studies/35 Trader Styles`, `Studies/40 Options`, `Studies/50 Reading Notes`.
 
 ## Rules for anything published here
 
@@ -166,7 +166,8 @@ Styles`, `Studies/40 Options`, `Studies/50 Reading Notes`.
 | `vault.js` | Full text of posts into the vault; keeps everything under the ✍️ marker |
 | `serve.js`, `new.js`, `publish.sh` | Preview, new post, copy to the deployment worktree |
 | `research/options/` | The two options posts (27 Nov 2026): post templates with `{{figure}}` placeholders, `blogfigs.py` (builds the chart blocks from Yahoo chart data fetched with `fetch.py` into `data/`, not kept in the repo) and `compile.py` (fills the templates into `posts/`). `cleanvol.py` repairs impossible 1-minute volumes before VWAP |
-| `research/investor-styles/` | `PROTOCOL.md` (what every profile must find out) and, per name, a fact sheet and a draft |
+| `research/investor-styles/` | `PROTOCOL.md` (what every profile must find out), `BRIEF.md` and `REVIEW.md` (the author's and the reviewer's briefs) and, per name, a fact sheet and a review log |
+| `research/trader-styles/` | The same for the Trader styles series: `PROTOCOL.md` (the question set of a trading review, extras per trader, an evidence shelf of published studies, record grades A to D and method grades M1 to M4), `BRIEF.md`, `REVIEW.md`, `chart.js` (the price-chart helper), fact sheets and review logs |
 | `vendor/marked.min.js` | The Markdown parser (marked 4.3.0, MIT) |
 
 ## How it is served
@@ -185,7 +186,56 @@ has Node 16 on the path, so use the Node 20 binary at `~/tapereader-worktrees/no
 `web/` (Tailwind finds its files relative to the working folder; from elsewhere the page comes out unstyled). The
 preview entry `site-main` in the workspace `.claude/launch.json` does this for the worktree.
 
+## The trader-styles series
+
+**State on 2026-11-29: complete.** Eleven parts and a closing synthesis are live: the primer
+(`trading-styles-primer`), ten trading reviews (Jesse Livermore, William O'Neil, Mark Minervini, Paul Tudor Jones,
+Linda Raschke, Steve Cohen, George Soros, Ed Thorp, Mark Spitznagel, Karen Bruton) and `trader-styles-synthesis`
+("Ten traders, one page", a comparison in place of a ranking). Vault: `Studies/35 Trader Styles` (`10 Primers`,
+`20 Profiles`, `02 What the Ten Agree On`). The run ledger with what each reviewer changed is
+`research/trader-styles/RUN.md` (kept out of the public repository).
+
+How a trading review differs from an investor profile is in `research/trader-styles/PROTOCOL.md`: the unit is the
+trade and the rule set (setup, trigger, stop, size, adds, exit, market filter, what is done after losses), every
+profile ends in a playbook card and in hypotheses for a trade log, and the method gets its own grade (M1 tested by
+independent researchers, M2 by the author or an interested party, M3 stated precisely but untested, M4 too vague to
+test) beside the record grade (A to D). A thin record never removes a method; it is a label.
+
+Method of the run: one author agent per post with `BRIEF.md` and a short task message, then an independent reviewer
+with `REVIEW.md`; the reviewer runs `chart.js --check ... --refetch` and checks every mark against its bar. Each
+profile carries three to six price charts (kind `price`), of which at least one shows the rule failing; each chart
+says whether the example is documented for the trader or a pattern example chosen for the note.
+
+To extend a style later (the user asked for room to do so): add a post with `series: trader-styles` (a post that is
+not in `series/trader-styles.json` is listed after the map's reading order), or give a group in the series file a
+`studies` list and teach `build.js` to show it (not built yet: no study exists so far). Candidates are listed at the
+end of each profile under "Where to study this style further" and in the synthesis's `test` callouts.
+
+Lessons of this run:
+
+- **Cost.** A profile with price charts took 0.45 to 0.6M tokens (about 3 to 3.5 points of a weekly Fable allowance on
+  the plan in use) and a review 0.3M (about 2 points). A line in the task message asking for about 120 tool calls,
+  reading only the named sections and piping long downloads through `grep` cut an author to 0.3M with no visible
+  loss. Six agents at a time; read the usage before every launch.
+- **Search.** The session's WebSearch allowance is shared; give authors 12 or 13 and reviewers 3. The curl search
+  pages (DuckDuckGo, Bing, Brave, Mojeek) answer with a bot check: use the open interfaces named in `BRIEF.md`.
+- **What reviewers caught most:** a legend repeated as fact (trace each famous figure to where it first appeared);
+  a rule attributed to a book it is not in; self-reported returns shown beside verified ones without a label; a
+  model result that flips with an assumption (say so in the text); legal wording (who pleaded, what was vacated,
+  "without admitting or denying", "not charged" where the case is first described); citations of Wikipedia itself;
+  links to uploaded copies of books (cite the publisher's page); statements about a third person's court case
+  without an opened source (cut them).
+- **Charts.** Marks carry numbers through placeholders, levels that are computed are expressions on a bar, and the
+  helper prints under each mark where the close sits against the averages: use it before writing "the first close
+  under the 50-day average". Yahoo has closing prices only for the S&P 500 before 1962, 5-minute bars for 60 days
+  (stored copies in `bars/` are then the only copy), and stamps some old index closes a day early (`dateShift`).
+- **After the reviews**, before publishing: read each review's "doubts that remain"; check the preview at 1000 and
+  390 pixels for figures wider than the page (long mark and level labels are the usual cause); look at every price
+  chart once.
+
 ## The investor-styles series
+
+**State on 2026-11-29:** 26 of 40 parts live (the traders moved to their own series, so the count is 30 names and 10 primers again). Added on 29 November, each after an independent review: the credit primer, David Tepper, Cathie Wood, Peter Thiel, Marc Andreessen, Masayoshi Son, Chamath Palihapitiya and Mark Cuban; the hedge fund primer was corrected (HFRI Activist index 2022: −16.37%, not −8.16%). No written draft is waiting. Not written yet: the crypto, real-estate, gold, media and fraud groups (14 parts) and the ranking. Status of every post: `research/investor-styles/RUN.md`.
 
 **State on 2026-11-28 (late):** 18 of 47 parts live: the series was widened to 36 names and 11 primers, and an overnight run added the funds-and-ETFs primer, the venture primer, Tim Draper, Ashton Kutcher, Alexis Ohanian and Kevin O'Leary. Eight more posts are written as drafts and wait for review. The run method (one author agent per post, then an independent reviewer; briefs in `research/investor-styles/BRIEF.md` and `REVIEW.md`) and the status of every post are in `research/investor-styles/RUN.md`: resume there. Twenty agents at once used roughly a third of a weekly Fable allowance in half an hour; run about six at a time and estimate the cost first (about 0.4M tokens per written post, 0.3M per review).
 

@@ -1,5 +1,5 @@
 {
-  "count": 39,
+  "count": 44,
   "posts": [
     {
       "title": "Ed Thorp: measure the edge, then bet a fraction of it",
@@ -91,10 +91,10 @@
       "summary": "How 30 well-known investors, fund managers and finance personalities actually invest or trade, one profile each, with a primer per style for the background.",
       "href": "/blog/series/investor-styles",
       "series": true,
-      "count": 22,
+      "count": 27,
       "updated": "29 Nov 2026",
       "progress": {
-        "done": 21,
+        "done": 26,
         "total": 40
       },
       "latest": [
