@@ -13,6 +13,20 @@ git -C "$WT" pull --ff-only origin main
 # generator, posts, research notes
 rm -rf "$WT/scripts/blog"; mkdir -p "$WT/scripts/blog"
 ( cd "$SRC/scripts/blog" && tar cf - . ) | ( cd "$WT/scripts/blog" && tar xf - )
+# unreviewed drafts stay out of the public repository: a post with "draft: true" is not copied, nor are its fact sheet
+# and review log (the figure test is the one draft that is kept)
+for f in "$WT"/scripts/blog/posts/*.md; do
+  case "$f" in *figure-test.md) continue;; esac
+  if grep -q '^draft: true' "$f"; then
+    slug="$(basename "$f" .md | sed 's/^[0-9]\{4\}-[0-9]\{2\}-[0-9]\{2\}-//')"
+    rm -f "$f" "$WT/scripts/blog/research/investor-styles/$slug.facts.md" "$WT/scripts/blog/research/investor-styles/$slug.review.md"
+  fi
+done
+# fact-sheet stubs of posts that do not exist yet
+for f in "$WT"/scripts/blog/research/investor-styles/*.facts.md; do
+  slug="$(basename "$f" .facts.md)"
+  ls "$WT"/scripts/blog/posts/*-"$slug".md >/dev/null 2>&1 || ls "$SRC"/scripts/blog/posts/*-"$slug".md >/dev/null 2>&1 || case "$slug" in ackman|buffett|burry|dalio|druckenmiller|griffin|lynch|simons|macro-primer|quant-primer|value-primer) ;; *) rm -f "$f";; esac
+done
 # built pages and the file the home page reads
 rm -rf "$WT/web/public/blog"; cp -r "$SRC/web/public/blog" "$WT/web/public/blog"
 cp "$SRC/web/lib/blog-latest.json" "$WT/web/lib/blog-latest.json"
