@@ -6,6 +6,8 @@ export const metadata: Metadata = {
   title: "Trade Journal — PCT Bootcamp",
   description: "Upload your DAS Trader CSV and track round-trip trades in a shared Google Sheet.",
   icons: { icon: "/images/pct-favicon.svg" },
+  // a personal tool: only the research blog is meant for search engines
+  robots: { index: false, follow: false },
 };
 
 export default function PCTBootcampLayout({ children }: { children: React.ReactNode }) {

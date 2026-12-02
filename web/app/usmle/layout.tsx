@@ -6,6 +6,8 @@ import PCTBodyStyle from "@/components/trade-journal/PCTBodyStyle";
 export const metadata: Metadata = {
   title: "USMLE Step 1 Prep",
   description: "Topic coverage tracking and spaced-repetition flashcards for USMLE Step 1.",
+  // a personal tool: only the research blog is meant for search engines
+  robots: { index: false, follow: false },
 };
 
 export default function UsmleLayout({ children }: { children: React.ReactNode }) {
