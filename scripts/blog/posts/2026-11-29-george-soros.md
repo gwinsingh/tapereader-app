@@ -542,7 +542,7 @@ His answer to giving back gains was asymmetric. Capital was protected; the year'
 3. **The trader who used it longest:** the Druckenmiller chapter of Jack Schwager's *The New Market Wizards* (1992), and the [Stan Druckenmiller post](/blog/stan-druckenmiller).
 4. **A paper:** Brunnermeier and Nagel, "Hedge Funds and the Technology Bubble" (2004), for what riding a boom looked like in filings.
 5. **A second paper:** Greenwood, Shleifer and You, "Bubbles for Fama" (2019), for how often run-ups end in crashes.
-6. **A data exercise:** the US dollar index from 1985 (Yahoo Finance symbol DX-Y.NYB), marked with the diary's dates, as in the chart above. Other trend traders of the period, Paul Tudor Jones among them, are planned for this series.
+6. **A data exercise:** the US dollar index from 1985 (Yahoo Finance symbol DX-Y.NYB), marked with the diary's dates, as in the chart above. [Paul Tudor Jones](/blog/paul-tudor-jones), another trend trader of the period, has his own profile in this series.
 
 ## Sources
 

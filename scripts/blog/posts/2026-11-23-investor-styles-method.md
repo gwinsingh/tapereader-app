@@ -1,16 +1,17 @@
 ---
-title: "Investor styles: 30 names, one set of questions"
+title: "Investor styles: one set of questions for every profile"
 date: 2026-11-23
 order: 1
 tags: [research, investor-styles, method]
 series: investor-styles
 short: How the profiles are researched
-summary: The plan for a series on how 30 well-known investors actually invest, the 14 questions every profile answers, and how the records will be graded and ranked.
+summary: How the investor profiles are researched: the 14 questions every profile answers, how each record is graded from A to D, and the traps the series tries to avoid.
 vault: Studies/30 Investor Styles/01 How Each Profile Is Researched
 ---
 
-This series documents how 30 well-known investors, fund managers and finance personalities actually invest or trade. The list runs from managers with decades of reported returns to television hosts and convicted fraudsters. Every profile answers the same 14 questions, so that a hedge fund manager, a venture investor and a television personality can be read side by side. This note sets out those questions, how the evidence is graded, and what the series will and will not claim.
+This series documents how well-known investors, fund managers and finance personalities actually invest or trade. The list runs from managers with decades of reported returns to venture investors and television personalities. Every profile answers the same 14 questions, so that a hedge fund manager, a venture investor and a television personality can be read side by side. This note sets out those questions, how the evidence is graded, and what the series will and will not claim.
 
+<!-- planned -->
 The starting point was a joke ranking that put an actor in the top tier and a television host next to a Ponzi schemer at the bottom. That ranking is dropped. A new one is made at the end, from the evidence, with the criteria stated here in advance.
 
 ```figure
@@ -24,6 +25,7 @@ The starting point was a joke ranking that put an actor in the top tier and a te
     ["14", "questions per profile"]
   ] }
 ```
+<!-- /planned -->
 
 ## Why profiles, and why the same questions
 
@@ -120,10 +122,11 @@ A return figure is only as good as its source. Hedge funds do not have to publis
 | **D** | Claimed, unverifiable or contradicted by the evidence. | Returns quoted in marketing; any figure from a fraud. |
 
 > [!warn] Three traps the series tries to avoid
-> - **Survivorship.** These 30 are famous because they succeeded, or failed loudly. For every one of them there were many with the same approach who are unknown. A process is not proven by the fact that a famous person used it.
+> - **Survivorship.** These names are famous because they succeeded, or failed loudly. For every one of them there were many with the same approach who are unknown. A process is not proven by the fact that a famous person used it.
 > - **Legend.** The best-known stories about great trades usually come from the trader's own later account. Where no independent record exists, the profile says so.
 > - **Scale.** A method that earned 30% a year on $50 million may be impossible at $50 billion, and the reverse is also true: some methods only work at scale.
 
+<!-- planned -->
 ## How the ranking will be made
 
 The ranking comes last, after every record has been checked. Six questions decide it, and the evidence for each is collected as the profiles are written.
@@ -146,6 +149,8 @@ The fraud cases and several of the personalities will rank at the bottom by cons
 ## Order of publication
 
 The series is published one style group at a time, and each group starts with its primer. Global macro comes first: the primer, then Stan Druckenmiller, then Ray Dalio. The [series page](/blog/series/investor-styles) shows the map of all 30 names and what has been published.
+
+<!-- /planned -->
 
 > [!take] What to take from it
 > - Every profile answers the same 14 questions, and the question that matters most is where the returns came from.

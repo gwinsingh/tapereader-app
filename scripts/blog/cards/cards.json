@@ -1,0 +1,7 @@
+[
+  { "id": "default", "title": "Read the record, not the legend.", "size": 70,
+    "text": "How well-known investors and traders actually work, checked against filings, prices and data.", "candles": 7 },
+  { "id": "warren-buffett", "kicker": "In memory · 1930–2026", "title": "Warren Buffett: an extraordinary life, and what the record really shows", "size": 62,
+    "url": "tapereader.us/blog/warren-buffett",
+    "stats": [["19.7% a year", "Berkshire shares 1965–2025, against 10.5% for the S&P 500"], ["28.9% → 9.2%", "a year before 1999, and since: the lead was built early"], ["~1.6 to 1", "leverage, mostly cheap insurance money"]] }
+]

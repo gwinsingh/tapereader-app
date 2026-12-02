@@ -1,4 +1,4 @@
-// TapeReader Research Notes: theme switch, tag filter, chart read-outs, table-of-contents highlight. No dependencies.
+// TapeReader Research: theme switch, tag filter, chart read-outs, table-of-contents highlight. No dependencies.
 (function () {
   "use strict";
   var doc = document, root = doc.documentElement;
@@ -16,11 +16,17 @@
 
   // ---- tag filter on the index
   var chips = $$(".chip");
+  var search = $("#q");
   if (chips.length) {
+    var current = "";
     var apply = function (tag) {
+      current = tag;
       var shown = 0;
+      var words = search ? search.value.toLowerCase().split(/\s+/).filter(Boolean) : [];
       $$(".row").forEach(function (r) {
-        var ok = !tag || (" " + r.getAttribute("data-tags") + " ").indexOf(" " + tag + " ") >= 0;
+        var text = (r.textContent + " " + r.getAttribute("data-tags")).toLowerCase();
+        var ok = (!tag || (" " + r.getAttribute("data-tags") + " ").indexOf(" " + tag + " ") >= 0) &&
+          words.every(function (w) { return text.indexOf(w) >= 0; });
         r.hidden = !ok;
         if (ok) shown++;
       });
@@ -36,8 +42,13 @@
         try { history.replaceState(null, "", t ? "#tag=" + t : location.pathname); } catch (e) {}
       });
     });
+    if (search) {
+      search.addEventListener("input", function () { apply(current); });
+      var q = /[?&]q=([^&#]*)/.exec(location.search);
+      if (q) { search.value = decodeURIComponent(q[1].replace(/\+/g, " ")); }
+    }
     var m = /^#tag=([\w-]+)$/.exec(location.hash);
-    if (m) apply(m[1]);
+    if (m) apply(m[1]); else if (search && search.value) apply("");
   }
 
   // ---- tooltips

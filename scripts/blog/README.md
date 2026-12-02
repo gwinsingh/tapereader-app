@@ -1,6 +1,6 @@
-# The blog (TapeReader Research Notes)
+# The blog (TapeReader Research)
 
-Dated research notes at **https://tapereader.us/blog**. Posts are Markdown files; a small build script turns them into
+Dated research notes at **https://tapereader.us/blog**, which is also the home page: `tapereader.us` redirects there (since 2 Dec 2026). Posts are Markdown files; a small build script turns them into
 static pages with charts, tags, a series map and an RSS feed. The same Markdown is written into the Obsidian vault as
 text. No install step: plain Node, the Markdown parser is in `vendor/`.
 
@@ -128,6 +128,30 @@ node scripts/blog/research/trader-styles/chart.js --fetch scripts/blog/posts/<fi
 node scripts/blog/research/trader-styles/chart.js --check scripts/blog/posts/<file>.md      # reviewer: marks against bars (--refetch compares with a new download)
 ```
 
+## The public site: name, switches, share cards
+
+Name and texts are in `site.json`: `title` "TapeReader Research", `headline` (the home page heading), `lede`,
+`description`. `status` (a yellow note under the heading) is empty; fill it only for a real notice.
+
+Switches that keep work in the repository but off the site (2 Dec 2026, the user asked for a clean, reader-ready site):
+
+- `"showPlanned": false`: series cards and maps show only published parts (no progress bars, no "planned" names,
+  groups without a published profile are left out), and text in a post between `<!-- planned -->` and
+  `<!-- /planned -->` is not built (used in `investor-styles-method` for the ranking and publication plan). A series
+  file's `introPlanned` is shown in place of `intro` when planned work is shown.
+- `"hidden": [slugs]`, or `hidden: true` in a post's front matter: the post stays in git but is not built; links to it
+  become plain text. `node scripts/blog/build.js --drafts --hidden` previews everything.
+- `"featured"`: one note shown as a card at the top of the home page (`slug`, `kicker`, `title`, `text`, `cta`).
+- The old scanner pages (`/`, `/setups`, `/ticker`, `/watchlist`, `/about`) redirect to `/blog`: `SHOW_SCANNER` in
+  `web/next.config.mjs` brings them back.
+
+Share cards (the picture X, LinkedIn and messengers show with a link): `cards/cards.json` describes them and
+`node scripts/blog/cards/make.js [id]` draws each one to `site/img/og-<id>.png` (1200x630) with headless Chrome. A post
+uses one with `image: /blog/img/og-<id>.png`; `site.json` `"image"` is the default for every other page. Pages also
+carry `twitter:card summary_large_image` and schema.org Article data.
+
+Search: the home page box opens `/blog/archive?q=...`, which filters the list by every word typed (title, summary, tags).
+
 ## Collections (the shelf on the home page)
 
 The home page is a shelf: one card per collection, then a short "Latest" list with one line per collection and day.
@@ -148,7 +172,9 @@ Styles`, `Studies/35 Trader Styles`, `Studies/40 Options`, `Studies/50 Reading N
   numbers in a figure when a picture helps.
 - **Every number has a source, a date and a unit.** Cite inline, right after the claim. Mark what could not be confirmed.
 - **Copyright:** paraphrase; at most one short quotation (under 15 words) per source.
-- Search engines are asked not to index the blog (`"index": false` in `site.json`). Set it to `true` to allow indexing.
+- Search engines may index the blog (`"index": true` in `site.json`, since 2 Dec 2026; `false` adds a noindex tag to every page).
+  The build writes `sitemap.xml`; `web/public/robots.txt` allows `/blog` and `/studies/` and points to the sitemap, and
+  keeps every other path (the personal tools) out of search engines.
 
 ## Files
 

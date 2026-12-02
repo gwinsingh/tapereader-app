@@ -6,17 +6,17 @@ import HeaderVisibility from "@/components/HeaderVisibility";
 import WIPBanner from "@/components/WIPBanner";
 
 export const metadata: Metadata = {
-  title: "TapeReader — read the tape",
+  title: "TapeReader Research",
   description:
-    "Free US-stock setup scanner. Active and forming setups, annotated charts, and top movers for discretionary traders.",
+    "How well-known investors and traders actually work, how markets fall and recover, and what holds up when the claims are checked against data.",
   openGraph: {
-    title: "TapeReader",
-    description: "Read the tape. Active setups, forming setups, annotated charts.",
+    title: "TapeReader Research",
+    description: "Read the record, not the legend.",
     url: "https://tapereader.us",
     siteName: "TapeReader",
     type: "website",
   },
-  twitter: { card: "summary", title: "TapeReader", description: "Read the tape." },
+  twitter: { card: "summary", title: "TapeReader Research", description: "Read the record, not the legend." },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

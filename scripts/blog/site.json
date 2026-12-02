@@ -1,14 +1,24 @@
 {
-  "title": "TapeReader Research Notes",
+  "title": "TapeReader Research",
   "wordmark": "TapeReader",
-  "section": "Research notes",
+  "section": "Research",
+  "headline": "Read the record, not the legend.",
   "url": "https://tapereader.us",
   "base": "/blog",
-  "description": "Dated research notes on markets: how drops unfold, how well-known investors actually work, and what holds up in the data.",
-  "lede": "Dated write-ups of market research: how markets fall and turn, how well-known investors actually work, and what holds up when it is checked against data. Each note is written so that a reader with no finance background can follow it.",
-  "status": "The rest of tapereader.us is being rebuilt. These notes are the part in regular use.",
+  "description": "How the world's best-known investors and traders actually work, how markets fall and recover, and what holds up when the claims are checked against filings, prices and data.",
+  "lede": "How the world's best-known investors and traders actually work, how markets fall and recover, and what holds up when the stories are checked against filings, prices and data. Every note is written so that a reader with no finance background can follow it.",
   "disclaimer": "Research and education only. Nothing here is investment advice or a recommendation to buy or sell anything.",
-  "index": false,
+  "index": true,
+  "showPlanned": false,
+  "hidden": [],
+  "image": "/blog/img/og-default.png",
+  "featured": {
+    "slug": "warren-buffett",
+    "kicker": "In memory · 1930–2026",
+    "title": "Warren Buffett lived an extraordinary life. What did his record really show?",
+    "text": "He died on 1 December 2026, at 96. This profile sets the sentiment aside and looks at how he actually invested, where the returns came from, and what an ordinary investor can and cannot take from him.",
+    "cta": "Read the profile"
+  },
   "tags": {
     "research": "Background research from public sources",
     "analysis": "Numbers worked from price or filing data",
@@ -41,14 +51,36 @@
     "method": "How the research here is done"
   },
   "series": {
-    "investor-styles": { "file": "series/investor-styles.json" },
-    "trader-styles": { "file": "series/trader-styles.json" }
+    "investor-styles": {
+      "file": "series/investor-styles.json"
+    },
+    "trader-styles": {
+      "file": "series/trader-styles.json"
+    }
   },
   "collections": [
-    { "id": "investor-styles", "series": "investor-styles" },
-    { "id": "trader-styles", "series": "trader-styles" },
-    { "id": "market-studies", "title": "Market studies", "summary": "Longer studies with their own pages and charts: how market drops unfold and end, and where the money in the AI build-out goes." },
-    { "id": "options", "title": "Options", "summary": "Calls and puts from zero: how they are priced, how their prices follow the stock, and case studies read off the chart." },
-    { "id": "reading-notes", "title": "Reading notes", "summary": "Notes on texts worth reading: what each one says, in other words, and how its claims hold up when checked." }
+    {
+      "id": "investor-styles",
+      "series": "investor-styles"
+    },
+    {
+      "id": "trader-styles",
+      "series": "trader-styles"
+    },
+    {
+      "id": "market-studies",
+      "title": "Market studies",
+      "summary": "Longer studies with their own pages and charts: how market drops unfold and end, and where the money in the AI build-out goes."
+    },
+    {
+      "id": "options",
+      "title": "Options",
+      "summary": "Calls and puts from zero: how they are priced, how their prices follow the stock, and case studies read off the chart."
+    },
+    {
+      "id": "reading-notes",
+      "title": "Reading notes",
+      "summary": "Notes on texts worth reading: what each one says, in other words, and how its claims hold up when checked."
+    }
   ]
 }

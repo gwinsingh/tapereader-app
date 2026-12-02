@@ -1,14 +1,24 @@
 ---
-title: "Warren Buffett: patience, float and a record that changed after 1998"
+title: "Warren Buffett (1930–2026): patience, float and a record that changed after 1998"
 date: 2026-11-23
+updated: 2026-12-02
+image: /blog/img/og-warren-buffett.png
+short: Warren Buffett
 order: 6
 tags: [research, profile, investor-styles, value-investing]
 series: investor-styles
-summary: Buffett's 19.7% a year over 61 years is the best-documented record in investing, but it rests on cheap insurance money and permanent capital as much as on stock picking, nearly all of the lead over the index was built before 1999, and what an individual can take from it is the behaviour, not the structure.
+summary: Warren Buffett died on 1 December 2026, at 96. This profile reads his record without sentiment. His 19.7% a year over 61 years is the best-documented record in investing, but cheap insurance money and permanent capital mattered as much as stock picking, nearly all of the lead over the index was built before 1999, and what an individual can take from it is the behaviour, not the structure.
 vault: Studies/30 Investor Styles/20 Profiles/Warren Buffett
 ---
 
-Warren Buffett is a value investor (someone who buys a business, or shares in one, for less than his estimate of what it is worth). He ran the Buffett Partnership from 1956 to 1969 and has controlled Berkshire Hathaway since 1965. He handed the chief executive's job to Greg Abel at the end of 2025 and the chairman's seat to his son Howard in September 2026, at 96. His method is to buy a few durable businesses at sensible prices, hold them for decades, and pay for them with money that costs almost nothing: retained profits and the premiums that insurance customers pay in advance. The record is the best documented of any investor: 19.7% a year for 61 years against 10.5% for the S&P 500 index. The part worth taking is behaviour: long stretches of doing nothing, holding through falls of half the share price, and admitting errors in writing. The structure cannot be taken, and the lead over the index was built before 1999.
+> [!memo] Warren Buffett, 1930–2026
+> Warren Buffett died on 1 December 2026, at the age of 96. Berkshire Hathaway confirmed that he passed away peacefully ([ABC News, 1 Dec 2026](https://abcnews.com/US/warren-buffett-legendary-investor-philanthropist-dies-age-96/story?id=138581758)).
+>
+> He lived an extraordinary life. A young man from Omaha who learned his trade from Benjamin Graham turned a failing New England textile mill into one of the largest companies in the world, compounded its shares at close to 20% a year for six decades, explained every step in plain letters that anyone could read, and pledged nearly all of his fortune to charity.
+>
+> The tributes will rightly be about the man. This profile does something else, in the spirit of his own letters, which reported mistakes as plainly as successes: it sets the sentiment aside and reads the record. What exactly was his style? Where did the returns really come from? How much of it can an ordinary investor, or a trader, actually use? The answers below come from his letters and Berkshire's filings, checked against market data. Some are less flattering than the legend, and some are more.
+
+Warren Buffett was a value investor (someone who buys a business, or shares in one, for less than his estimate of what it is worth). He ran the Buffett Partnership from 1956 to 1969 and led Berkshire Hathaway from 1965. He handed the chief executive's job to Greg Abel at the end of 2025 and the chairman's seat to his son Howard in September 2026, at 96. His method was to buy a few durable businesses at sensible prices, hold them for decades, and pay for them with money that cost almost nothing: retained profits and the premiums that insurance customers pay in advance. The record is the best documented of any investor: 19.7% a year for 61 years against 10.5% for the S&P 500 index. The part worth taking is behaviour: long stretches of doing nothing, holding through falls of half the share price, and admitting errors in writing. The structure cannot be taken, and the lead over the index was built before 1999.
 
 The background for this profile (financial statements, valuation, margin of safety, compounding) is in the [value investing primer](/blog/value-investing-primer).
 
@@ -22,9 +32,9 @@ The background for this profile (financial statements, valuation, margin of safe
 | Leverage | About 1.6 to 1, mostly through insurance money, not bank debt |
 | Size | Berkshire: $1,304bn of assets, $761bn of shareholders' equity at 30 September 2026 |
 | Headline record | Berkshire shares +19.7% a year 1965–2025; S&P 500 with dividends +10.5% |
-| Status, November 2026 | Age 96; chairman emeritus and director; in the office five days a week; giving his shares away |
+| Died | 1 December 2026, aged 96, three months after handing the chairmanship to his son Howard |
 
-Sources: the 2025 annual letter ([Berkshire Hathaway, 28 Feb 2026](https://www.berkshirehathaway.com/letters/2025ltr.pdf)), the third-quarter report ([Berkshire Hathaway, 7 Nov 2026](https://www.berkshirehathaway.com/qtrly/3rdqtr26.pdf)), the release on the chairmanship ([Berkshire Hathaway, 18 Sep 2026](https://www.berkshirehathaway.com/news/sep1826.pdf)) and the leverage estimate in "Buffett's Alpha" ([NBER working paper 19681, 2013](https://www.nber.org/system/files/working_papers/w19681/w19681.pdf)).
+Sources: the 2025 annual letter ([Berkshire Hathaway, 28 Feb 2026](https://www.berkshirehathaway.com/letters/2025ltr.pdf)), the third-quarter report ([Berkshire Hathaway, 7 Nov 2026](https://www.berkshirehathaway.com/qtrly/3rdqtr26.pdf)), the release on the chairmanship ([Berkshire Hathaway, 18 Sep 2026](https://www.berkshirehathaway.com/news/sep1826.pdf)), the report of his death ([ABC News, 1 Dec 2026](https://abcnews.com/US/warren-buffett-legendary-investor-philanthropist-dies-age-96/story?id=138581758)) and the leverage estimate in "Buffett's Alpha" ([NBER working paper 19681, 2013](https://www.nber.org/system/files/working_papers/w19681/w19681.pdf)).
 
 ```figure
 {
@@ -53,23 +63,24 @@ Sources: the 2025 annual letter ([Berkshire Hathaway, 28 Feb 2026](https://www.b
   ["2016", "Apple and Precision Castparts"],
   ["2023", "Charlie Munger dies, 28 November"],
   ["2024", "Sells two thirds of the Apple shares"],
-  ["2026", "Abel chief executive from 1 January", "Buffett chairman emeritus from 18 September."]
+  ["2026", "Abel chief executive from 1 January", "Buffett chairman emeritus from 18 September."],
+  ["1 Dec 2026", "Dies at 96", "Berkshire confirms the death."]
  ],
  "source": "Berkshire Hathaway letters and news releases"
 }
 ```
 
-### Where he stands in November 2026
+### The last year
 
 Buffett announced on 3 May 2025 that he would hand over, and the board appointed Greg Abel chief executive from 1 January 2026 ([Berkshire Hathaway, 5 May 2025](https://www.berkshirehathaway.com/news/may0525.pdf)). In November 2025 he wrote that he was "going quiet": no more annual letter and no long sessions at the annual meeting, only a yearly Thanksgiving message. He said he felt well, moved slowly and read with increasing difficulty ([Berkshire Hathaway, 10 Nov 2025](https://www.berkshirehathaway.com/news/nov1025.pdf)).
 
-The 2025 letter, dated 28 February 2026, was Abel's first. It says capital allocation and the stock portfolio are now his responsibility. At the meeting on 2 May 2026 Buffett sat in the audience ([AP, 2 May 2026](https://wtop.com/national/2026/05/berkshire-hathaways-profits-double-as-shareholders-gather-for-the-annual-meeting-on-saturday/)). On 18 September 2026 he became chairman emeritus and stayed on the board; Howard Buffett, a director since 1993, became chairman. On 16 November 2026 he gave away another 6,150 Class A shares and now owns 182,140, all of which are to go to four family foundations by the end of 2034 ([Berkshire Hathaway, 16 Nov 2026](https://www.berkshirehathaway.com/news/nov1626.pdf); [14 Jul 2026](https://www.berkshirehathaway.com/news/jul1426.pdf)).
+The 2025 letter, dated 28 February 2026, was Abel's first. It says capital allocation and the stock portfolio are now his responsibility. At the meeting on 2 May 2026 Buffett sat in the audience ([AP, 2 May 2026](https://wtop.com/national/2026/05/berkshire-hathaways-profits-double-as-shareholders-gather-for-the-annual-meeting-on-saturday/)). On 18 September 2026 he became chairman emeritus and stayed on the board; Howard Buffett, a director since 1993, became chairman. On 16 November 2026 he gave away another 6,150 Class A shares, leaving him 182,140, all of which were to go to four family foundations by the end of 2034 ([Berkshire Hathaway, 16 Nov 2026](https://www.berkshirehathaway.com/news/nov1626.pdf); [14 Jul 2026](https://www.berkshirehathaway.com/news/jul1426.pdf)). He died two weeks later, on 1 December 2026 ([ABC News, 1 Dec 2026](https://abcnews.com/US/warren-buffett-legendary-investor-philanthropist-dies-age-96/story?id=138581758)).
 
 ## How he got started
 
 Buffett bought Benjamin Graham's *The Intelligent Investor* in 1949 and studied under him at Columbia in 1951. Graham taught him to buy shares priced well below the value of the company's assets, with a margin of safety (a gap between price and estimated value that leaves room for error). He worked at Graham's firm from 1954 to 1956, then went home to Omaha and formed three partnerships ([2013 letter](https://www.berkshirehathaway.com/letters/2013ltr.pdf); [Wikipedia](https://en.wikipedia.org/wiki/Warren_Buffett); [partnership letters](https://www.chudov.com/tmp/BuffettPartnershipLetters.pdf)).
 
-He called the Graham method "cigar butts": a poor business so cheap that one last puff of profit was free. He says the 1950s, when he ran small sums this way, were the best decade of his life for returns ([2014 letter](https://www.berkshirehathaway.com/letters/2014ltr.pdf)). The partnership charged no fixed fee. Buffett took a quarter of any gain above 6% a year.
+He called the Graham method "cigar butts": a poor business so cheap that one last puff of profit was free. He said the 1950s, when he ran small sums this way, were the best decade of his life for returns ([2014 letter](https://www.berkshirehathaway.com/letters/2014ltr.pdf)). The partnership charged no fixed fee. Buffett took a quarter of any gain above 6% a year.
 
 ### Three books in the partnership
 
@@ -176,7 +187,7 @@ Munger died on 28 November 2023. Buffett called him the architect of Berkshire a
 
 ### Finding ideas
 
-He works bottom-up (company by company, not from a view of the economy). The input is reading: by his own account about five to six hours a day of newspapers and company reports (reported by [Farnam Street in TIME, 2015](https://time.com/3919319/warren-buffett-information-filter); the quotation could not be checked, not verified). Whole companies reach him by letter or phone. Berkshire's published criteria promise an answer on interest within about five minutes (2014 letter). In 2025 the owner-manager of Bell Laboratories, a maker of rodent-control products, wrote to him and Berkshire bought it (2025 letter).
+He worked bottom-up (company by company, not from a view of the economy). The input is reading: by his own account about five to six hours a day of newspapers and company reports (reported by [Farnam Street in TIME, 2015](https://time.com/3919319/warren-buffett-information-filter); the quotation could not be checked, not verified). Whole companies reach him by letter or phone. Berkshire's published criteria promise an answer on interest within about five minutes (2014 letter). In 2025 the owner-manager of Bell Laboratories, a maker of rodent-control products, wrote to him and Berkshire bought it (2025 letter).
 
 The speed rests on preparation. He read IBM's annual report for 50 years before buying and watched Coca-Cola for 52 (2011 letter; [1989 letter](https://www.berkshirehathaway.com/letters/1989.html)).
 
@@ -185,17 +196,17 @@ The speed rests on preparation. He read IBM's annual report for 50 years before 
 Four ideas recur, each with a written source.
 
 - **Circle of competence:** an investor needs to judge only companies he understands; the size of the circle matters less than knowing its edge ([1996 letter](https://www.berkshirehathaway.com/letters/1996.html)).
-- **Moat:** a durable advantage that protects high returns on capital, such as low cost or a strong brand. He rules out industries that change fast (2007 letter).
+- **Moat:** a durable advantage that protects high returns on capital, such as low cost or a strong brand. He ruled out industries that change fast (2007 letter).
 - **Owner earnings:** reported profit plus depreciation and similar non-cash charges, minus the spending needed to keep the business where it is ([1986 letter](https://www.berkshirehathaway.com/letters/1986.html)).
 - **The punch card:** Munger reported in 1994 that Buffett told students they would do better with a ticket allowing only 20 investments in a lifetime ([Munger at USC, 1994](https://fs.blog/great-talks/a-lesson-on-worldly-wisdom/)).
 
 ### Timing the entry
 
-He uses no charts and makes no forecasts. The 1986 letter says he and Munger never try to predict when fear or greed will arrive; they try to be "fearful when others are greedy" and the reverse. He repeated the line in a New York Times article on 17 October 2008, saying he was buying US stocks for his personal account ([New York Times](https://www.nytimes.com/2008/10/17/opinion/17buffett.html), not opened for this profile). The S&P 500 closed at 940 that day, fell another 20% within five weeks and bottomed in March 2009 ([CNBC, 17 Feb 2009](https://www.cnbc.com/2009/02/17/has-warren-buffett-been-buying-american-for-berkshire-hathaway-we-find-out-today.html)). Price relative to value was his only trigger, and it was early.
+He used no charts and made no forecasts. The 1986 letter says he and Munger never try to predict when fear or greed will arrive; they try to be "fearful when others are greedy" and the reverse. He repeated the line in a New York Times article on 17 October 2008, saying he was buying US stocks for his personal account ([New York Times](https://www.nytimes.com/2008/10/17/opinion/17buffett.html), not opened for this profile). The S&P 500 closed at 940 that day, fell another 20% within five weeks and bottomed in March 2009 ([CNBC, 17 Feb 2009](https://www.cnbc.com/2009/02/17/has-warren-buffett-been-buying-american-for-berkshire-hathaway-we-find-out-today.html)). Price relative to value was his only trigger, and it was early.
 
 ### Sizing
 
-Positions are large from the start, and he adds when the price falls.
+Positions were large from the start, and he added when the price fell.
 
 | When | Position | Share of capital |
 |---|---|---|
@@ -206,7 +217,7 @@ Positions are large from the start, and he adds when the price falls.
 
 Sources: 2014 letter; [1994 letter](https://www.berkshirehathaway.com/letters/1994.html); 1989 letter; [2023 annual report](https://www.berkshirehathaway.com/2023ar/2023ar.pdf). From November 1965 the partnership's rules allowed up to 40% in one security when the facts were near certain.
 
-He adds to losers, provided the business is intact. The Washington Post, bought for $10.6m in 1973, was worth $8m at the end of 1974 and he kept it ([1985 letter](https://www.berkshirehathaway.com/letters/1985.html)). He bought Wells Fargo in 1990 in a chaotic market for bank shares ([1990 letter](https://www.berkshirehathaway.com/letters/1990.html)). After buying IBM he wrote that he hoped the price would languish (2011 letter). This is the opposite of [Stan Druckenmiller](/blog/stan-druckenmiller), who adds only after the price confirms the idea.
+He added to losers, provided the business was intact. The Washington Post, bought for $10.6m in 1973, was worth $8m at the end of 1974 and he kept it ([1985 letter](https://www.berkshirehathaway.com/letters/1985.html)). He bought Wells Fargo in 1990 in a chaotic market for bank shares ([1990 letter](https://www.berkshirehathaway.com/letters/1990.html)). After buying IBM he wrote that he hoped the price would languish (2011 letter). This is the opposite of [Stan Druckenmiller](/blog/stan-druckenmiller), who adds only after the price confirms the idea.
 
 ### Managing and exiting
 
@@ -226,11 +237,11 @@ The record of sales is longer than the saying suggests.
 
 Sources: [1998 letter](https://www.berkshirehathaway.com/letters/1998htm.html), [2000 letter](https://www.berkshirehathaway.com/2000ar/2000letter.html), 2007 letter, [CNBC, 4 May 2018](https://www.cnbc.com/2018/05/04/warren-buffett-says-berkshire-hathaway-has-sold-completely-out-of-ibm.html), [CNBC, 2 May 2020](https://www.cnbc.com/2020/05/02/warren-buffett-says-berkshire-sold-its-entire-position-in-airlines-because-of-the-coronavirus.html), [InvestmentNews, 2022](https://www.investmentnews.com/wirehouses/buffett-exits-wells-fargo-stake-ending-decades-long-bet-on-bank/221579), Form 13F filings ([SEC EDGAR](https://www.sec.gov/Archives/edgar/data/1067983/000095012325002701/xslForm13F_X02/39042.xml)).
 
-He sells slowly, and counts that as a fault. Munger's word for delay in correcting a mistake was "thumb-sucking" (2024 letter). Tesco is the example: he soured on the management in 2013, sold only part, and took an after-tax loss of $444m in 2014 (2014 letter).
+He sold slowly, and counted that as a fault. Munger's word for delay in correcting a mistake was "thumb-sucking" (2024 letter). Tesco is the example: he soured on the management in 2013, sold only part, and took an after-tax loss of $444m in 2014 (2014 letter).
 
 ## Risk and drawdowns
 
-His risk rules concern survival, not price. Berkshire keeps far more cash than it needs, will not buy back shares if cash would fall below $30bn, and depends on no lender (2008 letter; third-quarter report 2026). The share price is left to fall. A drawdown is the fall from a peak.
+His risk rules concerned survival, not price. Berkshire keeps far more cash than it needs, will not buy back shares if cash would fall below $30bn, and depends on no lender (2008 letter; third-quarter report 2026). The share price is left to fall. A drawdown is the fall from a peak.
 
 ```figure
 {
@@ -460,7 +471,7 @@ Three patterns stand out. The largest errors were whole companies bought at full
 
 ## Cash and the market-wide filter
 
-Buffett says he does not time the market. His cash position has still tracked the supply of bargains.
+Buffett said he did not time the market. His cash position still tracked the supply of bargains.
 
 - **1969:** he closed the partnership because he could not find enough to buy.
 - **1999:** in a speech at Sun Valley in July, turned into a Fortune article, he argued that stocks could return about 6% a year for the next 17 years, not the 13% to 22% investors expected ([Fortune, 22 Nov 1999](https://fortune.com/1999/11/22/warren-buffett-on-stock-market/)).
@@ -468,7 +479,7 @@ Buffett says he does not time the market. His cash position has still tracked th
 - **2008:** he bought.
 - **2024–26:** Berkshire sold far more stock than it bought.
 
-The ratio, now called the Buffett indicator, was reported at about 225% in the third quarter of 2026 after a record near 232% in May ([Statista](https://www.statista.com/chart/21972/market-capitalization-to-gdp-ratio/); not verified against the underlying data). He has not commented on it in the 2026 documents.
+The ratio, now called the Buffett indicator, was reported at about 225% in the third quarter of 2026 after a record near 232% in May ([Statista](https://www.statista.com/chart/21972/market-capitalization-to-gdp-ratio/); not verified against the underlying data). He did not comment on it in the 2026 documents.
 
 ```figure
 {
@@ -518,7 +529,7 @@ In his last letter he rejected the reading that this was a retreat: most of Berk
 
 ## What he tells individuals
 
-He does not tell individuals to copy him. His will instructs the trustee for his wife to put 90% in a very low-cost S&P 500 index fund (a fund that simply holds all the stocks in the index) and 10% in short-term government bonds (2013 letter).
+He did not tell individuals to copy him. His will instructs the trustee for his wife to put 90% in a very low-cost S&P 500 index fund (a fund that simply holds all the stocks in the index) and 10% in short-term government bonds (2013 letter).
 
 In December 2007 he bet that such a fund would beat a selection of hedge funds over ten years. Protégé Partners chose five funds of funds, which together held more than 200 hedge funds.
 
@@ -558,9 +569,9 @@ His explanation was cost: fixed fees of about 2.5% of assets a year across two l
 
 ## Routine and mindset
 
-He has lived in the same house since 1958 and worked in the same building for 64 years (November 2025 letter). Most of the day is reading. He trades rarely: the 1990 letter calls the style "lethargy bordering on sloth".
+He lived in the same house from 1958 and worked in the same building for 64 years (November 2025 letter). Most of his day was reading. He traded rarely: the 1990 letter calls the style "lethargy bordering on sloth".
 
-His review habit is the annual letter, where he names his errors and their cost. He counted the words "mistake" or "error" 16 times in his letters for 2019 to 2023 (2024 letter), and in 1989 he listed the mistakes of his first 25 years. No private journal is documented. Munger was for 60 years the partner who corrected him.
+His review habit was the annual letter, where he named his errors and their cost. He counted the words "mistake" or "error" 16 times in his letters for 2019 to 2023 (2024 letter), and in 1989 he listed the mistakes of his first 25 years. No private journal is documented. Munger was for 60 years the partner who corrected him.
 
 Compared with [Ray Dalio](/blog/ray-dalio), who wrote his rules into computer programs and spread risk across many unrelated bets, Buffett kept the rules few and the bets concentrated.
 
@@ -575,10 +586,10 @@ Compared with [Ray Dalio](/blog/ray-dalio), who wrote his rules into computer pr
 
 ### Swing trading (days to weeks)
 
-Little transfers. He uses no charts, no stops and no time frame under several years. Three things do.
+Little transfers. He used no charts, no stops and no time frame under several years. Three things do.
 
 - **Separate categories, reported separately.** In the partnership he knew which book made the money in each year. A swing trader who buys pullbacks, breakouts and earnings gaps could keep the same split.
-- **A trade that changed category.** Berkshire began as a quick trade and became a 20-year burden when he kept it out of irritation. He names it as his costliest decision.
+- **A trade that changed category.** Berkshire began as a quick trade and became a 20-year burden when he kept it out of irritation. He named it as his costliest decision.
 - **The amount invested followed the supply of good ideas.** He held more cash when he found little to buy. This bears on the common problem of giving back gains by staying fully invested after the good setups stop appearing.
 
 One habit does not transfer: he adds to positions that fall. That rests on an estimate of value made independently of price. In momentum strategies price is the evidence.
@@ -652,7 +663,7 @@ Primary
 Secondary
 
 - Frazzini, Kabiller and Pedersen, "Buffett's Alpha", NBER working paper 19681 (2013); Financial Analysts Journal 74(4), 2018: https://www.aqr.com/Insights/Research/Journal-Article/Buffetts-Alpha
-- News reports linked in the text
+- News reports linked in the text, among them the report of his death: https://abcnews.com/US/warren-buffett-legendary-investor-philanthropist-dies-age-96/story?id=138581758
 - Not opened for this profile: Roger Lowenstein, *Buffett* (1995); Alice Schroeder, *The Snowball* (2008); the New York Times article of 17 October 2008; the 2018 journal text of "Buffett's Alpha"
 
 This is a study of how one person invests. It is not advice.
