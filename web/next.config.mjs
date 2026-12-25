@@ -31,6 +31,8 @@ const nextConfig = {
         source: "/studies/market-drops/",
         destination: "/studies/market-drops/index.html",
       },
+      // "2026, seen from a distance": one static page in public/studies/year-2026 (built by scripts/yearreview)
+      { source: "/studies/year-2026", destination: "/studies/year-2026/index.html" },
       // Research notes (the blog): static pages in public/blog, built by scripts/blog/build.js from Markdown posts.
       // Files (assets, feed.xml) are served as they are; these rules give the pages clean addresses.
       { source: "/blog", destination: "/blog/index.html" },

@@ -38,6 +38,7 @@ collection: reading-notes            # for a post outside a series: the collecti
 short: Options primer                # optional: a short name for lists (default: the title up to its first colon)
 vault: Studies/30 Investor Styles/20 Profiles/Some Name   # optional: also write the full text into the vault
 link: /studies/market-drops          # optional: the post introduces a multi-page study and links to it
+linkText: See the whole year         # optional, with link: the button text (default "Open the full study"); linkKind and linkBadge replace "multi-page study" and "Full study"
 updated: 2026-12-01                  # optional
 draft: true                          # optional: built only with --drafts
 ---
@@ -130,8 +131,25 @@ node scripts/blog/research/trader-styles/chart.js --check scripts/blog/posts/<fi
 
 ## The public site: name, switches, share cards
 
-Name and texts are in `site.json`: `title` "TapeReader Research", `headline` (the home page heading), `lede`,
-`description`. `status` (a yellow note under the heading) is empty; fill it only for a real notice.
+The home page (redesigned 25 Dec 2026) has three zones, all set in `site.json`:
+
+- `front.lead`: one story across the full width with a picture (`slug`, `kicker`, `title`, `text`, `cta`, `image`, `credit`).
+  The site header sits on the picture, so the picture must be dark at the top and on the left, where the text goes. To
+  change the lead, edit this block and put a wide picture (about 2600 pixels) in `site/img/`. The CSS position of the
+  picture (`.lead` in `blog.css`) is tuned to the Artemis II photograph; check a new one at 390, 768, 1280 and 1920 pixels.
+- `front.second`: the previous lead, without a picture (`aside` is the large text on the left). When a new lead comes in,
+  the old one moves here.
+- `shelf` (`title`, `text`): the heading of the collections, on their own background. A collection whose only note is the
+  lead story is left off the shelf until it has a second one.
+
+A story whose post has a `link:` leads straight to the study. Texts on the home page speak to a reader about the subject;
+they never describe how the notes are written (no "written so that a reader with no background can follow it").
+
+The mark (a strip of tape wrapped round a point: a reel, an eye, an orbit) is `MARK` in `build.js` and
+`site/assets/icon.svg`; `node scripts/blog/cards/icon.js` writes the 180-pixel version for phones. The rest of the site
+keeps its own `/favicon.svg`.
+
+Name and texts are in `site.json`: `title` "TapeReader Research", `description`. `status` (a yellow note under the heading) is empty; fill it only for a real notice.
 
 Switches that keep work in the repository but off the site (2 Dec 2026, the user asked for a clean, reader-ready site):
 
@@ -141,7 +159,6 @@ Switches that keep work in the repository but off the site (2 Dec 2026, the user
   file's `introPlanned` is shown in place of `intro` when planned work is shown.
 - `"hidden": [slugs]`, or `hidden: true` in a post's front matter: the post stays in git but is not built; links to it
   become plain text. `node scripts/blog/build.js --drafts --hidden` previews everything.
-- `"featured"`: one note shown as a card at the top of the home page (`slug`, `kicker`, `title`, `text`, `cta`).
 - The old scanner pages (`/`, `/setups`, `/ticker`, `/watchlist`, `/about`) redirect to `/blog`: `SHOW_SCANNER` in
   `web/next.config.mjs` brings them back.
 

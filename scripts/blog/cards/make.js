@@ -48,7 +48,7 @@ p{margin-top:20px;font:30px/1.35 Georgia,Cambria,serif;color:#52514e;max-width:$
 .cd{position:absolute;right:70px;bottom:70px;opacity:.95}
 </style></head><body><div class="bar"></div>
 <div class="url">${esc(c.url || "tapereader.us/blog")}</div>
-<div class="in"><div class="brand">TapeReader<span>Research</span></div>
+<div class="in"><div class="brand"><svg width="34" height="34" style="vertical-align:-7px;margin-right:11px" viewBox="0 0 32 32" aria-hidden="true"><path d="M2 27H17A11 11 0 1 0 6 16" fill="none" stroke="currentColor" stroke-width="5"/><circle cx="17" cy="16" r="4" fill="#eb6834"/></svg>TapeReader<span>Research</span></div>
 ${c.kicker ? `<div class="k">${esc(c.kicker)}</div>` : ""}<h1>${esc(c.title)}</h1>${c.text ? `<p>${esc(c.text)}</p>` : ""}
 ${stats ? `<div class="stats">${stats}</div>` : ""}</div>
 ${c.candles ? `<div class="cd">${candles(c.candles)}</div>` : ""}

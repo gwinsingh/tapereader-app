@@ -2,22 +2,35 @@
   "title": "TapeReader Research",
   "wordmark": "TapeReader",
   "section": "Research",
-  "headline": "Read the record, not the legend.",
   "url": "https://tapereader.us",
   "base": "/blog",
-  "description": "How the world's best-known investors and traders actually work, how markets fall and recover, and what holds up when the claims are checked against filings, prices and data.",
-  "lede": "How the world's best-known investors and traders actually work, how markets fall and recover, and what holds up when the stories are checked against filings, prices and data. Every note is written so that a reader with no finance background can follow it.",
+  "description": "Original research on markets, the people who move them and the events that shape them, checked against filings, prices and data.",
   "disclaimer": "Research and education only. Nothing here is investment advice or a recommendation to buy or sell anything.",
   "index": true,
   "showPlanned": false,
   "hidden": [],
   "image": "/blog/img/og-default.png",
-  "featured": {
-    "slug": "warren-buffett",
-    "kicker": "In memory · 1930–2026",
-    "title": "Warren Buffett lived an extraordinary life. What did his record really show?",
-    "text": "He died on 1 December 2026, at 96. This profile sets the sentiment aside and looks at how he actually invested, where the returns came from, and what an ordinary investor can and cannot take from him.",
-    "cta": "Read the profile"
+  "front": {
+    "lead": {
+      "slug": "year-2026",
+      "kicker": "The year in review",
+      "title": "2026, seen from a distance",
+      "text": "The whole year in one minute, and how the biggest stories turned out.",
+      "cta": "See the year",
+      "image": "/blog/img/lead-earthset.webp",
+      "credit": "Earth setting behind the Moon, photographed from Artemis II on 6 April 2026. NASA"
+    },
+    "second": {
+      "slug": "warren-buffett",
+      "aside": "1930–2026",
+      "title": "Warren Buffett lived an extraordinary life. What did his record really show?",
+      "text": "Where the returns came from, how he chose what to own, and what an ordinary investor can take from it.",
+      "cta": "Read the profile"
+    }
+  },
+  "shelf": {
+    "title": "Collections",
+    "text": "The long-running research: the records of famous investors and traders, how markets fall and recover, and what holds up against filings, prices and data."
   },
   "tags": {
     "research": "Background research from public sources",
@@ -70,7 +83,12 @@
     {
       "id": "market-studies",
       "title": "Market studies",
-      "summary": "Longer studies with their own pages and charts: how market drops unfold and end, and where the money in the AI build-out goes."
+      "summary": "How market drops unfold and end, and where the money in the AI build-out goes."
+    },
+    {
+      "id": "year-in-review",
+      "title": "The year in review",
+      "summary": "One year at a time: what happened, what it did to markets, and what the headlines left out."
     },
     {
       "id": "options",
@@ -80,7 +98,7 @@
     {
       "id": "reading-notes",
       "title": "Reading notes",
-      "summary": "Notes on texts worth reading: what each one says, in other words, and how its claims hold up when checked."
+      "summary": "Books and essays, summarized and fact-checked."
     }
   ]
 }

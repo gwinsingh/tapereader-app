@@ -1,6 +1,17 @@
 {
-  "count": 44,
+  "count": 45,
   "posts": [
+    {
+      "title": "2026, seen from a distance",
+      "slug": "year-2026",
+      "date": "2026-12-25",
+      "dateText": "25 Dec 2026",
+      "summary": "The whole year in one minute, and how the biggest stories turned out.",
+      "tags": [
+        "study",
+        "research"
+      ]
+    },
     {
       "title": "Ed Thorp: measure the edge, then bet a fraction of it",
       "slug": "ed-thorp",
@@ -68,27 +79,13 @@
         "technical",
         "momentum"
       ]
-    },
-    {
-      "title": "Mark Minervini: a tightening base, a close stop and size that follows results",
-      "slug": "mark-minervini",
-      "date": "2026-11-29",
-      "dateText": "29 Nov 2026",
-      "summary": "Minervini buys strong growth stocks as a base of shrinking pullbacks ends, risks a few percent per trade and lets his own running win rate, average gain and average loss set the next stop; the contest organiser confirms two first places (1997 and 2021) and the +334.8% of 2021, the 155% of 1997 and the 220% a year of the 1990s are his own figures, and the chart pattern itself has never been tested in print.",
-      "tags": [
-        "research",
-        "profile",
-        "trader-styles",
-        "momentum",
-        "technical"
-      ]
     }
   ],
   "collections": [
     {
       "id": "investor-styles",
       "title": "Investor styles",
-      "summary": "How well-known investors, fund managers and finance personalities actually invest, one profile each, with a primer per style for the background.",
+      "summary": "How famous investors choose what to buy, and what their records show.",
       "href": "/blog/series/investor-styles",
       "series": true,
       "count": 27,
@@ -118,7 +115,7 @@
     {
       "id": "trader-styles",
       "title": "Trader styles",
-      "summary": "How ten well-known traders actually trade: the setups, the entry and the stop, how size is chosen, how winners are added to and gains are kept, with charts of real examples.",
+      "summary": "How ten famous traders work: what they look for, how much they risk, and when they get out.",
       "href": "/blog/series/trader-styles",
       "series": true,
       "count": 12,
@@ -148,7 +145,7 @@
     {
       "id": "market-studies",
       "title": "Market studies",
-      "summary": "Longer studies with their own pages and charts: how market drops unfold and end, and where the money in the AI build-out goes.",
+      "summary": "How market drops unfold and end, and where the money in the AI build-out goes.",
       "href": "/blog/collections/market-studies",
       "series": false,
       "count": 2,
@@ -168,6 +165,23 @@
       ]
     },
     {
+      "id": "year-in-review",
+      "title": "The year in review",
+      "summary": "One year at a time: what happened, what it did to markets, and what the headlines left out.",
+      "href": "/blog/collections/year-in-review",
+      "series": false,
+      "count": 1,
+      "updated": "25 Dec 2026",
+      "progress": null,
+      "latest": [
+        {
+          "title": "2026, seen from a distance",
+          "slug": "year-2026",
+          "dateText": "25 Dec"
+        }
+      ]
+    },
+    {
       "id": "options",
       "title": "Options",
       "summary": "Calls and puts from zero: how they are priced, how their prices follow the stock, and case studies read off the chart.",
@@ -178,7 +192,7 @@
       "progress": null,
       "latest": [
         {
-          "title": "$500 to $1 million on NVDA options",
+          "title": "$2,600 to $1 million on NVDA options",
           "slug": "nvda-options-500-to-1-million",
           "dateText": "27 Nov"
         },
@@ -192,7 +206,7 @@
     {
       "id": "reading-notes",
       "title": "Reading notes",
-      "summary": "Notes on texts worth reading: what each one says, in other words, and how its claims hold up when checked.",
+      "summary": "Books and essays, summarized and fact-checked.",
       "href": "/blog/collections/reading-notes",
       "series": false,
       "count": 1,

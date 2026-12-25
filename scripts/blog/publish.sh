@@ -42,6 +42,8 @@ cp "$SRC/web/lib/blog-latest.json" "$WT/web/lib/blog-latest.json"
 if [ "${1:-}" = "--studies" ]; then
   mkdir -p "$WT/web/public/studies"
   rm -rf "$WT/web/public/studies/ai-buildout-atlas"; cp -r "$SRC/web/public/studies/ai-buildout-atlas" "$WT/web/public/studies/ai-buildout-atlas"
+  # "2026, seen from a distance": the page and its generator (scripts/yearreview)
+  rm -rf "$WT/web/public/studies/year-2026" "$WT/scripts/yearreview"; cp -r "$SRC/web/public/studies/year-2026" "$WT/web/public/studies/year-2026"; cp -r "$SRC/scripts/yearreview" "$WT/scripts/yearreview"
 fi
 git -C "$WT" status --short | sed -n '1,30p'
 echo "files changed: $(git -C "$WT" status --short | wc -l) | blog size: $(du -sh "$WT/web/public/blog" | cut -f1)"

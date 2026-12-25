@@ -114,12 +114,14 @@ function renderBody(p) {
 // ---------------------------------------------------------------- shell
 const assetHash = crypto.createHash("md5").update(fs.readFileSync(path.join(ROOT, "site/assets/blog.css"))).update(fs.readFileSync(path.join(ROOT, "site/assets/blog.js"))).digest("hex").slice(0, 8);
 const url = (p) => BASE + (p ? "/" + p : "");
+// the mark: a strip of tape running in and wrapping round a point (a reel, an eye, an orbit)
+const MARK = '<svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M2 27H17A11 11 0 1 0 6 16" fill="none" stroke="currentColor" stroke-width="5"/><circle cx="17" cy="16" r="4" fill="#eb6834"/></svg>';
 const tagLink = (t) => `<a class="tag" href="${url("tags/" + t)}">${esc(t)}</a>`;
 
 function page(o) {
   const canonical = site.url + o.path;
   o.image = o.image || site.image;
-  const nav = [["Collections", url(""), "home"], ["All notes", url("archive"), "archive"], ["Tags", url("tags"), "tags"]]
+  const nav = [["Collections", url("") + "#collections", "home"], ["All notes", url("archive"), "archive"], ["Tags", url("tags"), "tags"]]
     .map((n) => `<a href="${n[1]}"${o.nav === n[2] ? ' aria-current="page"' : ""}>${n[0]}</a>`).join("");
   return `<!doctype html>
 <html lang="en">
@@ -145,14 +147,15 @@ ${o.image ? `<meta property="og:image" content="${esc(site.url + o.image)}">
 <meta property="article:published_time" content="${o.date}">` : ""}${o.jsonld ? `
 <script type="application/ld+json">${JSON.stringify(o.jsonld).replace(/</g, "\\u003c")}</script>` : ""}
 <link rel="alternate" type="application/rss+xml" title="${esc(site.title)}" href="${url("feed.xml")}">
-<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="${url("assets/icon.svg")}" type="image/svg+xml">
+<link rel="apple-touch-icon" href="${url("assets/icon-180.png")}">
 <script>(function(){try{var t=localStorage.getItem("blog-theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)}catch(e){}})()</script>
 <link rel="stylesheet" href="${url("assets/blog.css")}?v=${assetHash}">
 </head>
 <body class="${o.cls || ""}">
 <a class="skip" href="#main">Skip to the text</a>
 <header class="top"><div class="wrap">
-  <a class="brand" href="${url("")}"><b>${esc(site.wordmark)}</b><span>${esc(site.section)}</span></a>
+  <a class="brand" href="${url("")}">${MARK}<b>${esc(site.wordmark)}</b><span>${esc(site.section)}</span></a>
   <nav aria-label="Sections">${nav}</nav>
   <button class="theme" type="button" aria-label="Switch between light and dark" title="Light / dark"><span></span></button>
 </div></header>
@@ -179,9 +182,9 @@ function postRow(p, inCollection) {
   return `<article class="row" data-tags="${esc(p.tags.join(" "))}">
   <time datetime="${p.date}">${p.dateText}</time>
   <div>
-    <h3><a href="${url(p.slug)}">${esc(p.title)}</a>${p.link ? '<span class="badge">Full study</span>' : ""}</h3>
+    <h3><a href="${url(p.slug)}">${esc(p.title)}</a>${p.link ? `<span class="badge">${esc(p.linkBadge || "Full study")}</span>` : ""}</h3>
     <p>${esc(p.summary)}</p>
-    <div class="meta">${p.tags.map(tagLink).join("")}<span>${p.link ? "multi-page study" : p.minutes + " min read"}</span>${c ? `<span>In: <a href="${colUrl(c)}">${esc(c.title)}</a></span>` : ""}</div>
+    <div class="meta">${p.tags.map(tagLink).join("")}<span>${p.link ? esc(p.linkKind || "multi-page study") : p.minutes + " min read"}</span>${c ? `<span>In: <a href="${colUrl(c)}">${esc(c.title)}</a></span>` : ""}</div>
   </div>
 </article>`;
 }
@@ -208,39 +211,51 @@ function shelfCard(c) {
   const s = c.series && site.series[c.series];
   let prog = "";
   if (s && !SHOW_PLANNED) {
-    const st = seriesStats(s), primers = st.done.length - st.membersDone;
-    prog = `<p class="cmeta">${plural(st.membersDone, "profile")}${primers ? " · " + plural(primers, "primer") : ""} · updated ${c.posts[0].dateText}</p>`;
+        prog = `<p class="cmeta">${plural(c.posts.length, "note")} · updated ${c.posts[0].dateText}</p>`;
   } else if (s) {
     const st = seriesStats(s);
     prog = `<div class="prog" role="img" aria-label="${st.done.length} of ${st.total} parts published"><i style="width:${Math.max(2, (st.done.length / st.total) * 100).toFixed(1)}%"></i></div>
   <p class="cmeta">${st.done.length} of ${st.total} parts published · ${st.membersDone} of ${st.members} profiles · updated ${c.posts[0].dateText}</p>`;
   } else prog = `<p class="cmeta">${plural(c.posts.length, "note")} · updated ${c.posts[0].dateText}</p>`;
   return `<article class="ccard">
-  <p class="kicker">${s ? "Series, read in order" : "Collection"}</p>
+  <p class="kicker">${s ? "Series" : "Collection"}</p>
   <h3><a href="${colUrl(c)}">${esc(c.title)}</a></h3>
   <p class="csum">${esc(c.summary)}</p>
   ${prog}
   <ul class="clist">${c.posts.slice(0, 3).map((p) => `<li><a href="${url(p.slug)}">${esc(shortTitle(p))}</a><time datetime="${p.date}">${p.dateText.replace(/ \d{4}$/, "")}</time></li>`).join("")}</ul>
-  <a class="call" href="${colUrl(c)}">${s ? "The map and all " + c.posts.length + " notes" : c.posts.length > 3 ? "All " + c.posts.length + " notes" : "Open the collection"}<span>→</span></a>
+  <a class="call" href="${colUrl(c)}">${c.posts.length > 3 ? "See all " + c.posts.length : "Open the collection"}<span>→</span></a>
 </article>`;
 }
 
-// The featured note at the top of the home page (site.json "featured"); left out when the post is not published.
-function featuredCard() {
-  const f = site.featured, p = f && bySlug[f.slug];
+// The front of the home page (site.json "front"): one lead story with a picture across the page, and a quieter second one.
+// Either is left out when its post is not published. A post that introduces a study leads straight to the study.
+const front = site.front || {};
+const target = (p) => p.link || url(p.slug);
+function leadStory() {
+  const f = front.lead, p = f && bySlug[f.slug];
   if (!p) return "";
-  return `<a class="feature" href="${url(p.slug)}">
-  <p class="kicker">${esc(f.kicker || "Featured")}</p>
-  <h2>${esc(f.title || p.title)}</h2>
+  return `<section class="lead" data-href="${esc(target(p))}"${f.image ? ` style="background-image:url('${esc(f.image)}')"` : ""}><div class="wrap">
+  <p class="when">${esc(f.kicker || (p.col ? p.col.title : ""))}<time datetime="${p.date}">${p.dateText}</time></p>
+  <h2><a href="${esc(target(p))}">${esc(f.title || p.title)}</a></h2>
+  <p class="say">${esc(f.text || p.summary)}</p>
+  <span class="go" aria-hidden="true">${esc(f.cta || "Read it")}<i>→</i></span>
+</div>${f.credit ? `<small>${esc(f.credit)}</small>` : ""}</section>
+<script>try{var l=document.querySelector(".lead");if(localStorage.getItem("blog-seen")===l.dataset.href)l.classList.add("seen")}catch(e){}</script>`;
+}
+function secondStory() {
+  const f = front.second, p = f && bySlug[f.slug];
+  if (!p) return "";
+  return `<section class="second"><div class="wrap">${f.aside ? `<p class="aside">${esc(f.aside)}</p>` : ""}<div>
+  <h2><a href="${esc(target(p))}">${esc(f.title || p.title)}</a></h2>
   <p>${esc(f.text || p.summary)}</p>
-  <span class="call">${esc(f.cta || "Read the note")}<span>→</span></span>
-</a>`;
+  <span class="call" aria-hidden="true">${esc(f.cta || "Read it")}<span>→</span></span>
+</div></div></section>`;
 }
 
 // The newest work, one line per collection and day, so a batch of series parts does not fill the page.
-function latestLines(max) {
+function latestLines(max, skip) {
   const groups = [], byKey = {};
-  posts.forEach((p) => {
+  posts.filter((p) => p !== skip).forEach((p) => {
     const k = p.date + "|" + (p.col ? p.col.id : p.slug);
     if (!byKey[k]) { byKey[k] = { date: p.date, dateText: p.dateText, col: p.col, posts: [] }; groups.push(byKey[k]); }
     byKey[k].posts.push(p);
@@ -265,21 +280,24 @@ posts.forEach((p) => { rendered[p.slug] = renderBody(p); });
   const counts = {};
   posts.forEach((p) => p.tags.forEach((t) => { counts[t] = (counts[t] || 0) + 1; }));
   const chips = Object.keys(counts).sort((a, b) => counts[b] - counts[a] || a.localeCompare(b));
-  const body = `<div class="wrap">
-<section class="hero">
-  <h1>${esc(site.headline || site.section)}</h1>
-  <p class="lede">${esc(site.lede)}</p>
-  <form class="find" action="${url("archive")}" role="search"><label><span>Search the notes</span><input name="q" type="search" placeholder="Search: Buffett, options, drawdowns…" autocomplete="off"></label><button type="submit">Search</button></form>
-  ${site.status ? `<p class="status"><b>Note</b>${esc(site.status)}</p>` : ""}
-</section>
-${featuredCard()}
-<h2 class="sect">Collections</h2>
-<section class="shelf">${shelf.map(shelfCard).join("")}</section>
-<h2 class="sect">Latest</h2>
-<ol class="lat">${latestLines(8)}</ol>
+  const lead = front.lead && bySlug[front.lead.slug];
+  // a collection whose only note is the lead story is not repeated on the shelf; it joins once it has a second one
+  const cards = shelf.filter((c) => !(c.posts.length === 1 && c.posts[0] === lead));
+  const body = `<h1 class="sr">${esc(site.title)}</h1>
+${leadStory()}
+${secondStory()}
+<section class="library" id="collections"><div class="wrap">
+  <header><div><h2>${esc(site.shelf.title)}</h2><p>${esc(site.shelf.text)}</p></div>
+  <form class="find" action="${url("archive")}" role="search"><label><span>Search the notes</span><input name="q" type="search" placeholder="Search" autocomplete="off"></label><button type="submit">Search</button></form></header>
+  <div class="shelf">${cards.map(shelfCard).join("")}</div>
+</div></section>
+<div class="wrap">
+${site.status ? `<p class="status"><b>Note</b>${esc(site.status)}</p>` : ""}
+<h2 class="sect">Recent notes</h2>
+<ol class="lat">${latestLines(6, lead)}</ol>
 <p class="allnotes"><a href="${url("archive")}">All ${posts.length} notes by date<span>→</span></a></p>
 </div>`;
-  out["index.html"] = page({ title: site.title + " · " + site.headline.replace(/\.$/, ""), path: BASE, body, nav: "home", cls: "home",
+  out["index.html"] = page({ title: site.title, path: BASE, body, nav: "front", cls: "home" + (lead ? " has-lead" : ""), image: lead && lead.image,
     jsonld: { "@context": "https://schema.org", "@type": "WebSite", name: site.title, url: site.url + BASE, description: site.description } });
   out["archive.html"] = page({
     title: "All notes", path: url("archive"), nav: "archive", description: "Every note on the site, newest first.",
@@ -379,13 +397,13 @@ posts.forEach((p) => {
     seriesNav = `<nav class="pn" aria-label="In this collection">${near.length === 2 ? cell(near[0], "prev") + cell(near[1], "next") : near.length === 1 ? cell(near[0], "prev") + whole("next") : whole("prev") + all}</nav>`;
   }
   const toc = r.toc.length >= 3 ? `<nav class="toc" aria-label="On this page"><details open><summary>On this page</summary><ol>${r.toc.map((t) => `<li><a href="#${t.id}">${t.text}</a></li>`).join("")}</ol></details></nav>` : "";
-  const linkBox = p.link ? `<p class="cta"><a href="${esc(p.link)}">Open the full study<span>→</span></a></p>` : "";
+  const linkBox = p.link ? `<p class="cta"><a href="${esc(p.link)}">${esc(p.linkText || "Open the full study")}<span>→</span></a></p>` : "";
   const body = `<div class="wrap post${toc ? " has-toc" : ""}">
 <header class="phead">
   ${kicker ? `<p class="kicker">${kicker}</p>` : ""}
   <h1>${esc(p.title)}</h1>
   <p class="standfirst">${esc(p.summary)}</p>
-  <div class="meta"><time datetime="${p.date}">${p.dateText}</time>${p.updatedText ? `<span>updated ${p.updatedText}</span>` : ""}<span>${p.link ? "multi-page study" : p.minutes + " min read"}</span>${p.tags.map(tagLink).join("")}</div>
+  <div class="meta"><time datetime="${p.date}">${p.dateText}</time>${p.updatedText ? `<span>updated ${p.updatedText}</span>` : ""}<span>${p.link ? esc(p.linkKind || "multi-page study") : p.minutes + " min read"}</span>${p.tags.map(tagLink).join("")}</div>
   ${linkBox}
 </header>
 ${toc}
@@ -400,7 +418,7 @@ ${p.link ? linkBox : ""}
 </div>`;
   out[`${p.slug}.html`] = page({ title: p.title, path: url(p.slug), description: p.summary, article: true, body, cls: "article", image: p.image, date: p.date,
     jsonld: { "@context": "https://schema.org", "@type": "Article", headline: p.title, description: p.summary, datePublished: p.date, dateModified: p.updated || p.date,
-      url: site.url + url(p.slug), image: site.url + (p.image || site.image), publisher: { "@type": "Organization", name: site.title, url: site.url + BASE } } });
+      url: site.url + url(p.slug), image: site.url + (p.image || site.image), publisher: { "@type": "Organization", name: site.title, url: site.url + BASE, logo: site.url + url("assets/icon-180.png") } } });
   r.links.forEach((href) => {
     const target = href.slice(BASE.length + 1).split("#")[0].replace(/\/$/, "");
     if (target && !out[target + ".html"] && !bySlug[target] && !/^(tags|series|collections)(\/|$)/.test(target)) {
@@ -423,7 +441,7 @@ ${p.link ? linkBox : ""}
     const slug = rel.replace(/\.html$/, ""), p = bySlug[slug];
     const loc = site.url + (slug === "index" ? BASE : url(slug));
     return `<url><loc>${loc}</loc>${p ? `<lastmod>${p.updated || p.date}</lastmod>` : ""}</url>`;
-  });
+  }).concat(posts.filter((p) => p.link && p.link[0] === "/").map((p) => `<url><loc>${site.url}${p.link}</loc><lastmod>${p.updated || p.date}</lastmod></url>`));
   out["sitemap.xml"] = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + pages.join("\n") + "\n</urlset>\n";
 })();
 
