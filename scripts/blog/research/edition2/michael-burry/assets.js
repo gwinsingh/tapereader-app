@@ -1,0 +1,9 @@
+// what each asset did after a put line on it first appeared in a Form 13F, and after his spoken calls on a named asset. node assets.js <folder with Yahoo chart files>
+const fs=require('fs'),path=require('path'),dir=process.argv[2];
+const load=(sym)=>{const r=JSON.parse(fs.readFileSync(path.join(dir,sym+'.json'),'utf8')).chart.result[0],q=r.indicators.quote[0].close,o=[];r.timestamp.forEach((t,i)=>{if(q[i]!=null)o.push([new Date((t+(r.meta.gmtoffset||0))*1000).toISOString().slice(0,10),q[i]])});return o.filter((b,i)=>!i||b[0]!==o[i-1][0])};
+const add=(d,m)=>{const [y,mo,da]=d.split('-').map(Number);const t=new Date(Date.UTC(y,mo-1+m,1)),dim=new Date(Date.UTC(t.getUTCFullYear(),t.getUTCMonth()+1,0)).getUTCDate();return t.getUTCFullYear()+'-'+String(t.getUTCMonth()+1).padStart(2,'0')+'-'+String(Math.min(da,dim)).padStart(2,'0')};
+const L=[['TLT','2021-05-17','f'],['IWO','2021-05-17','f'],['TSLA','2021-05-17','f'],['ARKK','2021-08-16','f'],['AAPL','2022-05-16','f'],['SPY','2023-08-14','f'],['QQQ','2023-08-14','f'],['SOXX','2023-11-14','f'],['BKNG','2023-11-14','f'],['BABA','2024-11-14','h'],['BIDU','2024-11-14','h'],['JD','2024-11-14','h'],['NVDA','2025-05-15','f'],['PDD','2025-05-15','f'],['TCOM','2025-05-15','f'],['PLTR','2025-11-03','f'],
+ ['GME','2021-01-27','w'],['BTC-USD','2021-03-01','w'],['TSLA','2020-12-02','w']];
+const T={1:[0,0],3:[0,0],12:[0,0]};
+for(const [s,d,k] of L){const a=load(s),i=a.findIndex(r=>r[0]>=d);const o=[1,3,12].map(m=>{const e=add(a[i][0],m),j=a.findIndex(r=>r[0]>=e);if(j<0)return null;const p=(a[j][1]/a[i][1]-1)*100;if(k==='f'){T[m][1]++;if(p<0)T[m][0]++}return p});console.log(s.padEnd(8),a[i][0],k,a[i][1].toFixed(2).padStart(9),o.map(x=>x==null?'n/a':(x>0?'+':'')+x.toFixed(1)).join('  '),' last',a[a.length-1][1].toFixed(2))}
+console.log('lower after 1, 3, 12 months (without the three hedged Chinese lines):',JSON.stringify(T));

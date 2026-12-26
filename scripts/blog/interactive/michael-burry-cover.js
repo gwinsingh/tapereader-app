@@ -1,0 +1,29 @@
+// Cover: the S&P 500, weekly closes July 2019 to 24 December 2026, and Michael Burry's 19 warnings about the whole market. Each warning leaves a thread at the level where it was made.
+// Coloured: weeks in which the index stood below his latest warning. Data made by research/edition2/michael-burry/make.js.
+TR.custom("michael-burry-cover", function (el, data, api) {
+  var W = [2990,3014,2977,3026,2932,2919,2889,2847,2926,2979,3007,2992,2962,2952,2970,2986,3023,3067,3093,3120,3110,3141,3146,3169,3221,3240,3235,3265,3330,3295,3226,3328,3380,3338,2954,2972,2711,2305,2541,2489,2790,2875,2837,2831,2930,2864,2955,3044,3194,3041,3098,3009,3130,3185,3225,3216,3271,3351,3373,3397,3508,3427,3341,3319,3298,3348,3477,3484,3465,3270,3509,3585,3558,3638,3699,3663,3709,3703,3756,3825,3768,3841,3714,3887,3935,3907,3811,3842,3943,3913,3975,4020,4129,4185,4180,4181,4233,4174,4156,4204,4230,4247,4166,4281,4352,4370,4327,4412,4395,4437,4468,4442,4509,4535,4459,4433,4455,4357,4391,4471,4545,4605,4698,4683,4698,4595,4538,4712,4621,4726,4766,4677,4663,4398,4432,4501,4419,4349,4385,4329,4204,4463,4543,4546,4488,4393,4272,4132,4123,4024,3901,4158,4109,3901,3675,3912,3825,3899,3863,3962,4130,4145,4280,4228,4058,3924,4067,3873,3693,3586,3640,3583,3753,3901,3771,3993,3965,4026,4072,3934,3852,3845,3840,3895,3999,3973,4071,4136,4090,4079,3970,4046,3862,3917,3971,4109,4105,4138,4134,4169,4136,4124,4192,4205,4282,4299,4410,4348,4450,4399,4505,4536,4582,4478,4464,4370,4406,4516,4457,4450,4320,4288,4309,4328,4224,4117,4358,4415,4514,4559,4595,4604,4719,4755,4770,4697,4784,4840,4891,4959,5027,5006,5089,5137,5124,5117,5234,5254,5204,5123,4967,5100,5128,5223,5303,5305,5278,5347,5432,5465,5460,5567,5615,5505,5459,5347,5344,5554,5635,5648,5408,5626,5703,5738,5751,5815,5865,5808,5729,5996,5871,5969,6032,6090,6051,5931,5971,5942,5827,5997,6101,6041,6026,6115,6013,5955,5770,5639,5668,5581,5074,5363,5283,5525,5687,5660,5958,5803,5912,6000,5977,5968,6173,6279,6260,6297,6389,6238,6389,6450,6467,6460,6482,6584,6664,6644,6716,6553,6664,6792,6840,6729,6734,6603,6849,6870,6827,6835,6930,6858,6966,6940,6916,6939,6932,6836,6910,6879,6740,6632,6506,6369,6583,6817,7126,7165,7230,7399,7409,7473,7580,7384,7431,7501,7354,7483,7575,7458,7412,7490,7758,7786,7674,7712,7719,7657,7651,7743,7723,7812,7659,7624,7580,7377,7562,6910,7297,7297,7066,7301,7431], C = [[8,2888],[36,2711],[86,3877],[102,4247],[116,4358],[123,4649],[145,4413],[151,3941],[156,3785],[162,4280],[170,3678],[187,4077],[330,6822],[335,6829],[348,6870],[357,7399],[370,7601],[379,7819],[389,6974]], n = W.length, c = api.canvas(), th = api.theme(), lo = 2150, hi = 8150;
+  var last = []; (function () { var k = -1; for (var i = 0; i < n; i++) { while (k + 1 < C.length && C[k + 1][0] <= i) k++; last.push(k); } })();
+  function draw(t) {
+    var g = c.g, w = el.clientWidth, h = el.clientHeight; if (!g || !w) return; g.clearRect(0, 0, w, h);
+    var small = w < 761, x0 = small ? 16 : w * 0.48, x1 = w - (small ? 16 : 34), y0 = small ? 30 : h * 0.12, y1 = h - (small ? 26 : h * 0.12);
+    var X = function (i) { return x0 + i / (n - 1) * (x1 - x0); }, Y = function (v) { return y1 - (v - lo) / (hi - lo) * (y1 - y0); }, i, k;
+    // weeks below the latest warning
+    g.fillStyle = th.accent; g.globalAlpha = th.dark ? 0.62 : 0.5; g.beginPath();
+    for (i = 1; i < n; i++) { k = last[i]; if (k < 0 || last[i - 1] < 0) continue; var a = Math.min(W[i - 1], C[k][1]), b = Math.min(W[i], C[k][1]); if (a >= C[k][1] && b >= C[k][1]) continue; g.moveTo(X(i - 1), Y(C[k][1])); g.lineTo(X(i) + 0.5, Y(C[k][1])); g.lineTo(X(i) + 0.5, Y(b)); g.lineTo(X(i - 1), Y(a)); g.closePath(); } g.fill();
+    // threads
+    g.strokeStyle = th.accent; g.lineWidth = 1; C.forEach(function (q) { g.globalAlpha = th.dark ? 0.5 : 0.42; g.beginPath(); g.moveTo(X(q[0]), Y(q[1])); g.lineTo(x1, Y(q[1])); g.stroke(); });
+    // the index
+    g.globalAlpha = 1; g.strokeStyle = th.ink; g.lineWidth = small ? 1.8 : 2.2; g.lineJoin = "round"; g.beginPath(); for (i = 0; i < n; i++) i ? g.lineTo(X(i), Y(W[i])) : g.moveTo(X(i), Y(W[i])); g.stroke();
+    // one slow walker from the first warning to today, and its distance to the latest warning
+    var s = C[0][0], p = (t * 9) % (n - s + 60), pos = Math.min(n - 1, s + p); if (t < 0.4 || api.still()) pos = n - 1; i = Math.floor(pos); k = last[i]; var v = W[i] + (W[Math.min(n - 1, i + 1)] - W[i]) * (pos - i);
+    if (k >= 0) { g.strokeStyle = th.ink2; g.lineWidth = 1; g.setLineDash([2, 4]); g.beginPath(); g.moveTo(X(pos), Y(v)); g.lineTo(X(pos), Y(C[k][1])); g.stroke(); g.setLineDash([]); }
+    g.fillStyle = th.page; g.beginPath(); g.arc(X(pos), Y(v), small ? 5.5 : 6.5, 0, 7); g.fill(); g.strokeStyle = th.ink; g.lineWidth = 2; g.stroke();
+    // the warnings
+    C.forEach(function (q, j) { var on = j === k; g.fillStyle = th.page; g.beginPath(); g.arc(X(q[0]), Y(q[1]), (on ? 6.6 : 5) - (small ? 0.8 : 0), 0, 7); g.fill(); g.fillStyle = th.accent; g.beginPath(); g.arc(X(q[0]), Y(q[1]), (on ? 5 : 3.5) - (small ? 0.5 : 0), 0, 7); g.fill(); });
+    g.font = "600 " + (small ? 12.5 : 14) + 'px "Segoe UI", system-ui, sans-serif'; g.textBaseline = "alphabetic";
+    function lab(s, x, y, col, al) { g.textAlign = al || "left"; g.lineWidth = 5; g.lineJoin = "round"; g.strokeStyle = th.page; g.strokeText(s, x, y); g.fillStyle = col; g.fillText(s, x, y); }
+    lab("S&P 500, 2019 to 2026", X(s) - (small ? 0 : 4), Y(5150), th.ink); lab("19 warnings, each a dot", X(s) - (small ? 0 : 4), Y(5150) + (small ? 17 : 20), th.accent);
+    var z = C[11]; g.strokeStyle = th.accent; g.lineWidth = 1; g.beginPath(); g.moveTo(X(z[0]), Y(z[1]) + 6); g.lineTo(X(z[0]), Y(3250) - (small ? 12 : 14)); g.stroke(); lab("“Sell.”", X(z[0]) - 2, Y(3250), th.accent, "center");
+  }
+  api.onTheme(function (t) { th = t; draw(api.t); }); api.size(function () { draw(api.t); }); draw(0); api.loop(draw, 0);
+});

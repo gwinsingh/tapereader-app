@@ -31,5 +31,18 @@
   "follow-through": "A strong up day on rising volume, a few days after a market low, read as a sign that the low may hold.",
   "base": "A stretch of weeks in which a share rests and moves sideways after a rise.",
   "distribution-day": "A day on which an index falls on more volume than the day before, read as selling by large holders.",
-  "warrant": "A long-dated option issued by the company itself: the right to buy its shares at a fixed price."
+  "warrant": "A long-dated option issued by the company itself: the right to buy its shares at a fixed price.",
+  "setup": "The conditions that make a share worth a plan. A reason to look, not yet a reason to buy.",
+  "trigger": "The event that turns a plan into an order, such as a trade above a certain price.",
+  "opening-range": "The high and low of the first minutes of the trading day, often the first five.",
+  "relative-volume": "Today's trading measured against the usual amount for the same time of day.",
+  "slippage": "The difference between the price expected and the price received.",
+  "spread": "The gap between the best price to sell at and the best price to buy at.",
+  "pullback": "A short fall inside a rise.",
+  "partial": "Selling part of a position at a first target and keeping the rest.",
+  "trailing-stop": "A stop that follows the price up. It never sells the high.",
+  "market-filter": "A rule that makes a method smaller, or switches it off, when the whole market is weak.",
+  "position-size": "The number of shares bought. In this series it follows from the money at risk and the distance to the stop.",
+  "swing-trade": "A position held for days to weeks.",
+  "day-trade": "A position closed before the market closes."
 }
