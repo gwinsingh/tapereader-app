@@ -1,0 +1,6 @@
+.hcr { display: grid; gap: 12px; } .hcr-l { margin: 0; font: 600 14.5px/1.3 var(--sans); color: var(--ink2); }
+.hcr-pre { display: flex; flex-wrap: wrap; gap: 8px; margin-top: -4px; } .hcr-pre .ibtn { min-height: 44px; padding: 0 15px; font-size: 15px; } .hcr-pre .ibtn[aria-pressed="true"] { border-color: var(--note, var(--accent)); box-shadow: inset 0 0 0 1px var(--note, var(--accent)); }
+.hcr-out { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; } .hcr-out b { display: block; font: 700 25px/1.2 var(--sans); color: var(--ink); font-variant-numeric: tabular-nums; } .hcr-out span { display: block; font: 400 14px/1.35 var(--sans); color: var(--ink2); }
+.hcr-pic { position: relative; height: 250px; } .hcr-pic canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.hcr-say { margin: 0; font: 400 15.5px/1.5 var(--sans); color: var(--ink2); min-height: 4.5em; }
+@media (max-width: 760px) { .hcr-out { grid-template-columns: 1fr 1fr; gap: 10px 14px; } .hcr-out b { font-size: 22px; } .hcr-pic { height: 220px; } .hcr-say { min-height: 7.5em; } }
