@@ -1,0 +1,7 @@
+// Monthly total-return series from Yahoo's chart endpoint for the shares still listed. One request at a time; stops on refusal.
+const fs=require('fs'),path=require('path'),https=require('https');const out=process.argv[2];fs.mkdirSync(out,{recursive:true});
+const U=JSON.parse(fs.readFileSync(path.join(__dirname,'data/universe.json')));const L=[...new Set(U.filter(u=>u.active).map(u=>u.end))];if(process.argv[3]==='back')L.reverse();if(process.argv[3]==='alt'){L.length=0;L.push(...new Set(Object.values(JSON.parse(fs.readFileSync(path.join(__dirname,'data/alt.json')))).flat()))}
+const get=u=>new Promise((r,j)=>{const q=https.get(u,{headers:{'user-agent':'research-notes helper'}},x=>{const c=[];x.on('data',d=>c.push(d));x.on('end',()=>r([x.statusCode,Buffer.concat(c).toString()]))});q.on('error',j);q.setTimeout(20000,()=>q.destroy(new Error('timeout')))});
+(async()=>{let bad=0,n=0;for(const s of L){const f=path.join(out,s.replace(/[^A-Z]/g,'-')+'.json');if(fs.existsSync(f))continue;let r;try{r=await get(`https://query1.finance.yahoo.com/v8/finance/chart/${s.replace('.','-')}?period1=1451520000&period2=1798160000&interval=1mo&events=split`)}catch(e){r=[0,e.message]}
+ if(r[0]===429||r[0]===403){console.log('refused',r[0],s);if(++bad>3)process.exit(1);await new Promise(z=>setTimeout(z,60000));continue}
+ if(r[0]===200)fs.writeFileSync(f,r[1]);else fs.writeFileSync(f,JSON.stringify({err:r[0]}));if(++n%300===0)console.log(n,'of',L.length);await new Promise(z=>setTimeout(z,250))}console.log('done',n)})()

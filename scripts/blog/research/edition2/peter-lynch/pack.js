@@ -1,0 +1,2 @@
+// Puts the numbers of rules.js into the interactive. node pack.js <scratch>
+const fs=require('fs'),path=require('path');const j=JSON.parse(fs.readFileSync(process.argv[2]+'/pack.json'));const f=path.join(__dirname,'../../../interactive/peter-lynch-rule.js');fs.writeFileSync(f,fs.readFileSync(f,'utf8').replace(/\/\*D\*\/[\s\S]*?\/\*E\*\//,()=>'/*D*/'+JSON.stringify(j)+'/*E*/'));console.log(JSON.stringify(j).length)

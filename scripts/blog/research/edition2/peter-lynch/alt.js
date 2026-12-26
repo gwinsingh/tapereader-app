@@ -1,0 +1,3 @@
+// Shares that left the list but whose company (same number at the regulator) still has a listed common share: candidates for a change of ticker. Checked by price in fate.js.
+const fs=require('fs'),path=require('path');const recs=JSON.parse(fs.readFileSync('D:/workspace/historical-data/alpaca/meta/polygon-tickers.json')).records.filter(r=>r.active&&r.type==='CS'&&r.cik);const by={};recs.forEach(r=>(by[r.cik]=by[r.cik]||[]).push(r.sym));
+const U=JSON.parse(fs.readFileSync(path.join(__dirname,'data/universe.json')));const alt={};U.forEach(u=>{if(!u.active&&by[u.cik])alt[u.sym]=by[u.cik]});fs.writeFileSync(path.join(__dirname,'data/alt.json'),JSON.stringify(alt));console.log(Object.keys(alt).length,[...new Set(Object.values(alt).flat())].length)
