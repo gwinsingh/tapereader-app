@@ -402,27 +402,11 @@ Single companies show the same shape. Joseph Piotroski studied the cheapest US s
 >
 > In both cases the buildings were real and the business inside them was leaving. A low multiple of a falling number protects nobody. A question that would have helped: is the profit in the P/E last year's or next year's?
 
-## Over twenty years, nine in ten professional pickers lost to the index
+## Most professional pickers finish behind the index too
 
 If prices already hold most of what is known, choosing shares should be hard even for people who do it all day. It is.
 
-```figure
-{
- "kind": "bar",
- "title": "At every distance most professionals finish behind the index",
- "sub": "Share of actively managed funds of large US companies that returned less than the S&P 500, periods to 31 December 2025",
- "unit": "%",
- "x": ["1 year", "3 years", "5 years", "10 years", "15 years", "20 years"],
- "xName": "Period",
- "series": [ {"name": "Behind the index", "values": [78.78, 66.84, 88.96, 85.59, 89.93, 92.89]} ],
- "labels": "all",
- "note": "After fees. Funds that closed or merged count as behind. Of the 760 funds at the start of the twenty years, 34.6% still existed at the end. Scorecard of 3 March 2026, read in November 2026.",
- "source": "S&P Dow Jones Indices, SPIVA U.S. Year-End 2025",
- "sourceUrl": "https://www.spglobal.com/spdji/en/spiva/article/spiva-us-year-end-2025/"
-}
-```
-
-Funds that specialise in value did no better against a value index: 87% were behind after the same twenty years to December 2025.
+In 2025, 79% of the US funds that pick large companies ended behind the S&P 500. That is the yearly count by S&P, which sells the index ([InvestmentNews](https://www.investmentnews.com/equities/active-managers-stumble-again-in-2025-as-large-caps-dominate/265541)). One year proves little. But a large study by Eugene Fama and Kenneth French came to the same place: US share funds together held something close to the whole market and trailed it by their costs, and few managers earned enough to cover them ([Fama and French, 2010](https://ideas.repec.org/a/bla/jfinan/v65y2010i5p1915-1947.html)). The [primer on funds](/research/funds-and-etfs-primer) shows what that gap grows to.
 
 One reason is arithmetic. Hendrik Bessembinder followed every US share since 1926. Most of them returned less over their life than Treasury bills. The best 4% of companies account for the whole gain of the stock market above bills up to 2016 ([Bessembinder, 2018](https://ideas.repec.org/a/eee/jfinec/v129y2018i3p440-457.html)). An index fund owns those few by construction. A picker has to find them.
 
@@ -469,7 +453,7 @@ Skill exists, and the profiles in this series describe some of it. The sensible 
 >
 > **Limits.** The value formula treats profit as cash to owners and lets every company grow 3% for ever, which no company does. Costco's profit for 1999 is $2.36 a share before the split, without a $118m accounting change and a $50m charge; with the charge the P/E is about 41 in place of 39. Interest on the $13.3bn paid out in December is still inside Costco's profit of the last four quarters, about 90 cents a share by estimate; without it the growth needed is 11.4% in place of 11.1%. With 2% or 4% for ever in place of 3%, it is 11.7% or 10.4%. Costco and Walmart were chosen because they teach well, and Costco because it survived and won.
 >
-> **Not opened again or not at the source.** The Costco 10-K and 8-K were read in November 2026; the totals were compared again with StockAnalysis in December. Costco's own press release refused access, so its figures come from StockAnalysis. S&P's scorecard was read in November 2026 and its site refuses automated access, so the ten-, fifteen- and twenty-year figures were not checked again; S&P's own [video](https://www.spglobal.com/spdji/en/index-tv/article/spiva-by-the-numbers-a-global-perspective/) gives the same 79%, 67% and 89% for one, three and five years. The paper by Boudoukh and others was read in the publisher's summary only. Bogle's figures and the net-net study are second-hand.
+> **Not opened again or not at the source.** The Costco 10-K and 8-K were read in November 2026; the totals were compared again with StockAnalysis in December. Costco's own press release refused access, so its figures come from StockAnalysis. S&P's yearly count of funds is quoted from a press report, not from S&P's own tables. The paper by Boudoukh and others was read in the publisher's summary only. Bogle's figures and the net-net study are second-hand.
 >
 > Costco and Walmart are worked examples, not views on their shares.
 
