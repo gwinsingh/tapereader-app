@@ -1,0 +1,5 @@
+.maf-read { min-height: 92px; } .maf-read span, .maf-read em { display: block; font: 400 16px/1.45 var(--sans); color: var(--ink2); font-style: normal; } .maf-read b { display: block; font: 700 32px/1.2 var(--sans); letter-spacing: -0.02em; color: var(--note, var(--accent)); font-variant-numeric: tabular-nums; }
+.maf-pic { position: relative; height: 136px; margin: 10px 0 12px; } .maf-pic canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.maf-d { display: block; font: 500 15.5px/1.4 var(--sans); color: var(--ink2); } .maf-d span { display: flex; justify-content: space-between; } .maf-d b { color: var(--ink); font-variant-numeric: tabular-nums; } .maf-d input { width: 100%; height: 38px; margin: 0; accent-color: var(--note, var(--accent)); }
+.maf-set { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; } .maf-set .ibtn { padding: 0 13px; font-size: 14.5px; } .maf-set .ibtn[aria-pressed="true"] { border-color: var(--note, var(--accent)); box-shadow: inset 0 0 0 1px var(--note, var(--accent)); }
+@media (max-width: 760px) { .maf-read { min-height: 116px; } .maf-set .ibtn { padding: 0 11px; font-size: 14px; } }

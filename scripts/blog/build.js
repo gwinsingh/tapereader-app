@@ -122,6 +122,8 @@ function renderBody(p) {
   const src = SHOW_PLANNED ? p.body : p.body.replace(/<!--\s*planned\s*-->[\s\S]*?<!--\s*\/planned\s*-->\s*/g, "");
   let html = marked.parse(src, { gfm: true, smartypants: true, headerIds: false, mangle: false });
   if (/<!--\s*FIGURE/.test(html)) problems.push(`${p.file}: a FIGURE placeholder is left in the text (turn it into a \`\`\`figure block)`);
+  // a quote mark or apostrophe straight after a link, italics or a glossary word closes; the text pass sees only its own piece and opens it
+  html = html.replace(/(<\/(?:a|em|strong|button|code)>)\u201c(?=[\s.,;:!?)<\u2014\u2013-]|$)/g, "$1\u201d").replace(/(<\/(?:a|em|strong|button|code)>)\u2018(?=[\s.,;:!?)<a-z]|$)/g, "$1\u2019");
   // a comma or full stop after a glossary word stays on its line
   html = html.replace(/(<button type="button" class="def"[^>]*>[^<]*<\/button>)([,.;:)]+)/g, '<span class="nb">$1$2</span>');
   // numeric table cells right-aligned: a cell holding only a number, percent or money amount

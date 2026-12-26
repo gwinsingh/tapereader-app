@@ -1,0 +1,5 @@
+// Like for like with the venture primer: its 549 venture-backed listings of 2016 to 2023, three years from the first close; the firm's own companies among them.
+const L = JSON.parse(require("fs").readFileSync(__dirname + "/../venture-primer/data/listings.json")), A = (Array.isArray(L) ? L : L.out || L.rows || Object.values(L)[0]);
+const S = "ABNB LYFT RBLX CART COIN PINS PD OKTA IOT AFRM APTI ASAN DOCN ERAS HOOD WORK".split(" "), med = a => { a = a.slice().sort((x, y) => x - y); return (a[(a.length - 1) >> 1] + a[a.length >> 1]) / 2; };
+const all = A.filter(x => x.y3 != null && x.o0 >= 5 && x.d < "2023-11-18"), us = all.filter(x => S.includes(x.s)), t = (n, G) => console.log(n, G.length, "beat", G.filter(x => x.y3 > x.s3).length, "median", med(G.map(x => x.y3)).toFixed(2), "mean", (G.reduce((a, x) => a + x.y3, 0) / G.length).toFixed(2), "index", (G.reduce((a, x) => a + x.s3, 0) / G.length).toFixed(2));
+t("all", all); t("firm", us); console.log(us.sort((a, b) => b.y3 - a.y3).map(x => x.s + " " + x.d + " x" + x.y3.toFixed(2) + (x.y3 > x.s3 ? " beat" : "")).join("; ")); console.log("missing", S.filter(s => !us.some(x => x.s === s)));

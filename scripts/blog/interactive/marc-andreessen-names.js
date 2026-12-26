@@ -1,0 +1,13 @@
+// The companies one essay named: take the best away, one at a time, and compare the average with the S&P 500 fund.
+// data: spy (what $1 became), w and l: [[name, what $1 became]], best first. Script: research/edition2/marc-andreessen/names.js
+TR.custom("marc-andreessen-names", function (el, data, api) {
+  var set = "w", k = 0; el.innerHTML = '<div class="man-tabs" role="group" aria-label="Which list"><button type="button" class="ibtn" data-s="w">17 named as winners</button><button type="button" class="ibtn" data-s="l">8 named as threatened</button></div><div class="man-read" aria-live="polite"><b></b><span></span></div><div class="man-dial"><span>Take away the best</span><button type="button" class="ibtn" data-k="-1" aria-label="Put one back">−</button><output></output><button type="button" class="ibtn" data-k="1" aria-label="Take one more away">+</button></div><div class="man-rows"></div><p class="man-key"><i></i>the S&amp;P 500 fund over the same time: ' + usd(data.spy) + "</p>";
+  var $ = function (q) { return el.querySelector(q); }, max = 33.5; function usd(v) { return "$" + (v * 1000 >= 100 ? Math.round(v * 100) * 10 : Math.round(v * 1000)).toLocaleString("en-US"); }
+  function show() {
+    var L = data[set], rest = L.slice(k), m = rest.reduce(function (a, r) { return a + r[1]; }, 0) / rest.length, d = m / data.spy - 1, gone = L.slice(0, k).map(function (r) { return r[0]; });
+    $(".man-read b").textContent = usd(m) + " on average"; $(".man-read span").textContent = (Math.abs(d) < 0.02 ? "Level with the index." : Math.round(Math.abs(d) * 100) + "% " + (d > 0 ? "more" : "less") + " than the index.") + (k ? " Without " + (gone.length > 1 ? gone.slice(0, -1).join(", ") + " and " + gone[gone.length - 1] : gone[0]) + "." : " " + L.filter(function (r) { return r[1] > data.spy; }).length + " of the " + L.length + " ended ahead of it.");
+    $("output").textContent = k; $('[data-k="-1"]').disabled = !k; $('[data-k="1"]').disabled = k >= 5; [].forEach.call(el.querySelectorAll("[data-s]"), function (b) { b.setAttribute("aria-pressed", String(b.dataset.s === set)); });
+    $(".man-rows").innerHTML = L.map(function (r, i) { return '<div class="man-r' + (i < k ? " man-gone" : r[1] > data.spy ? " man-win" : "") + '"><span>' + r[0] + '</span><div><i style="width:' + (100 * r[1] / max).toFixed(1) + '%"></i><em style="left:' + (100 * data.spy / max).toFixed(2) + '%"></em></div><b>' + usd(r[1]) + "</b></div>"; }).join("");
+  }
+  el.addEventListener("click", function (e) { var b = e.target.closest("button"); if (!b) return; if (b.dataset.s) { set = b.dataset.s; k = 0; } else if (b.dataset.k) k = Math.max(0, Math.min(5, k + +b.dataset.k)); show(); }); show();
+});
