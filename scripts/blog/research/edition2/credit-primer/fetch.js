@@ -1,0 +1,7 @@
+// Daily bars from the Yahoo chart endpoint into data/. node fetch.js [SYMBOL]   [date, close, adjusted close]
+const https=require("https"),fs=require("fs");
+const S={"^GSPC":1970,"SPY":1993,"HYG":2007,"JNK":2007,"LQD":2002,"IEF":2002,"SHY":2002,"FYBR":2021,"VWEHX":1980,"BIZD":2013,"HTZ":2021};const ONLY=process.argv[2];
+const get=u=>new Promise((ok,no)=>https.get(u,{headers:{"User-Agent":"research-notes helper",Accept:"application/json"},timeout:30000},r=>{let b="";r.on("data",d=>b+=d);r.on("end",()=>r.statusCode==200?ok(b):no(new Error(r.statusCode)))}).on("error",no));
+(async()=>{for(const s in S){if(ONLY&&s!==ONLY)continue;try{const j=JSON.parse(await get(`https://query1.finance.yahoo.com/v8/finance/chart/${encodeURIComponent(s)}?period1=${Date.UTC(S[s],0,1)/1e3}&period2=${Math.floor(Date.now()/1e3)}&interval=1d`)).chart.result[0];
+const q=j.indicators.quote[0],a=(j.indicators.adjclose||[{adjclose:q.close}])[0].adjclose,off=j.meta.gmtoffset||0;const rows=[];j.timestamp.forEach((t,i)=>{if(q.close[i]!=null){const d=new Date((t+off)*1e3).toISOString().slice(0,10),x=[d,+q.close[i].toFixed(4),+a[i].toFixed(4),+(q.high[i]||0).toFixed(4),+(q.low[i]||0).toFixed(4)];if(rows.length&&rows[rows.length-1][0]===d)rows[rows.length-1]=x;else rows.push(x)}});
+fs.writeFileSync(__dirname+"/data/"+s.replace(/[^A-Z0-9]/gi,"")+".json",JSON.stringify(rows));console.log(s,rows.length,rows[0].join(" "),"|",rows[rows.length-1].join(" "))}catch(e){console.log(s,"ERR",e.message)}await new Promise(r=>setTimeout(r,500))}})();

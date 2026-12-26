@@ -1,0 +1,7 @@
+.cpa { display: grid; gap: 14px; }
+.cpa-sl span { display: block; font: 500 16px/1.45 var(--sans); color: var(--ink2); } .cpa-sl b { color: var(--ink); font-variant-numeric: tabular-nums; } .cpa-sl input { width: 100%; height: 40px; margin: 0; accent-color: var(--note, var(--accent)); }
+.cpa-pic { position: relative; height: 330px; } .cpa-pic canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; cursor: pointer; }
+.cpa-n { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; } .cpa-n b { display: block; font: 700 27px/1.2 var(--sans); color: var(--ink); font-variant-numeric: tabular-nums; } .cpa-n span { display: block; font: 400 14.5px/1.4 var(--sans); color: var(--ink2); }
+.cpa-n i { font-style: normal; color: var(--ink); }
+.cpa-st { display: flex; gap: 10px; } .cpa-say { margin: 0; font: 400 16px/1.5 var(--sans); color: var(--ink2); min-height: 4.5em; }
+@media (max-width: 760px) { .cpa-pic { height: 270px; } .cpa-n { grid-template-columns: 1fr 1fr; gap: 14px 18px; } .cpa-n b { font-size: 24px; } .cpa-st .ibtn { flex: 1; } .cpa-say { min-height: 7.5em; } }

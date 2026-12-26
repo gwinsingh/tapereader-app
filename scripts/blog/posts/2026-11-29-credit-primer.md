@@ -1,747 +1,434 @@
 ---
-title: "Credit and distressed debt: a primer on bonds, bankruptcy and who gets paid first"
+title: "Credit primer: who is paid when a company fails, and what bonds know first"
 date: 2026-11-29
+updated: 2026-12-26
+edition: 2
 order: 14
 tags: [research, primer, investor-styles, credit]
 series: investor-styles
 short: Credit and distressed debt primer
-summary: A company's lenders are paid before its owners, and distressed investors earn their returns by buying those lenders' claims cheaply and working out in bankruptcy court what each claim will receive; for share traders the useful part is that the debt market prices trouble in the open, although the record shows it led the stock market in 2000 and 2007 and not in 2020, 2022 or 2025.
+summary: One phone company from loan to bankruptcy to new shares, told as a queue of people waiting for money. Then the question of a share trader, tested on 53 years of data; when does the bond market know something that the share price does not?
+hook: In April 2020 a company owed $17.5 billion and its shares stood at 37 cents. A year later its lenders owned it, and the shares were cancelled.
+accent: "#0f5f6b"
+accentDark: "#63c3d1"
+cover: credit-primer-cover
+coverAlt: The extra yield on American company bonds, every month from 1973 to November 2026, drawn as a mountain ridge with its peak in November 2008. Pale red bands mark the big falls in shares. Small lamps mark the months in which the yield gap had jumped. Most lamps stand inside the bands or far from them; two stand just before one.
 vault: Studies/30 Investor Styles/10 Primers/Credit and Distressed Debt — Primer
 ---
 
-Credit is the business of lending to companies. A lender's gain is capped at the interest and the return of the loan, and the loss can be everything, so the craft lies in judging whether the money comes back and what is left if it does not. Distressed investors work at the far end of that craft: they buy the bonds and loans of companies in trouble for a fraction of the amount owed, and take part in the bankruptcy that decides who gets what. The one thing worth taking from the style: in every company the lenders stand in a queue ahead of the owners, and the price of the debt shows how far down the queue the money is expected to reach.
+> [!short]
+> - When a company fails, its money is handed out along a queue. **Lenders with collateral come first, other lenders next, shareholders last.** The place where the money runs out decides who owns the company afterwards.
+> - Frontier Communications went through this in 2020 and 2021. Its best-placed lenders kept everything they were owed. Those behind them got about 56 cents on the dollar, mostly in new shares. The old shareholders got nothing.
+> - In March 2020 a press report, read here only in a search extract, put Frontier's bonds at 38 cents on the dollar. On paper that is a yield of 39% a year. Few buyers count on it. **The price is an estimate of what will be left.**
+> - As a warning for the whole share market, bonds have a poor record. A simple alarm on the [credit spread](def:credit-spread), tried on old data, was lit at the top of **2 of 14 big falls since 1974**. They were the two deepest.
+> - For one troubled company it is different. Studies of 1998 to 2015 found that its loans and bonds sometimes moved first, and its shares followed over the next month or two.
+> - What carries over: look up the price of the bonds before buying a cheap share. If the lenders do not expect to be repaid, the shareholders stand behind them.
 
-This primer is the background for the profile of [David Tepper](/research/david-tepper). It is a study, not advice.
+## In March 2020 a phone company stopped paying, and a queue formed
 
-## A bond is a loan that trades
+Frontier Communications sold phone lines and internet access in 29 American states. In 2016 it had bought Verizon's landline business in California, Texas and Florida for $10.54 billion, mostly with borrowed money. Customers left. By January 2020 it had lost 1.3 million of its 5.4 million, and it owed $17.5 billion.
 
-A **bond** is a loan cut into pieces that investors can buy and sell. Four terms describe it ([SEC investor bulletin on corporate bonds](https://www.sec.gov/files/ib_corporatebonds.pdf)):
+About $315 million of interest was due on 15 March 2020. Frontier had the cash and chose to keep it. On 14 April it filed for bankruptcy. These figures come from a [sworn statement by one of its executives](https://docs.cpuc.ca.gov/PublishedDocs/Efile/G000/M338/K276/338276941.PDF), attached to a filing with California's utility regulator.
 
-- **Face value** (also "par"): the amount repaid at the end, usually $1,000 per bond.
-- **Coupon:** the interest, as a percent of face value. A 6% coupon pays $60 a year.
-- **Maturity:** the date the face value is repaid.
-- **Yield to maturity:** the yearly return a buyer earns at today's price if every payment is made.
-
-Bond prices are quoted as a percent of face value. A bond "at 60", or "60 cents on the dollar", costs $600 for $1,000 of face value.
-
-Price and yield move in opposite directions. The [global macro primer](/research/global-macro-primer) showed this for government bonds. A company's bond works the same way, with one more risk added.
-
-**A worked example.** A company sells a 10-year bond with a 6% coupon for $1,000. The buyer receives $60 a year and $1,000 at the end. Later, buyers of similar bonds demand 8%. Nobody will pay $1,000 for payments that return 6%. The price falls until the same payments return 8%. That price is $865.80, a loss of 13.4%. If buyers accept 4%, the price rises to $1,162.22 (calculated here).
+Everybody who had put money in now stood in line. Follow it through four moments.
 
 ```figure
 {
- "kind": "bar",
- "title": "One bond, seven prices",
- "sub": "Price of a 10-year bond with a 6% coupon and $1,000 face value, by the yield that buyers demand",
+ "kind": "machine",
+ "title": "One company, four groups waiting for money",
+ "sub": "Frontier Communications. The queue runs from top to bottom.",
+ "nodes": [
+  {"id": "biz", "x": 10, "y": 2, "title": "Frontier", "text": "phone and internet"},
+  {"id": "sec", "x": 84, "y": 3, "title": "Front lenders", "text": "owed $6.6bn"},
+  {"id": "sup", "x": 84, "y": 34, "title": "Suppliers", "text": "unpaid bills"},
+  {"id": "not", "x": 84, "y": 66, "title": "Note holders", "text": "owed $10.95bn"},
+  {"id": "sha", "x": 84, "y": 97, "title": "Shareholders", "text": "owed nothing"}
+ ],
+ "links": [
+  {"from": "biz", "to": "sec", "label": "interest", "size": 2, "tone": "in"},
+  {"from": "biz", "to": "sup", "label": "bills", "size": 2, "tone": "in"},
+  {"from": "biz", "to": "not", "label": "interest", "size": 3, "tone": "in"},
+  {"from": "biz", "to": "sha", "label": "dividend", "size": 1, "tone": "in"}
+ ],
+ "scenes": [
+  {"name": "Healthy, 2017", "say": "Interest goes out to every lender, about $1.5 billion a year. Shareholders at the end of the line still get a dividend. It stops in February 2018.", "on": [0, 1, 2, 3], "values": {"sha": "a dividend"}},
+  {"name": "Late, March 2020", "say": "Frontier skips $315 million due on its senior notes. The front lenders are still paid. Most of them hold collateral and could have reached for it.", "on": [0, 1], "hot": ["not"], "values": {"not": "interest skipped", "sha": "no dividend since 2018"}},
+  {"name": "Bankrupt, April 2020", "say": "The court stops everybody from collecting old debts. The business runs on. Interest continues for the front of the queue, and the note holders negotiate over the company itself.", "on": [0, 1], "hot": ["not"], "values": {"biz": "protected by the court", "not": "waiting", "sha": "waiting"}},
+  {"name": "Reborn, April 2021", "say": "The front is paid in full or keeps its loans. The note holders give up $10.95 billion and receive cash, new notes and all the new shares. The old shares are cancelled.", "on": [0, 1, [2, 5]], "hot": ["not"], "values": {"biz": "$10bn less debt", "sec": "paid in full", "sup": "paid in full", "not": "own the company", "sha": "cancelled"}}
+ ],
+ "note": "Front lenders: the bank loans and the first-lien and second-lien notes, $5.7 billion with collateral, and $0.9 billion lent to subsidiaries. Note holders: the unsecured senior notes. The arrows show who was paid, not exact amounts.",
+ "source": "Statement of Carlin Adrianopoli, 15 April 2020, and draft plan, filed with the California Public Utilities Commission; company reports",
+ "sourceUrl": "https://docs.cpuc.ca.gov/PublishedDocs/Efile/G000/M338/K276/338276941.PDF"
+}
+```
+
+The order of the queue is the **capital structure**. A lender with a **lien** has a claim on named assets, as a mortgage bank has on a house. A **senior unsecured** lender has only the company's promise. Shareholders own what is left after all promises are kept.
+
+Now guess what the court approved.
+
+```figure
+{
+ "kind": "check",
+ "title": "Who got what?",
+ "items": [
+  {"q": "The second-lien notes, $1.6 billion, had collateral but stood behind other secured loans. What did their holders get?", "options": ["Payment in full", "About half", "New shares"], "answer": 0, "why": "They also received interest while they waited. The value of the business reached well past them. In March a press report had put their notes at about 93 cents on the dollar."},
+  {"q": "Suppliers with unpaid bills had no collateral. In law, those owed by the parent company stood level with the senior notes. What happened to their bills?", "options": ["The same as the notes", "Paid in full", "Cancelled"], "answer": 1, "why": "A company that wants to live needs its suppliers. The note holders agreed to it. They were about to own the company."},
+  {"q": "The senior notes, $10.95 billion. For each $100 owed, how many dollars' worth of cash, new notes and new shares did they get, by the plan's own values?", "min": 0, "max": 100, "step": 1, "unit": "$", "answer": 56, "why": "That was $12 in cash, $7 in new notes and $37 in new shares."},
+  {"q": "The share still changed hands at 22 cents in the week after the filing. What did its owners get in the end?", "options": ["Nothing", "One new share for every hundred", "Rights to buy new shares"], "answer": 0, "why": "The agreement with the lenders was public on the day of the filing, and it said so."}
+ ],
+ "source": "Draft plan and term sheet in the California filing; Frontier's report for June 2021; Westfair Business Journal, April 2020",
+ "sourceUrl": "https://docs.cpuc.ca.gov/PublishedDocs/Efile/G000/M338/K276/338276941.PDF"
+}
+```
+
+The senior notes were the **fulcrum security**: the class where the money runs out. There is too little cash to repay it, so it is paid with the company. Most of what [distressed investors](/research/david-tepper) do is to work out in advance which class that will be, and to buy it.
+
+In January 2026 Verizon [bought all of Frontier](https://www.sec.gov/Archives/edgar/data/20520/000114036126001612/ef20063382_8k.htm), including the lines it had sold ten years earlier.
+
+> [!evidence] Chapter 11 step by step, and the words that appear in every such story
+> US law has two main routes. **Chapter 7** closes the business and sells what is there. **Chapter 11** keeps it running while the debts are rewritten ([US Courts](https://www.uscourts.gov/court-programs/bankruptcy/bankruptcy-basics/chapter-11-bankruptcy-basics)).
+>
+> ```figure
+> {
+>  "kind": "flow",
+>  "title": "A Chapter 11 case",
+>  "steps": [
+>   ["Petition", "The company files. From that moment an automatic stay stops lawsuits, seizures and the collection of old debts."],
+>   ["The business runs on", "Management usually stays in charge. The court must approve anything outside ordinary business."],
+>   ["New money", "A loan made during the case pays the bills. The court can rank it ahead of older debts."],
+>   ["A committee", "Usually the seven largest unsecured creditors. It investigates and negotiates."],
+>   ["The plan", "For 120 days, extendable to 18 months, only the company may propose one. It sorts creditors into classes and says what each receives."],
+>   ["The vote", "A class accepts with two thirds of its claims by amount and more than half by number."],
+>   ["Confirmation", "The court checks that the plan can work and that everybody gets at least what a liquidation would bring. Old debts are cancelled, new shares issued."]
+>  ],
+>  "source": "United States Courts, Chapter 11 Bankruptcy Basics",
+>  "sourceUrl": "https://www.uscourts.gov/court-programs/bankruptcy/bankruptcy-basics/chapter-11-bankruptcy-basics"
+> }
+> ```
+>
+> - **Subordinated debt:** bonds that have agreed to be paid after the senior ones.
+> - **Preferred shares:** shares with a fixed dividend, ahead of ordinary shares and behind all debt.
+> - **Debtor-in-possession (DIP) loan:** the new money. Its rank makes it one of the safest loans in the case, and its terms give the lender a say ([Bankruptcy Code, section 364](https://www.law.cornell.edu/uscode/text/11/364)).
+> - **Blocking position:** a little more than one third of a class. It is enough to stop that class from accepting.
+> - **Absolute priority rule:** a class that objects must be paid in full before any class below it receives anything ([section 1129(b)](https://www.law.cornell.edu/uscode/text/11/1129)).
+> - **Cram-down:** the court confirms the plan over the objection of a class. At least one class that is losing money must have accepted, and absolute priority must hold.
+> - **Section 363 sale:** assets, or the whole business, are sold during the case. A secured lender may bid with its claim instead of cash, a **credit bid** ([section 363](https://www.law.cornell.edu/uscode/text/11/363)).
+> - **Loan-to-own:** buying or making a loan with the aim of ending up with the company.
+> - **Prepackaged or pre-arranged plan:** the main creditors sign before the filing. Holders of more than 75% of Frontier's notes had done so.
+> - **Distressed exchange:** the company swaps its bonds for new ones worth less, without a court. Rating agencies count it as a default.
+
+## Near 38 cents a bond is no longer a promise, it is an estimate
+
+A bond is a loan cut into pieces that trade. In September 2015 Frontier sold $3.6 billion of notes at 100 cents on the dollar to help pay Verizon. Each $1,000 piece paid 11%, or $110 a year, until September 2025, when the $1,000 would come back.
+
+The payments are fixed, so only the price can move. When it falls, the same $110 costs less and returns more. That return is the [yield](def:yield). In March 2020 a news summary gave their last trade as [38 cents](https://dev.abi.org/node/285185), almost ten points lower than a month before. Its page refuses automated readers, so the price was read here only in a search extract.
+
+```figure
+{
+ "kind": "custom",
+ "module": "credit-primer-bond",
+ "title": "Move the price of a real bond",
+ "sub": "Frontier 11% notes due 15 September 2025, $1,000, seen from the middle of March 2020",
+ "height": 540,
+ "alt": "A curve of the yield against the price of the bond. At 100 cents the yield is 11%, at 80 it is 17%, at 60 it is 25%, at 38 it is 39% and at 20 it is 67%.",
+ "table": {"head": ["Price, cents on the dollar", "Yield if every payment is made"], "rows": [["100", "11%"], ["80", "17%"], ["60", "25%"], ["38", "39%"], ["20", "67%"]]},
+ "data": {},
+ "note": "Eleven half-yearly payments and the $1,000 were left. The 100 is the issue price and the 38 a press report, read in a search extract. The others show how the arithmetic runs.",
+ "source": "Terms from Frontier's release of September 2015; price from the American Bankruptcy Institute's news summary, March 2020; yields calculated here",
+ "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0000020520/000119312515318934/d96982dex991.htm"
+}
+```
+
+A yield of 39% is a statement of doubt. The same report put the second-lien notes at 93 cents. One company, two prices, and between them the place in the queue where lenders thought the money would end.
+
+The brokers' regulator later published [what each of these notes received](https://www.finra.org/sites/default/files/2023-08/UPC-32-2023-FTRCQ.pdf). So the whole trade can be added up.
+
+```figure
+{
+ "kind": "hbar",
+ "title": "What $380 in the 11% notes turned into",
+ "sub": "Dollars, for one $1,000 note bought at 38 cents in March 2020",
  "unit": "$",
- "x": ["4%", "5%", "6%", "7%", "8%", "10%", "12%"],
- "xName": "Yield demanded by buyers",
- "series": [
-  {"name": "Price", "values": [1162.22, 1077.22, 1000, 929.76, 865.8, 754.22, 660.99]}
- ],
- "labels": "all",
- "note": "Calculated here with yearly coupons. The payments never change: $60 a year and $1,000 at the end. Only the price changes. A shorter bond moves less: at a yield of 8% a 2-year bond with the same coupon is worth $964.33 and a 30-year bond $774.84."
-}
-```
-
-Two things change the yield that buyers demand. The first is the general level of interest rates. The second is doubt about this borrower. Credit investing is about the second.
-
-**The same bond in trouble.** Five years later the company is losing money and the bond trades at 60. The $60 coupon is now 10% of the price. A buyer who is paid in full also gains $400 at maturity, for a yield to maturity of 19.1% (calculated here). A yield that high is a statement of doubt: the market does not expect every payment to be made.
-
-### How large the markets are
-
-The Federal Reserve counts four markets for company debt in the United States ([Financial Stability Report, 13 Nov 2026](https://www.federalreserve.gov/publications/files/financial-stability-report-20261113.pdf), table 1.1, amounts at mid-2026):
-
-- **Investment-grade corporate bonds:** $8,615 billion.
-- **High-yield and unrated corporate bonds:** $1,699 billion.
-- **Leveraged loans:** $1,568 billion. A leveraged loan is a loan to a company that already carries a lot of debt. Banks arrange it and sell it on to funds. Its interest rate floats with short-term rates, and it is usually secured (backed by a claim on the company's assets).
-- **Private credit:** $1,504 billion. These are loans made directly by investment funds, without a bank, and not traded afterwards.
-
-```figure
-{
- "kind": "hbar",
- "title": "US company debt beside the stock and government bond markets",
- "sub": "Amount outstanding in mid-2026, trillions of dollars",
- "unit": "$tn",
- "dp": 1,
- "highlight": ["High-yield and unrated bonds", "Leveraged loans", "Private credit"],
+ "dp": 0,
+ "highlight": ["S&P 500 fund instead, January 2026"],
  "rows": [
-  ["Public shares", 93.6, "market value"],
-  ["Treasury securities", 30.9],
-  ["Investment-grade corporate bonds", 8.6],
-  ["High-yield and unrated bonds", 1.7],
-  ["Leveraged loans", 1.6, "loans sold to funds"],
-  ["Private credit", 1.5, "loans made by funds"]
+  ["Price paid, March 2020", 380],
+  ["Received in April 2021, at the plan's values", 581, "$136 cash, $69 notes, $376 shares"],
+  ["With the shares at the market, June 2021", 795, "shares now $591"],
+  ["With the shares at Verizon's price, January 2026", 1066, "shares now $862"],
+  ["S&P 500 fund instead, January 2026", 1043, "same $380, same start"]
  ],
- "note": "The three highlighted markets lend to riskier companies. Together they hold $4.8 trillion, and each is now about the same size. Private credit grew 13.8% in the year to mid-2026, the other two 5% to 6.5%. Shares are at market value; debt is at the amount owed.",
- "source": "Federal Reserve, Financial Stability Report, November 2026, table 1.1",
- "sourceUrl": "https://www.federalreserve.gov/publications/files/financial-stability-report-20261113.pdf"
+ "note": "The 38 cents is one press report of the last trade, read in a search extract. Each note received 22.4 new shares, valued at $16.81 in the plan, about $26.39 on 30 June 2021 and $38.50 from Verizon on 20 January 2026. Nothing is added for what the cash and the new notes earned after 2021, so the later bars are a little low. No trading costs. The index fund includes dividends.",
+ "source": "FINRA notice of 7 August 2023; Frontier's reports for June 2021 and for 2021; Yahoo Finance; calculated here",
+ "sourceUrl": "https://www.finra.org/sites/default/files/2023-08/UPC-32-2023-FTRCQ.pdf"
 }
 ```
 
-Corporate bonds total $10.3 trillion, of which the high-yield and unrated part is 16.5% (calculated here).
+By June 2021 the buyer had made 2.1 times the money, against 1.6 times in the index. By January 2026 it was about 2.8 times each. If the buyer also paid for interest already built up, it was nearer 2.5. So the debt of a failing company, bought cheaply in a case that went well, did no better than an index fund bought in the same panic. The case was chosen for its documents, and it says nothing about the average.
 
-### Ratings: investment grade and high yield
+> [!evidence] How far these prices can be trusted, and the filings behind them
+> - **38 and 93 cents** come from a news summary of the American Bankruptcy Institute. It gives a Friday for the first price and a Monday for the second. The missed payment makes 13 and 16 March 2020 the likely dates. It names the bonds only as the $3.6 billion due in 2025, which fits the 11% notes. Its page refuses automated readers, so it was read here only as a search extract. If a buyer also paid for the interest already built up, the cost was about $434 and the later multiples are about an eighth lower.
+> - **A cross-check.** Frontier gave the market value of all its debt on 31 March 2020 as $10.1 billion, against $17.5 billion owed ([quarterly report](https://www.sec.gov/Archives/edgar/data/20520/000156276220000173/c520-20200331x10q.htm)). If the debt ahead was worth its full amount, 32 cents are left for the senior notes. At the end of 2019 all the debt together was valued at 69 cents, three months later at 58.
+> - **Lower still.** On 5 May 2020 the cheapest of the notes that could be used to settle insurance on Frontier stood near 25 cents ([Creditflux](https://www.creditflux.com/Funds/2020-05-05/Frontier-CDS-auction-final-list-points-to-75-cent-payout), summary).
+> - **What all senior notes got:** $1,313 million in cash, $750 million in new notes and 244.4 million shares put at $4,108 million, for $10,949 million of notes ([report for June 2021](https://www.sec.gov/Archives/edgar/data/20520/000156276221000309/fybr-20210630x10q.htm)). That is 56 cents. The 11% notes got slightly more, 58 cents, because more interest had built up on them.
+> - **The share price of June 2021** is worked out from the company's own statement that shares held by outsiders were worth $6.45 billion ([annual report for 2021](https://www.sec.gov/Archives/edgar/data/20520/000002052022000004/fybr-20211231x10k.htm)). It is a lower limit.
+> - **The share before the filing** stood at 37 cents, against a peak of $125.70 in February 2015, both adjusted for a later share consolidation (sworn statement, above). The price of 22 cents is from the [Westfair Business Journal](https://westfaironline.com/?p=123749).
+> - The plan put the value of the business at $10.5 to $12.5 billion. That gap of $2 billion is about half of what all the senior notes were worth at 38 cents.
 
-A **credit rating** is an agency's opinion of how likely a borrower is to pay. Three agencies, S&P, Moody's and Fitch, had issued 94.4% of all ratings outstanding at the end of 2021 ([SEC staff report, Feb 2023](https://www.sec.gov/files/2023-ocr-staff-report.pdf)). In most cases the borrower pays for its own rating.
+> [!more] How distressed investors work, and what they have earned
+> 1. **Find sellers who have no choice.** Many insurers and funds may not hold defaulted or low-rated debt. Bond prices fell 38.5% on average in the six months before a default ([Altman and Benhenni, 2019](https://blogs.law.ox.ac.uk/business-law-blog/blog/2019/01/anatomy-distressed-debt-markets)).
+> 2. **Value the business** as it will be with less debt.
+> 3. **Find the fulcrum.** Run that value down the queue and see where it stops.
+> 4. **Buy that class**, often enough of it to block a bad plan. A third of Frontier's senior notes was $3.6 billion of face value.
+> 5. **Work the case**, then hold or sell the new shares.
+>
+> The valuation is everything. Take an invented company with a $300 million secured loan and $400 million of senior bonds, bought at 30 cents. If the business proves to be worth $350 million, the bonds receive 12.5 cents and the buyer loses 58%. At $450 million they receive 37.5 cents and the buyer gains 25%. At $600 million the gain is 150%.
+>
+> **The averages.** Defaulted bonds held from default to the end of the case returned 11.1% a year from 1987 to 2016. Senior unsecured bonds returned 17.4%, subordinated bonds lost 2.4% a year, and defaulted loans returned 2.8% (Altman and Benhenni).
+>
+> **The funds.** An academic index of distressed-debt hedge funds, kept by the business school EDHEC, returned 8.9% a year from 1997 to 2008, against 2.9% for an old junk-bond fund and 3.3% for an S&P 500 fund. From 2009 to 2020 the order turned round: 7.0% for the distressed funds, 9.3% for the junk-bond fund and 14.9% for the S&P 500 fund. In 2008 the index lost 21%, the same as the junk-bond fund. Its worst fall was 23%, from October 2007 to February 2009 (calculated here from the copy in an [open-source package](https://github.com/braverock/PerformanceAnalytics/blob/master/man/edhec.Rd), used there with EDHEC's permission, which ends in May 2021). Funds choose to report to such an index, and those that fail stop reporting, so the real average was lower.
+>
+> **Why it is hard.** The value is an opinion until a court settles it. Cases take a year or several. Holders who sit on the committee see private information and may be barred from trading. The famous records are the exceptions.
 
-One line on the scale matters more than the rest. Bonds rated BBB− or higher by S&P (Baa3 or higher by Moody's) are **investment grade**. Everything below is **high yield**, also called speculative grade or "junk".
+## The rating says how often, the queue says how much
 
-```figure
-{
- "kind": "compare",
- "title": "The rating ladder",
- "cols": [
-  {
-   "title": "Investment grade",
-   "tag": "BBB− / Baa3 and above",
-   "items": [
-    "AAA (Moody's: Aaa): the strongest borrowers",
-    "AA and A: strong",
-    "BBB (Baa): adequate; the lowest rung",
-    "Default within five years: 0.3% to 1.4% of issuers"
-   ]
-  },
-  {
-   "title": "High yield",
-   "tag": "BB+ / Ba1 and below",
-   "items": [
-    "BB (Ba): the top of high yield",
-    "B: weak, dependent on good conditions",
-    "CCC (Caa) and lower: default is a real possibility",
-    "Default within five years: 6% (BB), 16% (B), 47% (CCC and lower)"
-   ]
-  },
-  {
-   "title": "Distressed and defaulted",
-   "tag": "No longer a rating question",
-   "items": [
-    "Distressed: a yield at least 10 percentage points above Treasuries",
-    "Default: a missed payment, a bankruptcy filing or a forced swap",
-    "Priced on what holders will recover, not on the coupon"
-   ]
-  }
- ],
- "note": "Each letter grade has three steps (for example BBB+, BBB, BBB−). Default percentages are S&P's averages for 1981 to 2024, shown in the next figure. The 10-point definition of distressed is Edward Altman's.",
- "source": "S&P Global Ratings default study, March 2025; Altman and Benhenni, 2019",
- "sourceUrl": "https://maalot.co.il/Publications/FTS20250331162126.pdf"
-}
-```
+Agencies such as S&P and Moody's grade borrowers. Grades down to BBB− are called **investment grade**. Everything below is **high yield**, or junk. Many big investors may only hold the first kind, so a company that slips across the line loses many of its lenders at once.
 
-The line matters because of who may buy. Many insurers, pension funds and bond funds are limited to investment grade. A company downgraded across the line (a "fallen angel") loses those buyers at once, and distressed investors buy from holders who are not allowed to keep what they own.
-
-Ratings have ranked risk well on average. S&P's record for 1981 to 2024:
+The grades have sorted companies well on average.
 
 ```figure
 {
  "kind": "bar",
- "title": "How often each rating defaulted",
- "sub": "Percent of issuers that defaulted within one year and within five years of holding the rating, world, average 1981–2024",
+ "title": "One step down the ladder, five times the failures",
+ "sub": "Percent of borrowers rated by Fitch that defaulted within three years, worldwide, rated between July 2001 and January 2021",
  "unit": "%",
- "x": ["AAA", "AA", "A", "BBB", "BB", "B", "CCC and lower"],
+ "x": ["A", "BBB", "BB", "B", "CCC to C"],
  "xName": "Rating",
- "series": [
-  {"name": "Within one year", "values": [0.0, 0.02, 0.05, 0.14, 0.56, 2.93, 26.12]},
-  {"name": "Within five years", "values": [0.34, 0.28, 0.39, 1.36, 5.75, 15.6, 46.53]}
- ],
+ "series": [{"name": "Defaulted within three years", "values": [0.21, 0.46, 2.39, 8.19, 38.7]}],
  "labels": "all",
- "note": "The step from BBB to BB multiplies the five-year default rate by four. For all investment-grade issuers together the five-year rate was 0.77%; for all high-yield issuers, 13.64%.",
- "source": "S&P Global Ratings, 2024 Annual Global Corporate Default and Rating Transition Study, table 24",
- "sourceUrl": "https://maalot.co.il/Publications/FTS20250331162126.pdf"
+ "note": "Average of 40 half-yearly groups. Each borrower counts once in a group, whatever its size, and half if its rating was withdrawn. The scale also covers banks, insurers and governments. Fitch's own definition of default. AAA and AA are left out: the supervisors found too few of them. The last bar is calculated here from their counts. Junk starts at BB.",
+ "source": "European supervisory authorities (EBA, ESMA, EIOPA), draft mapping report on Fitch, November 2023, figures 10 to 12",
+ "sourceUrl": "https://www.eba.europa.eu/sites/default/files/2023-11/2131cdd7-9076-4580-99dd-04c9d83d62d7/amended_draft_mapping_report_-_fitch.pdf"
 }
 ```
 
-## Credit spreads
-
-### What a spread pays for
-
-A **credit spread** is the gap between a company bond's yield and the yield of a Treasury bond of the same maturity. It is quoted in percentage points or in **basis points** (hundredths of a point: 3.77 points is 377 basis points).
-
-The spread pays the lender for losses from default. Rough arithmetic with long-run averages:
-
-- High-yield issuers defaulted at an average rate of 3.88% a year from 1981 to 2024 (calculated here from [S&P's table](https://maalot.co.il/Publications/FTS20250331162126.pdf)).
-- Holders of senior unsecured bonds recovered 49 cents on the dollar on average (see below).
-- Expected loss: 3.88% × 51% = about 2.0% a year.
-
-On 26 November 2026 the spread of the main US high-yield index was 3.77 points ([ICE BofA index on FRED](https://fred.stlouisfed.org/series/BAMLH0A0HYM2)). That leaves under 2 points a year for bearing the risk in an average period. In a year like 2009, when 9.89% of high-yield issuers defaulted, the same arithmetic gives a loss of 5.0%.
-
-### Spreads through time
-
-FRED, the St. Louis Fed's database, now shows only three years of the ICE high-yield spread. The long history below uses the Federal Reserve's own measure, the Gilchrist-Zakrajšek (GZ) spread: the average gap to Treasuries for bonds of US non-financial companies, investment grade and high yield together, monthly since 1973 ([Federal Reserve data file](https://www.federalreserve.gov/econres/notes/feds-notes/ebp_csv.csv); [note describing it](https://www.federalreserve.gov/econres/notes/feds-notes/updating-the-recession-risk-and-the-excess-bond-premium-20161006.html)).
-
-```figure
-{
- "kind": "line",
- "title": "The Federal Reserve's corporate credit spread, 1996–2026",
- "sub": "Gilchrist-Zakrajšek spread, percentage points over Treasuries: the average of each year and the highest month of each year",
- "unit": "pts",
- "x": ["1996", "1997", "1998", "1999", "2000", "2001", "2002", "2003", "2004", "2005", "2006", "2007", "2008", "2009", "2010", "2011", "2012", "2013", "2014", "2015", "2016", "2017", "2018", "2019", "2020", "2021", "2022", "2023", "2024", "2025", "2026"],
- "xName": "Year",
- "series": [
-  {"name": "Highest month", "values": [1.35, 1.29, 2.23, 2.09, 3.76, 3.52, 4.35, 3.56, 1.92, 2.12, 1.82, 2.85, 7.84, 6.39, 2.72, 3.12, 2.81, 2.18, 2.18, 2.72, 3.13, 1.64, 2.08, 1.83, 3.82, 1.45, 1.94, 1.58, 1.11, 1.27, 1.03], "dash": true},
-  {"name": "Average of the year", "values": [1.24, 1.2, 1.6, 1.83, 2.93, 3.16, 3.44, 2.63, 1.76, 1.86, 1.72, 1.98, 4.6, 4.28, 2.45, 2.43, 2.52, 2.05, 1.8, 2.33, 2.35, 1.55, 1.56, 1.69, 2.19, 1.28, 1.63, 1.4, 1.04, 0.99, 0.91]}
- ],
- "marks": [["2002", "Oct 2002: 4.35"], ["2008", "Nov 2008: 7.84"], ["2020", "Mar 2020: 3.82"]],
- "note": "Calculated here from the monthly file; 2026 runs to October. The average since 1973 is 1.73 points and since 1997 it is 2.11. The reading for October 2026 was 1.00, lower than 85% of all months since 1973.",
- "source": "Federal Reserve Board, excess bond premium data file",
- "sourceUrl": "https://www.federalreserve.gov/econres/notes/feds-notes/ebp_csv.csv"
-}
-```
-
-The three peaks fall inside the three largest stock market declines of the period: 4.35 points in October 2002, a record 7.84 in November 2008 and 3.82 in March 2020. A spread for mid-grade companies alone shows the same shape: 6.16 points in December 2008 and 4.31 in March 2020 ([Moody's Baa spread on FRED](https://fred.stlouisfed.org/series/BAA10Y), as cited in the macro primer).
-
-For high-yield bonds alone, the three years FRED still shows run from a low of 2.59 points on 22 January 2025 to a high of 4.61 on 7 April 2025. The 3.77 of 26 November 2026 is the highest reading of 2026 ([FRED](https://fred.stlouisfed.org/data/BAMLH0A0HYM2.txt)). The older peaks of this index are usually quoted as about 22 points in December 2008 and about 11 points in October 2002 and March 2020 (not verified: the history is no longer public).
-
-The Federal Reserve's own reading in November 2026 was that corporate spreads stood "at the low end of their historical range" ([Financial Stability Report](https://www.federalreserve.gov/publications/files/financial-stability-report-20261113.pdf)).
-
-> [!warn] A narrow spread is not a forecast
-> The GZ spread was 1.47 points in May 2007. Since 1998 only one month had been lower, December 2004 at 1.46. The record of 7.84 came eighteen months later. A narrow spread says that lenders are confident. It does not say that they are right.
-
-### Defaults by year
-
-```figure
-{
- "kind": "bar",
- "title": "Share of high-yield issuers that defaulted, by year",
- "sub": "Percent of speculative-grade companies rated by S&P that defaulted in each year, world, 1981–2024",
- "unit": "%",
- "x": ["1981", "1982", "1983", "1984", "1985", "1986", "1987", "1988", "1989", "1990", "1991", "1992", "1993", "1994", "1995", "1996", "1997", "1998", "1999", "2000", "2001", "2002", "2003", "2004", "2005", "2006", "2007", "2008", "2009", "2010", "2011", "2012", "2013", "2014", "2015", "2016", "2017", "2018", "2019", "2020", "2021", "2022", "2023", "2024"],
- "xName": "Year",
- "series": [
-  {"name": "Default rate", "values": [0.63, 4.46, 2.96, 3.29, 4.34, 5.73, 2.82, 3.88, 4.7, 8.1, 11.02, 6.1, 2.5, 2.12, 3.54, 1.81, 2.01, 3.75, 5.63, 6.21, 9.7, 9.35, 4.97, 2.02, 1.5, 1.18, 0.91, 3.71, 9.89, 3.02, 1.85, 2.59, 2.23, 1.44, 2.77, 4.23, 2.47, 2.07, 2.55, 5.54, 1.68, 1.94, 3.71, 3.94]}
- ],
- "note": "The average is 3.88% and the middle year 3.16% (calculated here). Defaults come in clusters: above 8% in 1990, 1991, 2001, 2002 and 2009, and below 2% in nine of the 44 years. Investment-grade issuers defaulted at 0.42% in the worst year, 2008.",
- "source": "S&P Global Ratings, 2024 Annual Global Corporate Default and Rating Transition Study, table 1",
- "sourceUrl": "https://maalot.co.il/Publications/FTS20250331162126.pdf"
-}
-```
-
-S&P counted 145 defaults in 2024, and nearly 60% of them were **distressed exchanges**: the company swaps its bonds for new ones worth less, out of court, and the agency counts the swap as a default (same study). S&P has said that the default rate fell again in 2025; the study for that year was not read for this primer (not verified).
-
-### What lenders get back
-
-**Recovery** is what a lender ends up with after a default, as a percent of the amount owed. It depends on the place in the queue.
+How often is half the question. How much comes back depends on the place in the queue.
 
 ```figure
 {
  "kind": "hbar",
- "title": "Average recovery after default, by type of debt",
- "sub": "Percent of the amount owed that holders finally received, defaults over about 30 years to 2016",
+ "title": "What lenders got back after a default",
+ "sub": "Percent of the amount owed, average of 1,449 defaulted loans and bonds of US companies, 1987 to 2009",
  "unit": "%",
  "highlight": ["Senior unsecured bond"],
  "rows": [
-  ["Revolving credit line", 83, "bank loan, drawn as needed"],
-  ["First-lien term loan", 75, "first claim on the assets"],
-  ["Senior secured bond", 64],
-  ["Second-lien loan", 52, "second claim on the same assets"],
-  ["Senior unsecured bond", 49, "the ordinary company bond"],
-  ["Subordinated bond", 32],
-  ["Junior subordinated bond", 18]
+  ["Bank credit line", 82],
+  ["Term loan", 70],
+  ["Senior secured bond", 59, "a claim on named assets"],
+  ["Senior unsecured bond", 53, "Frontier's notes"],
+  ["Senior subordinated bond", 29],
+  ["Subordinated bond", 26],
+  ["Junior bond", 18, "only 17 cases"]
  ],
- "note": "Nearly 5,000 defaulted loans and bonds of 985 companies. Recovery is measured when the case ends, and discounted for the time spent waiting. All loans averaged 75% and all bonds 45%. These are averages: single cases run from nothing to payment in full.",
- "source": "S&P Global Market Intelligence (LCD), Recoveries via LossStats, April 2017",
- "sourceUrl": "https://www.spglobal.com/content/dam/spglobal/mi/en/documents/general/From-Drexel-To-The-Credit-Crunch-Recoveries-Via-LossStats.pdf"
+ "note": "Final recovery at the end of the case, discounted for the time spent waiting. Each loan or bond counts once, whatever its size. Only companies with more than $50 million of debt and enough public data. Single cases run from nothing to payment in full.",
+ "source": "Qi and Zhao, Office of the Comptroller of the Currency, Working Paper 2011-2, table 1, from Moody's recovery database",
+ "sourceUrl": "https://www.occ.gov/publications-and-resources/publications/economics/working-papers-archived/pub-econ-working-paper-2011-2.pdf"
 }
 ```
 
-The same study found that what sits underneath matters as much as the label. Debt with more than three quarters of the company's debt ranking below it recovered 90% on average. Debt with a quarter or less below it recovered 46%. The speed of the case matters too: bankruptcies lasting one to three years returned 48% on average.
+Put the two together and a lender knows what to charge. Edward Altman of New York University put the average default rate of junk bonds since 1971 at [3.4% of the dollars outstanding a year](https://rpc.cfainstitute.org/blogs/enterprising-investor/2016/edward-altman-the-benign-credit-cycle-is-in-extra-innings/), in a talk of 2016. If about half the money is lost each time, that costs 1.7 points a year. The extra yield over government bonds, the **credit spread**, has to cover it. By his count it had averaged 5.4 points since 1981. The rest pays for bad years, for bonds that are hard to sell, and for fear. In November 2026 the Federal Reserve called the spread of junk bonds [low by past standards](https://www.federalreserve.gov/publications/files/financial-stability-report-20261113.pdf).
 
-## The queue: who is paid first
+> [!evidence] Defaults come in waves
+> - Of the borrowers that Fitch rated as junk in January 2005, 0.7% defaulted within three years. Of those rated in July 2008 it was 12.5%, the highest of the 40 groups. Over all groups it was 7.0%, or a little over 2% a year (calculated here from the counts in the [supervisors' report](https://www.eba.europa.eu/sites/default/files/2023-11/2131cdd7-9076-4580-99dd-04c9d83d62d7/amended_draft_mapping_report_-_fitch.pdf)).
+> - Among borrowers rated BBB or better the worst group was that of July 2007, with 1.3%.
+> - Many defaults never reach a court. A swap of old bonds for new ones worth less counts too.
+> - Rates by number of companies and by dollars differ, and so do recoveries measured a month after default and at the end of the case. Altman's average price just after default was 46 cents. The 53 cents for senior unsecured bonds in the figure is the value at the end of the case.
+> - In the [recovery study](https://www.occ.gov/publications-and-resources/publications/economics/working-papers-archived/pub-econ-working-paper-2011-2.pdf) the place in the queue mattered most. Its authors gave each debt a score: the share of the company's debt that ranked below it, plus half of what stood level with it. The 327 debts with a score above 71% got back 91% on average, the other 1,122 got 46%.
+> - The recovery figures end in 2009. No newer table by rank was found that may be reproduced.
 
-A company's **capital structure** is the list of everyone who has put money in, in the order they are paid if the company fails:
+> [!more] The size of these markets, and the bonds an individual can buy
+> In mid-2026 American companies owed $8.6 trillion in investment-grade bonds, $1.7 trillion in junk and unrated bonds, $1.6 trillion in **leveraged loans** (loans to companies with much debt, sold on by banks to funds) and $1.5 trillion in private credit. Public shares were worth $93.6 trillion ([Federal Reserve, November 2026](https://www.federalreserve.gov/publications/files/financial-stability-report-20261113.pdf), table 1.1).
+>
+> **Within reach:** bond funds, bonds of healthy companies at a dealer's mark-up, listed funds that hold private loans, and the new shares of a company after its bankruptcy. **Out of reach:** most distressed bonds, which are sold under [a rule for institutions with $100 million of securities](https://www.law.cornell.edu/cfr/text/17/230.144A), leveraged loans, committee seats and credit default swaps.
+>
+> The two best-known junk-bond funds are [HYG](https://www.ishares.com/us/products/239565/ishares-iboxx-high-yield-corporate-bond-etf) ($17.2 billion, yearly fee 0.49%) and [JNK](https://www.ssga.com/us/en/intermediary/etfs/spdr-bloomberg-high-yield-bond-etf-jnk) ($6.1 billion, 0.40%), both in late November 2026. HYG's bonds then yielded 8.25%. From 2008 to 2025 the fund returned 5.1% a year, against 11.0% for an S&P 500 fund. A quoted yield counts every promised payment. The return is what is left after the ones that failed.
 
-1. **Secured debt.** Loans and bonds with a **lien** (a legal claim on named assets). "First lien" ranks ahead of "second lien" on the same assets.
-2. **Senior unsecured debt.** Ordinary bonds, with a general claim on whatever is not pledged.
-3. **Subordinated debt.** Bonds that have agreed to be paid after the senior ones.
-4. **Preferred shares.** Shares with a fixed dividend, paid before common shareholders.
-5. **Common shares.** The owners. They get what is left, which in a failure is usually nothing.
+## Insurance on a bond is the same doubt, sold by itself
 
-An invented company shows how the queue works. It owes $900 million: a $300 million first-lien loan, $400 million of senior unsecured bonds and $200 million of subordinated bonds. It fails. Reorganised, the business is judged to be worth $600 million.
+A [credit default swap](def:cds) lets one side insure a bond and the other side collect a yearly premium. The buyer need not own the bond. The premium is close to a credit spread under another name. When a company defaults, an auction usually decides what its bonds are still worth, and the insurer pays the rest.
 
 ```figure
 {
  "kind": "stack",
- "title": "Who gets paid when $600 million must cover $900 million of debt",
- "sub": "Millions of dollars, an invented company",
- "unit": "$m",
+ "title": "The bond and its insurance always add up to 100",
+ "sub": "Cents per dollar of face value",
+ "unit": "¢",
  "bars": [
-  {"name": "What the company owes", "parts": [["First-lien loan", 300], ["Senior unsecured bonds", 400], ["Subordinated bonds", 200]]},
-  {"name": "What each class receives", "parts": [["First-lien loan", 300], ["Senior unsecured bonds", 300]]}
+  {"name": "Lehman Brothers, auction of 10 October 2008", "parts": [["The bond is still worth", 8.6], ["The insurer pays", 91.4]]},
+  {"name": "Frontier, estimate of 5 May 2020", "parts": [["The bond is still worth", 25.5], ["The insurer pays", 74.5]]}
  ],
- "note": "Calculated here. Value is handed out from the top. The loan is paid in full. The senior bonds get the remaining $300 million, 75 cents on the dollar. The subordinated bonds and the shareholders get nothing. If the business were worth $800 million, the senior bonds would be paid in full and the subordinated bonds would get 50 cents. At $250 million even the loan would get only 83 cents."
+ "note": "For Frontier this is the payout suggested by the cheapest eligible notes a week before its auction. The auction then paid slightly less; the exact figure was not found. A year later holders of the notes had received 56 cents by the plan's values.",
+ "source": "Federal Reserve Bank of New York, Staff Report 372; Creditflux, May 2020",
+ "sourceUrl": "https://www.newyorkfed.org/medialibrary/media/research/staff_reports/sr372.pdf"
 }
 ```
 
-> [!define] Fulcrum security
-> The layer of debt where the value runs out: the highest-ranking class that cannot be paid in full. Here it is the senior unsecured bonds. Because there is not enough cash to pay this class, it is usually paid in shares of the reorganised company. The holders of the fulcrum security become the new owners.
+[Michael Burry](/research/michael-burry) and [Bill Ackman](/research/bill-ackman) made their best-known profits with insurance of this family, bought while it was cheap. Ackman's covered hundreds of companies, and he sold it when the premium jumped, before any payout. Burry's covered slices of mortgage bonds, where payments follow the losses as they come and no auction is needed.
 
-Everything turns on the valuation, and nobody knows it for certain. Senior creditors argue that the company is worth little, so that the shares come to them. Junior creditors argue that it is worth a lot. The court decides.
+## The alarm was on at the top of two of the last fourteen big falls
 
-## Chapter 11, step by step
-
-US bankruptcy law has two main routes for a company. **Chapter 7** closes the business and sells the assets. **Chapter 11** keeps it running while the debts are rewritten ([US Courts, Chapter 11 basics](https://www.uscourts.gov/court-programs/bankruptcy/bankruptcy-basics/chapter-11-bankruptcy-basics)).
+"Credit leads shares" is an old saying, and it can be tested. The Federal Reserve publishes a [monthly spread](https://www.federalreserve.gov/econres/notes/feds-notes/ebp_csv.csv) for the bonds of American companies since January 1973. Give it a light. It comes on when the spread stands half a point above its lowest month of the past year. Then look at every fall of 15% or more in the S&P 500.
 
 ```figure
 {
- "kind": "flow",
- "title": "A Chapter 11 case",
- "steps": [
-  ["Petition", "The company files with the bankruptcy court. From that moment an automatic stay stops lawsuits, foreclosures and collection of old debts."],
-  ["The company keeps operating", "Management usually stays in charge as debtor in possession. The court must approve anything outside ordinary business."],
-  ["New money", "A debtor-in-possession (DIP) loan pays for the stay in bankruptcy. The court can rank it ahead of older debts."],
-  ["A committee forms", "Usually the seven largest unsecured creditors. It investigates the company and negotiates the plan."],
-  ["The plan", "The company has 120 days in which only it may propose a plan, extendable to 18 months. The plan sorts creditors into classes and says what each class receives."],
-  ["The vote", "After the court approves a disclosure statement, each class votes. A class accepts with two thirds of its claims by amount and more than half by number."],
-  ["Confirmation", "The court confirms the plan if it is feasible and each creditor gets at least what a liquidation would pay. Old debts are cancelled; new debt and shares are issued."]
- ],
- "note": "A general description of the US process. The numbers are from the US Courts guide and the Bankruptcy Code, sections 1121, 1126 and 1129.",
- "source": "United States Courts, Chapter 11 Bankruptcy Basics",
- "sourceUrl": "https://www.uscourts.gov/court-programs/bankruptcy/bankruptcy-basics/chapter-11-bankruptcy-basics"
-}
-```
-
-The terms that appear in every account of a distressed trade:
-
-- **Debtor-in-possession (DIP) loan.** Money lent after the filing. The court may give it "superpriority" over other claims, and even a lien ranking ahead of existing liens if no one will lend otherwise ([Bankruptcy Code, section 364](https://www.law.cornell.edu/uscode/text/11/364)). Its rank makes it one of the best-protected loans in the case, and its terms give the lender a say in how the case is run.
-- **Blocking position.** A class needs two thirds by amount to accept. A holder of just over one third of a class can therefore stop that class from accepting.
-- **Absolute priority rule.** A class that objects must be paid in full before any class below it receives anything ([section 1129(b)](https://www.law.cornell.edu/uscode/text/11/1129)).
-- **Cram-down.** The court may confirm a plan over the objection of a class, if at least one class that is losing money has accepted, the plan does not discriminate unfairly and the absolute priority rule is respected (same section).
-- **Section 363 sale.** The company sells assets, or the whole business, during the case. A secured lender may bid with its claim in place of cash, a "credit bid" ([section 363](https://www.law.cornell.edu/uscode/text/11/363)).
-- **Loan-to-own.** Buying or making a loan with the aim of ending up with the company, through the fulcrum security, a DIP loan that converts into shares, or a credit bid.
-- **Prepackaged plan.** The company and most creditors sign a deal (a restructuring support agreement) before filing, so the court case is short.
-
-## What distressed investors do
-
-### The trade in outline
-
-A distressed investor works in five steps:
-
-1. **Find forced sellers.** Funds that may not hold defaulted or low-rated debt sell at whatever price is offered. Bond prices fell 38.5% on average in the six months before a default, and 16.8% in the last month ([Altman and Benhenni, 2019](https://blogs.law.ox.ac.uk/business-law-blog/blog/2019/01/anatomy-distressed-debt-markets)).
-2. **Value the business** as it will be after its debts are cut, not as it is.
-3. **Find the fulcrum.** Run the value down the queue and see where it stops.
-4. **Buy that class**, in a size that gives a seat at the table, often a blocking position.
-5. **Work the case:** sit on the committee, negotiate the plan, sometimes provide the DIP loan, then hold or sell the new shares.
-
-In the invented company above, suppose the senior unsecured bonds trade at 30 cents. The table shows what a buyer makes at different final valuations (calculated here).
-
-| Value of the reorganised business | Senior bonds receive | Result on a 30-cent purchase |
-|---|---|---|
-| $350 million | 12.5 cents | loses 58% |
-| $450 million | 37.5 cents | gains 25% |
-| $600 million | 75 cents | gains 150% |
-| $700 million or more | 100 cents | gains 233% |
-
-A change of $100 million in a valuation of $350 million to $450 million turns a large loss into a gain. The trade is an argument about value, settled in court.
-
-### A real case: Frontier Communications, 2020–2021
-
-Frontier was a US telephone and internet company with $17.5 billion of debt. On 31 March 2020 the market valued all of that debt at $10.1 billion, 58 cents on the dollar, down from 69 cents three months earlier ([Frontier 10-Q, first quarter 2020](https://www.sec.gov/Archives/edgar/data/20520/000156276220000173/c520-20200331x10q.htm)).
-
-The debt was in two layers. About $6.6 billion ranked first: secured loans and notes, and the debts of subsidiaries. Below it sat $10.9 billion of senior unsecured notes. The company reported one market value for all its debt, not a price for each bond. If the first layer is taken at face value, $3.6 billion of that value is left for the senior notes: about 32 cents on the dollar (36 cents if the first layer traded at 95). This figure is worked out here. It is not a quoted bond price, and no quote for the notes was found.
-
-Frontier filed for Chapter 11 on 14 April 2020 with a deal already signed by holders of more than 75% of the notes. The plan ([disclosure statement](https://www.sec.gov/Archives/edgar/data/20520/000114036120011774/ex99_2.htm)) did what the queue predicts:
-
-- The first layer and the trade creditors were paid in full or left in place.
-- The senior notes were the fulcrum. They received all the new shares, $750 million of new notes and the company's spare cash.
-- The old shareholders received nothing.
-
-The plan took effect on 30 April 2021. The company's books show what the noteholders got for $10,949 million of notes: $1,313 million in cash, $750 million in new notes and 244.4 million shares valued at $4,108 million ([10-Q, second quarter 2021](https://www.sec.gov/Archives/edgar/data/20520/000156276221000309/fybr-20210630x10q.htm)). Frontier's debt fell by about $10 billion.
-
-```figure
-{
- "kind": "stack",
- "title": "Frontier's senior notes: cost and what came back",
- "sub": "Dollars per $1,000 of face value",
- "unit": "$",
- "bars": [
-  {"name": "Implied price, 31 March 2020 (an estimate)", "parts": [["Implied price", 325]]},
-  {"name": "Received 30 April 2021, at the plan's values", "parts": [["Cash", 119.9], ["New notes", 68.5], ["22.3 new shares", 375.2]]},
-  {"name": "The same package on 30 June 2021", "parts": [["Cash", 119.9], ["New notes", 68.5], ["22.3 new shares", 589.1]]},
-  {"name": "The same package at Verizon's price, January 2026", "parts": [["Cash", 119.9], ["New notes", 68.5], ["22.3 new shares", 859.4]]}
- ],
- "note": "Calculated here from company filings. The plan valued the shares at $16.81 each. The market valued them at about $26.39 on 30 June 2021 ($6.45 billion for the company). Verizon paid $38.50 a share in cash on 20 January 2026. The totals are $564, $778 and $1,048: 1.7, 2.4 and 3.2 times an estimated cost of $325. Interest on the new notes is not counted. The first bar is not a quoted bond price: it is the market value of all Frontier's debt in its filing for March 2020, less the debt that ranked ahead of the notes at face value.",
- "source": "Frontier Communications filings with the SEC (10-Q for June 2021, 10-K for 2021, 8-K of 20 January 2026)",
- "sourceUrl": "https://www.sec.gov/Archives/edgar/data/20520/000156276221000309/fybr-20210630x10q.htm"
-}
-```
-
-Read as a trade: a buyer at the implied price of about 32 cents held a package worth 56 cents at the plan's values thirteen months later, and 78 cents once the new shares had traded for two months ([10-K for 2021](https://www.sec.gov/Archives/edgar/data/20520/000002052022000004/fybr-20211231x10k.htm)). The shares were the larger part of the return. Verizon later bought the company for $38.50 a share ([8-K, 20 Jan 2026](https://www.sec.gov/Archives/edgar/data/20520/000114036126001612/ef20063382_8k.htm)).
-
-> [!warn] One good outcome, chosen because the documents are public
-> Frontier was a clean case: a deal signed before filing, and a stock market that rose from April 2020 through 2021. The averages are far lower. Defaulted bonds bought at default and held to the end of the case returned 11.1% a year from 1987 to 2016. Senior unsecured bonds returned 17.4% a year, subordinated bonds lost 2.4% a year, and defaulted loans returned 2.8% a year ([Altman and Benhenni, 2019](https://blogs.law.ox.ac.uk/business-law-blog/blog/2019/01/anatomy-distressed-debt-markets)).
-
-### Why it is hard
-
-- **The value is an opinion.** The plan put Frontier's worth at $10.5 billion to $12.5 billion. That gap of $2 billion is more than half of what the market had been paying for all the senior notes in March 2020, about $3.6 billion on the estimate above.
-- **Time.** Frontier took a year with a signed deal. The recovery study above has a separate group for cases that last more than three years.
-- **The position cannot be sold easily.** A holder on the creditors' committee sees private information and can be barred from trading.
-- **Legal cost and scale.** Influence needs a large share of one class: a third of Frontier's senior notes was $3.6 billion of face value.
-
-## Event-driven investing in brief
-
-Distressed debt is one branch of **event-driven** investing: buying a security because a known corporate event will change its value.
-
-**Merger arbitrage.** A buyer offers $50 in cash for a company. The shares jump to $48, not $50, because the deal may fail. An arbitrageur buys at $48. If the deal closes in six months, the gain is $2, or 4.2%, about 8.5% a year. If it fails and the shares return to $38, the loss is $10 (calculated here).
-
-```figure
-{
- "kind": "bar",
- "title": "Merger arbitrage: many small gains, a few large losses",
- "sub": "Dollars per share, for a $50 cash offer bought at $48 that falls to $38 if the deal fails",
- "unit": "$",
- "sign": true,
- "x": ["One deal closes", "One deal fails", "Ten deals, nine close", "Ten deals, eight close"],
- "series": [
-  {"name": "Gain or loss", "values": [2, -10, 8, -4]}
- ],
- "labels": "all",
- "note": "An invented example, calculated here. The price of $48 implies that the market puts the chance of completion at 83%. The arbitrageur is paid only for judging that chance better than the market does."
-}
-```
-
-A study of 4,750 mergers from 1963 to 1998 found that the strategy earned about 4% a year above what its risk explains. It also found the weak point: the returns ignore the stock market in normal times and fall with it in sharp declines, like the returns from selling insurance against a crash ([Mitchell and Pulvino, 2001](https://ideas.repec.org/a/bla/jfinan/v56y2001i6p2135-2175.html)). HFR's index of merger arbitrage funds had no losing year from 2013 to 2023 and returned 4.7% a year. It lost 9.6% in March 2020 alone ([HFR, Sep 2024](https://mondovisione.com/_assets/files/HFR-Media-Reference-Guide-2024.09.09.pdf); average calculated here).
-
-**Spin-offs** (a division made into a separate listed company) are covered in the [hedge fund primer](/research/hedge-fund-equity-primer), with the activists who cause them.
-
-**Bailouts.** When a government rescues a company, it decides who in the queue is saved. The rescue of the US banks in 2008 and 2009 is the case that matters for this series.
-
-## Banks and the rescue of 2008–2009
-
-### A bank's queue
-
-A bank's capital structure has more layers than an ordinary company's:
-
-1. **Deposits**, insured up to a limit.
-2. **Senior bonds.**
-3. **Subordinated bonds.**
-4. **Preferred shares** and similar instruments such as trust preferred securities.
-5. **Common shares.**
-
-Regulators require a minimum of **capital**, the bottom layers that absorb losses first, measured against the bank's assets. The Federal Reserve wrote in 2009 that common equity is the first part of the structure to take losses, protecting everything above it ([stress test results, 7 May 2009](https://www.federalreserve.gov/newsevents/pressreleases/files/bcreg20090507a1.pdf)).
-
-A bank in trouble can be dealt with in two ways. New capital can be added at the bottom, which dilutes (shrinks the share of) the existing shareholders. Or the authorities can take the bank over, and the queue then decides: the shareholders at the bottom are normally left with nothing. In early 2009 nobody knew which it would be.
-
-### What the government did
-
-- **TARP.** The Troubled Asset Relief Program began on 3 October 2008 with $700 billion authorised by Congress, cut to $475 billion in 2010 ([US Treasury, figures to 30 Sep 2023](https://home.treasury.gov/data/troubled-asset-relief-program)).
-- **Preferred shares.** Under the Capital Purchase Program the Treasury bought about $205 billion of preferred shares in 707 banks. Most paid a 5% dividend for five years and 9% after that, and came with **warrants** (rights to buy common shares at a fixed price) ([US Treasury](https://home.treasury.gov/data/troubled-assets-relief-program/bank-investment-programs/cap/overview)). The government entered the queue at layer four, above the common shareholders.
-- **Citigroup and Bank of America** were rescued a second time. Citigroup received $25 billion on 28 October 2008 and a further $20 billion a month later, with a government guarantee on about $306 billion of its assets ([joint statement, 23 Nov 2008](https://www.federalreserve.gov/newsevents/pressreleases/bcreg20081123a.htm)). Bank of America received a further $20 billion and a guarantee on about $118 billion of assets ([joint statement, 16 Jan 2009](https://www.federalreserve.gov/newsevents/pressreleases/bcreg20090116a.htm)).
-- **The terms of 25 February 2009.** The Treasury published how it would add capital after the stress tests: a preferred share paying 9%, which the bank could convert into common shares at 10% below the share price before 9 February, and which converted by itself after seven years ([US Treasury, 25 Feb 2009](https://home.treasury.gov/news/press-releases/tg40)). The government had named, in public, a price at which it was willing to become an ordinary shareholder.
-- **The Citigroup exchange.** On 27 February 2009 Citigroup offered to swap preferred shares for common shares at $3.25 a share. The Treasury agreed to match what private holders swapped, up to $25 billion of its own preferred shares, at the same price. On the largest possible swap the government would own about 36% of the common shares ([Citigroup release, 27 Feb 2009](https://www.sec.gov/Archives/edgar/data/831001/000095010309000421/dp12698_ex9901.htm); [US Treasury, 27 Feb 2009](https://home.treasury.gov/news/press-releases/tg41)). The swap was agreed on that date and carried out later in 2009.
-- **The stress tests.** On 7 May 2009 regulators published what 19 banks with more than $100 billion of assets would lose in a recession worse than expected: $599 billion over 2009 and 2010. Ten of the 19 needed more capital, $74.6 billion in all (stress test results, linked above).
-
-```figure
-{
- "kind": "hbar",
- "title": "The 2009 stress tests: extra capital required",
- "sub": "Billions of dollars, the ten banks of 19 that fell short, published 7 May 2009",
- "unit": "$bn",
- "dp": 1,
- "rows": [
-  ["Bank of America", 33.9],
-  ["Wells Fargo", 13.7],
-  ["GMAC", 11.5],
-  ["Citigroup", 5.5],
-  ["Regions", 2.5],
-  ["SunTrust", 2.2],
-  ["Morgan Stanley", 1.8],
-  ["KeyCorp", 1.8],
-  ["Fifth Third", 1.1],
-  ["PNC", 0.6]
- ],
- "note": "The total is $74.6 billion. Nine banks, among them JPMorgan Chase and Goldman Sachs, needed nothing. The estimated two-year loss rate on loans was 9.1%. The test replaced a fear of unknown size with a number, and the number could be raised from private investors.",
- "source": "Federal Reserve, Supervisory Capital Assessment Program: Overview of Results, 7 May 2009",
- "sourceUrl": "https://www.federalreserve.gov/newsevents/pressreleases/files/bcreg20090507a1.pdf"
-}
-```
-
-### Why this was a distressed trade
-
-By early March 2009 the shares of the weakest large banks were priced for failure. Bank of America closed at $3.14 on 6 March 2009, down 91% from 12 September 2008. Citigroup closed at $1.02 on 5 March, down 94% (Yahoo Finance daily closes; Citigroup before its later 1-for-10 share consolidation; percentages calculated here).
-
-A buyer of bank shares, preferred shares or subordinated bonds at those prices was making the bet a distressed investor makes on any company: that the value reaches further down the queue than the price says. Here the open question was political: whether the government would take the banks over, or add capital and leave the layers in place. The terms of 25 February, the Citigroup exchange and the stress tests answered it. By the day of the results Bank of America had risen to $13.51, more than four times its low, and Citigroup to $3.81.
-
-```figure
-{
- "kind": "timeline",
- "title": "The bank rescue, 2008–2010, and the final count",
- "events": [
-  ["3 Oct 2008", "TARP becomes law", "$700 billion authorised; reduced to $475 billion in 2010."],
-  ["10 Oct 2008", "Lehman's bonds are priced", "The auction that settles insurance contracts on Lehman Brothers' debt sets its value at 8.625 cents on the dollar."],
-  ["28 Oct 2008", "First purchases", "The Treasury buys preferred shares in the largest banks, $25 billion of them in Citigroup."],
-  ["23 Nov 2008", "Citigroup's second rescue", "A further $20 billion and a government guarantee on about $306 billion of assets."],
-  ["25 Feb 2009", "The Treasury names its terms", "New government capital will be preferred shares that convert into common shares at 10% below the price before 9 February."],
-  ["27 Feb 2009", "Preferred to become common", "The Treasury agrees to swap up to $25 billion of its Citigroup preferred shares for common shares at $3.25, alongside private holders: a stake of about 36%."],
-  ["5–6 Mar 2009", "The lows", "Citigroup closes at $1.02, Bank of America at $3.14."],
-  ["7 May 2009", "Stress test results", "Ten of 19 banks must raise $74.6 billion."],
-  ["2010", "Citigroup stake sold", "The Treasury sells its Citigroup common shares for $31.9 billion, $6.9 billion more than the $25 billion they cost."],
-  ["30 Sep 2023", "The final count", "The Treasury reports $443.5 billion paid out under TARP and $443.1 billion collected, counting the sale of other AIG shares it held."]
- ],
- "note": "Share prices are daily closes from Yahoo Finance. The other entries are from the official documents linked in the text.",
- "source": "US Treasury, Troubled Asset Relief Program",
- "sourceUrl": "https://home.treasury.gov/data/troubled-asset-relief-program"
-}
-```
-
-The [Tepper profile](/research/david-tepper) covers the best-known trade made on this ground.
-
-### Credit default swaps in one paragraph
-
-A **credit default swap (CDS)** is insurance on a bond: the buyer pays a yearly premium, and the seller pays the bond's lost value if the borrower defaults. The [hedge fund primer](/research/hedge-fund-equity-primer) explains it with a worked example. Two points matter here. The premium is a credit spread under another name, so CDS prices show the same fear that bond prices show. And after a default an auction sets what the bonds are worth, which fixes the payout. For Lehman Brothers the auction of 10 October 2008 produced 8.625 cents on the dollar ([New York Fed staff report, May 2009](https://www.newyorkfed.org/medialibrary/media/research/staff_reports/sr372.pdf)), so sellers of protection paid 91.375 cents (calculated here).
-
-## How distressed funds have done as a group
-
-The data firm HFR publishes an index of hedge funds that specialise in distressed and restructuring situations. The chart sets its yearly returns, after fees, beside a high-yield bond fund and an S&P 500 fund.
-
-```figure
-{
- "kind": "bar",
- "title": "Distressed debt funds against high-yield bonds and shares, 2013–2023",
- "sub": "Return per calendar year, percent. HFRI ED: Distressed/Restructuring Index (after fees), the high-yield bond fund HYG and the S&P 500 fund SPY, both with income reinvested.",
- "unit": "%",
- "x": ["2013", "2014", "2015", "2016", "2017", "2018", "2019", "2020", "2021", "2022", "2023"],
- "xName": "Year",
- "series": [
-  {"name": "Distressed funds", "values": [14.05, -1.39, -8.06, 15.15, 6.25, -1.7, 2.94, 11.82, 15.61, -4.27, 7.86]},
-  {"name": "High-yield bond fund", "values": [5.75, 1.89, -5.02, 13.41, 6.07, -2.02, 14.09, 4.47, 3.76, -10.98, 11.54]},
-  {"name": "S&P 500 fund", "values": [32.31, 13.46, 1.23, 12.0, 21.71, -4.57, 31.22, 18.33, 28.73, -18.18, 26.18]}
- ],
- "note": "Over the eleven years the distressed index returned 5.0% a year, the bond fund 3.6% and the share fund 13.6% (calculated here). The index beat the bond fund in seven years and the share fund in three: 2016, 2018 and 2022. Fund returns are calculated here from Yahoo Finance prices.",
- "source": "HFR Media Reference Guide, 9 September 2024; Yahoo Finance",
- "sourceUrl": "https://mondovisione.com/_assets/files/HFR-Media-Reference-Guide-2024.09.09.pdf"
-}
-```
-
-What the record shows:
-
-- **The bad years came when troubled debt kept getting cheaper, and in the first weeks of a panic.** The index lost 1.4% in 2014 and 8.1% in 2015, after the fall in the oil price from mid-2014 spread from energy borrowers to the rest of the distressed market ([Cambridge Associates, Feb 2016](https://publishedresearch.cambridgeassociates.com/wp-content/uploads/2016/02/Tough-Sailing-for-Event-Driven-Strategies.pdf)). It lost 11.1% in the single month of March 2020. It still ended 2020 up 11.8%.
-- **The good years followed a wave of defaults:** 2016, and 2020 to 2021.
-- **2008 and 2009 are missing.** The guide's tables start in 2013. The index's returns for the financial crisis, the largest default wave since 1991, were not found, so the chart leaves out the years that would test the strategy hardest.
-- **Later years.** The index gained 6.1% from January to August 2024. Full-year figures for 2024 to 2026 were not found. HFR's wider event-driven index returned 11.0% in 2025 and 7.0% a year over the ten years to 2025 ([UBS bulletin, Dec 2025](https://www.ubs.com/global/en/assetmanagement/insights/asset-class-perspectives/hedge-funds/articles/uga-hf-bulletin-dec-2025.html)).
-
-> [!warn] Confidence: C
-> The index averages returns that funds choose to report, and funds that fail stop reporting. Eleven years with one mild default wave is a short test of a strategy that depends on default waves. The famous distressed records are exceptions to this average.
-
-## Private credit
-
-**Private credit** is lending by funds instead of banks, in loans that are not traded. The main containers are private debt funds for institutions and **business development companies** (BDCs), a type of fund created by a law of 21 October 1980 that must keep at least 70% of its assets in private or thinly traded US companies and similar holdings ([Investment Company Act, section 55](https://www.law.cornell.edu/uscode/text/15/80a-54)).
-
-**Growth.** The assets of private credit funds grew from about $350 billion in 2012 to more than $2.6 trillion in 2025, which is 7.4 times, or about 17% a year (calculated here). They held about $1.5 trillion of loans to US businesses, about 6% of the debt of non-financial businesses, up from about 1% in 2012. The Federal Reserve added the sector to its national accounts for the first time in September 2026 ([Financial Stability Report, Nov 2026](https://www.federalreserve.gov/publications/files/financial-stability-report-20261113.pdf)).
-**The debates.**
-
-- **Valuation.** The loans rarely trade, so funds value them with models, often once a quarter. The International Monetary Fund noted that private credit showed smaller markdowns in stress than traded loans to stronger companies ([IMF, 8 Apr 2024](https://www.imf.org/en/Blogs/Articles/2024/04/08/fast-growing-USD2-trillion-private-credit-market-warrants-closer-watch)). A price that does not move is not proof of low risk.
-- **Borrowers under strain.** The IMF estimated in 2024 that more than a third of borrowers had interest costs above their current earnings. The Federal Reserve reported in November 2026 that the default rate on private credit loans had risen to the upper end of its short history, with elevated use of **payment-in-kind** (interest added to the loan instead of paid in cash).
-- **Withdrawals.** Funds sold to individuals promise limited withdrawals from loans that cannot be sold. In April 2026 a Barings fund limited withdrawals to 5% after investors asked for 11.3% of its shares, and Moody's changed its outlook for US business development companies from stable to negative ([Bloomberg, 6 Apr 2026](https://www.bloomberg.com/news/articles/2026-04-06/barings-private-credit-fund-caps-redemptions-after-11-requested); [Bloomberg, 7 Apr 2026](https://www.bloomberg.com/news/articles/2026-04-07/private-credit-exodus-turns-moody-s-outlook-on-bdcs-to-negative)). The Federal Reserve wrote in November that requests at non-traded BDCs were trending lower but still elevated, with money flowing out on balance.
-- **Lending that was hard to see.** The car-parts maker First Brands filed for bankruptcy in September 2025. US prosecutors allege that invoices were inflated, the same assets were pledged to more than one lender and liabilities were hidden. The founder and his brother were indicted in January 2026 and have pleaded not guilty ([US Attorney's release, 29 Jan 2026](https://www.irs.gov/compliance/criminal-investigation/first-brands-executives-charged-with-multibillion-dollar-fraud); [Nelson Mullins, 3 Sep 2026](https://www.nelsonmullins.com/insights/blogs/red-zone/bankruptcy-litigation/first-brands-after-conversion-what-the-collapse-actually-teaches-lenders-and-trade-creditors)).
-- **The official view** is watchful and not alarmed. The IMF wrote in 2024 that immediate risks "appear to be limited".
-
-```figure
-{
- "kind": "timeline",
- "title": "Private credit under scrutiny, 2024–2026",
- "events": [
-  ["8 Apr 2024", "IMF asks for closer watch", "A $2.1 trillion market worldwide, three quarters of it in the United States, with loans valued by model."],
-  ["Sep 2025", "First Brands and Tricolor fail", "A car-parts maker and a car lender go bankrupt in the same month. US prosecutors later put First Brands' liabilities at more than $9 billion."],
-  ["29 Jan 2026", "Charges at First Brands", "The founder and his brother are indicted on fraud and money laundering conspiracy charges. Both plead not guilty. A third man had pleaded guilty three days earlier."],
-  ["Apr 2026", "A cap and a negative outlook", "A Barings fund limits withdrawals to 5% after requests for 11.3%. Moody's changes its outlook for US business development companies to negative."],
-  ["1 Sep 2026", "First Brands is liquidated", "The court rejects the company's plan and converts the Chapter 11 cases to Chapter 7."],
-  ["13 Nov 2026", "Fed report", "Private credit default rate at the upper end of its short history; withdrawal requests lower but elevated."]
- ],
- "note": "The indictments are charges, not convictions. Both defendants have pleaded not guilty, and no trial outcome was found. The April 2026 entries rest on the headlines and summaries of two Bloomberg reports.",
- "source": "IMF; US Attorney's Office, Southern District of New York; Bloomberg; Federal Reserve",
- "sourceUrl": "https://www.federalreserve.gov/publications/files/financial-stability-report-20261113.pdf"
-}
-```
-
-One more item from the same Fed report: debt issued to pay for artificial intelligence computing passed $680 billion in the first ten months of 2026, against $130 billion in all of 2023. Part of it is in private credit, where it is harder to count.
-
-## What an individual can and cannot reach
-
-**Within reach: funds.** US mutual funds that specialise in high-yield bonds hold about $290 billion ([Financial Stability Report, Nov 2026](https://www.federalreserve.gov/publications/files/financial-stability-report-20261113.pdf)). Two of the best-known exchange-traded funds (ETFs) in the area are HYG and JNK.
-
-| | HYG | JNK |
-|---|---|---|
-| Manager | iShares | State Street |
-| Assets, late Nov 2026 | $17.2 billion | $6.1 billion |
-| Yearly fee | 0.49% | 0.40% |
-| Bonds held | 1,331 | 1,168 |
-| Quoted yield of the bonds | 8.25% | 8.66% |
-| Duration | 3.15 years | 3.33 years |
-
-Sources: [iShares](https://www.ishares.com/us/products/239565/ishares-iboxx-high-yield-corporate-bond-etf) and [State Street](https://www.ssga.com/us/en/intermediary/etfs/spdr-bloomberg-high-yield-bond-etf-jnk), 25 to 27 November 2026. The two managers define the quoted yield slightly differently. Duration (the sensitivity of the price to interest rates) is explained in the macro primer. HYG held 60% in BB, 32% in B and 7% in CCC bonds.
-
-In a falling stock market a high-yield fund has behaved like a milder share fund, not like cash.
-
-```figure
-{
- "kind": "bar",
- "title": "High-yield bond funds in three stock market falls",
- "sub": "Largest fall from a high to a low, percent, on daily closing prices with income reinvested",
- "unit": "%",
- "x": ["2007–09", "2020", "2022"],
- "series": [
-  {"name": "HYG", "values": [-34.2, -22.0, -15.8]},
-  {"name": "JNK", "values": [-38.5, -22.9, -16.7]},
-  {"name": "S&P 500 fund (SPY)", "values": [-55.2, -33.7, -24.5]}
- ],
- "labels": "all",
- "note": "Calculated here. In each fall the bond funds lost about two thirds of what shares lost. HYG took from September 2007 to December 2009 to return to its old high; in 2020 it took until November; after 2022 it took until March 2024. On price alone, without the interest, HYG fell 41.9% in 2007–09. A fund of investment-grade bonds (LQD) fell 21.5% in 2008 and 25.0% from September 2021 to October 2022, when interest rates rose.",
- "source": "Yahoo Finance, adjusted daily closes",
- "sourceUrl": "https://finance.yahoo.com/quote/HYG/history/"
-}
-```
-
-Over the eighteen calendar years 2008 to 2025 HYG returned 5.1% a year and the S&P 500 fund 11.0% a year. HYG lost money in four of those years: 17.6% in 2008, 5.0% in 2015, 2.0% in 2018 and 11.0% in 2022 (calculated here from Yahoo Finance prices). A fund's quoted yield is what the bonds pay if none defaults. The return is what is left after the ones that do.
-
-The SEC adds a warning: if many investors sell a bond fund at once, the fund may have to sell bonds at a loss ([SEC bulletin](https://www.sec.gov/files/ib_high-yield.pdf)).
-
-```figure
-{
- "kind": "compare",
- "title": "Credit: what an individual can and cannot buy",
- "cols": [
-  {
-   "title": "Within reach",
-   "tag": "A brokerage account",
-   "items": [
-    "High-yield and investment-grade bond ETFs and mutual funds",
-    "Listed business development companies, which hold private loans",
-    "Single bonds of healthy companies, at a dealer's mark-up",
-    "Shares of companies after they leave bankruptcy",
-    "Free data: spreads, default studies, court filings, bond trade prices"
-   ]
-  },
-  {
-   "title": "Out of reach",
-   "tag": "Institutions only",
-   "items": [
-    "Most distressed bonds: sold under a rule for buyers with $100 million of securities",
-    "Leveraged loans and debtor-in-possession loans",
-    "Bankruptcy claims bought from suppliers",
-    "A seat on a creditors' committee, or a blocking position",
-    "Credit default swaps"
-   ]
-  }
- ],
- "note": "Rule 144A lets unregistered securities be resold only to qualified institutional buyers: institutions that own and invest at least $100 million of securities. Corporate bonds trade between dealers, not on an exchange, and FINRA publishes the trade prices.",
- "source": "SEC Rule 144A; FINRA",
- "sourceUrl": "https://www.law.cornell.edu/cfr/text/17/230.144A"
-}
-```
-
-A bankruptcy claim is bought privately from a supplier or lender, in large pieces, and so is most distressed debt. What an individual could buy in the Frontier case was the new shares, from May 2021, after the debts had been cut.
-
-## What share traders can take from credit
-
-### Spreads as a gauge for the whole market
-
-A common claim is that credit "leads" shares: that spreads widen before the stock market falls. The table tests it on four falls, using the Fed's monthly GZ spread and daily closes of the S&P 500 (calculated here; S&P 500 from Yahoo Finance).
-
-| Fall in shares | Spread low before | S&P 500 high | Spread peak | S&P 500 low | Which turned first |
-|---|---|---|---|---|---|
-| 2000–02 (−49%) | Apr 1999, 1.61 | 24 Mar 2000 | Oct 2002, 4.35 | 9 Oct 2002 | Credit at the top, by about a year. Together at the low. |
-| 2007–09 (−57%) | May 2007, 1.47 | 9 Oct 2007 | Nov 2008, 7.84 | 9 Mar 2009 | Credit: by five months at the top, by four at the low. |
-| 2020 (−34%) | Dec 2019, 1.49 | 19 Feb 2020 | Mar 2020, 3.82 | 23 Mar 2020 | Neither. Both turned in the same weeks. |
-| 2022 (−25%) | Jun 2021, 1.18 | 3 Jan 2022 | Jun 2022, 1.94 | 12 Oct 2022 | Together at the top. Credit by four months at the low. |
-
-The detail behind each row:
-
-- **2000.** The spread had risen from 1.61 to 2.47 points by March 2000, while the S&P 500 was still climbing to its high.
-- **2007.** The spread jumped from 1.47 in May to 2.14 in July. The S&P 500 made its high on 9 October.
-- **2020.** The spread was 1.49 in December 2019 and 1.66 in January. Nothing in it warned of February.
-- **2022.** The spread was 1.25 in December 2021, close to its low. Investment-grade bonds then fell as far as shares (the LQD fund lost 25%), which points to rising interest rates and not to fear of default.
-
-```figure
-{
- "kind": "line",
- "title": "2007–2009: credit turned first, both ways",
- "sub": "Gilchrist-Zakrajšek credit spread, percentage points, monthly",
- "unit": "pts",
- "x": ["Jan 07", "Feb 07", "Mar 07", "Apr 07", "May 07", "Jun 07", "Jul 07", "Aug 07", "Sep 07", "Oct 07", "Nov 07", "Dec 07", "Jan 08", "Feb 08", "Mar 08", "Apr 08", "May 08", "Jun 08", "Jul 08", "Aug 08", "Sep 08", "Oct 08", "Nov 08", "Dec 08", "Jan 09", "Feb 09", "Mar 09", "Apr 09", "May 09", "Jun 09", "Jul 09", "Aug 09", "Sep 09", "Oct 09", "Nov 09", "Dec 09"],
- "series": [
-  {"name": "Credit spread", "values": [1.5, 1.53, 1.59, 1.56, 1.47, 1.63, 2.14, 2.29, 2.25, 2.19, 2.76, 2.85, 3.27, 3.54, 3.77, 3.27, 3.11, 3.44, 3.67, 3.78, 4.78, 7.14, 7.84, 7.66, 6.39, 6.2, 6.32, 5.42, 4.81, 4.17, 3.56, 3.34, 2.98, 2.86, 2.86, 2.42]}
- ],
- "marks": [["Oct 07", "S&P 500 high, 9 Oct"], ["Mar 09", "S&P 500 low, 9 Mar"]],
- "note": "The spread left its low five months before the S&P 500's high. It peaked in November 2008 and had fallen from 7.84 to 6.32 by the month of the S&P 500's low. The high-yield fund HYG shows the same on daily prices: its low was 20 November 2008, and on 9 March 2009 it closed slightly above that low while the S&P 500 fund was 9% below its own November close.",
- "source": "Federal Reserve Board, excess bond premium data file; Yahoo Finance",
+ "kind": "custom",
+ "module": "credit-primer-alarm",
+ "title": "Set the alarm yourself",
+ "sub": "Credit spread, percentage points, January 1973 to November 2026. Red bands: falls of the S&P 500 of 15% or more.",
+ "height": 640,
+ "alt": "The credit spread since 1973 with fifteen big falls of the share market. With the light set at half a point it came on 16 times. Three of those were followed by a further fall of 15% within a year. It was on at the top of two of fourteen falls, 2000 and 2007, and never came on in five.",
+ "table": {"head": ["Rise that lights it", "Times it came on", "Further fall of 15% within a year", "On at the top, of 14", "Never on, of 14"], "rows": [["0.30 points", "16", "4", "4", "3"], ["0.40", "17", "5", "4", "4"], ["0.50", "16", "3", "2", "5"], ["0.75", "11", "3", "1", "7"], ["1.00", "9", "3", "0", "10"]]},
+ "data": {},
+ "note": "A rule run on old data, in a file that is revised every month. A new alarm needs six dark months before it. A fall ends when the index has closed 25% above its low. The fall of 1973 began before the light could be tested. Prices without dividends.",
+ "source": "Federal Reserve Board, excess bond premium file, read 26 December 2026; Yahoo Finance; calculated here",
  "sourceUrl": "https://www.federalreserve.gov/econres/notes/feds-notes/ebp_csv.csv"
 }
 ```
 
-Daily prices of the high-yield funds give the same split for the recent falls (calculated here from Yahoo Finance):
+The light came on 16 times. Three times shares fell another 15% within a year. That is 19%, and for a month picked at random it is also 19%.
 
-- **2020:** HYG's high was 13 February and the S&P 500 fund's 19 February. Both made their low on 23 March.
-- **2022:** highs on 27 December 2021 and 3 January 2022; lows on 27 September and 12 October.
-- **2025:** the S&P 500 fund peaked on 19 February, HYG on 28 February, after shares. Both made their low on 8 April. The high-yield spread was 2.68 points at the S&P 500's high and reached 4.61 on 7 April ([FRED](https://fred.stlouisfed.org/data/BAMLH0A0HYM2.txt)).
-- **Autumn 2026:** HYG's high was 25 August. The spread rose from 2.60 points on 28 August to 3.12 on 30 September. The S&P 500 made its high on 6 October and was 11.6% lower by 20 November. Here credit turned about six weeks first.
+Turn the dial and the count moves. Half a point was not fixed in advance: several settings were tried on the same history, and this one gives fewer hits than its neighbours. At 0.45 points it is 5 of 16. Counting every lit month, 30% were followed by such a fall, against 16% of the dark ones, but they come in long blocks from the same few crises. So few cases cannot tell a weak signal from none. This is history, and no signal to trade on.
 
-> [!take] What the evidence supports
-> - Credit led shares in 2000 and 2007. Both falls began with borrowers: 5.6% of high-yield issuers had already defaulted in 1999, and the mortgage crisis began in 2007. Credit also gave weeks of notice in autumn 2026.
-> - It gave no notice in 2020 (the pandemic), in 2022 (rising interest rates) or in 2025 (a sudden shock, with spreads near a three-year low four weeks before the high in shares).
-> - At the lows, credit stopped getting worse before shares did in 2008–09 and in 2022.
-> - Six episodes is a small sample. Widening spreads have been a reason to look harder. Quiet spreads have not been an all-clear.
+It was on at the top in 2000 and 2007. It had come on about a month before the first and ten weeks before the second, and those became the two deepest falls of the fourteen. In 1987, 1990 and 2010 the spread was at its lowest in a year in the very month shares peaked. In 2020 and 2022 the light came on when most of the fall was over. In 2025 it never came on.
 
-The research agrees with the modest version. Gilchrist and Zakrajšek found that the part of the spread not explained by expected defaults is followed by weaker economic activity and lower asset prices ([American Economic Review, 2012](https://ideas.repec.org/a/aea/aecrev/v102y2012i4p1692-1720.html)).
+Nine of the 16 alarms rang when shares were already at least 10% down. A year after an alarm shares were higher in 12 of 16 cases, by 16% on average, give or take 4.5. The average for any month was 10%, so that is no proof of anything. Nothing in it supports selling because of the light.
 
-### A company's own bonds
+What the light does describe is the weather. In lit months the S&P 500 moved a median of 4.8% over the following month, up or down. In dark months it was 2.4%.
 
-The same question for one company has a mixed answer.
+And today? In May 2026 the spread was 0.83 points, the lowest since 1984. By November it had risen to 1.08. That is half the way to an alarm. By 15 December the S&P 500 had fallen 11.8% from its October high, and the light, on the last reading, was dark. By 24 December shares had won back more than half of that.
 
-- A study of hourly high-yield bond prices found that shares "do not lead bonds", and that both take in earnings news quickly ([Hotchkiss and Ronen, 2002](https://ideas.repec.org/a/oup/rfinst/v15y2002i5p1325-1354.html)).
-- A study of 2000 to 2002 found the opposite order: share returns led changes in CDS and bond spreads ([Norden and Weber, 2009](https://ideas.repec.org/a/bla/eufman/v15y2009i3p529-562.html)).
-- CDS prices moved before shares in one case: ahead of bad news, at companies with many lending banks. The authors read it as lenders hedging on private information ([Acharya and Johnson, 2007](https://ideas.repec.org/a/eee/jfinec/v84y2007i1p110-141.html)).
+> [!evidence] The limits of this test, the misses one by one, and what research says
+> - **The file is kinder than life.** It is revised every month and appears with a delay. It was first published in 2016. Nobody could have used it in 1974 or 2000 in this form. Acting one month later, to allow for the delay, leaves 3 of 16 alarms and 2 of 14 tops.
+> - **The rule was chosen for this note, and so were its numbers, after looking at the data.** With 0.30 to 1.00 points there are 9 to 17 alarms, 3 to 5 are followed by a further fall of 15%, and the light is on at 0 to 4 of the 14 tops. One year is also a short window. The alarm of February 2000 counts as a miss, although shares stood 43% lower in October 2002. One of the extra tops, February 2020, counts a month-end reading taken after the fall had begun.
+> - **The sample is small.** Fourteen falls and 16 alarms cannot separate a weak signal from none. The 125 lit months, at 30%, are not 125 separate cases.
+> - **Why the misses.** The light was dark at the top in 1976, two falls of 1980, 1987, 1990, 1998, 2010, 2011, 2018, 2020, 2022 and 2025. A crash inside the share market (1987), a pandemic (2020), rising interest rates (2022) and a tariff shock (2025) did not begin with borrowers. Before the falls of 2000 and 2007 lenders were already worried: the spread rose from 1.35 points in July 1998 to 2.12 in February 2000, and the mortgage crisis was under way by the summer of 2007.
+> - **At the bottom credit was sometimes earlier.** The spread peaked in November 2008, four months before shares made their low, and in June 2022, four months before the last low.
+> - **A quicker clock gives no clear answer either.** From June 2007 to December 2026 there were 558 days on which the S&P 500 fund was above its 50-day average while junk bonds were weak against Treasuries of similar length. Over the next 20 trading days shares lost 0.2% on average, give or take 0.9. On days when both were strong they gained 0.9%, give or take 0.3. The difference points the way the saying does and is within chance.
+> - **The published case for spreads is about the economy.** Gilchrist and Zakrajšek found that the part of the spread not explained by expected defaults is followed by weaker activity and lower asset prices ([2012](https://ideas.repec.org/a/aea/aecrev/v102y2012i4p1692-1720.html)).
+> - **Any claim about "record" spreads needs its index named.** The free history of the best-known junk index now covers three years. Its older peaks could not be checked here.
 
-So the bonds are no faster on ordinary news. Their use is different. The price of a company's debt states, in public, how much the lenders expect to get back, and the shares rank below every lender. Frontier's debt was valued at 69 cents on the dollar at the end of 2019 and 58 cents three months later. Unsecured bonds far below face value say that the layer above the shares is not expected to be paid in full. Frontier's shares were removed from Nasdaq ten days after the filing, to trade over the counter instead ([8-K, 17 Apr 2020](https://www.sec.gov/Archives/edgar/data/20520/000114036120009130/brhc10011071-8k.htm)). In the plan they received nothing.
+> [!more] What a junk-bond fund did in the big falls
+> High-yield funds behaved like milder share funds. With income included, HYG fell 34% in 2007 to 2009, 22% in 2020, 16% in 2022 and 5% in 2025. The S&P 500 fund fell 55%, 34%, 24% and 19%. In the first three the bond fund lost about two thirds as much. A fund of investment-grade bonds (LQD) lost 25% from 2021 to 2022, when interest rates rose (Yahoo Finance prices, calculated here). In autumn 2026 HYG made its high on 25 August, six weeks before the S&P 500, and has fallen only 3% since at worst.
 
-Corporate bond trades are reported to FINRA (the brokers' regulator), which publishes them ([FINRA](https://www.finra.org/investors/investing/investment-products/bonds)).
+## For one troubled company, the lenders have sometimes known first
 
-## What carries over
+So the share market as a whole gets little warning. One company is another matter, because its lenders see things its shareholders do not. A bank in a loan syndicate receives private monthly figures.
 
-### Investing (years)
+Two finance professors compared the prices of such loans with the shares of the same companies from 1998 to 2015. Shares of companies whose loans had just risen went on to beat those whose loans had just fallen, [by about 2% in the next month](https://aeaweb.org/conference/2018/preliminary/paper/n8QS3R8a), before trading costs. The loan prices were printed every week in the Wall Street Journal, and it made no difference. The effect vanished in shares held by funds that also traded loans ([published version](https://ideas.repec.org/a/oup/rfinst/v33y2020i8p3766-3803..html)).
 
-- **A bond fund is not a place to hide.** High-yield funds lost a third in 2007–09 and more than a fifth in under six weeks in 2020. An investment-grade fund lost a quarter in 2021–22. For an investor adding to index funds on a schedule, the risk in a credit fund is smaller than in shares and of the same kind.
-- **Yield is not return.** The gap is defaults and falling prices. HYG's 5.1% a year over eighteen years is the measured result of holding bonds whose promised yield was higher.
-- **Wide spreads have marked the months near lows.** The three spread peaks since 1996 fell in October 2002, November 2008 and March 2020. Each was within four months of the low in shares. A scheduled buyer who kept buying through those months bought near the bottom. Three cases is a small sample.
+A second study looked at company results. After an earnings report, the reaction of the bonds told something about the share over the [following 60 days](https://www.fa-mag.com/news/bond-investors-smarter-than-stock-pickers--study-finds-33945.html). The effect came from [junk-rated companies](https://ideas.repec.org/a/eee/jaecon/v64y2017i1p167-182.html), and it was stronger where the bonds trade often.
 
-### Swing trading (days to weeks)
+On ordinary news the bonds are no faster. One study of junk bonds found neither market ahead, and [another found shares ahead](https://ideas.repec.org/a/bla/eufman/v15y2009i3p529-562.html). All of this rests on data that end in 2015 or before. No test of the years since was found.
 
-- **A market-wide filter that is free and daily.** The high-yield spread and the price of HYG against SPY are public. In 2007 and in autumn 2026 they weakened while share indexes still made highs. A swing trader who buys pullbacks in leading shares could test whether results differ when credit is weakening.
-- **A check on single names.** For a heavily indebted company, the bond price is a second opinion on a chart setup. Unsecured bonds at 60 cents mean the lenders ahead of the shareholders do not expect to be repaid in full.
-- **Event risk has a shape.** A share trading just under a cash bid has $2 of upside and $10 of downside, and the one large move left is the gap if the deal breaks. The same shape applies to any position held into a court ruling or a vote.
+There is a simpler use that needs no speed. The price of the debt says in public where lenders expect the money to end. A share can only be worth something if everyone ahead of it is paid. At 38 cents on the bonds, a buyer of the share is betting that the lenders are wrong by more than $6 billion.
 
-> [!test] Two hypotheses to check
-> - In a swing trade history, breakout and pullback entries taken when HYG was below its 50-day average had a lower win rate and a lower average R (profit as a multiple of the amount risked) than entries taken when it was above.
-> - Among shares that gapped down more than 10% on earnings, companies with high-yield ratings kept falling over the next ten days more often than investment-grade companies.
+**They can be wrong.** Hertz filed for bankruptcy in May 2020. Some of its bonds had averaged [under 10 cents](https://www.bloomberg.com/opinion/articles/2021-04-22/how-left-for-dead-hertz-bonds-returned-1-000) early that month. Its shares went from $0.40 on 26 May to [$5.53 two weeks later](https://lawreview.uchicago.edu/online-archive/hertz-maneuver-and-limits-bankruptcy-law), which many commentators called irrational. Then people travelled again, and rival investors bid for the company. The winning plan paid the bonds in full and gave shareholders [about $8 a share](https://www.businesslive.co.za/bd/companies/2021-06-30-hertz-set-to-soar-as-it-leaves-bankruptcy-behind/) in cash, new stock and rights.
 
-### Day trading (minutes to hours)
+The queue still held. Shareholders were paid because everyone before them had been. When it turned out that the bond holders were owed more interest, the courts made Hertz pay [over $320 million more](https://www.ttnews.com/articles/hertz-supreme-court-bid-loss), a ruling the Supreme Court left standing in January 2026.
 
-- **Credit moves slowly and says little intraday.** Spreads are daily numbers. Their use to a day trader is as a setting for the day, not as a signal inside it. When spreads were jumping, the S&P 500 fund's average daily range was 6.5% of its price (9 to 23 March 2020) and 6.1% (3 to 10 April 2025), against 0.8% and 1.0% in the Januaries before (calculated here from Yahoo Finance). With a stop placed in proportion to the range, a fixed risk unit (1R) buys about a sixth to an eighth as many shares.
-- **Shares of bankrupt companies are a different instrument.** They can keep trading during a Chapter 11 case, as Frontier's did. The queue says what they are: a claim that ranks below every lender, in a process whose plan may cancel them. A 5-minute opening range breakout in such a share is a trade in an option on the court's valuation.
+> [!evidence] The studies side by side, and where to find a bond's price
+> | Study | Data | Who moved first |
+> |---|---|---|
+> | [Hotchkiss and Ronen, 2002](https://ideas.repec.org/a/oup/rfinst/v15y2002i5p1325-1354.html) | hourly prices of junk bonds | Neither. Both took in earnings news quickly |
+> | [Norden and Weber, 2009](https://ideas.repec.org/a/bla/eufman/v15y2009i3p529-562.html) | shares, bonds and default swaps, 2000 to 2002 | Shares |
+> | [Acharya and Johnson, 2007](https://ideas.repec.org/a/eee/jfinec/v84y2007i1p110-141.html) | default swaps and shares | Swaps, before bad news, at companies with many bank lenders |
+> | [Even-Tov, 2017](https://ideas.repec.org/a/eee/jaecon/v64y2017i1p167-182.html) | bonds and shares after earnings, 2005 to 2014 | Bonds, for junk-rated companies with liquid bonds |
+> | [Addoum and Murfin, 2020](https://ideas.repec.org/a/oup/rfinst/v33y2020i8p3766-3803..html) | syndicated loans and shares, 1998 to 2015 | Loans, by about a month |
+>
+> The figure of 2% a month for the loan study is from a 2017 draft: 2.1% to 2.3% with every share counted equally, 1.4% to 1.6% weighted by size, and above 1% in the weaker second half of the sample. The portfolio changed 81% of its shares each month. A round trip that costs 0.44% is enough to blur the size-weighted result.
+>
+> **Prices.** Trades in American corporate bonds are reported to FINRA, the brokers' regulator, which [shows them free of charge](https://www.finra.org/investors/investing/investment-products/bonds). Loan prices are sold by data firms. A bond trades rarely, so check the date of the last trade and its size. Compare bonds of the same rank.
+>
+> **Other shareholders who were paid.** American Airlines, General Growth Properties and PG&E are the usual examples (University of Chicago Law Review, above). They are remembered because they are rare.
 
-> [!test] Two hypotheses to check
-> - In a day trade history, results in R on days when HYG closed down more than 0.5% the day before differ from results on other days, after allowing for the wider ranges.
-> - Opening range breakouts in shares priced under $5 with unsecured bonds below 50 cents had larger slippage on stops, in R, than breakouts in other shares at the same price.
+> [!more] Banks have a queue too, and in 2009 the government joined it
+> A bank is financed in more layers: deposits, senior bonds, subordinated bonds, preferred shares, ordinary shares. Regulators ask for a minimum of **capital**, the layers at the bottom that take losses first.
+>
+> - In October 2008 Congress authorised $700 billion for a rescue, the Troubled Asset Relief Program, later cut to $475 billion ([US Treasury](https://home.treasury.gov/data/troubled-asset-relief-program)). About $205 billion went into preferred shares of 707 banks. The government now stood ahead of the ordinary shareholders. A rescue tends to protect the queue from the top down. Shareholders may be wiped out, or **diluted**: so many new shares are issued that the old ones are a smaller part of the bank.
+> - Citigroup was rescued a second time in [November 2008](https://www.federalreserve.gov/newsevents/pressreleases/bcreg20081123a.htm), Bank of America in [January 2009](https://www.federalreserve.gov/newsevents/pressreleases/bcreg20090116a.htm).
+> - On [25 February 2009](https://home.treasury.gov/news/press-releases/tg40) the Treasury named its terms for new capital: preferred shares that a bank could turn into ordinary shares at 10% below the price before 9 February. Two days later it agreed to turn up to $25 billion of its Citigroup preferred shares into ordinary ones [at $3.25](https://home.treasury.gov/news/press-releases/tg41).
+> - Citigroup closed at $1.02 on 5 March and Bank of America at $3.14 on 6 March 2009. The market was pricing the end of the queue at almost nothing.
+> - On 7 May the [stress tests](https://www.federalreserve.gov/newsevents/pressreleases/files/bcreg20090507a1.pdf) put a number on the hole: 10 of 19 banks needed $74.6 billion, $33.9 billion of it at Bank of America. That day its share closed at $13.51.
+> - By September 2023 the Treasury counted $443.5 billion paid out and $443.1 billion collected.
+>
+> For a buyer the question was the usual one, how far down the queue the value reaches. The answer was political. The trade made on this ground is told in the note on [David Tepper](/research/david-tepper).
 
-## What to check before trusting a claim in this area
+> [!more] The cousin of the distressed trade: betting that a takeover closes
+> A buyer offers $50 in cash. The share jumps to $48, because the deal may fail. Someone who buys at $48 makes $2 if it closes and loses $10 if it breaks and the share returns to $38. Nine deals that close and one that fails leave $8. Eight and two lose $4 (an invented example). The price of $48 puts the chance of success at 83%.
+>
+> A study of 4,750 mergers from 1963 to 1998 found about 4% a year above what the risk explains, and a weak point: the strategy ignores the market in normal times and falls with it in sharp declines, like selling insurance against a crash ([Mitchell and Pulvino, 2001](https://ideas.repec.org/a/bla/jfinan/v56y2001i6p2135-2175.html)). **Merger arbitrage** and distressed debt are both called **event-driven** investing. Spin-offs and activists are in the [hedge fund primer](/research/hedge-fund-equity-primer).
 
-1. **The spread used.** Investment grade, high yield and the Fed's blended measure differ by several points. A chart of "credit spreads" that does not name its index cannot be checked.
-2. **The history behind a "record".** FRED now shows three years of the ICE indexes. A record needs a source that holds the full series.
-3. **How recovery is measured.** The trading price a month after default and the final recovery years later are different numbers, and averages hide a range from nothing to payment in full.
-4. **What the default rate counts.** Rates by number of issuers and by dollars differ. S&P counts distressed exchanges as defaults, and they were nearly 60% of the 2024 total.
-5. **Whether the price is a traded price.** Private credit and many distressed positions are valued by model. A smooth return line can mean that nothing was marked down.
-6. **Whose return it is.** A distressed fund index is an average of funds that chose to report. A famous trade is one position. Neither is the return of the strategy.
-7. **Yield against return.** A quoted yield assumes every payment is made.
-8. **The lead-and-lag record.** Credit led shares in 2000 and 2007 and did not in 2020, 2022 and 2025. A chart that shows only the first two leaves out half the record.
-9. **The legal status.** An allegation, an indictment, a plea and a conviction are different things, and a plan proposed is not a plan confirmed.
-10. **The rank of the claim.** For any troubled company the two facts that matter are what is owed ahead of the security and what the business is worth.
+## Private credit is a loan with no price to watch
 
-## Sources
+Everything so far relies on a price that strangers can see. A growing share of lending has none. **Private credit** is money lent by funds directly to companies and then held. American businesses owed such lenders [about $1.5 trillion at the end of 2025](https://www.federalreserve.gov/publications/files/financial-stability-report-20261113.pdf), 6% of the debt of non-financial businesses. In 2012 it was 1%.
 
-Sources are linked after each claim.
+The lender values the loan itself, mostly with a model. Some of these funds are listed as **business development companies**, so there the two opinions can be compared.
 
-- **Primary:** the Federal Reserve's Financial Stability Report of November 2026, its excess bond premium data file and its 2009 stress test results; S&P Global Ratings' default study for 2024 and S&P's LossStats recovery study; Frontier Communications' filings with the SEC; the Bankruptcy Code and the US Courts guide; the US Treasury's pages on TARP and its releases of 25 and 27 February 2009; Citigroup's release of 27 February 2009; the US Attorney's release of 29 January 2026 on First Brands; SEC investor bulletins and Rule 144A; the fund pages of iShares and State Street; HFR's Media Reference Guide of September 2024; the academic papers named in the text.
-- **Secondary:** the IMF's 2024 article on private credit; Altman and Benhenni's summary of their research; the UBS hedge fund bulletin; two Bloomberg reports of April 2026; a law firm's account of the First Brands conversion; a New York Fed staff report on credit default swap auctions.
-- **Calculated for this primer:** bond prices and yields; the expected-loss, capital structure and merger examples; the Frontier figures per $1,000; fund returns and drawdowns from Yahoo Finance prices; the averages of the default and spread series; the lead-and-lag dates.
-- **Limits of this research.** Web search stopped after eight queries, so most of the work rests on documents fetched directly. The ICE high-yield spread before late 2023 is no longer public on FRED; its older peaks are marked as not verified. The distressed fund index was found only for 2013 to August 2024; its returns for 2008 and 2009 are missing. In the text of HFR's 2022 table the row labels are shifted against the numbers; the figures used here were assigned by checking that each row's months compound to its yearly and quarterly totals. Frontier's bond price in 2020 is not a quote: it is worked out from the company's disclosure of the market value of all its debt. S&P's recovery study could not be opened a second time, so its figures stand as first read. Of the private credit events of 2025 and 2026, the April 2026 entries rest on Bloomberg's headlines and summaries; reports of fund withdrawals in late 2025 and of record fundraising in 2026 could not be read at the source and were left out. The lead-and-lag evidence covers six episodes.
+```figure
+{
+ "kind": "tiles",
+ "title": "Two opinions about the same loans",
+ "tiles": [
+  ["96%", "of cost", "where the funds valued their investments in autumn 2026, against 98% a year before"],
+  ["26 of 45", "listed funds", "traded below 70% of the value they reported, at the start of December 2026. At the start of 2025 it was 3."],
+  ["5.8%", "default rate", "Fitch's count for US private credit over the year to November 2026, down from 6.2% a month before"],
+  ["84%", "of those defaults", "were interest postponed or paid with more debt (44%) and loans extended under stress (40%)"]
+ ],
+ "note": "A discount in the share price can reflect fees, borrowed money and fear as well as doubt about the loans.",
+ "source": "Reuters round-up of 24 December 2026, citing Morningstar DBRS and Fitch",
+ "sourceUrl": "https://srnnews.com/private-credit-roundup-as-2026-closes-redemptions-ease-and-loan-stress-rises/"
+}
+```
 
-This is a study of a style of investing. It is not advice to buy or sell anything.
+**Known.** Strain is rising among borrowers. In the third quarter of 2026 loans of $2.7 billion were restructured in private, more than twice the sum of the quarter before, and lenders were expected to recover 51%. Investors have asked for money back faster than funds allow. At one large Apollo fund the requests came to 13.3% of the shares in the fourth quarter, and it pays out 5%. Across four large managers new requests have since fallen for two quarters.
+
+**Not known.** Whether the 96% is right. The shares do not settle it, because most of these funds borrow: where a fund owes as much as its shareholders own, a share at 70% of reported value means a doubt of about 15% on the loans. How these loans behave in a deep recession, because the market was small in the last one. How much the same borrower owes elsewhere. The Federal Reserve added the sector to its national accounts only in September 2026, and calls its record of defaults short.
+
+> [!evidence] First Brands, the withdrawals of 2026 and what officials say
+> - **First Brands**, a maker of car parts, filed for bankruptcy in September 2025. US prosecutors allege that invoices were inflated and the same assets pledged to more than one lender, and put its liabilities above $9 billion. The founder and his brother were indicted in January 2026 and have pleaded not guilty. A third man pleaded guilty ([US Attorney's release](https://www.irs.gov/compliance/criminal-investigation/first-brands-executives-charged-with-multibillion-dollar-fraud)). On 1 September 2026 the case was converted to a liquidation ([Nelson Mullins](https://www.nelsonmullins.com/insights/blogs/red-zone/bankruptcy-litigation/first-brands-after-conversion-what-the-collapse-actually-teaches-lenders-and-trade-creditors)). No trial result was found.
+> - **Withdrawals.** In April 2026 a Barings fund limited them to 5% after requests for 11.3% ([Bloomberg](https://www.bloomberg.com/news/articles/2026-04-06/barings-private-credit-fund-caps-redemptions-after-11-requested), headline), and Moody's lowered its outlook for American business development companies to negative. The bank TD Cowen estimates that new requests at four big managers fell 63% in the third quarter and 10% in the fourth.
+> - **Interest paid with more debt.** This is called **payment-in-kind**. The data firm Octus counted 50 borrowers with $2.9 billion in loans that switched to it in the third quarter of 2026, against 32 with $1.3 billion in the first.
+> - **The official view.** The Federal Reserve's November report says the limits on withdrawals have kept the process orderly. The [IMF](https://www.imf.org/en/Blogs/Articles/2024/04/08/fast-growing-USD2-trillion-private-credit-market-warrants-closer-watch) noted in 2024 that private loans showed smaller markdowns in bad times than traded loans to stronger companies. A price that does not move is no evidence of safety.
+> - **The market's verdict in one number.** A fund of listed business development companies (BIZD) fell 27% in price from the start of 2025 to 24 December 2026. With its large dividends counted it lost 11% (Yahoo Finance, calculated here).
+
+## What carries over: look at the debt behind the share
+
+**Day trading.** Credit says little inside a day. It says something about the size of the swings. When spreads were jumping, the S&P 500 fund's average daily range was 6.5% of its price (9 to 23 March 2020) and 6.1% (3 to 10 April 2025), against 0.8% and 1.0% in the Januaries before. With a stop in proportion to the range, the same money at risk buys about a sixth to an eighth as many shares. A share can go on trading during its company's bankruptcy, as Frontier's and Hertz's did. A court document can end it on any day.
+
+**Swing trading.** A cheap share in a company with heavy debt has a second chart, and it is free to look up. Senior unsecured bonds far below 100 say that the class ahead of the shareholders expects a loss. After an earnings report from a junk-rated company, a bond that falls while the share holds is worth a note in the log. As a filter for the whole market, credit has so far shown no clear advantage.
+
+**Investing.** A junk-bond fund is a milder share fund and no shelter from one. Yield is what is promised, and the return is what arrives. For someone who buys an index on a schedule, the three highest peaks of the spread since 1996 came in October 2002, November 2008 and March 2020, all within four months of the low in shares. Three cases prove nothing, but the light was a poor reason to stop buying.
+
+> [!test] Four things to measure
+> - **The second chart.** For each swing trade in a junk-rated company, note the price of its senior unsecured bonds on the day of entry. Compare the average R of trades with bonds above 90 and below 70. No published number exists to beat.
+> - **After earnings.** Among junk-rated companies, sort by the bond's move in the two days after the report, and follow the share for 60 trading days. The claim to test is Even-Tov's; the data since 2015 are the interesting part.
+> - **The market filter.** Do breakouts taken while HYG is under its 50-day average do worse? For the index itself the gap was 1.1 points over 20 days, within chance. A filter needs to beat that in R, after costs.
+> - **The weather.** Are losses beyond the planned 1R larger in lit months? The index moved twice as much in them, so position size should already have shrunk by half.
+
+> [!evidence] Seven questions for any claim about credit
+> 1. **Which spread?** Investment grade, junk and the Federal Reserve's blend differ by several points.
+> 2. **What was known on the day?** Many series are revised or published late.
+> 3. **Which recovery?** The price a month after default, or the final payment years later?
+> 4. **What counts as a default?** Are swaps agreed out of court included?
+> 5. **Is the price a trade or a model?**
+> 6. **How much stands ahead of this security, and what is the business worth?** For a troubled company these two numbers are most of the answer.
+> 7. **Is it an allegation, a charge, a plea or a conviction?** And is the plan proposed or confirmed?
+
+> [!evidence] Sources, methods and limits
+> - **New in this edition:** the draft plan and sworn statement in Frontier's filing with the California regulator; FINRA's table of what each Frontier note received (its columns run together, and the row for the 11% notes was matched by their two unregistered copies, which show the same cash); a quoted price for the notes; the test of the spread as an alarm; the daily test; default rates from the European supervisors and recoveries from the US bank regulator; the loan and earnings studies; Hertz; the figures on private credit up to 24 December 2026.
+> - **The Frontier plan** quoted here is the draft of May 2020. The court confirmed the final version in August 2020 and it took effect on 30 April 2021. The amounts paid are from the later reports.
+> - **Not opened:** pages that refuse automated readers. The price of 38 cents, Creditflux on the insurance auction, and Bloomberg on Hertz and Barings were read as search extracts or summaries.
+> - **Distressed funds after May 2021:** no yearly returns that may be shown in public were found.
+> - **Not in the test:** costs, taxes, dividends, and any judgment by a person. The rules ran by themselves.
+>
+> This is a study of a style of investing. It is not advice to buy or sell anything.

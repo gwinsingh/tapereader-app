@@ -1,5 +1,0 @@
-BHVN 2022-10-04 # shares exchanged in the sale to Pfizer, a new company took the ticker
-SITC 2024-10-01 # spin-off of Curbline
-EQC 2024-12-09 # liquidating distribution
-CTVA 2026-10-01 # split of the company
-ELME 2026-01-08 # liquidating distribution

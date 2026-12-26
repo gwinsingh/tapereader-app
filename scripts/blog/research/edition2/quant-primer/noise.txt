@@ -1,3 +1,0 @@
-1 tries, rounds 9596 best on old prices, % a year: middle 0.0 tenth/ninetieth -3.5 3.4 | best above zero 50.4% | passes t>2 2.3% | new prices % a year average -0.05 ± 0.08 loses money 50% median win 50 median trades 122
-20 tries, rounds 9589 best on old prices, % a year: middle 4.6 tenth/ninetieth 2.6 7.8 | best above zero 100.0% | passes t>2 20.2% | new prices % a year average -0.01 ± 0.10 loses money 50% median win 54 median trades 151
-200 tries, rounds 956 best on old prices, % a year: middle 6.7 tenth/ninetieth 4.8 9.9 | best above zero 100.0% | passes t>2 44.6% | new prices % a year average -0.16 ± 0.33 loses money 51% median win 57 median trades 118

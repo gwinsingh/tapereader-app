@@ -1,7 +1,0 @@
-as published           trades 5457 | all: run 0.072 half -0.008 | reached 2R 1517 half better 62.0% by 0.92R, worse by -2.26R | median of these: run 1.26 half 1.65
-once                   trades 4611 | all: run 0.049 half -0.026 | reached 2R 1250 half better 62.0% by 0.92R, worse by -2.23R | median of these: run 1.24 half 1.63
-forgive                trades 5457 | all: run 0.141 half 0.050 | reached 2R 1619 half better 62.5% by 0.94R, worse by -2.39R | median of these: run 1.22 half 1.61
-stop=0.08              trades 5457 | all: run 0.070 half 0.027 | reached 2R 1254 half better 61.6% by 0.69R, worse by -1.60R | median of these: run 1.52 half 1.77
-cost=0.003             trades 5457 | all: run -0.023 half -0.100 | reached 2R 1446 half better 61.9% by 0.91R, worse by -2.24R | median of these: run 1.25 half 1.61
-all                    trades 18538 | all: run 0.046 half -0.011 | reached 2R 5212 half better 63.1% by 0.88R, worse by -2.06R | median of these: run 1.25 half 1.65
-all forgive            trades 18538 | all: run 0.122 half 0.059 | reached 2R 5653 half better 63.7% by 0.92R, worse by -2.18R | median of these: run 1.20 half 1.61

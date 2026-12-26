@@ -1,8 +1,0 @@
-2% stop first -0.412R 19.8% | forgiven 0.002R 36.0%
-3% stop first -0.208R 26.6% | forgiven 0.024R 35.1%
-4% stop first -0.107R 29.9% | forgiven 0.023R 34.5%
-5% stop first -0.035R 32.0% | forgiven 0.044R 34.7%
-6% stop first 0.017R 33.4% | forgiven 0.066R 35.0%
-8% stop first 0.065R 33.2% | forgiven 0.084R 33.9%
-10% stop first 0.103R 31.8% | forgiven 0.110R 32.1%
-mean daily range of these stocks before entry, median 3.01 quartiles 2.26 4.18
