@@ -1,0 +1,17 @@
+// Fair odds: for the distance to the stop of every signal, how often does ANY day of the index reach +10% (close) before that stop (intraday low)?
+const {run,load}=require("./ftd.js");const med=a=>{a=a.slice().sort((p,q)=>p-q);return a[Math.floor(a.length/2)]},avg=a=>a.reduce((x,y)=>x+y,0)/a.length;
+for(const s of ["GSPC","IXIC"]){const b=load(s),from=s==="GSPC"?"1950-01-04":"1984-10-12",st=b.findIndex(x=>x[0]>=from);
+ const memo={};const odds=(r,filter)=>{const R=Math.round(r*2)/2,k=R+(filter?"c":"");if(memo[k])return memo[k];let w=0,n=0,hi=b[st][4];for(let i=st;i<b.length;i+=3){hi=Math.max(hi*0.99985,b[i][4]);if(filter&&b[i][4]>hi*0.92)continue;const e=b[i][4];for(let j=i+1;j<b.length;j++){if(b[j][3]<e*(1-R/100)){n++;break;}if(b[j][4]>=e*1.1){n++;w++;break;}}}return memo[k]=w/n;};
+ for(const th of [1,1.25,1.7,2]){const e=run(b,{th,from}),sg=[].concat(...e.map(x=>x.signals)).filter(x=>x.res!=="open"),h=sg.filter(x=>x.res==="held");
+  // share of the whole rise already gone: low -> highest close before the next 10% fall (or today)
+  const share=e.filter(x=>x.signals.length&&x.signals[x.signals.length-1].res==="held").map(x=>{const g=x.signals[x.signals.length-1],L=b[g.lo][3];let hi=g.i;for(let j=g.i;j<b.length;j++){if(b[j][4]>b[hi][4])hi=j;if(b[j][4]<=b[hi][4]*0.9)break;}return {sh:(b[g.i][4]-L)/(b[hi][4]-L)*100,rise:(b[hi][4]/b[g.i][4]-1)*100,days:g.i-g.lo};});
+  const f=sg.filter(x=>x.res==="failed");
+  console.log(s,th,"held",h.length,"of",sg.length,(100*h.length/sg.length).toFixed(1),"| any day same distances",(100*avg(sg.map(x=>odds(x.risk)))).toFixed(1),"| any day when 8%+ below high",(100*avg(sg.map(x=>odds(x.risk,true)))).toFixed(1),"| med loss of failed",med(f.map(x=>x.risk)).toFixed(1),"med sessions to fail",med(f.map(x=>x.end-x.i)),"to win",med(h.map(x=>x.end-x.i)),"| share of rise gone med",med(share.map(x=>x.sh)).toFixed(0),"rise after med",med(share.map(x=>x.rise)).toFixed(0),"sessions after low",med(share.map(x=>x.days)),"| max false in a row",Math.max(...e.map(x=>x.signals.filter(y=>y.res==="failed").length)));
+  if(th===1.25){const c={};e.forEach(x=>{const k=x.signals.filter(y=>y.res==="failed").length;c[k]=(c[k]||0)+1});console.log("  false signals per correction",JSON.stringify(c),"day-4-7 vs later held:",[[4,7],[8,12],[13,999]].map(([p,q])=>{const z=sg.filter(x=>x.day>=p&&x.day<=q);return p+"+:"+z.filter(x=>x.res==="held").length+"/"+z.length}).join(" "));
+   const above=sg.map(x=>{let q=0;for(let k=x.i-49;k<=x.i;k++)q+=b[k][4];return [b[x.i][4]>q/50,x.res]});for(const z of [true,false]){const a=above.filter(x=>x[0]===z);console.log("  above 50-day",z,a.filter(x=>x[1]==="held").length+"/"+a.length);}
+   const quick=sg.map(x=>{let d=false;const {counts}=require("./dist.js");return x});
+   // distribution day within 3 sessions after the signal
+   const dd=sg.map(x=>{let d=false;for(let k=x.i+1;k<=x.i+3&&k<b.length;k++)if((b[k][4]/b[k-1][4]-1)*100<=-0.2&&b[k][5]>b[k-1][5])d=true;return [d,x.res]});for(const z of [true,false]){const a=dd.filter(x=>x[0]===z);console.log("  distribution day within 3 sessions",z,a.filter(x=>x[1]==="held").length+"/"+a.length);}
+   // undercut of the signal day's low
+   const un=sg.map(x=>{let k=x.i+1,r="no";for(;k<=x.end;k++)if(b[k][3]<b[x.i][3]){r="yes";break;}return [r,x.res]});for(const z of ["yes","no"]){const a=un.filter(x=>x[0]===z);console.log("  later traded under the signal day's low",z,a.filter(x=>x[1]==="held").length+"/"+a.length);}
+  }}}

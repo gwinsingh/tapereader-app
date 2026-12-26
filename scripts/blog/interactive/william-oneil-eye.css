@@ -1,0 +1,7 @@
+[data-custom="william-oneil-eye"] { position: relative; }
+.woe-top { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; margin: 0 0 8px; font: 500 15px/1.4 var(--sans); color: var(--ink2); font-variant-numeric: tabular-nums; } .woe-top b { color: var(--ink); }
+.woe-pic { position: relative; height: 340px; border-radius: 6px; overflow: hidden; background: #fff; box-shadow: 0 0 0 1px var(--axis); } [data-theme="dark"] .woe-pic { background: #f1f0ec; } .woe-pic canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.woe-say { min-height: 78px; margin: 14px 0 0; font: 400 18px/1.5 var(--serif); color: var(--ink); text-wrap: pretty; } .woe-say b { font-family: var(--sans); font-weight: 700; } .woe-say:focus { outline: none; }
+.woe-btns { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 10px; min-height: 48px; } .woe-btns .ibtn { min-height: 48px; padding: 0 20px; font-size: 16px; }
+.woe-pips { display: flex; gap: 7px; } .woe-pips i { width: 13px; height: 13px; border-radius: 50%; box-sizing: border-box; border: 2px solid var(--axis); } .woe-pips i.y { background: var(--note, var(--accent)); border-color: var(--note, var(--accent)); } .woe-pips i.n { border-color: #c45c28; } .woe-pips i.now { border-color: var(--ink); } [data-theme="dark"] .woe-pips i.n { border-color: #e8925c; }
+@media (max-width: 760px) { .woe-pic { height: 300px; } .woe-say { font-size: 17px; min-height: 104px; } .woe-btns .ibtn { flex: 1 1 0; padding: 0 10px; } }

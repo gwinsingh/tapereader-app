@@ -1,0 +1,4 @@
+// The same with a harder test of "held": 15% and 20% instead of 10%. Any-day odds from every third session, stops rounded to half a point.
+const {run,load}=require("./ftd.js");for(const [s,from] of [["GSPC","1950-01-04"],["IXIC","1984-10-12"]])for(const win of [10,15,20]){const b=load(s),st=b.findIndex(x=>x[0]>=from),e=run(b,{th:1.25,win,from}),g=[].concat(...e.map(x=>x.signals)).filter(x=>x.res!=="open"),h=g.filter(x=>x.res==="held").length,memo={};
+const odds=r=>{const R=Math.round(r*2)/2;if(memo[R])return memo[R];let w=0,n=0;for(let i=st;i<b.length;i+=3){const c=b[i][4];for(let j=i+1;j<b.length;j++){if(b[j][3]<c*(1-R/100)){n++;break;}if(b[j][4]>=c*(1+win/100)){n++;w++;break;}}}return memo[R]=w/n;};
+console.log(s,win,"corrections",e.length,"without a signal",e.filter(x=>x.missed).length,"held",h,"of",g.length,(100*h/g.length).toFixed(1)+"%","any day",(100*g.reduce((a,x)=>a+odds(x.risk),0)/g.length).toFixed(1)+"%");}

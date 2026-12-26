@@ -200,7 +200,7 @@ function resolve(s) {
       return { name: "VWAP", c: "vwap", values: B.map((b) => { if (b[0].slice(0, 10) !== day) { day = b[0].slice(0, 10); pv = 0; vv = 0; } pv += ((b[2] + b[3] + b[4]) / 3) * b[5]; vv += b[5]; return vv ? +(pv / vv).toFixed(dp) : null; }) };
     }
     const vals = (m.k === "ema" ? ema : sma)(warmC, C, m.n).map((v) => (v == null ? null : +v.toFixed(dp)));
-    const c = intraday && m.k === "ema" && [9, 20, 50, 200].indexOf(m.n) >= 0 ? "i" + m.n : palette[Math.min(ranked.indexOf(m), palette.length - 1)];
+    const c = intraday && m.k === "ema" && [9, 20, 50, 200].indexOf(m.n) >= 0 ? "i" + m.n : palette[Math.min(ranked.indexOf(m), palette.length - 1)] + ` w${m.n}`; // w200: second editions colour an average by its length
     return { name: `${m.k.toUpperCase()} ${m.n}`, c, values: vals };
   }).filter((l) => l.values.some((v) => v != null));
 

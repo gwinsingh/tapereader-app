@@ -1,566 +1,513 @@
 ---
-title: "William O'Neil: buy the breakout, cut at 8%, obey the market"
+title: "William O'Neil: his rules protect, they do not predict"
 date: 2026-11-29
+updated: 2026-12-26
+edition: 2
+short: William O'Neil
 tags: [research, profile, trader-styles, momentum, technical]
-summary: O'Neil turned a study of past winning stocks into a complete rule set (CAN SLIM, the pivot, a 7 to 8% loss limit, the follow-through day), but his own returns were never documented, and every fund built on the method that can be measured against the S&P 500 has lagged it.
 series: trader-styles
+summary: William O'Neil turned trading in growth shares into exact rules. This note runs them on 76 years of index data and eleven years of US share prices. His market signal caught every recovery and failed every second time, his favourite pattern, found by computer, did no better than an ordinary day, and the five funds built on his work trailed the index.
+hook: His cup with handle, found by computer, did no better than an ordinary day. His market signal caught every recovery since 1950 and was wrong half the time.
+accent: "#1c4f9c"
+accentDark: "#8fb6f2"
+cover: william-oneil-cover
+coverAlt: On the left, 96 real share prices fall and recover in the shape of a cup with a handle. On the right they fan out from the breakout point. Of these, 17 reach a gain of 20% within 60 sessions, 52 are stopped at a loss of 8%, and 27 do neither.
 vault: Studies/35 Trader Styles/20 Profiles/William O'Neil
 ---
 
-William O'Neil (1933 to 2023) was a Los Angeles stockbroker who studied the charts and accounts of past winning stocks, wrote down what they had in common, and sold the result for sixty years as a newspaper, chart books, institutional research and one very successful book. His method in one line: buy a fast-growing company as its share price breaks out of a base to a new high, in a rising market, and sell at once if it falls 7 to 8%. His own returns rest on his word, and the funds built on his rules have trailed the index. The thing worth taking is the design: every part of a trade has a number attached, so the whole method can be written down and tested.
+> [!short]
+> - After a fall, O'Neil waited for a strong day on rising volume, the follow-through day. Since 1950 this signal has caught **every recovery** of the S&P 500 from a fall of 10%. It was also false **41 times out of 81**, about as often as a purchase on any other day.
+> - His favourite pattern, the cup with handle, gained 20% before losing 8% in **26 of 100** cases. So did purchases on ordinary days. A computer picked the cups, without looking at earnings.
+> - The famous 8% stop did not raise the average result. It cut the worst losses, those of one trade in twenty, **from 35% to 9%**.
+> - Outside the bear market of 2022, no market filter tested here clearly picked better trades. In that bear market the best ones cut the worst losing stretch of a breakout buyer **by more than half**.
+> - Five funds were found that follow his method or his newspaper's lists. **All five trailed the S&P 500.**
+> - What carries over: decide the loss before the purchase, limit what all open trades can lose together, and mark every trade on a chart once a year.
 
-The vocabulary used here (base, pivot, breakout, relative strength, stop, R, expectancy) is explained in the [trading styles primer](/research/trading-styles-primer), which also holds the general evidence on momentum and on stops.
+## He closed his short on the day the market turned
 
-## At a glance
+On Monday evening, 22 October 1962, President Kennedy [told Americans](https://www.archives.gov/milestone-documents/aerial-photograph-of-missiles-in-cuba) that there were Soviet missiles in Cuba. On Tuesday the S&P 500 fell 2.7%. On Wednesday it rose 3.2%, on the heaviest volume of the month.
 
-```figure
-{
- "kind": "tiles",
- "title": "The method in four numbers",
- "tiles": [
-  ["7–8%", "Largest loss allowed on any purchase", "measured from the buy price, no exceptions"],
-  ["20–25%", "Where most gains are taken", "unless the stock makes 20% within three weeks"],
-  ["3 to 1", "Planned gain against planned loss", "breaks even with one winner in four trades"],
-  ["5 or 6", "Days of heavy selling in the index, within four or five weeks, that end the buying", "four or five within two to three weeks in his 2000 primer"]
- ],
- "note": "All four are O'Neil's own published numbers. The figures changed slightly between editions of his book; the text gives each version.",
- "source": "O'Neil, How to Make Money in Stocks, editions of 1988, 2002 and 2009",
- "sourceUrl": "https://archive.org/details/howtomakemoneyin0000onei_v3f7"
-}
-```
+That Wednesday a young Los Angeles stockbroker named William O'Neil ended a bet on falling prices. For an account he managed he had sold 30 borrowed shares of the retailer Korvette at $35.13. He bought them back at $21.88. Six days later the account bought Chrysler. The dates are in a ledger he printed in [his book](https://archive.org/details/howtomakemoneyin0000onei) 26 years later.
 
-| What | Detail |
-|---|---|
-| Markets | US growth stocks, bought; short sales only in bear markets; margin (borrowed money) used |
-| Time frame | Weekly and daily charts for the stock; the daily index chart with volume for the market |
-| Holding time | Days for a loser; weeks to a few months for an ordinary winner; many months for the rare big one |
-| Typical risk per trade | 7 to 8% of the position. With five positions that is 0.8% of capital on the first half-purchase and 1.6% on a full one (calculated here; he never states risk as a share of capital) |
-| Record grade | C. The personal figures are his own account (D). The funds are documented and lagged the index |
-| Method grade | M2 for the stock screen, M3 for the chart patterns, the loss and profit rules and the market rules |
-| Status | Died 28 May 2023, aged 90. The newspaper has belonged to News Corp since 2021; the brokerage remains with the family's holding company |
+His books call such a day a **[follow-through day](def:follow-through)**: a strong rise on growing volume, some days after a low. It says that buying is allowed again. For traders of fast shares it became something like an official answer to the question they all ask: is the market with me?
 
-Grades follow the series: A to D for how well a record is verified; M1 to M4 for how well a method has been tested by outsiders. Sources for the table are given in the sections below.
+This note tests that rule, and the rest of his method, on every case the data hold.
 
-## How he got started
+> [!more] His life in twelve dates
+> - **1933:** born on 25 March in Oklahoma, raised in Texas. Business degree at Southern Methodist University in 1955, then the Air Force ([Bloomberg obituary](https://www.wealthmanagement.com/ria-news/william-j-o-neil-investor-s-business-daily-founder-dies-at-90)).
+> - **1958:** stockbroker at Hayden, Stone in Los Angeles.
+> - **1961:** gives back a year of gains, marks every trade on a chart in red, and writes his first rules for selling.
+> - **1963:** his own broker, William O'Neil + Co., registers with the regulator on 3 December ([FINRA report](https://files.brokercheck.finra.org/firm/firm_894.pdf)). A seat on the New York Stock Exchange follows. His firm says he was then the youngest ever to buy one; no exchange source was found.
+> - **1966:** starts the O'Neil Fund (his firm says 1965). Sold in 1975.
+> - **1972:** Daily Graphs, printed chart books. They became the online service MarketSmith, now MarketSurge.
+> - **1984:** the first issue of Investor's Daily on 9 April. Renamed Investor's Business Daily in 1991.
+> - **1988:** *How to Make Money in Stocks*. Later editions in 1995, 2002 and 2009. More than four million copies, by [his firm's count](https://wjolegacy.williamoneil.com/).
+> - **1992:** a second fund, New USA. Merged into a fund of MFS in 1997.
+> - **2015:** a fund following the newspaper's list of 50 starts trading.
+> - **2021:** News Corp agrees to buy the newspaper for $275m ([release](https://www.sec.gov/Archives/edgar/data/1564708/000156470821000010/release-ibdacquisition.htm)).
+> - **2023:** dies on 28 May, aged 90 ([his newspaper](https://www.investors.com/news/william-oneil-legendary-investor-and-founder-of-investors-business-daily-dies-at-90/)).
 
-O'Neil was born in Oklahoma on 25 March 1933 and raised in Texas. He took a business degree at Southern Methodist University in 1955, served in the Air Force, and in 1958 became a stockbroker at Hayden, Stone & Co. in Los Angeles ([Bloomberg obituary, 30 May 2023](https://www.wealthmanagement.com/ria-news/william-j-o-neil-investor-s-business-daily-founder-dies-at-90)). He died on 28 May 2023, aged 90; the date follows from his newspaper's own obituary, which was republished on the first anniversary, 28 May 2024, and which also mentions the Air Force service ([Investor's Business Daily](https://www.investors.com/news/william-oneil-legendary-investor-and-founder-of-investors-business-daily-dies-at-90/)).
+> [!evidence] Did $5,000 become $200,000? What is known about the first fortune
+> The figure comes from Jack Schwager's introduction to his interview with O'Neil in [Market Wizards](https://archive.org/details/marketwizardsint0000schw) (1989). It names three trades in 1962 and 1963: Korvette sold short, then Chrysler, then Syntex, each time with all the money and with borrowed money on top. The Bloomberg obituary speaks of a 20-fold gain. Nobody has published a brokerage statement.
+>
+> Two books of 1969, [Mayer](https://archive.org/details/newbreedonwallst00maye) and [Kaplan and Welles](https://archive.org/details/moneymanagers00kapl), tell the same sequence and say that the winnings paid for the seat on the exchange. They were written from interviews about six years later, so they repeat his account. The seat is the only outside trace of the money.
+>
+> The ledger in his own book belongs to a small account he managed. It fixes dates and prices: Korvette sold on 28 September 1962 at 35.13 and bought back on 24 October at 21.88; Chrysler bought at 59 and 60.75; Syntex bought on 11 June 1963 at 89.25 and sold on 23 September at 146.13. The lots are 10 to 30 shares and the profits a few hundred dollars. It proves the timing and leaves the fortune unproved.
+>
+> Schwager also writes that O'Neil averaged more than 40% a year for the ten years to 1988. That too rests on O'Neil's word.
 
-He had no teacher in person. By the usual account he learned from books by Gerald Loeb, [Jesse Livermore](/research/jesse-livermore) and Nicolas Darvas, and from charting what the best mutual fund of the day was buying; the account goes back to his interview with Jack Schwager ([Market Wizards, 1989](https://archive.org/details/marketwizardsint0000schw)) and was not checked at the page for this note (not verified).
+## He bought what looked too high, and fixed the loss before the gain
 
-The formative failure came in 1961. By his own account his stock picks rose, he held on, they fell back, and more than a year's work ended about even. He then took a red pen and marked on charts every purchase and sale he had made. The finding was that he knew when to buy and had no rule for selling ([O'Neil, 1988](https://archive.org/details/howtomakemoneyin0000onei)). A journalist who interviewed him a few years later quotes him: "I was able to select stocks well ... but I didn't handle them well" ([Mayer, 1969](https://archive.org/details/newbreedonwallst00maye)). The sum lost is not on record.
+In 1961 O'Neil gave back more than a year of gains. He printed charts of everything he had traded and marked each purchase and sale in red. He had picked well, and he had no rule for selling ([O'Neil, 1988](https://archive.org/details/howtomakemoneyin0000onei)).
 
-The sell rules he wrote after that review were tested at once. In his telling, he was out of the market before the fall of spring 1962, then made what he calls "three back-to-back big winners": a short sale (a sale of borrowed shares, to buy them back cheaper) of the retailer Korvette in late 1962, a purchase of the carmaker Chrysler, and a purchase of the drug maker Syntex in June 1963 with the Chrysler profit, all with savings, borrowed money and full margin (O'Neil, 1988, above).
+The method he built has a number for each step. Find a company whose earnings are growing fast. Wait while its share price rests for some weeks in a **base**, often a round one with a small dip at the right edge: the cup with handle. Buy when the price passes the top of that dip, the [pivot](def:pivot), on heavy volume. Sell if it falls 7 or 8%. Sell most winners when they are up 20 to 25%.
 
-**The sums.** Schwager's introduction says the three trades turned $5,000 into $200,000, forty times the stake (Market Wizards, above). The Bloomberg obituary says he founded his firm "after recording a 20-fold increase in his own account". Nobody verified either figure: no brokerage statement has been published. Two books of profiles published in 1969 tell the same sequence of trades and say the winnings bought a seat on the New York Stock Exchange in early 1964 (Mayer, above; [Kaplan and Welles, 1969](https://archive.org/details/moneymanagers00kapl)). Both books were written from interviews about six years after the trades, so they repeat his account and do not check it. The seat purchase is consistent with a large gain, and it is the only outside trace of the money. The regulator's file confirms the dates alone: his broker-dealer was formed in California on 7 November 1963 and registered with the SEC on 3 December 1963 ([FINRA BrokerCheck report](https://files.brokercheck.finra.org/firm/firm_894.pdf)). His firm says he was then the youngest person to have bought a seat ([memorial site](https://wjolegacy.williamoneil.com/)); no exchange source was found (not verified).
-
-His book does print a dated ledger of those years, for a small account he managed. It shows Korvette sold short on 28 September 1962 at 35 1/8 and bought back on 24 October at 21 7/8, Chrysler bought on 30 October and 1 November at 59 and 60 3/4, and Syntex bought on 11 June 1963 at 89.25 and sold on 23 September at 146.13 (O'Neil, 1988, above; read as search snippets). The lots are 10 to 30 shares. The ledger supports the dates and prices of the story, not the size of his own account.
-
-```figure
-{
- "kind": "timeline",
- "title": "O'Neil's career, 1933–2023",
- "note": "He built a data and publishing business around the method. That business, more than any fund record, is what survives.",
- "events": [
-  ["1933", "Born 25 March in Oklahoma"],
-  ["1958", "Stockbroker at Hayden, Stone in Los Angeles"],
-  ["1961", "Gives back a year's gains", "Marks every trade on a chart and writes his first sell rules."],
-  ["1962–63", "Korvette, Chrysler, Syntex", "By his account $5,000 becomes $200,000. Not documented."],
-  ["1963–64", "William O'Neil + Co. and a seat on the New York Stock Exchange"],
-  ["1966–75", "The O'Neil Fund", "First of all funds in 1967; among the worst in 1969."],
-  ["1972", "Daily Graphs", "Printed chart books, later the online service MarketSmith, now called MarketSurge."],
-  ["1984", "Investor's Daily", "First issue 9 April; renamed Investor's Business Daily in 1991."],
-  ["1988", "How to Make Money in Stocks", "Later editions in 1995, 2002 and 2009."],
-  ["1992–97", "New USA fund", "Sold to MFS in 1997."],
-  ["2015", "The IBD 50 exchange-traded fund starts trading"],
-  ["2021", "News Corp buys the newspaper for $275m", "Announced 25 March 2021."],
-  ["2023", "Dies 28 May, aged 90"]
- ],
- "source": "Bloomberg obituary; the firm's memorial site; News Corp release",
- "sourceUrl": "https://wjolegacy.williamoneil.com/"
-}
-```
-
-**Where the edge came from.** In the 1960s it was data. His firm kept a daily computer file of prices, volume and earnings when few others did, and one of the 1969 profiles is titled after his IBM machine (Kaplan and Welles, above). That edge is gone: the same data sit in every charting program. What is left is analysis (a catalogue of how past winners looked before they rose) and behaviour (buying at new highs and selling small losses, both of which feel wrong). An individual has access to both.
-
-## The method on a chart
-
-The catalogue of past winners is called the model book. The second edition of his book cites 500 winners from 1953 to 1993, the third 600 companies to 2001, and the fourth 1,000 from 1880 to 2009 ([AAII Journal, July 2023](https://www.aaii.com/journal/article/68036-a-tribute-to-william-o-neil-revisiting-the-can-slim-strategy)). From it he drew seven traits, named by the acronym CAN SLIM. The numbers moved between editions.
-
-| Letter | 1988 edition | 2002 and 2009 editions |
-|---|---|---|
-| **C**, current quarterly earnings per share | Up at least 18 to 20% on the year before | The summary keeps 18 to 20%; the chapter asks for 25 to 50% at a minimum, and rising |
-| **A**, annual earnings | Growth over the past five years | 25% or more in each of the last three years, and a return on equity of 17% or more |
-| **N**, something new | A new product, new management or a new condition in the industry; the share at a new high | Same |
-| **S** | Shares outstanding: 95% of past winners had fewer than 25 million | Supply and demand: any size, with strong volume when the price rises |
-| **L**, leader or laggard | Relative strength: past winners averaged a rating of 87 (stronger than 87% of all shares) before their move | Buy only ratings of 80 or more |
-| **I**, institutional sponsorship | At least a few funds as owners | A few good ones, and their number rising |
-| **M**, market direction | The trend of the main indexes | Same, with a stricter confirmation rule (below) |
-
-Sources: the 1988, 2002 and 2009 editions ([1988](https://archive.org/details/howtomakemoneyin0000onei), [2002](https://archive.org/details/howtomakemoneyin00will), [2009](https://archive.org/details/howtomakemoneyin0000onei_v3f7)), read as search snippets, and AAII's reading of the criteria (above).
-
-A share that passes is not bought until its chart forms a **base** and breaks out of it. The base he describes most is the **cup with handle**.
-
-- It follows a prior uptrend: a rise of at least 30% before the base begins (all editions from 1988 to 2009, above).
-- The cup lasts from 7 to 65 weeks, and its usual depth from rim to bottom runs from about 12 to 15% up to 33% (2002 and 2009 editions, above).
-- The **handle** is a short drift down on the right side, in the upper half of the base and above the 10-week average, on shrinking volume. In the editions from 1988 to 2002 it stays within 10 to 15% of its high. A 2000 primer of his says 8 to 12% ([24 Essential Lessons](https://archive.org/details/24essentiallesso00onei)).
-- The **pivot** is the highest price in the handle. His newspaper adds ten cents ([Saito-Chung, 1996](https://archive.org/details/investorsbusines0000sait); the same in its 2013 beginner book).
-
-Two other bases matter. A **flat base** runs sideways for at least five or six weeks and corrects no more than 10 to 15%; it usually follows an earlier breakout. A **double bottom** is a W whose second low undercuts the first; its pivot is the middle peak of the W (2009 edition, above).
-
-What disqualifies a setup: a third or fourth base in the same advance (he puts the failure rate of fourth-stage bases at 80% in 24 Essential Lessons), wide and loose weekly bars, a handle in the lower half, weak relative strength, and a breakout without volume.
+Apple in 2004 is a case from his own book. The levels follow his rules; the decisions are the reader's.
 
 ```figure
 {
- "kind": "price",
- "title": "A cup with handle on weekly bars",
- "sub": "Apple, August 2003 to December 2004, weekly bars with the 10- and 40-week averages, prices as traded then. O'Neil's 2009 edition discusses Apple's chart of February 2004 in its cup-with-handle section; the levels are this note's arithmetic.",
- "symbol": "AAPL", "name": "Apple", "from": "2003-08-04", "to": "2004-12-31", "interval": "1wk", "ma": ["sma10", "sma40"],
- "marks": [
-  ["2003-10-13", "note", "The left rim: high {h}.", "h"],
-  ["2003-12-22", "note", "The bottom of the cup, {l}.", "l"],
-  ["2004-01-12", "note", "The right rim, {h}. The handle starts here.", "h"],
-  ["2004-03-01", "buy", "Breakout week: {chg} on {vx} the average weekly volume, close {c}.", "c"],
-  ["2004-06-07", "sell", "In this week the price reaches 20% above the pivot: the profit rule sells."],
-  ["2004-11-29", "note", "High {h}. Close {c}: {move:2004-03-01,2004-11-29} from the close of the breakout week."]
+ "kind": "replay",
+ "title": "Apple, March 2004: trade it by his rules",
+ "sub": "Weekly bars, the charts he chose shares from. Prices as traded then. The purchase is counted at the close of the breakout day.",
+ "symbol": "AAPL", "name": "Apple", "from": "2003-08-04", "to": "2004-12-31", "interval": "1wk", "start": "2004-02-23", "ma": ["sma10"],
+ "steps": [
+  {"at": "2004-03-01", "act": "buy", "say": "Five months of rest, 23% deep, with a handle since January. On Thursday 4 March the price passes the pivot of {=h@2004-01-12 + 0.10}: +5.2% on 2.1 times the usual volume. Close $25.16. Under his rules this is a purchase."},
+  {"at": "2004-03-08", "ring": "c", "say": "The week of the breakout ended at {c@2004-03-01}, this one at {c}. Both are more than 5% above the pivot.", "ask": {"q": "Someone who missed that Thursday is watching. What do the rules say?", "options": ["Buy now, it is strong", "Too late, let it go"], "best": 1, "after": "Two weeks later the price was back at {l@2004-03-22}. The buyer at the pivot was still ahead. Anyone who had paid the high of this week, {h@2004-03-08}, was down 10% and had to sell."}},
+  {"at": "2004-03-22", "ring": "l", "say": "The low of the dip: {l}. It never touched the pivot. The first buyer's stop was not in danger."},
+  {"at": "2004-06-07", "act": "sell", "ring": "c", "say": "Three months after the breakout the price reaches {=1.2 * (h@2004-01-12 + 0.10)}, 20% above the pivot.", "ask": {"q": "His rule for ordinary winners says 20 to 25%. Sell here?", "options": ["Sell, as planned", "Keep it"], "best": 0, "after": "The rule sells. For two months it looked wise: by 6 August the price was {c@2004-08-02}. Then Apple more than doubled."}},
+  {"at": "2004-11-22", "ring": "c", "say": "End of November: {c}, 157% above the first purchase. The rule had sold after a gain of 19%. That is its price on the rare share that keeps going."}
  ],
- "levels": [
-  ["h@2004-01-12 + 0.10", "Pivot: handle high plus 10 cents, {=h@2004-01-12 + 0.10}", "2004-01-12", "2004-06-07"],
-  ["1.2 * (h@2004-01-12 + 0.10)", "20% above the pivot, {=1.2 * (h@2004-01-12 + 0.10)}", "2004-03-01", "2004-12-27"]
- ],
- "spans": [["2003-10-13", "2004-02-23", "cup with handle"]],
- "note": "The base took 20 weeks. The profit rule sold in June. The share then more than doubled again by the year end, which is the cost of that rule on the rare big winner."
+ "trade": {"side": "long", "entry": "25.16", "stop": "0.92 * 25.16", "target": "1.2 * (h@2004-01-12 + 0.10)"},
+ "levels": [["h@2004-01-12 + 0.10", "Pivot, {=h@2004-01-12 + 0.10}", "2004-01-12", "2004-06-07"], ["1.05 * (h@2004-01-12 + 0.10)", "5% above: no buying beyond", "2004-03-01", "2004-03-29"]],
+ "note": "The line on the price is the average of 10 weeks, his line for holding. The case comes from O'Neil's 2009 edition; the pivot is computed from these bars with his ten-cent rule. The figures for 4 March come from the daily bars; the result shown under the chart uses weekly closes, so the sale appears a little better than the rule's own price."
 }
 ```
 
-The cup fell 23.0% from $25.01 to $19.25, inside his range, and the handle fell 12.6% from $24.84 to $21.70 (Yahoo Finance daily bars). The fit is not perfect: the handle's low dipped a little under the midpoint of the cup, $22.13, so only most of the handle lies in the upper half. The pivot of $24.94 is this note's application of the ten-cent rule to these bars; the price his newspaper used was not checked. The newspaper's own beginner book lists this base among its model cases ([Galgani, 2013](https://archive.org/details/howtomakemoneyin0000galg)).
+The arithmetic behind it is simple. With gains near 22% and losses near 7.5%, one winner in four pays for three losers. He never needs to be right often. He needs the losses to stay small and the breakouts to be better than chance.
 
-## Entry, stop and size
+> [!more] The seven letters of CAN SLIM, and how the numbers moved between editions
+> | Letter | 1988 edition | 2002 and 2009 editions |
+> |---|---|---|
+> | **C**, current quarterly earnings per share | Up at least 18 to 20% on the year before | At least 25 to 50%, and rising |
+> | **A**, annual earnings | Growth over five years | 25% or more in each of the last three years; return on equity of 17% |
+> | **N**, something new | A product, new managers or a change in the industry; the share at a new high | The same |
+> | **S**, shares | 95% of past winners had fewer than 25 million | Any size, with strong volume when the price rises |
+> | **L**, leader or laggard | Past winners were stronger than 87% of all shares before they moved | Buy only the strongest fifth (a rating of 80 or more) |
+> | **I**, institutions | A few funds as owners | A few good ones, and their number rising |
+> | **M**, market | The trend of the main indexes | The same, with a stricter signal |
+>
+> Sources: the editions of [1988](https://archive.org/details/howtomakemoneyin0000onei), [2002](https://archive.org/details/howtomakemoneyin00will) and [2009](https://archive.org/details/howtomakemoneyin0000onei_v3f7), read as search snippets; [AAII Journal, 2023](https://www.aaii.com/journal/article/68036-a-tribute-to-william-o-neil-revisiting-the-can-slim-strategy).
+>
+> He drew the list from what he called the model book: 500 past winners from 1953 to 1993 in the second edition, 1,000 from 1880 to 2009 in the fourth. It asks what winners had in common before they rose. It does not count the shares with the same traits that went nowhere, and nothing found in his books answers that objection.
 
-**The trigger.** The share is bought as it trades through the pivot, on a day when volume runs at least 50% above its average (every edition from 1988 to 2009, and 24 Essential Lessons, above). One passage of the 2009 edition says 40 or 50%, and the newspaper's later book says 40 to 50% (Galgani, above).
+> [!more] The full rules: bases, buying, adding, selling, selling short
+> **Bases.** A rise of at least 30% comes first. A *cup with handle* lasts 7 to 65 weeks and falls about 12 to 33% from rim to bottom. The handle is a drift of 8 to 15% in the upper half of the cup, on shrinking volume. A *flat base* runs sideways for five or six weeks and falls no more than 10 to 15%. A *double bottom* is a W whose second low goes under the first; its pivot is the middle peak. A third or fourth base in the same advance is suspect.
+>
+> **Buying.** At the pivot, the highest price of the handle plus ten cents, on a day with volume at least 40 to 50% above average. Never more than 5% above it (the main book says 5 or 10%).
+>
+> **Size.** By the number of holdings: four or five with $50,000, five or six with $100,000. He never states risk as a share of capital. With five equal positions an 8% stop costs 1.6% of the account.
+>
+> **Adding.** Only upward. In his example of $20,000: $10,000 at the pivot, $6,500 after a rise of 2 or 3%, $3,500 after another. In the Apple case the three purchases average $25.35.
+>
+> **First stop.** 7 or 8% under the purchase, no exceptions; the average loss should be nearer 5 or 6%. In a bear market 3 or 4%.
+>
+> **Taking profits.** Most positions at 20 to 25%. A share that makes 20% within three weeks of its breakout is held for at least eight weeks from the purchase, then judged again. The early editions said "in less than eight weeks". Google in 2004 shows the idea at its best: the ordinary rule kept 20 to 25%, and the eight-week hold stood at 48% on its last day. That case was chosen after the fact; across the cups counted for this note the exception added nothing.
+>
+> **Selling strength.** After months of rise, a run that is much steeper than before for one to three weeks, often with the largest one-day gain of the whole move (a *climax top*).
+>
+> **Selling weakness.** The largest one-day volume of the advance on a falling day, or a share that keeps closing under its 10-week average.
+>
+> **Short sales.** Only in a bear market, only former leaders, and five to seven months or more after their peak. He adds that most short sellers lose.
+>
+> Sources: the editions above; [24 Essential Lessons](https://archive.org/details/24essentiallesso00onei) (2000); [The Successful Investor](https://archive.org/details/successfulinvest0000onei) (2004); [O'Neil and Morales](https://archive.org/details/howtomakemoneyse00onei) on short selling (2005); [Galgani](https://archive.org/details/howtomakemoneyin0000galg) (2013).
 
-**The limit on chasing.** No purchase more than 5% above the pivot (24 Essential Lessons and Galgani, above; the main book, in every edition, says 5 or 10%). The reason is the stop: a normal pullback from an extended price reaches the loss limit.
+> [!more] Three common misreadings, and what cannot be copied
+> **"CAN SLIM is a list to buy from."** The list is the first step. Without the base, the pivot, the stop and the market rule it is a different method, and the funds that own the list show what it earns.
+>
+> **"The stop belongs at 8%."** It is the most that may be lost, measured from a purchase near the pivot. After a late purchase an ordinary dip reaches it.
+>
+> **"A follow-through day says buy the index."** In his rules it is permission to begin buying leading shares, in small size.
+>
+> **What cannot be copied.** In the 1960s his firm kept prices, volume and earnings of thousands of shares in a computer when few others did. That advantage is free on every screen now. His first fortune, by his account, came from three trades with borrowed money on top, just after a bear market. The same courage in 1969 would probably have ended the story. And his lasting income came from selling the tools.
 
-**The first stop.** Every purchase is sold if it falls 7 or 8% below its cost. He calls this the absolute limit and wants the average loss nearer 5 or 6% (2009 edition, above). In the Schwager interview the figure is 7% (Market Wizards, above). Two reasons run through the books. In his studies most big winners did not close below a correct pivot (2002 edition, above). And a small loss is cheap to repair: an 8% loss needs an 8.7% gain to recover, a 50% loss needs 100% (calculated here).
+## The cup with handle is easy to see, and no better than an ordinary day
 
-In a falling market the limit tightens: the 2002 edition moves it to 3 or 4%.
+The picture at the top of this page is made of 96 real cups. They come from a search through 2016 to 2026, in all US shares above $10 with at least $20m of trading a day, including those that no longer exist. A computer looked for the shape as his books describe it: a fall of 12 to 33%, a recovery, a small dip on the right, and then a close above the pivot on at least 1.4 times the usual volume. It found 1,450.
+
+Here are eight of them, drawn by lot. Four rose 20% before they fell 8%. Four did the reverse.
 
 ```figure
 {
- "kind": "price",
- "title": "The same breakout on daily bars: pivot, chase limit, stop",
- "sub": "Apple, January to June 2004, daily bars, prices as traded then. A documented O'Neil example; the four levels are computed from the handle's high.",
- "symbol": "AAPL", "name": "Apple", "from": "2004-01-02", "to": "2004-06-30",
- "marks": [
-  ["2004-01-13", "note", "The handle's high, {h}. The pivot is ten cents above.", "h"],
-  ["2004-02-04", "note", "The handle's low, {l}.", "l"],
-  ["2004-03-04", "buy", "Breakout: {chg} on {vx} the average volume, close {c}.", "c"],
-  ["2004-03-05", "note", "Next day: {chg} on {vx} the average volume. The close, {c}, is beyond the 5% limit."],
-  ["2004-03-23", "note", "The low of the pullback, {l}: still above the pivot.", "l"],
-  ["2004-06-07", "sell", "High {h}: 20% above the pivot.", "h"]
- ],
- "levels": [
-  ["h@2004-01-13 + 0.10", "Pivot, {=h@2004-01-13 + 0.10}", "2004-01-13", "2004-06-30"],
-  ["1.05 * (h@2004-01-13 + 0.10)", "5% above the pivot: no buying beyond, {=1.05 * (h@2004-01-13 + 0.10)}", "2004-03-04", "2004-04-14"],
-  ["0.92 * (h@2004-01-13 + 0.10)", "Stop 8% under a purchase at the pivot, {=0.92 * (h@2004-01-13 + 0.10)}", "2004-03-04", "2004-06-30"],
-  ["1.2 * (h@2004-01-13 + 0.10)", "20% above the pivot, {=1.2 * (h@2004-01-13 + 0.10)}", "2004-03-04", "2004-06-30"]
- ],
- "note": "A buyer at the pivot was never close to the stop. A buyer one day later, near the high of 5 March, was 8% down within three weeks. The chase limit exists for that buyer."
+ "kind": "custom",
+ "module": "william-oneil-eye",
+ "title": "Which cups will work?",
+ "sub": "Daily bars with volume, names hidden. Buying price: the close of the last bar shown.",
+ "height": 540,
+ "alt": "Eight real charts of a cup with handle, each cut off on the day of the breakout. The reader says whether the share will first gain 20% or first lose 8%, then sees the rest. Four of the eight worked. In the full count of 1,450 such cups, 26% gained 20% first and 63% lost 8% first.",
+ "data": {"end": "A coin would be right four times. The eight were chosen half and half. In the full count of 1,450 cups the good ones were rarer: 26 in 100."},
+ "source": "Alpaca daily bars; drawn by lot with a fixed seed"
 }
 ```
 
-A purchase at the high of 5 March, $27.49, stood 8.3% under water at the low of 23 March, $25.22 (Yahoo Finance daily bars).
+Of the 1,450, 26% reached the gain first and 63% reached the loss first. The rest did neither within six months. That may sound like the price of a method that lives from a few large winners. It has to be compared with something.
 
-**Size.** O'Neil sizes by the number of holdings. He never fixes a share of capital to lose per trade. His scale: one or two holdings with under $5,000, two or three with $10,000, four or five with $50,000, five or six with $100,000 or more (24 Essential Lessons, above).
-
-A worked example, calculated here. An account of $100,000 in five equal positions puts $20,000 in each. He buys half first, $10,000. An 8% stop on that half loses $800, or 0.8% of the account. On a full $20,000 position the same stop loses $1,600, or 1.6%.
-
-The same trade in the fixed-risk form the primer uses: risk 1% of $100,000, which is $1,000. The pivot is $24.94 and the stop 8% lower is $22.94, so the risk is $2.00 a share. That allows 501 shares, a position of $12,495, or 12.5% of the account. O'Neil's own sizing is therefore about one and a half times a 1% risk rule when a position is complete.
-
-## Adding, reducing and getting out
-
-**Adding.** Only upward. He does not buy more of a share that has fallen. In the 2000 primer, with $20,000 meant for one share: buy $10,000 at the pivot; add $6,500 if it rises 2 or 3% and still acts well; add the last $3,500 after another 2 or 3%; then stop (24 Essential Lessons, above). That is 50%, 32.5% and 17.5%, not equal thirds, and all three purchases sit within 5% of the pivot. In the Apple example, with the adds made 2.5% and 5% above the pivot, the three purchases would average $25.35, about 1.7% above the pivot (calculated here).
-
-**Taking profits.** Most positions are sold when they are up 20 to 25% ([The Successful Investor, 2004](https://archive.org/details/successfulinvest0000onei)). His reasoning is the base cycle: after a sound breakout a share tends to rise about that much and then builds its next base.
-
-**The three-to-one logic.** A gain of 20 to 25% against a loss of 7 to 8% is about three to one. In the 2000 primer, where the profit figure is 25 to 30%, he says a trader on such a plan can be "right once and wrong twice" and stay out of trouble (24 Essential Lessons, above). The arithmetic agrees: with a 22.5% gain and a 7.5% loss, break-even is one winner in four, and one winner in three earns 2.5% of the position per trade (calculated here).
-
-**The eight-week exception.** A share that gains 20% within one, two or three weeks of its breakout is held for at least eight weeks from the buy point, then judged again (2009 edition and The Successful Investor, above). The editions from 1988 to 2002 give the rule as he first wrote it in the 1960s, more loosely: 20% in less than eight weeks. The rule came from his own errors: a share sold early in 1961 that went on to multiply, and Syntex in 1963, which was up 40% after eight weeks and was held (1988 edition, above).
+So the same trade was made on 40,000 ordinary days, in shares of the same price and trading volume, with no pattern at all. There 26% reached the gain first and 61% the loss. The remaining gap between cups and ordinary days is well within chance: anything from 3 points worse to 2 points better fits the record.
 
 ```figure
 {
- "kind": "price",
- "title": "The 20–25% sale against the eight-week hold",
- "sub": "Google, August 2004 to January 2005, daily bars, prices as traded then. O'Neil's 2009 edition lists Google, September 2004, as a precedent for a rarer pattern, the high tight flag; the pivot, the levels and the comparison of exits are this note's. No averages exist in the first weeks of a new listing.",
- "symbol": "GOOGL", "name": "Google", "from": "2004-08-19", "to": "2005-01-31",
- "marks": [
-  ["2004-08-23", "note", "Third day of trading: high {h}. The top of a short base.", "h"],
-  ["2004-09-15", "buy", "The price trades through the pivot: high {h}, close {c}."],
-  ["2004-10-04", "note", "High {h}: 20% above the pivot, {bars:2004-09-15,2004-10-04} sessions after the breakout. The exception applies."],
-  ["2004-10-13", "sell", "High {h}: 25% above the pivot. The ordinary rule is out by here."],
-  ["2004-11-03", "note", "The high inside the eight weeks, {h}."],
-  ["2004-11-10", "sell", "Eight weeks after the breakout: close {c}.", "c"]
+ "kind": "hbar",
+ "title": "The pattern against no pattern",
+ "sub": "Share of purchases that gained 20% before losing 8%, percent, US shares 2016–2026",
+ "unit": "%", "dp": 0,
+ "rows": [
+  ["Cup with handle, heavy volume", 26.1, "1,450 cases"],
+  ["Cup with handle, ordinary volume", 26.6, "3,437"],
+  ["Cup, bought by an order at the pivot", 27.3, "7,115"],
+  ["Any base of five weeks or more, heavy volume", 26.2, "2,462"],
+  ["The same, strongest fifth of the market only", 26.9, "847"],
+  ["An ordinary day, no pattern", 26.3, "40,248"],
+  ["An ordinary day, strongest fifth", 28.0, "9,127"]
  ],
- "levels": [
-  ["h@2004-08-23 + 0.10", "Pivot, {=h@2004-08-23 + 0.10}", "2004-08-23", "2004-10-04"],
-  ["1.2 * (h@2004-08-23 + 0.10)", "+20%, {=1.2 * (h@2004-08-23 + 0.10)}", "2004-09-15", "2005-01-31"],
-  ["1.25 * (h@2004-08-23 + 0.10)", "+25%, {=1.25 * (h@2004-08-23 + 0.10)}", "2004-09-15", "2005-01-31"]
- ],
- "spans": [["2004-09-15", "2004-11-10", "eight weeks"]],
- "note": "The ordinary rule kept 20 to 25%. The eight-week hold stood at {c@2004-11-10} on its last day, after giving back {size:2004-11-03,2004-11-10} from the close of 3 November."
+ "highlight": ["An ordinary day, no pattern", "An ordinary day, strongest fifth"],
+ "note": "Shares above $10 that trade at least $20m a day. Each trade runs for at most 120 sessions. With a gain of 20 and a loss of 8, about 29 winners are needed for every 71 losers to break even.",
+ "source": "Alpaca daily bars, delisted companies included; computed for this note"
 }
 ```
 
-Measured from the pivot of $113.58, the close of 10 November 2004 at $167.86 was a gain of 47.8% (Yahoo Finance daily bars). The exception doubled the result on this trade. It also sat through a fall of 16.7% from the high of 3 November to that close, and the chart was chosen after the fact. The rule's value is a question for a test, not for one example.
+Neither the shape nor the volume moved the odds. Deeper and shallower cups, longer and shorter ones, small and large handles were all within a few points of each other.
 
-**Selling into strength.** The **climax top**: after months of advance the share suddenly rises much faster than before, for two or three weeks on a weekly chart or eight to ten days on a daily one, often with its largest one-day gain and a gap up on heavy volume. He sells into it (2002 and 2009 editions, above). A gain of 25 to 50% in that time is the figure usually quoted for such a run; it was not confirmed at the page (not verified).
+The rules together did not change this. Cups on heavy volume, in the strongest fifth of all shares, bought only while his market rule allowed it: 161 cases, 29 in 100. Ordinary days in equally strong shares, under the same market rule: also 29.
 
-**Selling on weakness.** A fall on the largest one-day volume since the advance began (24 Essential Lessons, above), or a share that goes on closing below its 10-week average, the weekly counterpart of the 50-day line (2009 edition, above). A share that breaks below its buy price is covered by the 7 to 8% rule.
+One thing is missing from this count, and it matters. It does not look at earnings, the first letters of his own list. O'Neil also chose among the charts by judgement, and a computer sees shapes only as code can. So this tests the pattern by itself. It is no verdict on the man.
 
-**Reducing.** No fixed fraction. His wording in the 2000 primer is to sell something when in doubt, and in the 2004 book to sell "a few" holdings at 20 to 25%. A rule for how much open profit may be given back does not exist in his books as a percentage. The market rule does that job.
+The best number in his favour comes from the part left out. The American Association of Individual Investors has screened shares by his criteria since 1998. By mid-2023 its list had gained [19.2% a year](https://www.aaii.com/journal/article/68036-a-tribute-to-william-o-neil-revisiting-the-can-slim-strategy) in price, the S&P 500 5.7%. It is a list on paper: the article mentions no trading costs, and on the day it was written no share passed the original screen.
 
-**Short sales.** A separate, later book. Shorts are for a developing bear market only, in former leaders whose late-stage bases have failed or that have formed a head-and-shoulders top (a peak between two lower peaks), and five to seven months or more after the peak, not at it ([O'Neil and Morales, 2005](https://archive.org/details/howtomakemoneyse00onei)). He also writes that most short sellers lose (2002 edition, above).
+> [!evidence] How the breakouts were counted, and what could be wrong
+> **Data.** Daily bars of US common shares and foreign shares listed in the US, December 2015 to 24 December 2026, from the data provider Alpaca, with companies that were later bought or delisted. Prices are corrected for splits. The rules were fixed before the results were seen.
+>
+> **Which shares.** Price above $10 and average trading of at least $20m a day over 50 sessions, at the time of the purchase. The 1,450 cups come from 1,000 different companies.
+>
+> **The cup.** Left rim 7 to 65 weeks back, after a rise of at least 30%. Bottom 12 to 33% lower and at least two weeks from each rim. Right rim within 10% of the left one. Then a handle of 5 to 30 sessions that falls 3 to 15% and stays in the upper half. Purchase at the first close above the right rim, no more than 5% beyond it. The typical cup was 24% deep and 20 weeks long. The 96 in the picture at the top are spread evenly in time over the 781 cups found in shares stronger than 60% of the market.
+>
+> **Other bases.** The highest price of the last 200 sessions, at least five weeks old, with a fall of 10 to 35% since.
+>
+> **The trade.** Sold at 20% up, at 8% down (or at the opening price if the share opens lower), or after 120 sessions. If one day touches both lines, the loss is counted. Costs 0.2%.
+>
+> **Ordinary days.** About one share-day in a hundred from the same list, taken by a fixed pattern.
+>
+> **Chance error.** Redrawing the record in blocks of three months, 2,000 times, puts the difference between cups and ordinary days between −2.7 and +2.2 points in nine cases out of ten.
+>
+> **Year by year, cups that worked, in 100:** 37 (2017), 12, 28, 37, 26, 10 (2022), 29, 25, 28 and 20 (2026).
+>
+> **What the code does not ask.** O'Neil wants the volume to dry up in the handle and the handle to stay above the 10-week average. He wants fast-growing earnings and good funds as owners. None of this is in the search. Adding the strongest fifth of the market and his own market rule was tried: 28.6% of 161 cups, against 28.9% of 4,377 ordinary days with the same two conditions.
+>
+> **Limits.** No earnings screen. Eleven years, most of them rising. Purchases at the close cost a little more than purchases at the pivot, but the order at the pivot gave the same result (27 in 100). Selling by the eight-week exception or by the 50-day average did not raise the average either.
+>
+> The first edition of this note counted 143 breakouts in 27 famous shares and found 42% winners among those decided. Those shares had been chosen because they became famous. The same rule on all shares gives 29%.
 
-## The market filter and what gets traded
+## The 8% stop does not improve the trade; it makes the next one possible
 
-He holds that most shares follow the index, so the index decides whether buying is allowed at all. Two counts do the work.
-
-A **distribution day** is a day on which a main index closes lower on higher volume than the day before. A fall of more than 0.2% is the threshold usually given for the newspaper's count; it was not confirmed in the books (not verified). A cluster of them means large holders are selling into strength.
-
-- 1996, the newspaper's guide: three to five within two to four weeks (Saito-Chung, above).
-- 2000 primer: four or five within two to three weeks (24 Essential Lessons, above).
-- 2004: three to five, with five the recent norm (The Successful Investor, above).
-- 2009: "five or six distribution days over any four- or five-week period". The newspaper's 2013 book says six in four to five weeks (Galgani, above).
-
-At that point he stops buying, sells the weakest holdings and repays margin loans.
-
-A **follow-through day** switches buying back on. After a decline, the first up close starts a rally attempt. From the fourth day on, one main index must gain strongly on higher volume than the day before. The size of "strongly" was revised more than once.
-
-```figure
-{
- "kind": "timeline",
- "title": "How large must a follow-through day be?",
- "note": "The bar was raised after 2000 and, by outside accounts, lowered again later. A rule that is retuned after each cycle cannot be judged on the cycles it was tuned to.",
- "events": [
-  ["1988", "18 to 20 Dow points with the Dow near 1,800", "About 1%. The same wording stays in the 1991 and 1995 printings."],
-  ["2000", "1% or more", "24 Essential Lessons."],
-  ["2002", "2% or more", "The third edition says the bar was moved up because institutions had learned the rule."],
-  ["2009", "A higher bar for the Nasdaq and the Dow", "The fourth edition gives no single number in the passage seen."],
-  ["By 2008", "1.7% in the newspaper", "Reported by an outside analyst, Rob Hanna, in January 2008. The newspaper's own page was not read."],
-  ["Later", "About 1.25%", "Given only by third-party pages. Not verified."]
- ],
- "source": "O'Neil, How to Make Money in Stocks, 1988, 2002 and 2009; 24 Essential Lessons, 2000; Hanna, Quantifiable Edges, 2008",
- "sourceUrl": "https://archive.org/details/howtomakemoneyin00will"
-}
-```
-
-The third edition's own words for the change: "we've moved up the requirement to 2%" (2002 edition, above). Two of his former portfolio managers confirm that he once used 1% ([Morales and Kacher, 2010](https://archive.org/details/tradelikeoneildi0000mora)). For the years after 2002 the books give no number. Rob Hanna, an outside analyst who followed the newspaper, wrote in January 2008 that it had changed the figure to 1.7% a few years earlier ([Quantifiable Edges, 14 January 2008](https://quantifiableedges.blogspot.com/2008/01/ibd-follow-through-days-pt-1-are-they.html)). A later figure of about 1.25% appears only on third-party pages (not verified).
-
-**A case where the filter worked.** He writes that the 2007 market top began with at least five distribution days in October (2009 edition, above). He does not list the days; the dates below are this note's count. On the Nasdaq Composite the count is six between 11 and 25 October, after one more on 3 October, all before the closing high of 31 October (Yahoo Finance daily bars, counted by script for this note: a close more than 0.2% lower on higher volume than the day before).
-
-```figure
-{
- "kind": "price",
- "title": "Six distribution days before the top, then a signal that failed",
- "sub": "Nasdaq Composite, August 2007 to January 2008, daily bars. The October cluster is the one O'Neil's 2009 edition describes. The December signal is this note's own reading of the rule on these bars; it is not taken from the newspaper.",
- "symbol": "^IXIC", "name": "Nasdaq Composite", "from": "2007-08-15", "to": "2008-01-31",
- "marks": [
-  ["2007-10-11", "sell", "A new high of {h} during the day, then a lower close: {chg} on higher volume than the day before.", "h"],
-  ["2007-10-19", "sell", "{chg} on higher volume: the fourth such day in seven sessions."],
-  ["2007-10-25", "sell", "The sixth since 11 October. The count is complete."],
-  ["2007-10-31", "note", "The closing high, {c}, comes after the cluster.", "c"],
-  ["2007-12-05", "buy", "Day seven of a rally attempt: {chg} on higher volume than the day before."],
-  ["2008-01-04", "sell", "{chg}. The low of the attempt is undercut: the signal has failed.", "l"]
- ],
- "levels": [["l@2007-11-26", "Low of the rally attempt, {l@2007-11-26}", "2007-11-26", "2008-01-04"]],
- "spans": [["2007-10-11", "2007-10-25", "6 distribution days"]],
- "note": "From the closing high to the last bar of the chart: {move:2007-10-31,2008-01-31}. The count warned before the high. The December signal qualified at the 1% of the early books and at the 1.7% reported for the newspaper in 2008, and would not have at the 2% of the 2002 edition."
-}
-```
-
-**A false signal and a true one.** On 2 December 2008 the S&P 500 rose 4.0% on higher volume on the seventh day of a rally attempt, a follow-through day by any published version of the rule. That is this note's reading of the bars; whether the newspaper called it one at the time was not checked. The index made its high five weeks later and was 20.3% lower by 9 March 2009 (Yahoo Finance daily bars). The signal of 12 March 2009 is the one his newspaper dates the new uptrend from (Galgani, above).
-
-```figure
-{
- "kind": "price",
- "title": "One follow-through day that failed and one that held",
- "sub": "S&P 500, November 2008 to June 2009, daily bars. The March 2009 signal is documented in his newspaper's 2013 book; the December 2008 one is this note's own reading of the rule on these bars; it is not taken from the newspaper.",
- "symbol": "^GSPC", "name": "S&P 500", "from": "2008-11-10", "to": "2009-06-12",
- "marks": [
-  ["2008-11-21", "note", "A low of {l}, then an up close: day one of a rally attempt.", "l"],
-  ["2008-12-02", "buy", "Day seven: {chg} on higher volume than the day before."],
-  ["2009-01-06", "note", "The rally's high, {h}."],
-  ["2009-02-27", "sell", "Low {l}: under the November low. The signal has failed.", "l"],
-  ["2009-03-06", "note", "The low, {l}, and a slightly higher close: day one again.", "l"],
-  ["2009-03-12", "buy", "Day five: {chg} on higher volume than the day before."]
- ],
- "levels": [["l@2008-11-21", "Low of 21 November, {l@2008-11-21}", "2008-11-21", "2009-02-27"]],
- "note": "From the close of the first signal to the closing low of 9 March: {move:2008-12-02,2009-03-09}. From the close of the second to the last bar: {move:2009-03-12,2009-06-12}."
-}
-```
-
-On the S&P 500 the March signal came on day five. The newspaper's own book counts differently: it says the signal "actually occurred on Day 3, which is fairly rare" (Galgani, above), which fits the Nasdaq, whose low came on 9 March. So the owner of the rule waived its day-four condition at the low that ended the bear market of 2007 to 2009.
-
-**How often it works.** The only outside count found is by a trader and research seller, Rob Hanna. On the S&P 500 from December 1971 to January 2008 he counted 35 successes in 64 follow-through days at the 1% bar (54.7%) and 29 in 52 at 1.7% (55.7%), with success defined generously (Quantifiable Edges, 14 January 2008, above). In one variant the share fell from 54% to 45% when failure meant any trade below the low. He set these against claims of 70 to 80%. With the old 1% bar every rally had a signal; with a higher bar several large rallies had none ([Quantifiable Edges, 21 July 2008](https://quantifiableedges.com/follow-through-days-quantified/)). It is a blog study, not a journal paper.
-
-**What gets traded.** US shares that pass CAN SLIM, among the top two or three names of a strong industry group (1988 edition, above), with a preference for higher-priced, better-quality shares over cheap ones (2009 edition, above). The watchlist comes from the tables he built for the purpose: the newspaper's ratings and its weekly list of 50.
-
-## The numbers of the method
-
-No audited trade statistics exist. What follows is his statements, then arithmetic.
-
-| Number | Value | Whose |
-|---|---|---|
-| Win rate | Not published | |
-| Big winners | One or two purchases in ten | His statement, 2002 and 2009 editions |
-| Breakouts that return to the pivot | About 40% in 2000; 40 to 60% in 2009 | His statement |
-| Planned win against loss | 20–25% against 7–8%, about 3R to 1R | His rule |
-| A losing run he reports | Ten stopped trades in a row | His statement, 2000 |
-| Return | Over 40% a year for ten years to 1988 | Schwager's sentence, unaudited |
-| Worst drawdown, trades per year | Not published | |
-
-Sources: the 1988, 2002 and 2009 editions, 24 Essential Lessons and Market Wizards, above.
-
-```figure
-{
- "kind": "bar",
- "title": "Expectancy per trade at a three-to-one payoff",
- "sub": "Average result per trade in R (R = the planned loss), for a 3R win and a 1R loss, by win rate",
- "unit": "R", "dp": 2,
- "x": ["25%", "30%", "33%", "40%", "50%"],
- "series": [{"name": "Expectancy", "values": [0, 0.2, 0.33, 0.6, 1.0]}],
- "note": "Arithmetic, not a measured result. The plan breaks even at one winner in four. It assumes losses really stop at 1R, which a gap through the stop breaks."
-}
-```
-
-**Streaks, as arithmetic.** If two trades in three lose, a run of five losses has a chance of 13.2%, eight 3.9% and ten 1.7% at any starting point. Ten full 8% losses on positions of a fifth of the account cost 14.9% of capital, and 17.5% is needed to recover (calculated here). Over a few hundred trades a run like his ten in a row is to be expected.
-
-**The rule after losses.** He has no daily or monthly loss limit and no rule to trade smaller after a losing run. The nearest thing is a remark in the Schwager interview: five or six purchases in a row that are stopped out are a warning that a bear market may be developing (Market Wizards, above; read as a search snippet). His claim is that the stops do it by themselves: a trader who sells every 7 to 8% loser is pushed into cash as a market turns (1988 edition, above). That holds for the trader who stops buying. It fails for the trader who re-enters on every new breakout, which is why the market count exists.
-
-**A rough count for this note.** This is the note's own calculation on a small, hand-picked sample, not a test of the method. The sample is 27 shares chosen afterwards because they became leaders: Apple, Alphabet, Netflix, Amazon, Nvidia, Tesla, Chipotle, Lululemon, Baidu, Intuitive Surgical, Monster Beverage, Mastercard, Visa, Meta, Microsoft, Salesforce, AMD, Shopify, ServiceNow, Ulta, Regeneron, Booking, Qualcomm, Cisco, Amgen, Deckers and First Solar. The rule, run on daily bars from 2003 to 2023: the pivot is the highest high of the last 200 sessions, set at least 25 sessions (five weeks) earlier; the low since then is 10 to 35% under it; the pivot is at least 30% above the low of the 130 sessions before it; and the share closes above the pivot, by no more than 5%, on volume at least 1.4 times its 50-day average. A win is a high 20% above the pivot before a low 7.5% below it, within 120 sessions; a new signal is not counted while one is open.
-
-The rule fired 143 times. Fifty-seven reached the gain first, 78 reached the loss first and 8 did neither. That is 42% winners among the 135 that resolved (Yahoo Finance daily bars, split-adjusted, counted by script on 29 November 2026). Without the volume condition the share was 43%. The names were chosen with hindsight, the base rule is crude, and there is no earnings screen, no market filter and no cost. It supports one modest statement: even among shares that later became big winners, more than half of such breakouts reached the loss limit before the profit target.
-
-**Costs in R.** One R here is about 7.5% of the position, a wide stop by day-trading standards. A round trip costing 0.2% of the position is 0.03R; at 0.5% each way, in a thin share, it is 0.13R. With a 3R win and 0.05R of cost, break-even moves from 25% to 26.25% (calculated here). Costs are not what decides this method. The win rate is.
-
-## Trades and episodes
-
-**Three wins, as he tells them.** Korvette, sold short in late September 1962 near $35 and covered near $22 a month later. Chrysler, bought at the end of October 1962 near $60 as the index confirmed its turn after the Cuban missile crisis, and sold in January 1963 near $84. Syntex, bought in June 1963 (at about $100 in his telling, at $89.25 in the ledger), held through eight weeks and sold in the ledger in September near $146 (1988 edition, above). None of the three can be charted: the companies no longer trade as they were. Stops and sizes are not recorded, so no result in R can be given.
-
-**The first failure** is 1961, above: gains given back for want of a sell rule.
-
-**The typical losing trade** is a breakout that reverses within days. A recent case with every textbook feature:
-
-```figure
-{
- "kind": "price",
- "title": "A breakout that failed and triggered the 7–8% rule",
- "sub": "Netflix, July 2020 to March 2021, daily bars, prices as traded then. An example of the pattern chosen for this note, not a trade or an example of O'Neil's.",
- "symbol": "NFLX", "name": "Netflix", "from": "2020-07-06", "to": "2021-03-12",
- "marks": [
-  ["2020-07-13", "note", "High {h}, then a reversal. The top of the base.", "h"],
-  ["2020-09-18", "note", "The low of the base, {l}.", "l"],
-  ["2021-01-20", "buy", "The day after results: {chg} on {vx} the average volume. Close {c}, above the pivot and inside the 5% limit.", "c"],
-  ["2021-01-22", "note", "Two days later the close, {c}, is back under the pivot."],
-  ["2021-01-27", "sell", "{chg}, low {l}: both the 7% and the 8% stop are hit.", "l"],
-  ["2021-03-08", "note", "Close {c}: {move:2021-01-20,2021-03-08} from the close of the breakout day."]
- ],
- "levels": [
-  ["h@2020-07-13 + 0.10", "Pivot, {=h@2020-07-13 + 0.10}", "2020-07-13", "2021-01-27"],
-  ["0.93 * (h@2020-07-13 + 0.10)", "7% under the pivot, {=0.93 * (h@2020-07-13 + 0.10)}", "2021-01-20", "2021-03-12"],
-  ["0.92 * (h@2020-07-13 + 0.10)", "8% under the pivot, {=0.92 * (h@2020-07-13 + 0.10)}", "2021-01-20", "2021-03-12"]
- ],
- "spans": [["2020-07-13", "2021-01-19", "the base, 27 weeks"]],
- "note": "A 27-week base about 20% deep, a close above the pivot, volume several times the average. The loss came in five sessions. The stop then avoided a further fall and months of waiting."
-}
-```
-
-The company filed its quarterly results on 19 January 2021 ([SEC filing](https://www.sec.gov/Archives/edgar/data/1065280/000106528021000037/nflx-20210119.htm)). After the chart ends the share fell further, to a low of $478.54 on 19 May 2021, 16.8% under the pivot, and it did not clear the pivot for good until September 2021 (Yahoo Finance daily bars).
-
-**The worst episode on record** is the O'Neil Fund, in the next section: two years in which the method, run by its author, lost almost half.
-
-## The record
-
-**His own account: grade D.** The 1962–63 figure and Schwager's line that he "averaged over a 40 percent profit annually" for the ten years to 1988 both come from O'Neil. No statement, audit or contest result has been published.
-
-**The funds: documented.** He started the O'Neil Fund in 1966 (1965 on his firm's site). In 1967 it gained 115.6% and ranked first of all mutual funds. In 1968 it gained 4.4% when the average fund made 19%. In 1969 it fell 37%, among the worst of the year, and in 1970 another 20% ([Watkins, 1973](https://archive.org/details/makingmoneyinmut0000watk)). All four yearly figures were read as search snippets of that 1973 book, not from fund reports; the 1967 figure is also on the firm's site, and the Bloomberg obituary gives 116%. Assets were about $10m within two years of the start, peaked at $49m and were $6m when he sold the fund in 1975 (Bloomberg obituary, above). The date of the peak is not given. If it came after 1967, as the sequence suggests, most of the money arrived after the famous year.
-
-```figure
-{
- "kind": "bar",
- "title": "The O'Neil Fund by year",
- "sub": "Return in each calendar year, percent",
- "unit": "%", "sign": true, "dp": 1,
- "x": ["1967", "1968", "1969", "1970"],
- "series": [{"name": "O'Neil Fund", "values": [115.6, 4.4, -37, -20]}],
- "note": "The four years compound to +13.4%. An investor who arrived after the famous year, at the start of 1968, was down 47.4% three years later (calculated here). The yearly figures were read as search snippets of a 1973 book, not from the fund's reports.",
- "source": "Watkins, Making Money in Mutual Funds, 1973 (search snippets)",
- "sourceUrl": "https://archive.org/details/makingmoneyinmut0000watk"
-}
-```
-
-His second fund, New USA, opened in 1992, drew $170m, gained 67% through 1996, ahead of the average growth fund and behind the S&P 500, and was sold to MFS in 1997 (Bloomberg obituary, above).
-
-**Products built on his lists.** Two can be measured.
-
-- The CAN SLIM Select Growth Fund, run by NorthCoast Asset Management on a list published by the newspaper, returned 7.82% a year over the ten years to the end of 2018. The S&P 500 returned 13.12% ([SEC prospectus, July 2019](https://www.sec.gov/Archives/edgar/data/811030/000089418919004426/canslimsummaryprospectus49.htm)). It held 50 to 100 shares and up to 80% cash, so it is a diluted version of the method.
-- The IBD 50 exchange-traded fund (ticker FFTY) follows the newspaper's list of 50 leading growth shares. Its prospectus calls the index "a weekly, rules-based, computer-generated stock index" compiled by the newspaper: the 50 shares are weighted by rank, the list is rebuilt every week, and the index may hold cash when fewer than 50 shares pass its screens. The fund began operations on 8 April 2015 as the Innovator IBD 50 Fund. Until 20 November 2017 it was run actively on a similar quantitative strategy, and since then it has tracked the index. In April 2026 it moved to a new sponsor and was renamed the CapForce IBD 50 ETF. Its yearly fee is 0.80%, and its portfolio turnover in the year to October 2025 was 1,209% ([SEC summary prospectus, 23 April 2026](https://www.sec.gov/Archives/edgar/data/2104659/000121390026047001/ea0286847-05_497k.htm)). By the fund's own table it returned 3.72% a year from its start to 31 December 2025, against 13.71% for the S&P 500 with dividends.
+O'Neil's most quoted rule is to sell every loser at 7 or 8%. The same 1,450 cups show what that number does. Here is the average result per trade as the [stop](def:stop) moves away.
 
 ```figure
 {
  "kind": "line",
- "title": "The IBD 50 fund against the S&P 500 fund",
- "sub": "Growth of 100 with dividends reinvested, from the close of 9 April 2015 (the fund's first daily bar) to the close of 27 November 2026, year-end values",
- "x": ["Apr 15", "2015", "2016", "2017", "2018", "2019", "2020", "2021", "2022", "2023", "2024", "2025", "Nov 26"],
- "series": [
-  {"name": "IBD 50 fund (FFTY)", "values": [100, 88.6, 96.6, 132.9, 110.6, 139.1, 164.4, 184.0, 90.0, 101.2, 119.7, 147.7, 124.5]},
-  {"name": "S&P 500 fund (SPY)", "values": [100, 99.2, 111.1, 135.2, 129.0, 169.3, 200.3, 257.8, 211.0, 266.2, 332.4, 391.4, 421.2]}
- ],
- "marks": [["2022", "FFTY −51% in the year"]],
- "note": "Total return 24.5% against 321.2%: 1.9% a year against 13.2% over 11.6 years, after the fund's fees and before an investor's own costs and taxes. The fund's worst fall, from September 2021 to October 2023, was 59.5%. The same calculation to the end of 2025 gives 3.7% a year, which matches the 3.72% in the fund's prospectus.",
- "source": "Yahoo Finance dividend-adjusted closes of FFTY and SPY, recalculated for this note on 29 November 2026",
- "sourceUrl": "https://finance.yahoo.com/quote/FFTY/history"
+ "title": "A wider stop earned more per trade, and took longer",
+ "sub": "Average result per trade after costs, percent, for a stop at each distance and a sale at +20%",
+ "unit": "%", "points": true,
+ "x": ["3%", "5%", "8%", "10%", "15%", "20%", "no stop"],
+ "series": [{"name": "Cups with handle", "values": [0.05, 0.33, 0.57, 0.68, 0.63, 0.96, 1.57]}, {"name": "Ordinary days", "values": [0.17, 0.40, 0.76, 0.94, 1.34, 1.66, 2.77]}],
+ "marks": [["8%", "O'Neil"]],
+ "note": "Costs of 0.2% for buying and selling. The unsold trades are closed after 120 sessions. Each average for the cups can be off by about half a point to a full point by chance.",
+ "source": "Alpaca daily bars; computed for this note"
 }
 ```
+
+There is nothing special at 8%. Without any stop the cups earned one point more per trade, a gap that chance can explain: the record fits anything from 0.3 points less to 2.3 more. A trade without a stop also held the money for 92 sessions on average, and a trade with his stop for 40. Counted per session in the trade, the two were close.
+
+Sixty sessions after the purchase, the cups that had been stopped stood on average 8% below their buying price, which is where the stop had sold them. The stop neither rescued nor robbed the average trade.
+
+It did cut off the worst. Without a stop, one cup in twenty lost 35% or more. With his stop that figure was 9%, and only one trade in forty lost more than 10%. A trader with five positions can take a loss of 9% many times. A loss of 35% on borrowed money, which O'Neil also used, can be the last.
+
+The dials show how thin the margin is. At a gain of 2.5 for every 1 risked, a few winners more or less in a hundred separate a business from a slow leak.
+
+```figure
+{
+ "kind": "sim",
+ "model": "trades",
+ "title": "A few winners in a hundred decide everything",
+ "sub": "200 trades, played many times over. Risk of 1.6% is an 8% stop on a fifth of the account.",
+ "params": {
+  "win": {"value": 29, "min": 20, "max": 50, "step": 1},
+  "payoff": {"value": 2.5, "min": 1, "max": 5, "step": 0.1},
+  "risk": {"value": 1.6, "min": 0.4, "max": 10, "step": 0.4},
+  "n": {"value": 200, "fixed": true}
+ },
+ "presets": [["The cups as counted", {"win": 29, "payoff": 2.5, "risk": 1.6}], ["If 33 had won", {"win": 33, "payoff": 2.5, "risk": 1.6}], ["As counted, with borrowed money", {"win": 29, "payoff": 2.5, "risk": 6.4}]],
+ "say": "Move the winners from 29 to 33, then to 25.",
+ "note": "A simulation, not a record. 29 in 100 is the share of winners among the cups that reached either line. 6.4% is an 8% stop on positions four times as large."
+}
+```
+
+The simulation draws every trade by itself. Real breakouts fail together. If losses came independently, five cups bought one after the other would all be stopped 10 times in 100. It happened 17 times in 100. The worst run began in a rising market: the 20 cups bought between 29 June and 2 August 2023 were all stopped.
+
+For someone who gives back gains when the market turns, this may be the most useful number on the page. The loss to plan for is the loss of all open positions at once.
+
+> [!evidence] The numbers he gives for his own trading, and what they add up to
+> O'Neil never published a win rate. What he states: one or two purchases in ten become big winners; 40 to 60% of breakouts come back to the pivot; he once took ten losses in a row. All from his books.
+>
+> **Ten in a row** is ordinary. If two trades in three lose, any given run of ten has a chance of 1.7%, and over a few hundred trades it should be expected. Among the cups it happened more often, because they fail together. Ten full stops on positions of a fifth of the account cost 15% of the money, and it takes 17.5% to get back.
+>
+> **He has no rule for trading smaller after losses.** He reads five or six stopped purchases in a row as a sign that a bear market may be starting ([Market Wizards](https://archive.org/details/marketwizardsint0000schw)).
+>
+> **A gap can jump over the stop.** Among the 1,450 cups the worst trade lost 25% in spite of it.
+>
+> **Outside evidence on stops.** For portfolios of strong shares a study by Han, Zhou and Zhu found that a stop at 10% cut the worst month from −50% to −11% and more than doubled the average return, before costs ([summary](https://www.cxoadvisory.com/technical-trading/stop-losses-to-avoid-stock-momentum-crashes/)). Those are long-and-short portfolios of hundreds of shares since 1926, where a few crashes do the damage. The count here covers single purchases over eleven years.
+
+## Is the market with me? The signal catches every recovery and is wrong every second time
+
+Most shares fall when the index falls. So O'Neil lets the index decide whether buying is allowed at all. After a drop he waits for the first higher close and calls it day one. From day four on he looks for a strong gain on more volume than the day before. That is the follow-through day. If the index later trades under the low, the signal was false and the count begins again.
+
+His newspaper's beginner book makes a large claim for it: no lasting rise has ever begun without one ([Galgani, 2013](https://archive.org/details/howtomakemoneyin0000galg)). Here is every fall of 10% or more in 76 years.
+
+```figure
+{
+ "kind": "custom",
+ "module": "william-oneil-bell",
+ "title": "Every fall since 1950, and every signal",
+ "sub": "A signal is good if the index then closes 10% higher before trading under its low, and false if the low goes first. The shaded band shows how long that took.",
+ "height": 800,
+ "alt": "A chart of one fall of the index with its follow-through days marked, and under it a column of dots for each fall since 1950. On the S&P 500 at a bar of 1.25%, 40 signals held and 41 were false, and every completed fall ended with a signal that held. The fall of 2007 to 2008 had six false signals before one held, and that of 1973 to 1974 had eight.",
+ "data": {"at": "1973-01-11"},
+ "table": {
+  "head": ["Size of the day", "S&P 500 since 1950: held, false", "Falls without a signal", "Nasdaq since 1984: held, false", "Falls without a signal"],
+  "rows": [["1%","41, 45","0","39, 41","1"],["1.25%","40, 41","0","39, 38","1"],["1.7%","34, 33","5","35, 35","4"],["2%","32, 27","8","32, 31","7"]]
+ },
+ "note": "Bars to 24 December 2026.",
+ "source": "Yahoo Finance daily bars; computed for this note"
+}
+```
+
+The claim survives. At a bar of 1.25% none of the 40 completed falls of the S&P 500 ended without a signal. It is also a claim that is hard to lose. A gain of that size is common near a low, and almost any rise that lasts will contain one. The trader Rob Hanna, who tested the rule in 2008, compared it with noting that the Boston Celtics have never won a game without [scoring four points](https://quantifiableedges.blogspot.com/2008/01/follow-through-days-pt-2-does-every.html).
+
+The other half of the record is the 41 false ones. The first signal was the right one in 19 falls out of 40. The bear market of 1973 and 1974 gave eight false signals in a row, that of 2007 and 2008 six. The test is generous, too. The signal of 2 December 2008 counts as good, because the index did close 10% higher five weeks later. By March it stood at a new low.
+
+Half right needs a comparison. To hold, the index had to rise 10% before falling about 6%. Buying on any day at all since 1950, with the same two distances, worked 54% of the time. The signal worked 49% of the time. On the Nasdaq it was 51% against 59%.
+
+With 81 cases that gap proves nothing either way. The true share could lie anywhere between 40 and 58%. So the count cannot rule out a small advantage, or a small disadvantage. It does speak against the success rates of 70 to 80% that [were once claimed](https://quantifiableedges.com/follow-through-days-quantified/) for the signal. **As a forecast it adds nothing that can be measured.**
+
+What it does supply is a schedule. When it was wrong, the typical buyer of the index lost 6%. When it was right, it came eight sessions after the low, with about four fifths of the rise still ahead. Someone who follows it will be there when a recovery starts, and will pay for that with small losses at the start of others.
+
+One is open now. On 18 December 2026 the S&P 500 rose 1.5% on growing volume, on day 19 of an attempt that began at the low of 20 November. The Nasdaq gave its signal on 30 November. By 24 December neither had held or failed. The rule's own record puts their chances near one in two.
+
+Both also show how thin the volume test can be. 18 December was the quarterly expiry of options and futures, which swells volume every time. 30 November followed the half session after Thanksgiving, and almost any full day beats that.
+
+> [!evidence] How the rule was measured, and why its size keeps changing
+> **The size of the day.** About 1% in the 1988 edition (18 to 20 points with the Dow near 1,800). 1% in the primer of 2000. 2% in the edition of 2002, which says the bar was raised because institutions had learned the rule. 1.7% in the newspaper by January 2008, according to the trader and researcher [Rob Hanna](https://quantifiableedges.blogspot.com/2008/01/follow-through-days-pt-2-does-every.html), who found no good reason for the changes. Other people's guides now give about 1.25%; the newspaper's own figure was not found. The figure above holds all four.
+>
+> **The test.** Daily bars from Yahoo Finance, S&P 500 from January 1950 and Nasdaq Composite from October 1984, when their volume figures begin, to 24 December 2026. A fall counts from 10% below the highest close. Day one is the first higher close after the lowest low. A new low starts the count again. The signal is the first day from day four on that gains the chosen percentage on more volume than the day before. It has held when the index closes 10% higher before trading under the low, and failed when the low goes first. Before 1962 the index has closing prices only.
+>
+> **What would change it.** Falls of 8% instead of 10%: 49 good and 49 false at 1.25%. If a signal must lead to a rise of 20% to count as good, 28 of 71 did, and 45% of ordinary days with the same distances. The result hardly moves with the size of the day, between 48% and 54% on the S&P 500 (ordinary days with the same distances: 51 to 58%).
+>
+> **Other meanings of "failed".** With closing prices only, 42 of 81 held (ordinary days 57%). If a signal fails as soon as the index trades under the low of the signal day itself, 31% held (ordinary days 29%). With a loss of 8% against a gain of 20%, 40% held (ordinary days 51%). Six such definitions, four sizes of the day and two indexes make 48 combinations. The signal beat the ordinary day in four of them, by 7 points at most. All 48 describe the same falls, so they count as one result.
+>
+> **What the test leaves out.** The newspaper counts a signal on any main index and uses judgement; this test uses one index and none.
+>
+> **The other published count.** Hanna found 35 good signals out of 64 from 1971 to January 2008, with success defined generously, and 45% when any trade under the low counted as failure ([2008](https://quantifiableedges.com/follow-through-days-quantified/)). He set that against claims of 70 to 80%.
+
+## The warning before a top says no more than an ordinary day
+
+The other half of the rule says when to stop. A **[distribution day](def:distribution-day)** is a day when the index closes lower on more volume than the day before. Five or six of them within a few weeks mean that large holders are selling, and buying ends.
+
+The famous example is real. The Nasdaq had six such days between 11 and 25 October 2007, and its last high came on 31 October. A fall of 56% followed. The question is how often the same count led nowhere.
+
+```figure
+{
+ "kind": "check",
+ "title": "How good is the warning?",
+ "sub": "An alarm is the first day with five distribution days in the last 25, while the index is within 5% of a one-year high.",
+ "items": [
+  {"q": "The S&P 500 has given 171 such alarms since 1951. In how many of 100 did it close at least 5% lower within the next 60 sessions?", "min": 0, "max": 100, "step": 1, "unit": "%", "answer": 29, "why": "29 in 100. After an ordinary day near a high the figure is 26. With 171 alarms, a gap of three points is within chance. A trader who had thrown the count away would have known almost as much."},
+  {"q": "And a real correction, 10% or more? It followed 6% of ordinary days near a high. After the alarm:", "options": ["about 5%", "about 20%", "about 45%"], "answer": 0, "why": "It followed 5% of the alarms. On the Nasdaq since 1985 the pair is 14% after the alarm and 15% after an ordinary day."}
+ ],
+ "source": "Yahoo Finance daily bars; computed for this note"
+}
+```
+
+The alarm is common. The S&P 500 stands at a count of five or more on 36% of all days. On the day of its 58 tops, meaning the last high before a fall of 10%, the count was that high only nine times.
+
+Together the two rules make a switch: buy after a signal, stop after six bad days or a broken low. From 1989, the first year after the book, the S&P 500 rose at 9.1% a year on the days when the switch was on. On the days when it was off it rose at 9.0%.
+
+The switch did one thing well. Its worst fall was 39%, against 57% for holding the index throughout. It got there by owning the index on half of the days.
+
+> [!evidence] How the warning was counted
+> A distribution day here is a close at least 0.2% lower on more volume than the day before. The count covers 25 sessions, and a day drops out early once the index has closed 5% above it. An alarm is the first day the count reaches five while the index is within 5% of its highest close of the past 250 sessions, at most once in 25 sessions. "Followed by a fall" means a close that much under the alarm day's close within the next 60 sessions.
+>
+> S&P 500 from 1951: 171 alarms, against 11,661 ordinary days near a high. Nasdaq from 1985: 83 alarms, against 5,653. With six days instead of five, falls of 10% followed 8% of the time on the S&P 500 (ordinary days 6%) and 23% on the Nasdaq (ordinary days 15%). That last gap is the best thing found for the rule, and it rests on 15 cases that were seen after many cuts of the data.
+>
+> **The numbers in his books.** Three to five days within two to four weeks (1996), four or five within two to three weeks (2000), five or six within four or five weeks (2009).
+
+## In ordinary years no filter found better trades; in the bad year they cut the damage
+
+O'Neil was right about the large thing. The market decides. Among the cups, 37 in 100 worked in 2020 and 10 in 100 in 2022. No detail of the shape made a difference of that size.
+
+So the question was put to the breakouts themselves. Each of 3,700 was marked by the state of the index on the day of purchase: by his two rules, and by the plainest line on any chart, the [200-day average](def:ma200).
+
+His rules made no difference to the share of winners that can be told from chance. The average looked better. Above the 200-day average of the Nasdaq 27 in 100 breakouts worked, below it 18. Then take out 2022: it is 27 against 26. On the S&P 500 the sign even turns round. One bear market made the whole difference.
+
+A filter can still be worth having for another reason. Suppose a buyer risks one unit of money each week, spread over that week's breakouts, and skips the weeks when the filter forbids buying. How deep was the worst losing stretch?
 
 ```figure
 {
  "kind": "bar",
- "title": "Two funds built on the newspaper's lists",
- "sub": "Average yearly total return, percent",
- "unit": "%", "dp": 2,
- "x": ["Mutual fund, 2009–18", "ETF, 2015–26"],
- "series": [
-  {"name": "Fund", "values": [7.82, 1.90]},
-  {"name": "S&P 500", "values": [13.12, 13.15]}
- ],
- "note": "The mutual fund is the CAN SLIM Select Growth Fund, ten years to December 2018, from its prospectus. The exchange-traded fund is FFTY against SPY, 9 April 2015 to 27 November 2026, from dividend-adjusted closes, calculated for this note.",
- "source": "SEC filing of 29 July 2019; Yahoo Finance",
- "sourceUrl": "https://www.sec.gov/Archives/edgar/data/811030/000089418919004426/canslimsummaryprospectus49.htm"
+ "title": "The worst losing stretch, with and without a market filter",
+ "sub": "Units of risk lost from the best point to the worst, buying US breakouts by rule, October 2016 to December 2026",
+ "unit": "", "dp": 0,
+ "x": ["No filter", "His rules, S&P 500", "His rules, Nasdaq", "Nasdaq, 50-day average", "Nasdaq, 200-day average"],
+ "series": [{"name": "All years", "values": [44.3, 16.9, 33.9, 31.0, 18.3]}, {"name": "Without 2022", "values": [18.1, 10.0, 18.6, 19.3, 17.1]}],
+ "note": "A simulation. Sale at +20%, at −8% or after 120 sessions; one unit is a full 8% loss; 0.2% costs. Each result is booked in the week of the purchase.",
+ "source": "Alpaca and Yahoo Finance daily bars; computed for this note"
 }
 ```
 
-**What the fund results prove and do not prove.** FFTY follows a published list mechanically. It has no pivots, no 7 to 8% stops, no eight-week rule and no distribution-day count. Its one defensive feature is the cash position the index may take when fewer than 50 shares qualify, and that did not prevent a fall of 59.5%. A share enters or leaves when the weekly list changes, not when its own chart says so. So the fund does not test O'Neil's method as an individual would trade it, and its record cannot show that the method fails. It does test one common belief: that owning the newspaper's top-ranked growth shares is enough. Over eleven and a half years that was worth 1.9% a year, against 13.2% for the index fund. The case for the method therefore rests on the entry, timing and selling rules, the parts no outside body has measured.
+The buyer without a filter lost 44 units between October 2021 and March 2023. With the 200-day average of the Nasdaq it was 18, and with his own rules on the S&P 500 it was 17. His rules on the Nasdaq saved less, 34, and turned a small gain over the ten years into a small loss. In the other years most filters changed little.
 
-**Overall grade: C.** A long public career and several measurable products, none of which shows the returns he claimed for himself.
+That is insurance, and insurance has a price. Since 2010 an owner of the S&P 500 who left it below the 200-day average saw a worst fall of 19%, and the holder 34%. One dollar became $3.1 for the first and $6.6 for the second.
 
-## The evidence for the method itself
+One question stayed open, the one that hurts most: what to do with an open gain when the index turns. There were 394 cups at least 5% ahead on the day the S&P 500 closed under its 50-day average. Over the next 20 sessions they lost 1.3% on average, and cups as far ahead in a healthy index gained 0.1%. The sign is the expected one. Six in ten of those cases fall into only ten months, so chance can explain it.
 
-- **Strength near new highs** has support in journal studies of momentum and of the 52-week high. The [primer](/research/trading-styles-primer) holds the numbers. Those are portfolios of hundreds of shares, not bases and pivots.
-- **The newspaper's ratings.** One journal test found that the best rule built on the paper's stock rankings earned 1.81% a month above the market on S&P 500 shares. The shares chosen were more volatile than average, and the excess was lower in the second half of the sample ([Olson and others, 1998](https://doi.org/10.1111/j.1540-6288.1998.tb01375.x)).
-- **CAN SLIM as a screen.** The AAII screen and a 32-month paper test are in the primer. Both are screens without charts, stops or market timing. Grade M2.
-- **The patterns and the market rules.** No journal test of the cup with handle, the 7 to 8% stop as he applies it, the eight-week rule, or the distribution count was found. The follow-through day has one outside test, Hanna's, and it found a coin toss. These rules are precise enough to test. Grade M3.
+Another common gauge failed. Traders often ask whether recent breakouts are working. After the 20-day stretches with the fewest successes, 26 of the next 100 breakouts worked. After those with the most, 26 did.
 
-**What has changed.** The 1960s data edge is gone. Commissions are near zero, which helps a method with frequent small losses. And the rules are public: O'Neil himself raised the follow-through bar because institutions had learned it. An inference, not a measured fact: a breakout level that everyone can see is also a level at which others plan to sell.
+> [!evidence] The filters in numbers: breakouts, the index, and random dates
+> | Buying allowed by | Winners in 100: allowed, not allowed | The same without 2022 | Ten-year sum, worst stretch (units) |
+> |---|---|---|---|
+> | No filter | 26 of all | 27 of all | +26, −44 |
+> | His rules, S&P 500 | 27, 25 | 28, 26 | +26, −17 |
+> | His rules, Nasdaq | 26, 27 | 27, 28 | −7, −34 |
+> | S&P 500 above its 50-day average | 27, 22 | 27, 24 | +31, −30 |
+> | Nasdaq above its 50-day average | 27, 23 | 27, 25 | +29, −31 |
+> | S&P 500 above its 200-day average | 27, 21 | 27, 32 | +49, −25 |
+> | Nasdaq above its 200-day average | 27, 18 | 27, 26 | +61, −18 |
+>
+> **Is it more than luck?** Any filter that keeps a buyer out for weeks shortens a losing stretch. So each one was moved to other dates, with the same pattern of on and off. The misplaced copies of the 200-day averages protected as well in 3 to 7 tries of 100. Copies of his rules on the S&P 500 did so in 10 of 100, and in 43 of 100 when only cups are counted; on the Nasdaq in about half. The averages have the better case, and it still rests on one bear market. The best of six filters always looks better than it is.
+>
+> **The open gains.** The difference of 1.3 points has a range of −6.2 to +0.7 in nine cases out of ten. With the Nasdaq's 50-day average it is 0.9 points, −5.0 to +1.0.
+>
+> | S&P 500 from January 1989 to 24 December 2026 | $1 became | Worst fall | Days in the index |
+> |---|---|---|---|
+> | Held throughout | $27.0 | −57% | 100% |
+> | Switch, off at six distribution days | $9.2 | −39% | 53% |
+> | Switch, off at five | $11.3 | −27% | 45% |
+> | In when above the 200-day average | $16.2 | −23% | 76% |
+>
+> On other stretches the average has done better and worse. From 1951 holding made $358 and the 200-day average $586; from 2010 it was $6.6 and $3.1. All four versions of his switch, with five or six days and a size of 1.25 or 1.7%, ended behind both in each of these periods.
+>
+> Index prices without dividends, which flatters the switches; no trading costs or tax, which flatters them again. Money outside the index earns the rate of three-month Treasury bills. Every change is made at the close. The size of the day is 1.25%; with 1.7% the switch ends lower, at $5.5 and $7.2.
+>
+> With five days instead of six the rule looks better: 11.5% a year on the days when it was on, 7.1% on the days when it was off. The result depends on the number chosen, and his books give several. O'Neil never offered the count as a way to trade the index. It is meant to protect a list of fast shares, which the table above tests.
+>
+> **The newspaper's own switch.** From 2018 the index behind its breakout fund could move half of the money to Treasury bills. The [prospectus](https://www.sec.gov/Archives/edgar/data/1415726/000143774918016835/inetfs20180909_485bpos.htm) lists four signs. Loans to investors had grown by more than 55% in a year, or the S&P 500 had more than tripled in five years; and with either of them, its five-week average was below its 50-week average, or it had weakened over 89 weeks. Neither distribution days nor follow-through days are among them. By February 2024 the switch was gone from the prospectus.
 
-## Criticism, mistakes and common misreadings
+## Five funds tried it, and none kept up with the index
 
-**He studied only winners.** The model book asks what great winners had in common before they rose. It does not ask how many shares with the same traits went nowhere. This is the standard objection to the design, and nothing found in his books answers it. The fund results above are consistent with that gap. (This is the note's own reading; no named critic was found for it.)
-
-**The rules moved.** The follow-through bar, the distribution count, the earnings thresholds and the eight-week test all changed between editions, each time after new winners were added to the study. A rule set tuned on the past will fit the past.
-
-**The claims.** Hanna measured the success rate of follow-through days well below the 70 to 80% that had been claimed for them (above). The Bloomberg obituary sets O'Neil against Burton Malkiel, the economist who holds that stock pickers do not beat a random choice (above).
-
-**The rule as written against the rule as traded.** The book appeared 25 years after the trades that made his name. The record of the method run by its author under outside eyes is the two funds. A partial exception is a public contest: David Ryan, then an employee, says he won the stock division of the U.S. Investing Championship with a 161% return (Market Wizards, above; later years not verified).
-
-**Legal history.** No action by a regulator against O'Neil himself was found. On 11 May 2023 the industry regulator FINRA censured his broker-dealer, William O'Neil Securities, and fined it $30,000. The findings were that the firm failed to record and supervise two private securities sales by one of its representatives and was late in updating the registration forms of three representatives. The firm consented to the sanctions without admitting or denying the findings, and the matter names the firm, not O'Neil (FINRA BrokerCheck report, above, case 2020065277801). The same report lists three older and smaller matters: fines of $3,500 in 2017, $2,000 in 1999 and $500 in 1989.
-
-**The incentive map.** He earned from the tools the method requires: the newspaper, the chart service, institutional research, seminars and a book that, by his firm's count, has sold more than four million copies (memorial site, above). News Corp agreed to buy Investor's Business Daily from O'Neil Capital Management for $275m, when the paper had nearly 100,000 digital subscribers ([News Corp release, 25 March 2021](https://www.sec.gov/Archives/edgar/data/1564708/000156470821000010/release-ibdacquisition.htm)). It has been run by News Corp's Dow Jones unit since. A method sold by its author is not thereby wrong. It does mean the author's account of its results is a seller's claim until someone else checks it. The brokerage stayed with the family's holding company, O'Neil Capital Management (FINRA BrokerCheck report, above).
-
-**Common misreadings.**
-
-- *CAN SLIM is a stock screen.* The screen is the first step. Without the base, the pivot, the stop and the market count it is a different method.
-- *The 7 to 8% is a target for the stop.* It is the most that may be lost, measured from a purchase at the pivot. Applied to a late purchase it guarantees the stop is hit by an ordinary pullback.
-- *A follow-through day is a buy signal for the index.* In his rules it is permission to start buying leaders in small size.
-
-## Routine, review and mind
-
-**Post-analysis.** The habit that began with the red pen in 1961 stayed. Each year he marked on a daily chart where every share had been bought and sold, sorted the good decisions from the bad, and wrote new rules from the errors (24 Essential Lessons, above). A 1969 profile shows the same practice inside the firm, where he says of the yearly post-mortem: "It helps us to avoid repeating mistakes" (Kaplan and Welles, above).
-
-**The model book.** Charts of past winners, annotated, kept as precedents. A new setup is compared with the old ones before money goes in. The best-known trader to build on this habit is [Mark Minervini](/research/mark-minervini), whose profile covers his own tighter versions of the base, the volatility contraction pattern and the trend template.
-
-**Preparation against execution.** He describes no daily schedule. Inferred from the books: selection is done away from market hours, from weekly charts and earnings tables, and during the day only two things matter, a share crossing its pivot on volume and a holding reaching its stop.
-
-**On being wrong.** In the 1988 book the whole secret of the market is to lose as little as possible when wrong (1988 edition, above). In the 1969 profile he says it is better to find out what works than to try to prove oneself right (Mayer, above). He reports cutting ten losers in a row and taking the next trade all the same (24 Essential Lessons, above).
-
-**What is missing.** Nothing on time of day, on boredom, on trading smaller after a losing run, and no grade for process apart from outcome. His answer to all of these is the same: follow the rules and review the charts.
-
-## The playbook card
+O'Neil's own account was never published. Funds have to publish. Five were found that were run by him, by his people or on his newspaper's lists.
 
 ```figure
 {
- "kind": "compare",
- "title": "O'Neil's method as rules",
- "note": "Each rule is marked as stated by O'Neil or inferred for this note.",
- "cols": [
-  {"title": "Before the trade", "items": [
-   "Setup: a share with quarterly earnings up 25% or more, three years of 25% growth, relative strength of 80 or more, forming a cup with handle, double bottom or flat base (stated by the trader)",
-   "Filter: buy only after a follow-through day; stop buying after five or six distribution days in four or five weeks (stated by the trader)",
-   "Size: four to six holdings; half of the planned position first (stated by the trader). About 0.8% of capital at risk on the first purchase (inferred)"
-  ]},
-  {"title": "The trade", "items": [
-   "Trigger: the price trades through the pivot on volume 40 to 50% above average; no purchase more than 5% above the pivot (stated by the trader)",
-   "Stop: sell at 7 to 8% below cost, 3 to 4% in a bear market (stated by the trader)",
-   "Add: 32.5% and 17.5% of the position after rises of 2 to 3% each, never on a fall (stated by the trader)"
-  ]},
-  {"title": "After the entry", "items": [
-   "Exit: sell most winners at 20 to 25%; if 20% comes within three weeks, hold eight weeks; sell a climax run; sell a share that lives under its 10-week average (stated by the trader)",
-   "Give-back: no percentage rule; the distribution count is the substitute (inferred)",
-   "Review: once a year mark every purchase and sale on a chart and write rules from the errors; keep a model book of past winners (stated by the trader)"
-  ]}
- ]
+ "kind": "hbar",
+ "title": "Five funds, five times behind",
+ "sub": "Average yearly return minus that of the S&P 500 with dividends, in points a year",
+ "unit": "", "dp": 1, "sign": true,
+ "rows": [
+  ["New USA Growth Fund, 1992–97", -1.2, "16.0% against 17.2%"],
+  ["O'Neil Fund, 1967–70", -3.7, "3.2% against 6.9%"],
+  ["CAN SLIM Select Growth, 2009–18", -5.3, "7.8% against 13.1%"],
+  ["Breakout fund (BOUT), 2018–26", -7.8, "5.9% against 13.7%"],
+  ["IBD 50 fund (FFTY), 2015–26", -11.3, "1.9% against 13.3%"]
+ ],
+ "note": "Only four years of the O'Neil Fund could be found; it was sold in 1975. New USA is shown before its 5% sales charge. The last two run to 24 December 2026 and are set against an index fund, SPY. All results are after the funds' yearly fees.",
+ "source": "SEC filings; Watkins, Making Money in Mutual Funds, 1973; Damodaran; Yahoo Finance"
 }
 ```
 
-## What carries over
+The O'Neil Fund is where the legend starts. In 1967 it gained 115.6% and ranked first in the country. It was a year for speculation: the smallest tenth of all US shares gained [116% on average](https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/histretSP.html). In 1968 it made 4.4% when the average fund made 19%. Then it lost 37% and 20% ([Watkins, 1973](https://archive.org/details/makingmoneyinmut0000watk)).
 
-**Day trading.** The time frame differs and the structure carries. A day trader of opening range breakouts on a 5-minute chart already works with a fixed loss, a target in multiples of it and a level that triggers the entry. Three of O'Neil's ideas fit that frame: no entry beyond a set distance from the trigger level, since the stop was planned from that level; volume on the breakout bar as a condition; and no long trades against an index that is under distribution.
+New USA has audited books. O'Neil was its chairman, and David Ryan, a contest winner from his own staff, chose the shares. In nearly five years $10,000 became $20,200 before the sales charge. The index made it $21,300 ([annual report, 1997](https://www.sec.gov/Archives/edgar/data/882417/0000950150-97-000337.txt)). That is a respectable result, and the best of the five against the market.
 
-**Swing trading.** This is his home ground, and his clearest answer to the problem of giving back gains when the market turns. The answer has two layers. The 20 to 25% rule banks ordinary gains before a pullback takes them. The distribution count stops new purchases and forces sales before a correction is visible in price. The Nasdaq chart above shows the count complete four sessions before the closing high. The same chart shows the cost: a re-entry signal that failed.
+The breakout fund is the closest thing to a public test of the purchase itself. Since 2018 it has bought shares that are leaving a base or about to, ranked by the newspaper's own ratings, and renewed the list every week ([prospectus](https://www.sec.gov/Archives/edgar/data/1415726/000121390026021668/ea0276317-07_497k.htm)). $10,000 put in at the start had become $16,000 by 24 December 2026. In the index it became $28,900.
 
-**Investing.** An index investor has little to take. The index filter came late or false often enough, and the funds built on the method lagged the index badly enough, that the evidence gathered here gives an index investor no reason to switch.
+Fees explain a small part of these gaps: 0.8% a year in the two newest funds, about 1.4% in the CAN SLIM fund.
 
-**For any time frame:** the yearly marking of every trade on a chart, and the habit of writing a rule only after counting cases.
+None of the five is the method as one careful person would trade it. The prospectuses of the two newest name no stop at 8%, and the market switch they once had was not his. They do show what does not work: owning his kind of share, or buying his kind of breakout, by formula.
 
-> [!test] Does the volume condition earn its place?
-> Hypothesis: in a log of breakout trades, entries on volume at least 40% above average have a higher share of winners and a higher average result in R than entries on lower volume. Split the log at that line and compare both numbers, with at least 30 trades on each side.
+> [!evidence] The five funds, one by one
+> | Fund | Who ran it | Record |
+> |---|---|---|
+> | O'Neil Fund, 1966–75 | O'Neil | +115.6%, +4.4%, −37%, −20% from 1967 to 1970: +13% in all, the S&P 500 with dividends +30%. Whoever came at the start of 1968 had lost 47% three years later. A second book gives −36.5% for 1969. Assets peaked at $49m and were $6m at the sale |
+> | New USA Growth Fund, 1992–97 | O'Neil chairman, Ryan manager | Fiscal years to January: +10.0% (nine months), +8.9%, −9.7%, +44.6%, +29.3%. The whole portfolio was replaced three to five times a year |
+> | CAN SLIM Select Growth Fund | NorthCoast, on a list from the newspaper | 7.82% a year in the ten years to 2018, S&P 500 13.12%. Held 50 to 100 shares and up to 80% cash |
+> | IBD 50 fund (FFTY), from April 2015 | An index of the newspaper's 50 leading shares, rebuilt weekly | $10,000 became $12,500; in the S&P 500 fund $43,000. Worst fall 59.5%, September 2021 to October 2023. The portfolio is replaced about twelve times a year |
+> | Breakout fund (BOUT), from September 2018 | An index of shares near or in a breakout, rebuilt weekly | 5.8% a year to the end of 2025, S&P 500 14.4%, both from its prospectus. The index it follows made 7.2% before fees. Good in 2020 (+50% against 18%), behind in every other full year. The portfolio is replaced about seventeen times a year |
+>
+> Sources: Watkins 1973 (search snippets, not the fund's reports); [New USA annual report](https://www.sec.gov/Archives/edgar/data/882417/0000950150-97-000337.txt); prospectuses of the [CAN SLIM fund](https://www.sec.gov/Archives/edgar/data/811030/000089418919004426/canslimsummaryprospectus49.htm), the [IBD 50 fund](https://www.sec.gov/Archives/edgar/data/2104659/000121390026047001/ea0286847-05_497k.htm) and the [breakout fund](https://www.sec.gov/Archives/edgar/data/1415726/000121390026021668/ea0276317-07_497k.htm); dividend-adjusted prices from Yahoo Finance to 24 December 2026.
+>
+> In April 2026 both exchange-traded funds moved to a new sponsor and now carry the name CapForce. On the market rule New USA had one good moment to report. Its manager wrote that the fund was fully invested again within three days of the low of July 1996.
 
-> [!test] The 20–25% sale against a trailing exit
-> Hypothesis: on the same entries, selling at a fixed 20 to 25% gain produces a lower total result than holding until the first weekly close under the 10-week average, and a smoother one. Replay each winning trade both ways on stored bars and compare the total gain, the largest give-back and the number of gains that turned into losses.
+> [!evidence] Conflicts of interest, legal record and the case against him
+> **What he sold.** The method needs tools, and he sold them: the newspaper, the chart service, research for institutions, seminars, the book. That does not make the method wrong. It makes his account of the results a seller's claim until someone else checks it.
+>
+> **Legal record.** No action by a regulator against O'Neil himself was found. On 11 May 2023 the industry regulator FINRA censured his broker, William O'Neil Securities, and fined it $30,000: the firm had failed to record and supervise two private securities sales by a representative and was late in updating three registration forms. It consented without admitting or denying the findings. Three older matters brought fines of $3,500, $2,000 and $500 ([FINRA report](https://files.brokercheck.finra.org/firm/firm_894.pdf)).
+>
+> **Only winners were studied.** The model book cannot say how often its traits led nowhere.
+>
+> **The rules moved.** The signal, the warning count, the earnings figures and the eight-week test all changed between editions. Rules adjusted after every cycle fit the past better than the future.
+>
+> **For him.** A journal study of 1998 found that the best rule built on the newspaper's stock ratings beat the market by 1.81% a month on shares of the S&P 500, with more volatile shares and a weaker second half ([Olson and others](https://doi.org/10.1111/j.1540-6288.1998.tb01375.x)). His employee David Ryan won the stock division of a public trading contest in 1985, 1986 and 1987, according to [the fund's prospectus](https://www.sec.gov/Archives/edgar/data/882417/0000950150-96-000483.txt).
 
-> [!test] Does the distribution count predict a trader's own results?
-> Hypothesis: trades opened when the Nasdaq Composite shows five or more distribution days in the last 25 sessions have a lower average result in R than trades opened at a count of two or fewer. Tag each trade in a log with the count on its entry day and compare the two groups.
+## What carries over: the stop, a limit on the total, and the review
 
-## What cannot be copied
+**Day trading.** The distance rule moves to any time frame. The stop is planned from the trigger price, so an entry far above the trigger breaks the plan before the trade begins. In minutes as in weeks, it is better to let the trade go.
 
-- **The data edge of the 1960s.** A daily computer file of every share was rare then and is free now.
-- **The start.** Full margin and three concentrated trades in a recovery from a bear-market low turned a small stake into a large one. The same leverage in 1969 would have ended the story.
-- **The business.** His lasting income came from selling data, charts and a newspaper to people using the method.
-- **Sixty years of his own precedents.** The model book can be imitated, and takes years to build.
+**Swing trading.** This is his home ground, and the question he asked is the right one: is the market with me? No rule tested here answers it in advance. Three smaller things can be used.
 
-## Where to study this style further
+*A limit on the total.* Breakouts fail together, so the sum of what all open trades can lose matters more than the risk of each. Five positions with 1.6% at risk each can behave like one position with 8% at risk.
 
-1. *How to Make Money in Stocks*, fourth edition (2009): the chapters on reading charts, on cutting losses and on taking profits. Read with the edition changes above in mind.
-2. *24 Essential Lessons for Investment Success* (2000): the shortest statement of the buy sequence and the three-to-one plan.
-3. Morales and Kacher, *Trade Like an O'Neil Disciple* (2010): two former portfolio managers on how the rules were applied in-house, including in the bear market of 2001 and 2002.
-4. Olson, Nelson, Witt and Mossman (1998), the one journal test of the newspaper's ratings, and Hanna's 2008 series on follow-through days.
-5. A data set: daily bars of the Nasdaq Composite with volume. The distribution count and the follow-through rule can be coded in an afternoon, in each of their published versions.
-6. The [Peter Lynch](/research/peter-lynch) profile, for a growth investor who used almost none of this: no charts, no stops, no market timing, and an audited fund record.
+*A filter, chosen beforehand and with its price known.* It will not pick better trades in ordinary years. It limits how long a bad year goes on costing money. The 200-day average did that about as well as his count of days, left more money over the ten years, and takes one glance.
 
-## Sources
+*A small first step after a fall.* The follow-through day says when to begin trying again. Every second signal fails, so the record fits a small first purchase with a stop. O'Neil bought half a position first for a similar reason. It does not fit a full position taken because the light has turned green.
 
-- O'Neil, *How to Make Money in Stocks*, McGraw-Hill: first edition [1988](https://archive.org/details/howtomakemoneyin0000onei), third edition [2002](https://archive.org/details/howtomakemoneyin00will), fourth edition [2009](https://archive.org/details/howtomakemoneyin0000onei_v3f7). Read through full-text search snippets of the lending copies, not as full pages; page numbers were not confirmed.
-- O'Neil, [*24 Essential Lessons for Investment Success*](https://archive.org/details/24essentiallesso00onei), 2000; [*The Successful Investor*](https://archive.org/details/successfulinvest0000onei), 2004; O'Neil and Morales, [*How to Make Money Selling Stocks Short*](https://archive.org/details/howtomakemoneyse00onei), 2005. Same method of reading.
-- Galgani, [*How to Make Money in Stocks: Getting Started*](https://archive.org/details/howtomakemoneyin0000galg), 2013; Saito-Chung, [*Investor's Business Daily Guide to the Markets*](https://archive.org/details/investorsbusines0000sait), 1996.
-- Morales and Kacher, [*Trade Like an O'Neil Disciple*](https://archive.org/details/tradelikeoneildi0000mora), Wiley, 2010.
-- Schwager, [*Market Wizards*](https://archive.org/details/marketwizardsint0000schw), 1989, chapters on O'Neil and David Ryan.
-- Kaplan and Welles, [*The Money Managers*](https://archive.org/details/moneymanagers00kapl), 1969; Mayer, [*New Breed on Wall Street*](https://archive.org/details/newbreedonwallst00maye), 1969; Watkins, [*Making Money in Mutual Funds*](https://archive.org/details/makingmoneyinmut0000watk), 1973.
-- Laurence Arnold, obituary, Bloomberg, 30 May 2023 ([reprint](https://www.wealthmanagement.com/ria-news/william-j-o-neil-investor-s-business-daily-founder-dies-at-90)); the firm's [memorial site](https://wjolegacy.williamoneil.com/).
-- AAII, ["A Tribute to William O'Neil: Revisiting the CAN SLIM Strategy"](https://www.aaii.com/journal/article/68036-a-tribute-to-william-o-neil-revisiting-the-can-slim-strategy), AAII Journal, July 2023.
-- Olson, Nelson, Witt and Mossman, ["A Test of the Investor's Daily Stock Ranking System"](https://doi.org/10.1111/j.1540-6288.1998.tb01375.x), *Financial Review* 33(2), 1998.
-- Rob Hanna, ["IBD Follow Through Days Quantified"](https://quantifiableedges.com/follow-through-days-quantified/), Quantifiable Edges, 21 July 2008.
-- CAN SLIM Select Growth Fund, [summary prospectus](https://www.sec.gov/Archives/edgar/data/811030/000089418919004426/canslimsummaryprospectus49.htm), 29 July 2019; News Corp, [release on the purchase of Investor's Business Daily](https://www.sec.gov/Archives/edgar/data/1564708/000156470821000010/release-ibdacquisition.htm), 25 March 2021; Netflix, [results filing](https://www.sec.gov/Archives/edgar/data/1065280/000106528021000037/nflx-20210119.htm), 19 January 2021.
-- CapForce IBD 50 ETF, [summary prospectus](https://www.sec.gov/Archives/edgar/data/2104659/000121390026047001/ea0286847-05_497k.htm), 23 April 2026; a report on the fund's change of sponsor ([17 April 2026](https://briefglance.com/articles/capital-force-enters-etf-market-with-acquisition-of-two-ibd-funds)).
-- FINRA, [BrokerCheck report on William O'Neil Securities](https://files.brokercheck.finra.org/firm/firm_894.pdf), read on 29 November 2026; a press report on the 2023 sanction ([26 May 2023](https://altswire.com/finra-censures-and-fines-william-oneil-securities-over-private-securities-transactions/)).
-- Rob Hanna, ["IBD Follow Through Days pt. 1"](https://quantifiableedges.blogspot.com/2008/01/ibd-follow-through-days-pt-1-are-they.html), Quantifiable Edges, 14 January 2008.
-- Investor's Business Daily, [obituary of William O'Neil](https://www.investors.com/news/william-oneil-legendary-investor-and-founder-of-investors-business-daily-dies-at-90/), republished 28 May 2024.
-- Prices: Yahoo Finance daily bars and adjusted closes, as stored for the charts. Apart from the obituary, the newspaper's own website was not used; its rules are taken from the books.
+> [!test] Four tests for a trade log
+> - Add up, for every past day, what all open trades together would have lost at their stops. Compare the largest of these sums with the worst week in the log.
+> - Mark each trade with the state of the index on the day of entry: above or below the 200-day average of the Nasdaq. Compare the total and the worst losing stretch with and without the trades below it. In the count above the stretch shrank from 44 units to 18, and without 2022 only from 18 to 17.
+> - Split the entries at 1.4 times the usual volume. The claim to test is that heavy volume wins more often. Across 4,887 cups it did not: 26% with it and 27% without.
+> - For each follow-through day, note whether a distribution day comes within the next three sessions. In the index record 22 of 55 such signals held, against 57 of 103 without one. That difference was found by looking, so it needs new cases before anyone leans on it.
+
+**Investing.** An index investor can leave all of it. Every version of his market rule tested here ended with less money than holding, and the five funds trailed the index they were compared with.
+
+One habit costs nothing and fits everyone. Once a year O'Neil printed the chart of everything he had traded, marked where he bought and sold, and wrote new rules from the errors. The sell rules that made his name came out of that exercise in 1961.
+
+> [!more] Seven questions asked of every name in this series
+> | Question | What the record shows |
+> |---|---|
+> | Sizing | Five or six equal holdings, half bought first. Risk per trade is never stated; it comes to about 0.8 to 1.6% of the account |
+> | After losses | No rule to trade smaller. He reports ten stopped trades in a row, and reads five or six as a warning about the market |
+> | Keeping gains | Sells most winners at 20 to 25%. The exception is a share that gets there within three weeks |
+> | Market filter | The follow-through day opens the door, five or six distribution days close it |
+> | Separate books | Short sales are a separate method for bear markets |
+> | Records | Every year each purchase and sale is marked on a chart, and new rules are written from the errors |
+> | Preparation against execution | Selection from weekly charts and earnings tables. During the day only two things matter: a pivot crossed on volume, and a stop reached |
+>
+> His best-known heir is [Mark Minervini](/research/mark-minervini); his own teacher on paper was [Jesse Livermore](/research/jesse-livermore). [Peter Lynch](/research/peter-lynch) bought the same kind of company with no charts, no stops and no view of the market. The [trading styles primer](/research/trading-styles-primer) holds the general evidence on momentum and stops.
+
+> [!more] Sources, and what was not opened
+> **Primary:** the [1997 annual report](https://www.sec.gov/Archives/edgar/data/882417/0000950150-97-000337.txt) and [1996 prospectus](https://www.sec.gov/Archives/edgar/data/882417/0000950150-96-000483.txt) of the New USA fund; prospectuses of the [CAN SLIM Select Growth Fund](https://www.sec.gov/Archives/edgar/data/811030/000089418919004426/canslimsummaryprospectus49.htm), the [IBD 50 fund](https://www.sec.gov/Archives/edgar/data/2104659/000121390026047001/ea0286847-05_497k.htm) and the [breakout fund](https://www.sec.gov/Archives/edgar/data/1415726/000121390026021668/ea0276317-07_497k.htm); the [FINRA report](https://files.brokercheck.finra.org/firm/firm_894.pdf) on his broker.
+>
+> **His books** were read through full-text search, passage by passage, never as whole pages. Page numbers were not confirmed.
+>
+> **Data:** index and fund prices from Yahoo Finance; daily bars of US shares, delisted ones included, from Alpaca; Treasury bills from FRED.
+>
+> **Not found:** any statement of his own account; the O'Neil Fund's reports to the regulator; the newspaper's own list of its follow-through days, which would allow a test of the rule as it was really used; the size of the day it requires now.
+>
+> **For further reading:** Morales and Kacher, [*Trade Like an O'Neil Disciple*](https://archive.org/details/tradelikeoneildi0000mora) (2010), by two of his former portfolio managers.
+
+This is a study of how one person traded. It is not advice.

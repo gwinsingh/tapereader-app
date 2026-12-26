@@ -5,6 +5,7 @@ TR.kind("replay", function (el, S, api) {
   "use strict";
   const N = S.x.length, B = S.beats, T = S.tr, clamp = (v, a, b) => (v < a ? a : v > b ? b : v), lerp = (a, b, k) => a + (b - a) * k;
   const FONT = 'system-ui, -apple-system, "Segoe UI", Roboto, sans-serif', DOWN = "#131722";
+  const BY = { w9: "ma1", w20: "ma2", w50: "ma3", w200: "ma4" }, maOf = (k) => { const p = String(k).split(" "); return MA[p[0][0] === "m" && BY[p[1]] ? BY[p[1]] : p[0]] || MA.ma2; };
   const MA = { ma1: ["#111111", 1.2], ma2: ["#2962FF", 1.2], ma3: ["#6d6e76", 1.5], ma4: ["#4CAF50", 1.6], i9: ["#111111", 1.2], i20: ["#2962FF", 1.2], i50: ["#8a8b90", 1.8], i200: ["#8fa8f8", 1.8], vwap: ["#2962FF", 2.2] };
   const tr = S.log ? Math.log : (v) => v, inv = S.log ? Math.exp : (v) => v;
   const money = (v) => api.fmt(v, S.u, { dp: v >= 5000 ? 0 : S.dp, trim: false });
@@ -118,7 +119,7 @@ TR.kind("replay", function (el, S, api) {
     if (T) xLab = X(T.i) - 20; const ta = T ? key("trade", active, dt) : 0, xt = T ? X(T.i) : 0, xo = done ? X(T.x) : Math.max(xe, xt);
     if (ta) { g.globalAlpha = ta; g.fillStyle = "rgba(200,60,50,.10)"; g.fillRect(xt, Math.min(Y(T.e), Y(T.s)), xo - xt, Math.abs(Y(T.e) - Y(T.s))); const w = done ? T.xp : q.b.c, gain = (w - T.e) * T.side > 0; if (gain) { g.fillStyle = "rgba(20,130,80,.10)"; g.fillRect(xt, Math.min(Y(T.e), Y(w)), xo - xt, Math.abs(Y(T.e) - Y(w))); } g.globalAlpha = 1; }
     S.lv.forEach((l, k) => { const a = key("lv" + k, pos >= l[2], dt); if (!a) return; const y = snap(Y(l[0])), x0 = l[2] ? X(l[2] - 0.5) : 0, x1 = l[3] == null || l[3] > pos ? right : X(l[3] + 0.5); g.globalAlpha = a; g.setLineDash([4, 3]); g.strokeStyle = "#8d8b84"; g.lineWidth = 1; g.beginPath(); g.moveTo(x0, y); g.lineTo(x1, y); g.stroke(); g.setLineDash([]); g.globalAlpha = 1; });
-    S.ln.forEach((l) => { const m = MA[l.k] || MA.ma2; g.strokeStyle = m[0]; g.lineWidth = m[1]; path((i) => (l.v[i] == null ? null : Y(l.v[i])), i0, q); });
+    S.ln.forEach((l) => { const m = maOf(l.k); g.strokeStyle = m[0]; g.lineWidth = m[1]; path((i) => (l.v[i] == null ? null : Y(l.v[i])), i0, q); });
     if (S.c) {
       g.strokeStyle = DOWN; g.lineWidth = 1;
       for (let i = i0; i <= q.i; i++) {
@@ -143,7 +144,7 @@ TR.kind("replay", function (el, S, api) {
     let x = L.x + text(S.x[hi], L.x, 18, { w: 650, s: 12.5, c: "#111111", halo: 0 }) + 12;
     const cell = (a, b, c) => { x += text(a, x, 18, { s: 12, c: "#6b6a64", halo: 0 }) + 3; x += text(b, x, 18, { s: 12, w: 500, c: c || "#111111", halo: 0 }) + 10; };
     if (!L.n && S.c) { cell("O", money(hb.o)); cell("H", money(hb.h)); cell("L", money(hb.l)); } cell("C", money(hb.c)); if (chg != null) cell("", Math.abs(chg) < 0.05 ? "0.0%" : api.fmt(chg, "%", { dp: 1, sign: 1, trim: false }), chg <= -0.05 ? "#b3261e" : chg >= 0.05 ? "#146c43" : "#4a4944");
-    x = L.x; S.ln.forEach((l) => { const m = MA[l.k] || MA.ma2; g.strokeStyle = m[0]; g.lineWidth = Math.max(2, m[1]); g.beginPath(); g.moveTo(x, 32); g.lineTo(x + 11, 32); g.stroke(); x += 15; x += text(l.n, x, 36, { s: 11, c: "#4a4944", halo: 0 }) + (L.n ? 9 : 13); });
+    x = L.x; S.ln.forEach((l) => { const m = maOf(l.k); g.strokeStyle = m[0]; g.lineWidth = Math.max(2, m[1]); g.beginPath(); g.moveTo(x, 32); g.lineTo(x + 11, 32); g.stroke(); x += 15; x += text(l.n, x, 36, { s: 11, c: "#4a4944", halo: 0 }) + (L.n ? 9 : 13); });
     placeBadges(q); readout(q, active, done);
   }
   function path(y, i0, q) { let pen = false, px, py; g.beginPath(); for (let i = i0; i <= q.i; i++) { let v = y(i); if (v == null) { pen = false; continue; } if (brk[i]) pen = false; let x = X(i); if (i === q.i && q.f < 1 && pen) { x = lerp(px, x, q.f); v = lerp(py, v, q.f); } if (pen) g.lineTo(x, v); else g.moveTo(x, v); pen = true; px = x; py = v; } g.stroke(); }
