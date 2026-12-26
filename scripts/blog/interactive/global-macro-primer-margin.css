@@ -1,0 +1,6 @@
+.gmm-pick { display: flex; flex-wrap: wrap; gap: 8px; } .gmm-pick .ibtn { min-height: 42px; padding: 0 15px; font-size: 14.5px; } .gmm-pick .ibtn[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: var(--page); }
+.gmm-idea { margin: 14px 0 10px; font: 400 16px/1.5 var(--sans); color: var(--ink); min-height: 48px; }
+.gmm-sl { display: block; font: 500 15px/1.4 var(--sans); color: var(--ink2); } .gmm-sl b { color: var(--ink); font-variant-numeric: tabular-nums; } .gmm-sl input { display: block; width: 100%; height: 36px; margin: 2px 0 0; accent-color: var(--note, var(--accent)); }
+.gmm-pic { position: relative; height: 270px; margin-top: 6px; } .gmm-pic canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+.gmm-out { margin: 12px 0 0; font: 400 16.5px/1.5 var(--sans); color: var(--ink); min-height: 76px; } .gmm-out b { color: var(--note, var(--accent)); }
+@media (max-width: 760px) { .gmm-pick .ibtn { flex: 1 1 auto; padding: 0 10px; font-size: 14px; } .gmm-idea { min-height: 96px; } .gmm-sl { min-height: 80px; } .gmm-pic { height: 250px; } .gmm-out { min-height: 150px; } }

@@ -1,0 +1,5 @@
+// Share of the 49 industry portfolios above their own 200-day average, by day -> data/breadth.csv. Needs data/ind49.csv, the daily file "49 Industry Portfolios" of the
+// Kenneth French data library (mba.tuck.dartmouth.edu/pages/faculty/ken.french, 21 MB, not kept here).
+const fs=require("fs");
+const breadth=(()=>{const R=fs.readFileSync(__dirname+"/data/ind49.csv","utf8").split(/\r?\n/);const s=R.findIndex(l=>/^19260701/.test(l));const lv=[],q=[],sum=[],o=[];for(let i=s;i<R.length;i++){const c=R[i].split(",");if(!/^\d{8}$/.test(c[0].trim()))break;const d=c[0].trim();if(d<"19870601")continue;let up=0,n=0;for(let k=1;k<=49;k++){const r=+c[k];if(r<-90)continue;lv[k]=(lv[k]||1)*(1+r/100);(q[k]=q[k]||[]).push(lv[k]);sum[k]=(sum[k]||0)+lv[k];if(q[k].length>200)sum[k]-=q[k].shift();if(q[k].length===200){n++;if(lv[k]>sum[k]/200)up++}}if(n)o.push({d:d.slice(0,4)+"-"+d.slice(4,6)+"-"+d.slice(6),c:100*up/n})}return o})();
+fs.writeFileSync(__dirname+"/data/breadth.csv","date,share\n"+breadth.map(x=>x.d+","+x.c.toFixed(4)).join("\n")+"\n");

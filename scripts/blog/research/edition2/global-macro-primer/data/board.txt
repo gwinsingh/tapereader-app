@@ -1,0 +1,55 @@
+falls of 10%+ since 1990:
+1989-10-09 → 1990-01-30 -10.2 recovered 1990-05-29  | at the peak: curve -0.07 ON, spread 1.86 ON, nfci 0.39 ON, breadth 97.96, vix -, trend 13.90
+1990-07-16 → 1990-10-11 -19.9 recovered 1991-02-13  | at the peak: curve 0.29, spread 1.74, nfci -0.15, breadth 79.59, vix 16.75, trend 7.00
+1997-10-07 → 1997-10-27 -10.8 recovered 1997-12-05  | at the peak: curve 0.27, spread 1.59 ON, nfci -0.61, breadth 97.96, vix 20.29, trend 16.05
+1998-07-17 → 1998-08-31 -19.3 recovered 1998-11-23  | at the peak: curve 0.05, spread 1.68 ON, nfci -0.55, breadth 67.35, vix 16.23, trend 14.56
+1999-07-16 → 1999-10-15 -12.1 recovered 1999-11-16  | at the peak: curve 0.18, spread 2.17, nfci -0.28, breadth 85.71, vix 17.42, trend 14.04
+2000-03-24 → 2002-10-09 -49.1 recovered 2007-05-30  | at the peak: curve -0.44 ON, spread 2.13 ON, nfci -0.13, breadth 44.90 ON, vix 23.31, trend 11.34
+2007-10-09 → 2009-03-09 -56.8 recovered 2013-03-28  | at the peak: curve 0.52, spread 1.90 ON, nfci 0.11 ON, breadth 83.67, vix 16.12, trend 6.32
+2015-05-21 → 2016-02-11 -14.2 recovered 2016-07-11  | at the peak: curve 1.59, spread 2.75 ON, nfci -0.55, breadth 85.71, vix 12.11, trend 4.61
+2018-01-26 → 2018-02-08 -10.2 recovered 2018-08-24  | at the peak: curve 0.53, spread 1.60, nfci -0.61, breadth 95.92, vix 11.08, trend 13.98
+2018-09-20 → 2018-12-24 -19.8 recovered 2019-04-23  | at the peak: curve 0.26, spread 1.85 ON, nfci -0.60, breadth 77.55, vix 11.80, trend 6.62
+2020-02-19 → 2020-03-23 -33.9 recovered 2020-08-18  | at the peak: curve 0.14, spread 2.05, nfci -0.54, breadth 87.76, vix 14.38, trend 11.49
+2022-01-03 → 2022-10-12 -25.4 recovered 2024-01-19  | at the peak: curve 0.85, spread 1.82, nfci -0.55, breadth 79.59, vix 16.60, trend 9.33
+2025-02-19 → 2025-04-08 -18.9 recovered 2025-06-27  | at the peak: curve 0.25, spread 1.46, nfci -0.50, breadth 73.47, vix 15.27, trend 7.95
+2026-10-06 → 2026-12-15 -11.8 open  | at the peak: curve 0.48, spread 1.46, nfci -0.51, breadth 53.06, vix 15.01, trend 8.05
+
+18.5%+ falls: 8 ; how far down when the gauge came on (or on at the peak)
+curve    1990: never  1998: -1.8 (2d)  2000: on  2007: never  2018: never  2020: never  2022: -5.2 (62d)  2025: never
+spread   1990: -4.2 (9d)  1998: on  2000: on  2007: on  2018: on  2020: -7.6 (4d)  2022: -5.9 (19d)  2025: -3.1 (7d)
+nfci     1990: -7.8 (22d)  1998: never  2000: -5.2 (37d)  2007: on  2018: never  2020: -29.2 (20d)  2022: never  2025: never
+breadth  1990: -6.5 (14d)  1998: -9.7 (12d)  2000: on  2007: -8.4 (29d)  2018: -4.9 (14d)  2020: -12.0 (6d)  2022: -6.5 (12d)  2025: -6.0 (9d)
+vix      1990: -6.5 (14d)  1998: -4.8 (7d)  2000: -2.6 (4d)  2007: -5.7 (21d)  2018: -9.4 (24d)  2020: -4.7 (3d)  2022: -6.5 (12d)  2025: -8.6 (13d)
+trend    1990: -6.5 (14d)  1998: -12.1 (29d)  2000: -11.2 (15d)  2007: -5.7 (21d)  2018: -6.9 (15d)  2020: -12.0 (6d)  2022: -8.3 (13d)  2025: -8.6 (13d)
+
+next 21 trading days, gauge on / off
+curve    share on 11% ON ret +1.00 vol 15.1 P(5% lower) 20% P(up) 65% | OFF ret +0.77 vol 15.4 P(5% lower) 16% P(up) 64%
+spread   share on 45% ON ret +0.76 vol 18.5 P(5% lower) 23% P(up) 63% | OFF ret +0.82 vol 12.8 P(5% lower) 12% P(up) 65%
+nfci     share on 10% ON ret +0.67 vol 24.4 P(5% lower) 31% P(up) 61% | OFF ret +0.81 vol 14.4 P(5% lower) 15% P(up) 64%
+breadth  share on 24% ON ret +1.16 vol 23.1 P(5% lower) 31% P(up) 63% | OFF ret +0.68 vol 13.0 P(5% lower) 13% P(up) 64%
+vix      share on 17% ON ret +1.88 vol 26.3 P(5% lower) 30% P(up) 67% | OFF ret +0.57 vol 13.1 P(5% lower) 14% P(up) 63%
+trend    share on 24% ON ret +0.79 vol 23.0 P(5% lower) 32% P(up) 59% | OFF ret +0.80 vol 12.9 P(5% lower) 12% P(up) 65%
+
+alarms: comes on after at least 63 days off; worst close within the next 252 days
+curve    n 6 followed by a further 10%+: 5 20%+: 2 | 1990-03 -13, 1998-05 -12, 2000-02 -10, 2005-12 -3, 2019-08 -22, 2022-04 -21
+spread   n 20 followed by a further 10%+: 7 20%+: 2 | 1991-10 -2, 1992-06 -2, 1995-02 -1, 1996-11 -5, 1997-05 0, 1999-09 -2, 2000-03 -15, 2005-09 -3, 2006-10 -0, 2007-03 -5, 2010-05 -6, 2011-06 -14, 2014-10 -2, 2018-05 -13, 2020-02 -28, 2022-01 -21, 2023-03 0, 2024-07 -8, 2025-02 -16, 2026-08 -11*
+nfci     n 4 followed by a further 10%+: 2 20%+: 1 | 1998-10 0, 2000-05 -24, 2007-08 -17, 2020-03 -7
+breadth  n 29 followed by a further 10%+: 14 20%+: 4 | 1990-01 -12, 1991-11 -0, 1992-06 0, 1994-03 -1, 1996-07 -0, 1998-08 -11, 1999-08 -5, 2001-08 -34, 2002-07 -18, 2004-07 -2, 2005-04 0, 2005-10 -2, 2006-06 -1, 2007-08 -15, 2010-06 -4, 2011-08 -12, 2012-06 0, 2012-11 -0, 2014-10 -3, 2015-07 -12, 2018-06 -13, 2018-10 -16, 2019-10 -23, 2020-02 -25, 2021-12 -21, 2023-09 -5, 2025-03 -14, 2026-03 -0*, 2026-09 -11*
+vix      n 25 followed by a further 10%+: 14 20%+: 4 | 1990-01 -12, 1990-08 -14, 1997-09 -6, 1998-04 -12, 2000-10 -29, 2002-06 -23, 2007-08 -15, 2008-07 -46, 2011-03 -13, 2011-07 -15, 2012-05 -1, 2014-10 0, 2015-08 -7, 2016-01 -5, 2016-06 -2, 2018-02 -11, 2018-10 -11, 2020-02 -31, 2021-09 -16, 2023-03 0, 2024-08 -4, 2024-12 -15, 2025-10 -4, 2026-03 -6*, 2026-11 -6*
+trend    n 29 followed by a further 10%+: 8 20%+: 1 | 1990-01 -11, 1991-11 -1, 1992-04 0, 1992-10 -2, 1994-03 -5, 1996-07 -1, 1998-08 -8, 1999-09 -3, 2000-02 -6, 2004-07 -3, 2005-04 -0, 2005-10 -2, 2006-05 -3, 2007-08 -15, 2010-05 -5, 2011-08 -12, 2012-06 0, 2012-11 -2, 2014-10 -1, 2015-07 -11, 2016-06 0, 2018-04 -9, 2018-10 -14, 2020-02 -25, 2022-01 -19, 2023-10 -3, 2025-03 -11, 2026-03 -4*, 2026-11 -6*
+
+by number on (credit, conditions, breadth, VIX)
+0 days 4246 ret +0.59 vol 12.1 P(5% lower) 11%
+1 days 2763 ret +0.98 vol 13.1 P(5% lower) 12%
+2 days 1042 ret +0.41 vol 19.7 P(5% lower) 29%
+3 days 886 ret +1.40 vol 25.0 P(5% lower) 35%
+4 days 347 ret +1.50 vol 35.0 P(5% lower) 37%
+
+VIX bucket
+0 15 2962 ret +0.65 vol 10.0 abs day 0.63 P5 6
+15 20 2892 ret +0.57 vol 13.3 abs day 0.84 P5 14
+20 25 1831 ret +0.44 vol 17.7 abs day 1.12 P5 26
+25 30 871 ret +1.30 vol 21.6 abs day 1.36 P5 27
+30 99 737 ret +2.58 vol 31.9 abs day 2.01 P5 34
+
+last 2026-12-24 curve 0.19 @2026-12-24 | spread 1.52 @2026-11-30 | nfci -0.48 @2026-11-30 | breadth 55.10 @2026-11-11 | vix 14.82 @2026-12-24 | trend 0.54 @2026-12-24 baa avg 1.4948015873015963

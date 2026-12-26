@@ -1,0 +1,75 @@
+changes since 1994, not on a scheduled day: 1994-04-18 25, 1998-10-15 -25, 2001-01-03 -50, 2001-04-18 -50, 2001-09-17 -50, 2008-01-22 -75, 2008-10-08 -50, 2020-03-03 -50, 2020-03-15 -100
+scheduled decision days 263 1994-02-04 2026-12-09 { hike: 52, hold: 179, cut: 32 }
+missing spx 0/1994-02-04, y10 0/1994-02-04, y2 0/1994-02-04, dxy 0/1994-02-04, gld 87/2004-12-14, rng 0/1994-02-04
+
+spx mean |move| Fed 0.841 ±0.100 other 0.780 ratio 1.08 | median |move| 0.64 0.53 | mean fed +0.233 ±0.140 other +0.034
+   hike  n 52 mean +0.20 ±0.32 median -0.01 10-90% -1.02 +1.84 min/max -2.50 +2.99 up 24
+   cut   n 32 mean +0.24 ±0.58 median +0.03 10-90% -1.21 +1.45 min/max -2.95 +5.14 up 17
+   hold  n 179 mean +0.24 ±0.15 median +0.14 10-90% -1.01 +1.55 min/max -2.94 +4.74 up 103
+
+y10 mean |move| Fed 4.875 ±0.599 other 4.343 ratio 1.12 | median |move| 4.00 3.00 | mean fed -0.814 ±0.835 other +0.017
+   hike  n 52 mean -2.46 ±1.75 median -2.00 10-90% -11.00 +4.00 min/max -21.00 +13.00 up 16
+   cut   n 32 mean -1.00 ±2.61 median -1.00 10-90% -11.00 +9.00 min/max -17.00 +14.00 up 13
+   hold  n 179 mean -0.30 ±1.01 median +1.00 10-90% -7.00 +6.00 min/max -51.00 +20.00 up 90
+
+y2 mean |move| Fed 5.000 ±0.583 other 3.708 ratio 1.35 | median |move| 3.00 3.00 | mean fed -0.810 ±0.835 other +0.034
+   hike  n 52 mean -0.58 ±2.25 median +1.00 10-90% -12.00 +9.00 min/max -25.00 +14.00 up 28
+   cut   n 32 mean -1.66 ±3.39 median -3.00 10-90% -9.00 +12.00 min/max -23.00 +23.00 up 14
+   hold  n 179 mean -0.73 ±0.85 median +0.00 10-90% -8.00 +6.00 min/max -27.00 +17.00 up 69
+
+dxy mean |move| Fed 0.399 ±0.043 other 0.354 ratio 1.13 | median |move| 0.30 0.27 | mean fed -0.094 ±0.064 other +0.006
+   hike  n 52 mean -0.11 ±0.13 median -0.10 10-90% -0.85 +0.59 min/max -0.97 +0.96 up 21
+   cut   n 32 mean -0.21 ±0.22 median -0.18 10-90% -0.68 +0.48 min/max -2.25 +1.00 up 12
+   hold  n 179 mean -0.07 ±0.08 median -0.04 10-90% -0.72 +0.53 min/max -2.68 +1.13 up 84
+
+gld mean |move| Fed 0.961 ±0.114 other 0.813 ratio 1.18 | median |move| 0.77 0.57 | mean fed +0.147 ±0.181 other +0.040
+   hike  n 35 mean +0.30 ±0.38 median +0.14 10-90% -1.02 +1.75 min/max -1.73 +3.44 up 19
+   cut   n 17 mean -0.01 ±0.66 median +0.28 10-90% -1.92 +1.64 min/max -2.69 +2.25 up 9
+   hold  n 124 mean +0.12 ±0.22 median +0.17 10-90% -1.40 +1.61 min/max -3.16 +4.36 up 68
+
+rng mean |move| Fed 1.498 ±0.113 other 1.323 ratio 1.13 | median |move| 1.24 1.07 | mean fed +1.498 ±0.113 other +1.323
+   hike  n 52 mean +1.54 ±0.26 median +1.23 10-90% +0.60 +3.05 min/max +0.34 +3.80 up 52
+   cut   n 32 mean +1.99 ±0.41 median +1.57 10-90% +0.97 +3.35 min/max +0.79 +5.31 up 32
+   hold  n 179 mean +1.40 ±0.13 median +1.19 10-90% +0.63 +2.46 min/max +0.27 +6.37 up 179
+
+S&P by what the 2-year yield did that day (bp)
+  fell 5+   spx n 64 mean +0.56 ±0.35 med +0.74 p10/90 -1.11 +2.09 up 41
+  fell 5+   y10 n 64 mean -7.67 ±1.90 med -6.00 p10/90 -16.00 -1.00 up 4
+  fell 5+   dxy n 64 mean -0.44 ±0.14 med -0.39 p10/90 -0.96 +0.22 up 13
+  fell 5+   gld n 39 mean +1.05 ±0.38 med +0.98 p10/90 -0.41 +2.35 up 31
+    { hike: 14, cut: 16, hold: 34 }
+  within 5  spx n 154 mean +0.18 ±0.15 med +0.05 p10/90 -0.93 +1.46 up 83
+  within 5  y10 n 154 mean +0.16 ±0.68 med +0.00 p10/90 -5.00 +6.00 up 74
+  within 5  dxy n 154 mean -0.05 ±0.07 med -0.03 p10/90 -0.60 +0.48 up 72
+  within 5  gld n 106 mean +0.08 ±0.20 med +0.14 p10/90 -1.17 +1.26 up 57
+    { hold: 120, hike: 25, cut: 9 }
+  rose 5+   spx n 45 mean -0.03 ±0.37 med -0.04 p10/90 -1.36 +1.30 up 20
+  rose 5+   y10 n 45 mean +5.62 ±1.33 med +6.00 p10/90 +1.00 +11.00 up 41
+  rose 5+   dxy n 45 mean +0.26 ±0.14 med +0.20 p10/90 -0.32 +0.90 up 32
+  rose 5+   gld n 31 mean -0.76 ±0.38 med -0.70 p10/90 -1.94 +0.58 up 8
+    { hike: 13, hold: 25, cut: 7 }
+corr with 2y change spx -0.16 263
+corr with 2y change y10 0.75 263
+corr with 2y change dxy 0.50 263
+corr with 2y change gld -0.52 176
+corr with size of the target change, S&P -0.07
+  2y~S&P 1994 2007-12 -0.25 111
+  2y~S&P 2008 2021 -0.03 103
+  2y~S&P 2022 2027 -0.40 40
+next 1 days: corr -0.13 same direction 123 of 263 | after moves of 1%+: 37 of 86 | mean after up day -0.12 after down day +0.02
+next 5 days: corr -0.16 same direction 120 of 263 | after moves of 1%+: 44 of 86 | mean after up day -0.28 after down day +0.31
+next 20 days: corr -0.18 same direction 121 of 262 | after moves of 1%+: 41 of 86 | mean after up day +0.30 after down day +0.99
+day before +0.132 ± 0.149
+S&P on decision day 1994 2011-04 n 138 +0.338 ±0.192
+S&P on decision day 2011-04 2020 n 70 +0.126 ±0.248
+S&P on decision day 2020 2027 n 55 +0.107 ±0.337
+S&P on decision day 2016 2027 n 87 +0.029 ±0.228
+biggest S&P days 2008-12-16 cut-75 +5.14 2y -10 | 2011-08-09 hold0 +4.74 2y -8 | 2008-03-18 cut-75 +4.24 2y +23 | 2009-01-28 hold0 +3.36 2y +2 | 2022-05-04 hike50 +2.99 2y -12 | 2024-12-18 cut-25 -2.95 2y +10 | 2011-09-21 hold0 -2.94 2y +3 | 2007-09-18 cut-50 +2.92 2y -8 | 2008-08-05 hold0 +2.87 2y +1 | 2020-04-29 hold0 +2.66 2y +0
+last 2026-01-28 hold spx -0.01 10y +2 2y +3 dxy +0.24 gld +3.88
+2026-03-18 hold spx -1.36 10y +6 2y +8 dxy +0.51 gld -3.16
+2026-04-29 hold spx -0.04 10y +6 2y +8 dxy +0.30 gld -1.07
+2026-06-17 hold spx -1.21 10y +6 2y +15 dxy +0.55 gld -2.27
+2026-07-29 hold spx -1.52 10y +6 2y -4 dxy -0.57 gld +0.46
+2026-09-16 hike spx -0.45 10y +1 2y +7 dxy +0.66 gld -0.61
+2026-10-28 hold spx +0.28 10y +6 2y -3 dxy -0.13 gld +0.33
+2026-12-09 hike spx +0.01 10y -9 2y -5 dxy -0.09 gld +2.35

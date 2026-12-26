@@ -61,5 +61,13 @@
   "yield-curve": "The yields of short and long government loans side by side. It is inverted when the short ones pay more.",
   "credit-spread": "What companies pay to borrow above the government's rate. It widens when lenders worry.",
   "future": "A contract, traded on an exchange, to buy or sell something later at a price fixed now, backed by a deposit.",
-  "carry-trade": "Borrowing where interest is low and lending where it is high. It pays slowly and can lose fast."
+  "carry-trade": "Borrowing where interest is low and lending where it is high. It pays slowly and can lose fast.",
+  "short-interest": "The number of shares sold short and not yet bought back. US brokers report it twice a month.",
+  "days-to-cover": "Shares sold short divided by average daily volume: how many days of normal trading buying them all back would take.",
+  "squeeze": "A rise that forces short sellers to buy, which lifts the price further.",
+  "high-water-mark": "The old peak a fund must pass again before the manager earns a share of the profit.",
+  "cape": "Price of the market divided by its average profit of the past ten years, after inflation.",
+  "free-cash-flow": "Cash a business brings in minus what it spends on buildings and equipment.",
+  "discounting": "Turning money due later into today's money, at the yearly return the buyer wants.",
+  "book-value": "What a company owns minus what it owes; the owners' share in the accounts."
 }
