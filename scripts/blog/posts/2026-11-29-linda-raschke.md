@@ -1,511 +1,380 @@
 ---
-title: "Linda Raschke: a few short-term patterns, a written plan and small stops"
+title: "Linda Raschke: her Holy Grail stopped paying soon after she printed it"
 date: 2026-11-29
+updated: 2026-12-26
+edition: 2
+short: Linda Raschke
 tags: [research, profile, trader-styles, technical, momentum]
-summary: Raschke trades a handful of short-term chart patterns by discretion, with small fixed stops and a plan written the night before; her record rests on her own statements and the named setups have never been tested in a journal, so the parts worth taking are the routine, the time stop and the habit of getting smaller.
 series: trader-styles
+summary: Linda Raschke gave her short-term chart patterns away in a book in 1995 and kept trading. Run as exact rules over 64 years of prices, the best-known one gained on paper for three decades, until about that year, and has not paid since. This note tests the patterns, her own odds, the small stop and the time stop, and shows the evening routine around them.
+hook: On paper, her best-known pattern gained for three decades, until about the year she printed it. It has not paid since. She kept trading.
+accent: "#7a2e5d"
+accentDark: "#dc93bd"
+cover: linda-raschke-cover
+coverAlt: A path with 4,089 dots around it, one for each trade of the Holy Grail pattern on 22 Dow shares since 1963. It climbs until 1995, the year the pattern was printed, and falls from then on.
 vault: Studies/35 Trader Styles/20 Profiles/Linda Raschke
 ---
 
-Linda Bradford Raschke began in 1981 as a market maker (a trader who quotes both a buying and a selling price) in stock options on two American exchange floors, moved to a screen in 1986, managed client money from the early 1990s to 2015, and still trades her own account. Her method is a small set of chart patterns held for minutes to days, mostly in futures on the S&P 500 index, with a fixed small stop on every trade and a plan written the night before. Her results cannot be checked: no yearly returns were ever published, and the one ranking she cites comes without a document. The thing worth taking is the working routine around the trades, which is public, cheap to copy and independent of whether her patterns still pay.
+> [!short]
+> - Raschke printed her chart patterns, with entry and stop, in a book in 1995. She has traded for a living since 1981.
+> - Run as exact rules at today's low costs, the pattern called the Holy Grail gained in **19 of 22 Dow shares before 1996 and in 5 of 22 since**. This tests the printed rule. Her own trading adds judgment, and no test can show that.
+> - Two of her own market counts hold up on 33 years of S&P 500 data. A third is also correct and useless, because it is true of any day.
+> - On one S&P 500 fund, a tighter stop lowered the win rate of 916 first-hour breakouts from 49% to 9%. **The average trade stayed close to zero throughout.** Single stocks were not tested.
+> - Only one return from the client money she managed could be found: a gain of 116% in three and a half years to October 1996, reported by a magazine and not audited.
+> - What carries over is the way she works: a plan written the evening before, a trade that must prove itself within about one swing of the chart, and at least 200 cases before a pattern is believed.
 
-The vocabulary used here (R, expectancy, stops, moving averages, opening range, costs) is explained in the [trading styles primer](/research/trading-styles-primer), which also holds the general evidence on day trading. How records are graded is in the [method post](/research/investor-styles-method).
+## In 1995 she printed her patterns and kept on trading
 
-## At a glance
+In October 1996 Linda Bradford Raschke closed a futures programme. It had gained 116% in three and a half years, a magazine reported, without naming a source ([Financial Trader, September 1997](https://lindaraschke.net/wp-content/uploads/2026/01/ftrader.pdf)). One year before, she had done something traders are usually warned against. With Laurence Connors she published *Street Smarts*, a book of short-term patterns with the entry and the stop of each.
 
-```figure
-{ "kind": "tiles", "title": "Raschke in six numbers",
-  "tiles": [
-    ["1981", "first year on an options floor", "Pacific Coast, then Philadelphia"],
-    ["About 70%", "winning trades, as she stated in 1992", "her own figure, never audited"],
-    ["$500", "usual risk per futures contract", "in the S&P: 3 to 5 index points"],
-    ["10 minutes", "average holding time in the S&P, as stated in 2000", "swing trades: one to three days"],
-    ["C", "record grade", "no returns published"],
-    ["M3", "method grade", "precise rules, no independent test"]
-  ],
-  "note": "The first four figures are her own statements in interviews and on her old site. The grades are this series' own.",
-  "source": "The New Market Wizards (1992); Active Trader (2000); lbrgroup.com FAQ (2003)" }
-```
+The names were half the fun. Turtle Soup eats the Turtles, a famous group of trend followers. The Holy Grail speaks for itself ([contents, archived 2003](https://web.archive.org/web/20030603162037/http://www.lbrgroup.com/index.asp?page=Streetsmart)).
 
-| What | Detail |
-|---|---|
-| Markets | S&P 500 futures above all; about 20 futures markets analysed each night and no more than about six traded at once; stocks as a side line |
-| Time frame | Daily and weekly charts for the plan; 15- to 120-minute charts in the day; 1- and 5-minute charts for the S&P |
-| Holding time | Minutes for scalps (quick trades for a small gain), one to three days for swing trades, occasionally two weeks |
-| Typical risk per trade | A fixed money stop: $500 a contract in most futures, 3 to 5 points in the S&P; in stocks no more than 2% of working capital |
-| Record grade | C: self-reported |
-| Method grade | M3 for the named setups; M4 (too vague to test) for the management of the trade, which is judgment |
+She had come to rules the hard way. In 1982, a year after starting as an options trader on a San Francisco exchange floor, she sold options on Cities Service, an oil company that others wanted to buy. A bid arrived overnight. She lost $80,000 by one telling and $86,000 by another, owed the money to her clearing firm, and was not yet 24 ([The New Market Wizards](https://archive.org/details/newmarketwizards0000schw); [Trading Sardines](https://lindaraschke.net/wp-content/uploads/2026/01/Trading-Sardine-Sample.pdf)).
 
-Sources for the table: her interview with Jack Schwager ([The New Market Wizards, 1992](https://archive.org/details/newmarketwizards0000schw)), two magazine interviews ([Stocks & Commodities, June 1993](https://lindaraschke.net/wp-content/uploads/2026/01/Discerning-trader.pdf); [Active Trader, August 2000](https://lindaraschke.net/wp-content/uploads/2026/01/rituals.pdf)) and the question page of her old site ([lbrgroup.com FAQ, archived February 2003](https://web.archive.org/web/20030210191756/http://www.lbrgroup.com/index.asp?page=FAQ)).
+In her later method each trade has a small loss, fixed in advance. In S&P 500 futures it was 3 to 5 index points, and by her account the average trade lasted about ten minutes ([Active Trader, 2000](https://lindaraschke.net/wp-content/uploads/2026/01/rituals.pdf)).
 
-```figure
-{ "kind": "timeline", "title": "Raschke's career, 1980 to 2026",
-  "note": "Every date except the two books and the 2024 award rests on her own account.",
-  "events": [
-    ["1980", "Degree in economics and music composition", "Occidental College, California."],
-    ["1981", "Options market maker", "Pacific Coast Stock Exchange in San Francisco, with $25,000 from a backer."],
-    ["1982", "Loses $80,000 to $86,000 overnight", "Short options on a takeover stock. She owed the money herself."],
-    ["1986", "Leaves the floor after a riding accident", "Trades from an office, then from home."],
-    ["October 1987", "Buys S&P futures on the afternoon of the crash", "By her account she had stopped trading a month earlier."],
-    ["1992", "Registers as a commodity trading advisor", "The same year Schwager's book appears."],
-    ["1995", "Street Smarts, with Laurence Connors", "The book of named setups."],
-    ["2002", "Starts her own fund", "She later states it ranked 17th of 4,500 over five years."],
-    ["2015", "Gives up managing client money", "Trades her own account since."],
-    ["2019", "Trading Sardines", "A memoir; copyright 2018."],
-    ["2024", "Lifetime Achievement Award", "International Federation of Technical Analysts."]
-  ],
-  "source": "Her site, Schwager (1992), Trading Sardines (sample chapter), IFTA", "sourceUrl": "https://lindaraschke.net/bio-linda/" }
-```
+So here is a test that few famous traders allow. The rules are in print, the prices are on file, and thirty years have passed.
 
-## How she got started
+> [!more] Her life in twelve dates
+> - **1980:** a degree in economics and music composition from Occidental College.
+> - **1981:** options market maker (a trader who quotes both a buying and a selling price) at the Pacific Coast exchange, with $25,000 from a backer who took half the profits. She made about $25,000 in three months.
+> - **June 1982:** the loss in Cities Service. Gulf Oil signed an agreement to buy it at $63 a share on 17 June, against a hostile bid from Mesa ([Gettler v. Cities Service](https://www.leagle.com/decision/19871254739p2d51511253)). Which of the bids hit her is not stated.
+> - **1986:** a riding accident ends the floor years. She trades from an office, later from home.
+> - **October 1987:** by her account she stops trading a month before the crash, then buys ten S&P futures contracts on the afternoon of the crash and is about $100,000 behind at the close. They open higher and she sells part. The result is not stated.
+> - **1992:** registers as a commodity trading advisor; Schwager's book appears.
+> - **1995:** *Street Smarts*.
+> - **October 1996:** closes the advisory programme. A year later the magazine announces a new offshore fund, Watermark.
+> - **2002:** starts a new fund.
+> - **2015:** gives up managing client money and trades her own account.
+> - **2019:** *Trading Sardines*, a memoir.
+> - **2024:** lifetime award of the International Federation of Technical Analysts.
+>
+> Most dates rest on [her own biography](https://lindaraschke.net/bio-linda/) and interviews.
 
-Raschke studied economics and music composition and could not get a job as a stockbroker in San Francisco. She took a job as a financial analyst near the Pacific Coast Stock Exchange and spent the first hour of each day on its floor. A floor trader taught her how options are priced and put up $25,000 for half of her profits (Schwager, above). In her first three months she made about $25,000.
+## Each pattern is an order that waits for the market to come
 
-Then came the loss that her later rules answer. In 1982 she sold options on Cities Service, a takeover candidate whose options were expensive. A bid arrived overnight and the stock opened $20 to $30 higher, depending on the telling. She has told the story twice. In 1992 she said she had sold calls (options that lose when the stock rises) and lost $80,000, which wiped out her profits and her stake and left her in debt at 22 (Schwager, above). In her memoir she says she had sold straddles (a call and a put together) minutes before the close, lost $86,000 at 23, and spent six years repaying her clearing firm ([Trading Sardines, sample chapter](https://lindaraschke.net/wp-content/uploads/2026/01/Trading-Sardine-Sample.pdf)). The memoir notes that some events are compressed. Neither version has a document behind it, and the two agree on what matters: a position with no limit on its loss, sized for the normal day.
+She once reduced all her patterns to three ideas: buy a pause in a trend, buy a failed move, or buy the exit from a quiet range. Each is mirrored for selling ([AIQ Opening Bell, 1997](https://lindaraschke.net/wp-content/uploads/2026/01/august1997.pdf)). In none of them does she guess the bottom. A buy order rests a little above the market. If the price never gets there, there is no trade.
 
-She found another backer and, in Schwager's words, made money steadily for the rest of her six years on the floors in San Francisco and Philadelphia. The floor gave her an edge that no longer exists. A market maker was paid the spread (the gap between the buying and the selling price) and saw the orders arrive, and by her own account the options market of the early 1980s was very inefficient.
-
-A riding accident in late 1986 forced her to trade from an office with a quote screen, and she never went back. Schwager writes that her first year off the floor was her best; she says she had made more than $500,000 in 1987 when she stopped trading a month before the crash. She also says that her first charting software, bought that year, cost her three losing months ([Active Trader, March 2004](https://lindaraschke.net/wp-content/uploads/2026/03/raschke_pt2_0304.pdf)).
-
-In 1993 she said that the pieces fell into place only after three to four years of full-time trading (Stocks & Commodities, above). In 2004 she added: "It took me 11 years to hit a big home run" (Active Trader, March 2004). Her income, as she describes it, came from many small trades.
-
-## The method on a chart
-
-Raschke calls her setups a "library of patterns", each a specific trade with its own rules (Stocks & Commodities, above). In 1997 she reduced the library to three ideas: buy a pullback in a trend, buy a divergence (price makes a new low while a momentum measure does not), or buy a breakout from a quiet range, and the reverse for sales ([AIQ Opening Bell, August 1997](https://lindaraschke.net/wp-content/uploads/2026/01/august1997.pdf)). The 1995 book she wrote with Laurence Connors, *Street Smarts*, gave the patterns names. Its table of contents groups them as tests, retracements, climax patterns and breakout mode ([lbrgroup.com, archived June 2003](https://web.archive.org/web/20030603162037/http://www.lbrgroup.com/index.asp?page=Streetsmart)).
-
-The book itself could not be opened for this note. The rules below come from a rule box printed beside her 1997 interview, from her own course manual and site, from the co-author's firm ([TradingMarkets, July 2006](https://tradingmarkets.com/recent/breakout_after_failure-654653); two of its books, of [1999](https://archive.org/details/tradehardcomguid00) and [2001](https://archive.org/details/answersbestoftra0000unse), seen only in search snippets), and from a programmer's restatement of three chapters. Each is given in other words. One point of credit: her old site lists Momentum Pinball, the Anti, the Holy Grail, the 80-20 bars and the 2-period rate of change as her own concepts (lbrgroup.com FAQ, above). Turtle Soup is not on that list, and it was the co-author's firm that went on publishing it.
+The Holy Grail is the clearest case. It needs a strong trend, measured by a gauge of trend strength called ADX, which runs from 0 to 100 and says nothing about direction. Once it is above 30 and rising, the first fall back to the 20-day average is a chance to join. In the summer of 1997 she named American Express as an example.
 
 ```figure
-{ "kind": "compare", "title": "Four named setups, as rules",
-  "note": "Every setup has a mirror image for short sales. The first column is from her own printed rule box and manual. The second is from the co-author's firm: four sessions for the basic version (checked in search snippets of two of its books) and three for Plus One; a programmer's restatement gives three for both. The third is from that restatement. The fourth is from her manual, which names no entry trigger.",
-  "cols": [
-    { "title": "Holy Grail", "tag": "pullback in a strong trend", "items": [
-      "Context: the 14-period ADX, a measure of trend strength from 0 to 100, rises above 30.",
-      "Pattern: price falls back to the 20-period exponential moving average. The ADX may turn down by then.",
-      "Trigger: a buy order just above the high of the previous bar.",
-      "Stop: at the low the pullback has just made.",
-      "Objective: a retest of the recent high; then trail the stop."
-    ] },
-    { "title": "Turtle Soup", "tag": "failed 20-day low", "items": [
-      "Context: today makes a new 20-day low. The previous 20-day low is at least four sessions old.",
-      "Trigger: a buy order a few ticks above the previous 20-day low, filled if price comes back up through it.",
-      "Stop: one tick under today's low. Exit: a trailing stop.",
-      "Plus One version: the old low is at least three sessions old and day one closes at or under it; the buy order sits at the old low on day two only.",
-      "Plus One stop and exit: one tick under the lower of the two days' lows; part sold within two to six bars, a trailing stop on the rest."
-    ] },
-    { "title": "80-20", "tag": "one-day reversal", "items": [
-      "Context: yesterday opened in the top fifth of its range and closed in the bottom fifth.",
-      "Pattern: today trades under yesterday's low by a set number of ticks.",
-      "Trigger: a buy order at yesterday's low.",
-      "Stop: near today's low.",
-      "Exit: the same day."
-    ] },
-    { "title": "The Anti", "tag": "small flag inside a range", "items": [
-      "Context: a sharp move up, larger than the fall before it.",
-      "Pattern: her 3-10 oscillator's slow line has just turned up; the fast line dips toward it while price gives up little.",
-      "Trigger: none is spelled out in her manual; the trade is placed for the move out of the small pause.",
-      "Objective: a swing equal to the one before the pause."
-    ] }
-  ],
-  "source": "AIQ Opening Bell (1997); her course manual (1998 to 2012); TradingMarkets (2006); MQL5 articles (2016)", "sourceUrl": "https://lindaraschke.net/wp-content/uploads/2026/01/august1997.pdf" }
-```
-
-Two tools recur. The **ADX** (average directional index, from Welles Wilder) measures how strongly prices have trended and says nothing about direction. The **3-10 oscillator** is the difference between a 3-period and a 10-period simple moving average, with a 16-period average of that difference as a slow line. She has used it since 1981 and took it from her first mentor (Active Trader, March 2004). She uses it for one question: has momentum just made a new high or low. If it has, she buys the first pullback.
-
-Behind the names sits an older idea. Her manual says her style is built on the Taylor Trading Technique, a 1950 book by George Douglass Taylor about a two- to three-day rhythm in prices ([course manual, archived 2011](https://web.archive.org/web/20111005074048/http://www.lbrgroup.com:80/images/Linda%27s%20Trading%20Techniques%202011/TechnicaltradingManual-1.pdf)). The usual summary of Taylor is a cycle of a buy day, a sell day and a sell-short day (his book was not opened for this note). As she applies it: look for a buying day two days after a swing high and a shorting day two days after a swing low. The reference points are the previous day's high and low. On a buy day the market should first test the previous day's low, early in the session, and turn. A trade that closes in profit is carried overnight and sold the next day near the previous high. A losing trade is never carried overnight. Momentum Pinball, another chapter of the book, puts a number on the buy day: a 3-period RSI (an index of recent gains against losses) of the one-day price change under 30, followed the next morning by a buy order above the first hour's high ([lbrgroup.com FAQ](https://web.archive.org/web/20030210191756/http://www.lbrgroup.com/index.asp?page=FAQ); [MQL5, January 2018](https://www.mql5.com/en/articles/2825)).
-
-### Her own example of the pullback
-
-In the 1997 interview she named American Express as a Holy Grail: it touched the average on 1 July, rose the next day and then jumped 7 points (AIQ Opening Bell, above). The bars agree. She did not say that she traded it. The entry and the stop on the chart are the printed rule applied by this note, with the "previous bar" of the rule read as the day of the touch.
-
-```figure
-{ "kind": "price", "title": "The pullback to the 20-day average after a strong trend reading",
-  "sub": "American Express, March to July 1997, daily bars. The stock is Raschke's own example in a 1997 interview. Entry and stop are the published rule applied to it here, not a trade she reported.",
-  "symbol": "AXP", "name": "American Express", "from": "1997-03-03", "to": "1997-07-25",
-  "marks": [
-    ["1997-06-13", "note", "A wide day: {chg} on {vx} the average volume. Trend strength (ADX) passes 30 on the next session (own calculation)."],
-    ["1997-06-18", "note", "The high before the pullback, {h}.", "h"],
-    ["1997-07-01", "note", "Low {l}: the first touch of the rising 20-day average since the surge.", "l"],
-    ["1997-07-02", "buy", "Price trades above the prior day's high, {h@1997-07-01}: the buy order is filled."],
-    ["1997-07-03", "sell", "{chg} in one session, close {c}. The old high is passed, which is the objective of the setup.", "c"]
-  ],
-  "levels": [
-    ["h@1997-06-18", "Objective: the high of 18 June, {h@1997-06-18}", "1997-06-18", "1997-07-03"],
-    ["h@1997-07-01 + 0.0625", "Entry: just above the high of 1 July, {=h@1997-07-01 + 0.0625}", "1997-07-01", "1997-07-03"],
-    ["l@1997-07-01", "Stop: the low of the pullback, {l@1997-07-01}", "1997-07-01", "1997-07-11"]
-  ],
-  "spans": [["1997-06-19", "1997-07-01", "pullback"]],
-  "note": "From entry to stop is {=h@1997-07-01 + 0.0625 - l@1997-07-01} a share. The example was picked by her after the fact; it shows the shape, not the odds." }
-```
-
-The ADX for the same bars, computed for this note:
-
-```figure
-{ "kind": "line", "title": "Trend strength before and during the pullback", "sub": "American Express, 14-day ADX, 2 June to 11 July 1997, own calculation", "zero": false, "dp": 1,
-  "x": ["2 Jun","3 Jun","4 Jun","5 Jun","6 Jun","9 Jun","10 Jun","11 Jun","12 Jun","13 Jun","16 Jun","17 Jun","18 Jun","19 Jun","20 Jun","23 Jun","24 Jun","25 Jun","26 Jun","27 Jun","30 Jun","1 Jul","2 Jul","3 Jul","7 Jul","8 Jul","9 Jul","10 Jul","11 Jul"],
-  "series": [ { "name": "ADX (14)", "values": [25.1,24.6,23.8,22.2,22.4,23,23.5,24.1,25.7,28.4,30.9,33.7,36.5,39.1,41.5,41.8,42,41.9,40.8,39.9,38.5,36.5,34.9,36,37.1,37.4,37.2,37.5,38.3] } ],
-  "marks": [["16 Jun", "Above 30"], ["24 Jun", "Peak"], ["1 Jul", "Price touches the average"]],
-  "note": "Own calculation from Yahoo Finance daily bars with Wilder's formula. The reading had turned down by the day of the touch. Her rule allows that: the condition is that the ADX has been above 30, not that it is still rising." }
-```
-
-Her own estimate of the odds: after a new momentum high and a pullback, a top is in place only 5% to 10% of the time (AIQ Opening Bell, above). No count was published with it.
-
-### The failed test
-
-Turtle Soup is the opposite kind of trade: a fade (a trade against the latest move) of a breakout that fails. The name is a joke at the expense of the Turtles, a group of trend followers who bought 20-day highs and sold 20-day lows. The chart shows the same decline producing a losing signal and, eight sessions later, a winning one.
-
-```figure
-{ "kind": "price", "title": "A failed 20-day low, twice in one decline",
-  "sub": "S&P 500 index fund (SPY), April to June 2022, daily bars. An example of the pattern chosen for this note, not a trade by Raschke.",
-  "symbol": "SPY", "name": "S&P 500 fund (SPY)", "from": "2022-04-08", "to": "2022-06-17",
-  "marks": [
-    ["2022-05-09", "note", "A new 20-day low and a close at {c}, under the old low: day one of the Plus One version."],
-    ["2022-05-10", "buy", "High {h}, above the old low: the buy order is filled. Low {l}, under the low of day one: the stop is hit."],
-    ["2022-05-20", "buy", "Low {l}, then a close at {c}, back above the old low: the basic version triggers.", "l"],
-    ["2022-05-27", "sell", "Close {c}: {move:2022-05-20,2022-05-27} from the close of 20 May in five sessions.", "c"],
-    ["2022-06-13", "note", "Close {c}. The low of 20 May is gone. The setup found a trade of days, not a bottom."]
-  ],
-  "levels": [
-    ["l@2022-05-02", "20-day low of 2 May, {l@2022-05-02}", "2022-05-02", "2022-05-11"],
-    ["l@2022-05-12", "20-day low of 12 May, {l@2022-05-12}", "2022-05-12", "2022-05-27"],
-    ["l@2022-05-20", "Stop under the low of 20 May, {l@2022-05-20}", "2022-05-20", "2022-06-13"]
-  ],
-  "note": "Daily bars do not show the order of prices inside 10 May. Whichever came first, price was under both lows by 11 May and the trade lost its full risk." }
-```
-
-On 20 May the entry was about 385.25, a few cents above the old low, and the stop 380.53, a cent under the day's low: a risk of 4.72 a share, 1.2% of the price. Five sessions later the close was 415.26, 6.4 times that risk (Yahoo Finance daily bars; calculated here). This assumes that the low of 20 May came before the recovery through the old low, which daily bars cannot show. The trade of 10 May, by the Plus One rules, risked 8.53 a share and lost it.
-
-### What she says about the rules
-
-The setups read like systems and she does not trade them as systems. "Everything I do is discretionary," she said in 2004; her one attempt at fully mechanical trading lasted two weeks ([Active Trader, February 2004](https://lindaraschke.net/wp-content/uploads/2026/01/raschke0204.pdf)). In 1997 she explained that the book's patterns were given mechanical entries so that a resting order would pull a hesitant trader in, and that the trade must then be managed by how the market responds (AIQ Opening Bell, above). A programmer who coded three chapters reports that the book itself warns against following its strategies mechanically ([MQL5, December 2016](https://www.mql5.com/en/articles/2717); the book's wording was not verified). For anyone who wants to test the setups, this means the entries are exact and the exits are judgment.
-
-## Entry, stop and size
-
-**The trigger.** She matches the order to the market. By her own count about nine trades in ten go in at the market, and in a trending, busy market that is her rule. In a quiet range she works limit orders (orders at a stated price or better), because there the entry price decides the result. For breakouts and the named setups she leaves stop orders that pull her in when price moves through a level (Active Trader, August 2000; AIQ Opening Bell, above).
-
-**The first stop.** It is fixed in money before the trade. On her old site the numbers were 5 points in the S&P futures, 3 points for a scalp, and $500 a contract in other futures, with wider stops and smaller size when volatility expands (lbrgroup.com FAQ, above). For stocks the same page gives the only percentage she states: it recommends stops that limit losses to no more than 2% of working capital. Her manual gives the reason for leaving the order in the market: without a resting stop she lets losses run deeper than planned (course manual, above).
-
-**Size.** She trades one unit per market in scalp mode and several units when a market is trending with rising momentum (course manual, above). A secondary account of her memoir says the unit is set so that each market carries the same dollar risk, from its average daily range ([Macro Ops, April 2019](https://macro-ops.com/lessons-from-a-trading-great-linda-bradford-raschke/)). She does not state her risk per futures trade as a share of the account.
-
-**One position worked out.** Take her stock rule and her own example. With $100,000 of capital, 2% is $2,000. The American Express entry is 76.06 and the stop 73.69, so the risk is 2.37 a share, 3.1% of the price. The position is 2,000 ÷ 2.37 = 843 shares, about $64,100. At the old high of 79.75 the gain is 1.56R (1.56 times the amount risked). At the close of 3 July it is 2.93R (Yahoo Finance daily bars; calculated here).
-
-The same arithmetic in today's small S&P contract, the E-mini, where a point is worth $50: a 3-point stop risks $150 a contract and a 5-point stop $250. An account of $100,000 that risks 0.5% a trade, $500, holds three contracts with the 3-point stop and two with the 5-point stop (calculated here).
-
-She ties leverage to the statistics of the pattern. A system that wins 60% of the time with a wide stop has, she said, around a 90% chance of five straight losers somewhere in 200 trades, so it can carry very little size. A scalp that wins 92% of the time for three quarters of an S&P point can carry ten times as much (Active Trader, February 2004). The exact figure for the first case is 71% (calculated here). Her point stands.
-
-```figure
-{ "kind": "hbar", "title": "The chance of five losses in a row somewhere in 200 trades", "sub": "Percent, by win rate, if each trade is independent of the last", "unit": "%", "dp": 1,
-  "rows": [
-    ["Win rate 60%", 71.4, "her example of a wide-stop system"],
-    ["Win rate 66%", 45.1, "the mechanical version of her S&P scalp, by her old site"],
-    ["Win rate 70%", 28.6, "the rate she gave Schwager in 1992"],
-    ["Win rate 92%", 0.1, "her example of a scalping pattern"]
-  ],
-  "highlight": ["Win rate 70%"],
-  "note": "Calculated here by exact recursion. At her pace, 200 trades are a month or two. Over 1,500 trades, about a year at six a day, the chance at a 70% win rate is 92%." }
-```
-
-## Adding, reducing and getting out
-
-**No averaging down.** In the 1980s she scaled into losing trades. When she began managing money she made it a policy never to do so, and she says the swings in her account fell to a fifth (Active Trader, August 2000). The whole position goes on at once, because that is the closest point to the stop. If she adds to a winner, the stop moves up to the average entry price (course manual, above).
-
-**Two pieces.** She usually exits in two parts: half at an objective when she is unsure the move will continue, the rest with the trend (Active Trader, August 2000). A scalp is the exception. It is closed in one piece and without a trailing stop, because on a very short time frame the noise would hit the trailing stop anyway. To close it she first offers at her price; an offer not taken within two or three minutes becomes a market order (Active Trader, February 2004).
-
-**No targets, but objectives.** "I don't set price targets," she told Schwager. Her view is that the direction of the next swing can be forecast and its size cannot. The setups still carry objectives: a retest of the prior high for the pullback, an equal swing for the Anti, the previous day's high for a Taylor buy day. The objective is where she starts selling; the market's behaviour decides the rest.
-
-**The time stop.** Her manual puts it in five words: "Prove it or lose it!" A trade that is not in profit after a set time is closed, because good trades work at once and time in the market is risk. For a scalp the allowance is about one average swing of the chart in use, roughly 30 minutes on a 10-minute chart (Active Trader, February 2004). A winner that gives back more than it should is sold on the first pause.
-
-She gave an example of the time stop in the same 1997 interview: Eaton, a Holy Grail that did nothing.
-
-```figure
-{ "kind": "price", "title": "The same setup going nowhere, and the exit by the clock",
-  "sub": "Eaton, March to July 1997, daily bars. The stock is Raschke's own example of a failed Holy Grail in a 1997 interview. She commented on it; she did not report a trade.",
-  "symbol": "ETN", "name": "Eaton", "from": "1997-03-03", "to": "1997-07-25",
-  "marks": [
-    ["1997-06-18", "note", "High of the run, {h}. The ADX is above 50 (own calculation).", "h"],
-    ["1997-07-01", "note", "Low {l}, just above the 20-day average, which the price nears and never quite touches: the pullback she describes."],
-    ["1997-07-08", "sell", "The fifth flat session, close {c}. Her comment that day: no money lost, none made, no reason to stay.", "c"],
-    ["1997-07-10", "note", "Close {c}: {move:1997-07-08,1997-07-10} from the 8 July close in two sessions."],
-    ["1997-07-16", "note", "A new high at {h}, four sessions after the low."]
-  ],
-  "levels": [["h@1997-06-18", "High of 18 June, {h@1997-06-18}", "1997-06-18", "1997-07-16"]],
-  "spans": [["1997-07-01", "1997-07-08", "five flat sessions"]],
-  "note": "The exit by time missed the fall of 9 and 10 July and also the new high a week later. A time stop cuts the stalled trades; it does not find the next entry." }
-```
-
-On 8 July she said there was "no reason to be in this trade" (AIQ Opening Bell, above). She gave no entry of her own. On the bars the low never reached the average; it came closest, within 13 cents, on 2 July. Taking that as the touch, the published rule would have bought near 86.81 on 3 July with a stop near 85.74, a cent under the low of the pullback. The close of 8 July, 86.06, was then a loss of 0.7R, a little worse than the flat result she describes, and the stop would have been hit the next day in any case. The stock then fell 4.9% below that close and, six sessions after it, traded 6.2% above it at the day's high (Yahoo Finance daily bars; calculated here). A time stop saves the slow losses and gives up the trades that needed more time.
-
-**Overnight and at the quarter end.** A trade that closes in profit is carried and a losing one is closed before the bell. A large gap in her favour at the next open is sold (course manual, above). In 2000 she wrote into her business plan that all positions would be closed at each quarter end, when she felt the strain of trading most (Active Trader, August 2000).
-
-## The market filter and what gets traded
-
-Her filter is the state of volatility, not the direction of an index. Each night she first asks which of two conditions a market is in. After a large move it will usually build a range, and she trades the edges of the range. After a long quiet stretch it is ready for a breakout, and she switches to what she calls breakout mode: entering in the direction of the move, with no waiting for a pullback (Active Trader, February 2004; course manual, above).
-
-The ADX gives two limits. With the ADX under 20 and falling she avoids a market, because the swings are too small. With it above 32 and rising she will not trade against the trend (Stocks & Commodities, above). She does not guess the direction of a breakout from a quiet range; by her own count such guesses are wrong nine times in ten, so she waits for the market to move first (Active Trader, March 2004).
-
-In the session the question becomes whether the day is a **trend day** (a day that opens near one end of its range and closes near the other) or a range day. She counts two or three trend days a month in the index futures. They tend to follow a narrow-range day, a large opening gap, or an approach to a 20-day high or low. One confirmation, which she credits to the futures trader Toby Crabel, is a first 15-minute bar larger than those of the past week. Others are rising volume, strong leading stocks and improving breadth through the morning (Active Trader, February 2004).
-
-```figure
-{ "kind": "compare", "title": "Trend day against range day: the same trader, opposite tactics",
-  "note": "Paraphrased from her interviews of 2000 and 2004 and from the S&P appendix of her course manual.",
-  "cols": [
-    { "title": "Trend day", "tag": "two or three a month", "items": [
-      "Signs before: a narrow range the day before, a large opening gap, or a 20-day high or low close by.",
-      "Signs in the first hour: a large first 15-minute bar, volume, breadth that keeps improving.",
-      "Entry: with the move, at the market, when price leaves the first hour's range.",
-      "Stop: the opposite extreme of the previous hour.",
-      "Exit: hold to the close; part may be carried overnight.",
-      "Never fade it. The afternoon often extends the morning."
-    ] },
-    { "title": "Range day", "tag": "the usual day after a trend day", "items": [
-      "Signs: price tests back and forth; breadth and volume go flat after the open.",
-      "Entry: against the edges of the range, with limit orders. Trade location decides the result.",
-      "Stop: small and fixed, 3 S&P points for a scalp.",
-      "Exit: a point or two, in one piece, with a resting order placed ahead.",
-      "Give each trade about one average swing of time, then leave.",
-      "The temptation is over-trading."
-    ] }
-  ],
-  "source": "Active Trader (August 2000; February 2004); course manual", "sourceUrl": "https://lindaraschke.net/wp-content/uploads/2026/01/raschke0204.pdf" }
-```
-
-After a day with the narrowest range of the past seven she will almost always bracket the early range with a buy stop above and a sell stop below. Her own test in the late 1990s found it made no difference whether the first 45 minutes or the first hour was used (Active Trader, February 2004).
-
-A recent session shows both that entry and one of her named setups on a 5-minute chart.
-
-```figure
-{ "kind": "price", "title": "A gap, a break of the first hour's range, and a late pullback that failed",
-  "sub": "S&P 500 index fund (SPY), 24 and 25 November 2026, 5-minute bars. An example of the pattern chosen for this note, not a trade by Raschke.",
-  "symbol": "SPY", "name": "S&P 500 fund (SPY)", "from": "2026-11-24", "to": "2026-11-25", "interval": "5m",
-  "marks": [
-    ["2026-11-25 09:30", "note", "Open {o}, far under the prior day's low: a large gap, one of her three signs."],
-    ["2026-11-25 09:45", "note", "Low of the day, {l}, inside the first hour.", "l"],
-    ["2026-11-25 12:05", "buy", "First trade above the first hour's high: the entry she describes for a possible trend day."],
-    ["2026-11-25 14:45", "note", "Low {l}: first touch of the 20-bar average after the 5-minute ADX passed 30 (own calculation). A late Holy Grail.", "l"],
-    ["2026-11-25 15:30", "sell", "Low {l}: the stop under the 14:45 low is hit. The day's high is not retested until the last bar."],
-    ["2026-11-25 15:55", "note", "Close {c}. The breakout trade, held to the close, is ahead by about one and a half times its risk."]
-  ],
-  "levels": [
-    ["l@2026-11-24 09:30", "Prior day's low, {l@2026-11-24 09:30}", "2026-11-24 09:30", "2026-11-25 15:55"],
-    ["h@2026-11-25 10:05", "First-hour high, {h@2026-11-25 10:05}", "2026-11-25 10:05", "2026-11-25 15:55"],
-    ["l@2026-11-25 11:15", "Stop: low of the hour before the breakout, {l@2026-11-25 11:15}", "2026-11-25 11:15", "2026-11-25 15:55"]
-  ],
-  "note": "The breakout paid and the pullback bought near the end of the move did not. Her manual warns of this: the pattern usually appears late in a move, so she plays it for a small objective with a tight stop." }
-```
-
-**What gets traded.** She analyses about 20 futures markets each night and picks the three to five best ideas, of which about half set up the next day (Stocks & Commodities, above). For stocks she named one screen in 2004: the large companies that are bid most steadily in the first two weeks of a quarter, with only shallow pullbacks, tend to stay the strongest for the whole quarter (Active Trader, February 2004). It is her observation, not tested here.
-
-## The numbers of the method
-
-Every number in this section is either her own statement or arithmetic done for this note.
-
-**Her own figures.** In 1992 she told Schwager that about 70% of her trades were profitable, that her average win on short-term trades was about $450 a contract and her average loss just over $200, and that she was profitable nearly every week. Taken at face value that is a payoff ratio of 2.25 and an expectancy (average result per trade) of 1.28R, with a break-even win rate of 31% (calculated here). The figures were never audited, and she has published no drawdown, losing streak or yearly return.
-
-Her old site gave two win rates for one S&P scalp: 66% for the mechanical version and 90% for the live calls in her paid trading room over three years, "as documented by the room members" (lbrgroup.com FAQ, above). That is a seller's own count of a product.
-
-In 1993 she said that in short-term trading perhaps 90% of the profit comes from 10% of the trades, and that the rest is treading water with small wins and small losses (Stocks & Commodities, above). So the picture of a scalper who lives on many small wins is only half of what she describes. A few trades a month that run make the month.
-
-**Costs.** A small target leaves little room for costs. The figure uses one assumption for the E-mini S&P contract: one tick of spread per round trip, $12.50, plus $5 of commission and fees, together 0.35 of an index point. The assumption is an illustration, not a measured cost.
-
-```figure
-{ "kind": "bar", "title": "What a scalp must win to break even, before and after costs", "sub": "Break-even win rate, percent, with a 3-point stop in the S&P futures, by size of target", "unit": "%", "dp": 1, "labels": "all",
-  "x": ["0.75 point", "2 points", "3 points", "4 points"],
-  "series": [
-    { "name": "Before costs", "values": [80.0, 60.0, 50.0, 42.9] },
-    { "name": "After 0.35 point of costs", "values": [89.3, 67.0, 55.8, 47.9] }
-  ],
-  "note": "Calculated here. The 3-point stop is her stated stop for S&P scalps; 0.75 point is the target of the 92% pattern she mentioned in 2004. At that target a 92% win rate earns 0.45 point a trade before costs and 0.10 after: costs take 78% of the edge." }
-```
-
-This is why she insists that a scalper buys on the bid and sells on the offer more than half the time (Active Trader, February 2004), and why she calls execution at least half of the result.
-
-**After losses.** She does not use a daily loss limit that sends her home. "I never walk away when I'm down," she said in 2000. Her rules work on size and on the account. When in doubt, the position is cut. After a long run of gains she trades less and never raises size. Profits are taken out of the account so they cannot be given back. The account has a floor: if equity nears it, everything is closed (course manual, above). After a shock her rule is "don't freeze, get smaller" ([CMC Markets podcast transcript, about 2017](https://assets.cmcmarkets.com/pdfs/theartfultrader-transcription_episode3cmc.docx.pdf)).
-
-**The stop and the gap.** A small stop sets the planned loss. It does not set the actual one. The chart shows a failed 20-day low that worked for two sessions and then opened under its stop.
-
-```figure
-{ "kind": "price", "title": "A small stop does not protect against a gap",
-  "sub": "S&P 500 index fund (SPY), February to April 2025, daily bars. An example of the pattern chosen for this note, not a trade by Raschke.",
-  "symbol": "SPY", "name": "S&P 500 fund (SPY)", "from": "2025-02-18", "to": "2025-04-25",
-  "marks": [
-    ["2025-03-31", "buy", "A new 20-day low at {l}, then a close at {c}, above the old low: the setup triggers.", "l"],
-    ["2025-04-02", "note", "Second session: high {h}, close {c}. The open profit is several times the risk."],
-    ["2025-04-03", "sell", "Open {o}, under the stop. A stop order is filled at the open, not at its own price.", "o"],
-    ["2025-04-04", "note", "{chg} more, on {vx} the average volume."]
-  ],
-  "levels": [
-    ["l@2025-03-13", "20-day low of 13 March, {l@2025-03-13}", "2025-03-13", "2025-03-31"],
-    ["l@2025-03-31", "Stop under the low of 31 March, {l@2025-03-31}", "2025-03-31", "2025-04-03"]
-  ],
-  "note": "What a trader kept depended on management. The restated rule takes part of the profit within two to six bars; whatever was still held was sold near the open of 3 April." }
-```
-
-The entry was about 549.78 and the stop 546.86, a risk of 2.92 a share. At the close of 2 April the trade was 5.0R ahead. The next open was 545.11, a loss of 1.6R on anything still held, against a plan of 1R. A trader who had sold half at the close of the second session and the rest at that open ended 1.7R ahead (Yahoo Finance daily bars; calculated here). She said in 1993 that the event a model expects 2% of the time arrives about 5% of the time (Stocks & Commodities, above).
-
-## Trades and episodes
-
-**The 1982 loss** is described above. It is the only realised loss for which a sum was found.
-
-**The crash of October 1987.** By her account she had stopped trading a month earlier, after her best year. On the day of the crash she began buying S&P futures in the early afternoon, one contract at a time, and was long ten at the close with a loss of about $100,000. The futures opened higher the next morning and she sold part. She told Schwager it had been naive to assume the clearing firms would keep working. The result is not stated.
-
-**Soybeans, about 1993.** A buy divergence on her oscillator, a purchase at $4.80 with $5 in mind, and a flood on the Mississippi that carried the price two dollars further (Active Trader, March 2004).
-
-**Outliers.** In a podcast she described holding a position when the United States government took over Fannie Mae and Freddie Mac and the S&P futures opened 40 points higher on the Sunday night (CMC Markets transcript, above). Her memoir, by its own introduction, is largely about such events. Only its first chapter was available for this note, so the later losses are not described here.
-
-## The record
-
-| Claim | Who says so | Checked here |
-|---|---|---|
-| Floor market maker from 1981, two exchanges | Herself; Schwager | Consistent across 30 years of interviews; no exchange record sought |
-| About 70% winners, $450 against $200 | Herself, 1992 | No |
-| Commodity trading advisor from 1992; pool operator for a fund from 2002; both ended 2015 | Herself; repeated by the technical analysts' federation | Not verified: the regulator's public register could not be read |
-| The fund ranked 17th of 4,500 over five years | Herself, on her site | No: no document, year or return found |
-| About $145m managed at the peak | One trade magazine, as an estimate | No |
-| Lifetime Achievement Award, 2024 | The federation that gave it | Yes |
-
-Her site states that her fund "was ranked 17th out of 4,500 for the best 5-year performance by BarclaysHedge" ([her biography page](https://lindaraschke.net/bio-linda/)). The sentence is repeated by podcast hosts, by a conference programme ([IFTA, 2026](https://www.ifta.org/2026-conference-speakers)) and by reference sites. None gives the year, the fund's name, the return or the list itself, and the list was not found for this note.
-
-The National Futures Association's public register ([BASIC](https://www.nfa.futures.org/BasicNet/)) lists every registered advisor and any regulatory action. Its search runs only in a browser and could not be read for this note, in two attempts. Her registrations and her regulatory history at the register are therefore not verified. No regulatory or court matter involving her turned up in the web searches that were made, which is weaker evidence than the register. A trade magazine put the firm's assets at an estimated $145m at the peak ([Traders Magazine, November 2014](https://www.tradersmagazine.com/departments/buyside/lbrs-raschke-says-trading-options-provides-more-bang-for-the-buck/)).
-
-The grade is C: a long career described in the same terms by many people, and no returns that an outsider can check. That is a statement about the evidence, not about her.
-
-## The evidence for the method itself
-
-**No journal test of the named setups was found.** The nearest thing is a set of hobby tests by the programmer cited above, on currencies and gold, which show balance charts and no figures (MQL5, above). The setups are graded M3: stated precisely enough to test, and untested.
-
-**Her own statistics** are counts she quotes from memory: an S&P day that closes in the top fifth of its range trades above its high the next day about 75% of the time and closes above it only half the time; the least likely path after a wide-range day happens about 20% of the time; a lower close forecasts a lower price the next morning about 80% of the time (Active Trader, March 2004 and February 2004; course manual, above). None was published with its data, so each is a hypothesis.
-
-**A count made for this note.** This is an own calculation on one instrument, not a test of her trading or of the book's full rule. One setup can be approached with daily bars: the failed 20-day low. A new 20-day low is counted when a day's low is under the lowest low of the 20 sessions before it. On the S&P 500 fund (SPY) from 3 January 2000 to 27 November 2026 there were 646 such days. A "failed" low is one of those days on which the earlier low was at least four sessions old and the close was back above it: 74 days, fewer than three a year. Results run from that day's close to later closes. No entry at the old low, no stop and no costs are modelled.
-
-- Measured from that close, the next close was higher on 50% of the 74 days and the average change was −0.04%. Three sessions later it was 53% and −0.18%. For all days the figures were 54% and +0.03%, then 57% and +0.09%.
-- The low of the signal day was broken within six sessions in 47 of the 74 cases, 12 of them by an opening gap.
-- For all 646 new-low days, the close three sessions later was higher 58% of the time, with an average gain of 0.33%.
-
-So at the daily close the pattern showed no edge on this one market. If the setup has an edge, it lies between the entry at the old low and that day's close, which is the part of the day the rule buys and daily bars cannot test. The count has plain limits: one market, 74 cases, no costs, and it sees only the days that closed back above the old low, not the ones that crossed it and failed (calculated here from Yahoo Finance daily bars).
-
-**What a proper test would need.** Intraday bars, so that the fill at the old low and the stop under the day's low can be placed in order. A fixed exit, such as the close of the second session, since the book's exit is judgment. A cost per trade. Several markets, and a period after 1995, when the rules were published.
-
-**Related evidence.** Her claim that a pattern has no edge without a volatility filter matches one opening range study: on S&P 500 futures, daily breakout returns were about 1.5 percentage points higher in the most volatile state than in the least ([Lundström, 2013](https://ideas.repec.org/p/hhs/umnees/0861.html)). The primer gives the limits of those studies and the base rate any short-term method faces: among all day traders in Taiwan over 15 years, fewer than 1% were reliably profitable after fees ([Barber, Lee, Liu and Odean, 2014](https://ideas.repec.org/a/eee/finmar/v18y2014icp1-24.html)).
-
-**What has changed.** The floor is gone, and with it the first of her edges. She says the daily chart of a market looks as it did 30 years ago, and that the short time frames now carry much more noise, so that swing counts and divergences work less well there (CMC Markets transcript, above). Commissions and spreads are far lower than in 1992, which helps a scalper, and the traders on the other side are faster, which does not.
-
-## Criticism, mistakes and common misreadings
-
-No named critic of Raschke was found. The record itself raises three fair objections.
-
-**The win rates come from the seller.** The 90% figure was a claim about a paid trading room, counted by its members. The 70% figure is from an interview.
-
-**The famous book is not a set of tested systems.** Its setups are often coded and sold by others as mechanical strategies. Her old site stated that she had no connection with newsletters and courses built on her material (lbrgroup.com FAQ, above), and she has always said she uses such signals as indications, not as orders.
-
-**The written method is not the method of the record.** In 1992 she described herself as a buyer of breaks and a seller of rallies who would nurse a bad trade to a better exit. In 2000 she said that managing money had changed her: pullbacks within trends, no averaging, less leverage (Active Trader, August 2000). By the time of her manual the rule was to get out of a mistake at once.
-
-**Common misreadings.**
-
-- *That the Holy Grail is a buy at any touch of the 20-day average.* The condition is a strong trend reading first, and she expects one such trade per trend. Later touches are the ones that fail.
-- *That Turtle Soup calls a bottom.* It is a short trade with a stop a tick under the day's low; the Plus One version sells part within two to six bars.
-- *That she is a scalper only.* She has always carried positions for days and says that most of the profit comes from the few that run.
-- *That discretion means no rules.* The entry, the stop, the size and the plan are fixed before the open. The judgment is in the exit.
-
-## Routine, review and mind
-
-```figure
-{ "kind": "flow", "title": "Her day, from the close to the next close",
-  "note": "Assembled from her course manual, two Active Trader interviews and a podcast transcript. The details changed over 25 years; the order did not.",
+{ "kind": "replay", "title": "Her own example of the Holy Grail, day by day",
+  "sub": "American Express, daily bars, June and July 1997. The blue line is the 20-day average. Entry and stop are the printed rule, not a trade she reported.",
+  "symbol": "AXP", "name": "American Express", "from": "1997-03-03", "to": "1997-07-25", "start": "1997-06-13", "ma": ["ema20"],
+  "trade": { "side": "long", "entry": "h@1997-07-01 + 0.0625", "stop": "l@1997-07-01", "target": "h@1997-06-18" },
+  "levels": [["h@1997-06-18", "Objective: the old high, {h@1997-06-18}", "1997-06-18", "1997-07-03"]],
   "steps": [
-    ["After the close: log and mark", "Every trade written down. The account marked to market. Plus or minus on the day and the month."],
-    ["Evening: numbers by hand", "Closing prices and a 2-day rate of change for each market, breadth, the put-call ratio, notes on volatility."],
-    ["Evening: the plan", "For each market: breakout mode or swing mode, buyer or seller first, the levels. Three to five best ideas."],
-    ["The worksheet", "Previous day's high and low for every market, planned entries and exits, room for fills and the opening price."],
-    ["Before the open", "Machines restarted, platforms checked, a test trade. No calls, no research."],
-    ["First two hours", "The plan is carried out. The first 15 to 30 minutes show what kind of day it is."],
-    ["Midday and last hour", "Less trading. Only planned positions late in the day."],
-    ["Away from the screen", "Horses every day. Then the evening work with a fresh eye."]
-  ],
-  "source": "Course manual; Active Trader (2000, 2004); CMC Markets transcript", "sourceUrl": "https://lindaraschke.net/wp-content/uploads/2026/01/raschke0204.pdf" }
-```
-
-**Preparation against execution.** She decides everything she can before the open: the markets, the direction of the first trade, the size and the risk (CMC Markets transcript, above). The analysis is done after the close so that overnight news does not colour it, and no research is done in trading hours.
-
-**Writing by hand.** She logs prices and indicator readings in notebooks every night and has said that she rarely looks at them again. The writing is the point: it fixes the numbers in memory and closes the day with something concrete (Active Trader, August 2000; course manual, above). Her exercise for a beginner in 1992 was the same: write down one market's price every five minutes for a week, without a chart.
-
-**Review of the trader, not only the trades.** In a 2003 article she listed questions to put to a trade log: the time of day when most losses occur, whether large losing days follow carelessness, how closely the plan was followed. Her example is the trader who gives back three weeks of profit in two days: the first step is to see what came before, often a new high in the account or a distraction outside trading ([SFO magazine, August 2003](https://lindaraschke.net/wp-content/uploads/2026/01/SFO_raschke_0803.pdf)). For over-trading she gives a three-day exercise: log every trade, circle the ones that were reactions and not plans, and add up what the circled trades cost (CMC Markets transcript, above).
-
-**A model book.** Print the ten favourite patterns, then find 20 more examples of each by hand and note how each turned out (CMC Markets transcript, above).
-
-**Accountability.** A trading friend who sees the daily statement and whose job is to notice a departure from the plan, never to give an opinion. Wanting someone's opinion on a position is, in her view, the sign that it should be closed (SFO magazine and Schwager, above).
-
-**On being wrong.** Her aim is to make mistakes less often, see them sooner and correct them at once. A mistake is never hedged; it is closed. Her memoir takes its title from a floor story about a tin of rotten sardines sold at auction: they were for trading, not for eating. Her moral is to put no valuation on the thing being traded (Trading Sardines, above).
-
-**On women as traders.** Schwager asked. She answered that being a woman had never held her back, that women seemed to her less likely to treat trading as a contest of ego or to take oversized positions to feel powerful, and that they might trust intuition more, though she was not sure that was a matter of sex (Schwager, above). It is one trader's impression from 1992, offered as that.
-
-## The playbook card
-
-```figure
-{ "kind": "compare", "title": "Raschke's method as a card",
-  "note": "Stated = her own words in an interview, her site or her manual. Inferred = this note's reading of them.",
-  "cols": [
-    { "title": "Before the trade", "items": [
-      "Setup: one of three ideas. A pullback to the 20-period average after a strong trend reading; a divergence or a failed test at a recent high or low; a breakout after a quiet stretch. (stated by the trader; the failed-test rules are the book's)",
-      "Filter: volatility state first. Quiet market: breakout mode. After a large move: range tactics. No fading with the ADX above 32 and rising; no trading with it under 20 and falling. (stated by the trader)",
-      "Trigger: a resting stop order for the named setups; market orders in a trend, limit orders in a range. (stated by the trader)",
-      "Stop: fixed in money before entry and left in the market. 3 to 5 S&P points, $500 a contract elsewhere, 2% of capital in stocks. (stated by the trader)",
-      "Size: one unit per market; more only when a trend is gaining momentum; less when volatility expands. (stated by the trader)"
-    ] },
-    { "title": "After the entry", "items": [
-      "Add: only to a trade that works at once, never to a loser. After an add the stop goes to the average entry price. (stated by the trader)",
-      "Exit: half at the objective, the rest trailed. A scalp in one piece. No fixed targets. (stated by the trader)",
-      "Time stop: a trade that has not worked after about one average swing is closed. (stated by the trader)",
-      "Overnight: winners may be carried, losers never. Flat at the quarter end. (stated by the trader)",
-      "After losses: stay, but get smaller. After a run of wins: trade less, never larger. (stated by the trader)",
-      "Review habit: a written plan each night, a hand-kept log, a regular look at when and how the losing days happen. (stated by the trader)",
-      "Risk as a share of the account: about 0.5% to 1% a trade would fit her stops and the streak arithmetic. (inferred)"
-    ] }
+    { "at": "1997-06-13", "act": "note", "say": "A wide day up, {chg}. On the next session the trend gauge passes 30. The rule now waits for a pause." },
+    { "at": "1997-06-18", "act": "note", "say": "The high of the run, {h}. Buying here would be chasing. The rule does nothing.", "ring": "h" },
+    { "at": "1997-07-01", "act": "note", "say": "Nine sessions later the low, {l}, touches the average for the first time since the surge.", "ring": "l",
+      "ask": { "q": "Where does the printed rule put the buy order?", "options": ["At the average, now", "Just above today's high of {h}", "At tomorrow's open"], "best": 1, "after": "Above the high. The market has to turn up on its own before she is in. If it keeps falling, the order is never filled and nothing is lost." } },
+    { "at": "1997-07-02", "act": "buy", "say": "The price passes yesterday's high and the order fills. The stop sits at the low of the pause, {=h@1997-07-01 + 0.0625 - l@1997-07-01} lower." },
+    { "at": "1997-07-03", "act": "sell", "say": "{chg} in one session. The old high is the objective of the rule, and it is passed. She picked this example afterwards, so it shows the shape and says nothing about the odds.", "ring": "c" }
   ] }
 ```
 
-## What carries over
+The entry is exact. The exit is not. "Everything I do is discretionary", she said in 2004, and her one try at fully mechanical trading lasted two weeks ([Active Trader](https://lindaraschke.net/wp-content/uploads/2026/01/raschke0204.pdf)). The mechanical entry is there to pull a hesitant trader in. After that, judgment takes over.
 
-**Day trading.** Her tactics for the first hour sit close to 5-minute opening range breakout strategies and add three things. The first is a condition for the day: a breakout is worth more after a narrow day, after a large gap or near a 20-day extreme. The second is the clock: a trade gets about one average swing to work. The third is the form of the exit: one piece for a scalp, two for a trade with the trend behind it. She does not use a daily stop; her own list of small goals for others includes a limit of three trades a day (SFO magazine, above).
+The quickest way to learn the entries is to place some orders. These twelve charts were drawn by lot from the tests in this note, so most of them lose. They teach where the orders go. Twelve cases say nothing about the odds.
 
-**Swing trading.** The Holy Grail is a rule for buying pullbacks in leading shares, and she gave stock examples. It adds a filter: the trend must first have been strong enough to push the ADX above 30, and the first pullback is the one to buy. On giving back gains she has four habits. Winners are carried overnight and losers are not. Profits are moved out of the trading account. Size is not raised after a good run. The log is searched for what came before each period of giving back.
+```figure
+{ "kind": "custom", "module": "linda-raschke-trainer", "title": "Place the order, then the stop",
+  "sub": "Twelve real charts, four for each of three patterns, drawn by lot. The price scale is adjusted for later share splits.",
+  "height": 730, "alt": "An exercise on real price charts. The reader moves a line to where the buy order goes, then to where the stop goes, sees the rule's own levels, and watches what happened next. Of the twelve charts, three ended in a gain and nine in a loss, together a loss of 6.5 times the amount risked on one trade.",
+  "table": { "head": ["Pattern", "Buy order", "Stop", "Result of the four charts, in R"], "rows": [["Holy Grail", "Just above the high of the day that touched the average", "Just under that day's low", "−2.7"], ["Turtle Soup Plus One", "At the old 20-day low, next day only", "Just under the lower of the two days' lows", "−2.0"], ["Quiet day, first hour", "Just above the first hour's high", "The first hour's low", "−1.8"]] },
+  "data": { "rules": {
+    "grail": { "name": "Holy Grail", "look": "The trend was strong. Today, the last bar, the price <b>touched the 20-day average</b> (blue) for the first time. Where would the buy order for tomorrow go?", "buy": "The order goes just above today's high, so that the market must turn up first.", "early": "That is still inside today's range, so nothing has turned up yet.", "stop": "The stop goes just under the low of the pause.", "out": "It is sold at the high before the pause, at the stop, or after ten sessions." },
+    "soup": { "name": "Turtle Soup", "look": "Today, the last bar, <b>fell under the low of the last 20 days</b> (dashed) and closed there. Trend followers are selling. Where would the order go that bets against them tomorrow?", "buy": "The order goes at the old low. If the price climbs back over it, the breakdown has failed.", "early": "The price is still under the old low there, so the breakdown has not failed yet.", "stop": "The stop goes just under the new low.", "out": "It is held for up to six sessions." },
+    "hour": { "name": "Quiet day", "look": "Yesterday had the <b>narrowest range of seven days</b>. The first hour of today is on the chart (shaded). Where would a buy order for a move out of the quiet go?", "buy": "The order goes just above the high of the first hour.", "early": "There the price has not left the first hour upward yet, so no breakout has happened.", "stop": "The stop goes at the low of the first hour.", "out": "It is held until the close." } },
+    "cases": [{"p":"grail","name":"Boeing","b":[[119.22,120.38,118.81,119.04],[119.15,119.22,116.63,116.63],[117.15,118.37,115.8,117.51],[117.19,119.89,116.8,119],[119.32,119.61,118.16,118.51],[118.71,119.5,118.51,119.38],[118.51,119.17,117.79,118.74],[117.35,117.89,116.37,117.5],[117.97,118.3,117.08,117.75],[117.38,117.84,116.28,117.84],[117.35,117.49,114.73,115.24],[115.27,117.26,115.25,117.2],[115.51,117.17,115.4,116.69],[116.67,117.32,115.42,115.44],[115.4,115.4,113.34,114.47],[116.1,119,115.91,118.9],[118.6,119.4,117.83,117.98],[117.42,119.55,116.69,119.46],[119.42,119.59,118.14,118.18],[118.78,120.66,118.75,120.34],[119.81,122.39,119.81,122.29],[122.5,122.86,121.25,122.52],[122.69,122.74,121.06,121.47],[122,123.8,121.88,122.48],[126,129.99,125.9,129.02],[129.01,129.57,127.94,128.98],[129.25,131.43,128.22,131.19],[128.75,130.47,128.64,129.88],[129.35,129.88,128.76,129.66],[129.56,131.43,129.02,129.68],[129.84,131.88,129.55,130.5],[130.9,133.5,130.9,133.03],[133.75,133.99,132.46,132.79],[132.03,133.74,130.59,133.57],[134.02,134.58,132.68,133.09],[133.44,133.93,131.35,131.51],[131.28,133.9,130.95,133.49],[133.14,133.33,132.12,132.53],[132.4,133.08,131.97,132.33],[131.92,133.49,131.1,133.17],[133.7,135.38,133.17,135.09],[135.36,136.57,134.54,136.08],[140.25,142,137.77,138.36],[138.5,138.79,136.7,136.98],[135.8,135.89,132.29,132.45],[132.45,133.29,131.2,132.93],[133.49,136.12,133.43,135.97],[134.01,134.86,130.58,133],[133,135.44,132.56,134.78],[135.05,136.3,134.17,134.72],[134.82,135.23,134.18,134.25],[134.99,135.46,133.62,134.16],[133.93,133.93,131.92,132],[131.73,132.15,130.55,131.5]],"d":["2013-09-19","2013-09-20","2013-09-23","2013-09-24","2013-09-25","2013-09-26","2013-09-27","2013-09-30","2013-10-01","2013-10-02","2013-10-03","2013-10-04","2013-10-07","2013-10-08","2013-10-09","2013-10-10","2013-10-11","2013-10-14","2013-10-15","2013-10-16","2013-10-17","2013-10-18","2013-10-21","2013-10-22","2013-10-23","2013-10-24","2013-10-25","2013-10-28","2013-10-29","2013-10-30","2013-10-31","2013-11-01","2013-11-04","2013-11-05","2013-11-06","2013-11-07","2013-11-08","2013-11-11","2013-11-12","2013-11-13","2013-11-14","2013-11-15","2013-11-18","2013-11-19","2013-11-20","2013-11-21","2013-11-22","2013-11-25","2013-11-26","2013-11-27","2013-11-29","2013-12-02","2013-12-03","2013-12-04"],"ema":[110.39,110.98,111.6,112.31,112.9,113.52,114.01,114.35,114.67,114.97,115,115.21,115.35,115.36,115.27,115.62,115.84,116.19,116.38,116.75,117.28,117.78,118.13,118.55,119.54,120.44,121.47,122.27,122.97,123.61,124.27,125.1,125.83,126.57,127.19,127.6,128.16,128.58,128.94,129.34,129.89,130.48,131.23,131.78,131.84,131.94,132.33,132.39,132.62,132.82,132.96,133.07,132.97,132.83],"k":45,"fill":46,"e":133.49,"s":131.17,"x":131.17,"xi":47,"r":-1.06,"why":"stop"},{"p":"grail","name":"International Paper","b":[[29.44,29.48,29.09,29.41],[29.7,29.84,29.5,29.59],[29.47,30.02,29.31,29.95],[30.16,30.43,30.01,30.29],[30.28,30.37,29.85,30.31],[30.35,30.36,29.32,29.35],[29.17,30.21,29.17,30.03],[29.75,29.75,29.19,29.25],[29.42,29.78,29.07,29.18],[29.1,29.18,28.56,28.93],[28.61,29.2,28.48,29.03],[29.32,29.46,28.87,29.08],[29.4,29.7,29.24,29.31],[29.85,30.12,29.47,29.51],[29.75,30.03,29.6,29.74],[29.58,29.69,29.18,29.39],[29.26,29.35,28.82,29.05],[29.09,29.2,28.86,28.9],[29.03,29.53,28.91,29.4],[29.18,29.79,28.91,29.74],[29.89,31.02,29.83,30.84],[30.81,30.97,30.55,30.87],[31.05,31.09,30.58,30.68],[31,31.64,30.72,31.47],[31.56,31.56,30.92,31.25],[31.45,31.56,31,31.12],[30.94,31.16,30.75,30.91],[30.72,31.19,30.56,30.78],[30.79,31.11,30.69,30.74],[30.6,31.86,30.59,31.67],[31.73,32.49,31.51,32.34],[32.43,33.62,32.43,32.83],[32.85,33.13,32.68,32.87],[32.91,33.62,32.9,33.27],[33.22,33.55,33.01,33.14],[32.73,32.86,32.49,32.81],[32.87,32.92,31.9,32.47],[32.72,33.22,32.66,32.96],[33.12,33.27,32.66,32.9],[32.92,33.21,32.86,33.13],[33.29,33.9,33.23,33.89],[33.88,34.09,33.21,33.35],[33.35,33.63,32.88,33.56],[33.56,33.56,32.98,33.22],[33.26,33.41,32.91,33.1],[32.75,32.99,32.44,32.97],[33.14,33.42,33.06,33.32],[32.81,32.91,32.31,32.73],[32.83,32.9,32.26,32.86],[33.21,33.66,33.16,33.6],[33.69,33.84,33.36,33.37],[33.27,33.33,32.42,32.56],[32.31,32.93,32.27,32.84],[33.01,33.01,32.47,32.78]],"d":["2012-01-13","2012-01-17","2012-01-18","2012-01-19","2012-01-20","2012-01-23","2012-01-24","2012-01-25","2012-01-26","2012-01-27","2012-01-30","2012-01-31","2012-02-01","2012-02-02","2012-02-03","2012-02-06","2012-02-07","2012-02-08","2012-02-09","2012-02-10","2012-02-13","2012-02-14","2012-02-15","2012-02-16","2012-02-17","2012-02-21","2012-02-22","2012-02-23","2012-02-24","2012-02-27","2012-02-28","2012-02-29","2012-03-01","2012-03-02","2012-03-05","2012-03-06","2012-03-07","2012-03-08","2012-03-09","2012-03-12","2012-03-13","2012-03-14","2012-03-15","2012-03-16","2012-03-19","2012-03-20","2012-03-21","2012-03-22","2012-03-23","2012-03-26","2012-03-27","2012-03-28","2012-03-29","2012-03-30"],"ema":[28.05,28.19,28.36,28.55,28.71,28.77,28.89,28.93,28.95,28.95,28.96,28.97,29,29.05,29.12,29.14,29.13,29.11,29.14,29.2,29.35,29.5,29.61,29.79,29.93,30.04,30.12,30.19,30.24,30.37,30.56,30.78,30.98,31.2,31.38,31.52,31.61,31.74,31.85,31.97,32.15,32.27,32.39,32.47,32.53,32.57,32.64,32.65,32.67,32.76,32.82,32.79,32.8,32.8],"k":45,"fill":46,"e":33.14,"s":32.44,"x":32.44,"xi":47,"r":-1.05,"why":"stop"},{"p":"grail","name":"Caterpillar","b":[[80.82,83.28,80.76,83.18],[83.25,83.84,82.93,83.54],[83.25,83.55,82.4,83.12],[83.2,83.47,81.41,81.91],[82.16,82.84,81.3,82.46],[81.73,82.66,81.52,82.44],[81.84,82.53,80.04,81.04],[79.89,83.58,79.8,81.82],[81.88,82.18,79.7,80.37],[80.56,81.45,80.01,81.17],[82.5,83.43,82.27,83.11],[83.09,83.98,82.51,83.97],[83.88,84.35,82.79,84],[83.28,83.38,82.01,82.63],[83.25,84.79,83.25,84.69],[83.83,84.25,83.45,84.13],[83.71,83.89,82.55,83.67],[82.83,84.92,82.76,84.6],[85.03,87.8,85,87.45],[87.45,88.89,87.45,88.62],[88.36,89.49,87.83,89.38],[89.28,89.68,88.57,89.2],[89.95,92,89.95,90.35],[90.26,90.9,89.29,89.62],[90.13,90.24,89.02,89.67],[89.79,90.16,89.39,89.94],[90.65,92.37,90.2,91.63],[92.19,92.91,91.51,92.09],[92.75,94.33,92.66,93.12],[93.19,93.65,92.54,93.2],[93.4,93.41,92.25,92.59],[93.37,93.55,92.53,93.3],[93.7,94.89,93.24,94.63],[94.78,94.78,94.11,94.57],[94.29,94.74,94,94.45],[93.85,94.2,93.21,94.07],[94.28,94.42,93.07,93.69],[93.75,94.22,93.5,93.78],[93.56,94.14,93.52,93.87],[93.83,93.9,93.31,93.66],[94.38,94.81,94.11,94.15],[94.64,94.64,92.3,93.71],[93.27,94.69,92.99,94.52],[94.71,94.71,93.3,93.54],[93.86,94.73,92.8,93.73],[93.21,93.97,92.51,93.39],[94.08,94.7,93.25,93.95],[94.59,94.62,93.43,93.49],[94.09,94.53,93.7,94.14],[93.94,94.26,93.11,94.01],[94.16,96.47,93.94,96.23],[96.34,96.8,95.15,95.54],[94.9,95.28,93.31,93.61],[94.75,95,92.37,92.75]],"d":["2010-11-04","2010-11-05","2010-11-08","2010-11-09","2010-11-10","2010-11-11","2010-11-12","2010-11-15","2010-11-16","2010-11-17","2010-11-18","2010-11-19","2010-11-22","2010-11-23","2010-11-24","2010-11-26","2010-11-29","2010-11-30","2010-12-01","2010-12-02","2010-12-03","2010-12-06","2010-12-07","2010-12-08","2010-12-09","2010-12-10","2010-12-13","2010-12-14","2010-12-15","2010-12-16","2010-12-17","2010-12-20","2010-12-21","2010-12-22","2010-12-23","2010-12-27","2010-12-28","2010-12-29","2010-12-30","2010-12-31","2011-01-03","2011-01-04","2011-01-05","2011-01-06","2011-01-07","2011-01-10","2011-01-11","2011-01-12","2011-01-13","2011-01-14","2011-01-18","2011-01-19","2011-01-20","2011-01-21"],"ema":[79.18,79.59,79.93,80.12,80.34,80.54,80.59,80.71,80.67,80.72,80.95,81.24,81.5,81.61,81.9,82.11,82.26,82.48,82.96,83.5,84.06,84.55,85.1,85.53,85.92,86.31,86.81,87.32,87.87,88.38,88.78,89.21,89.72,90.19,90.59,90.92,91.19,91.43,91.67,91.86,92.07,92.23,92.45,92.55,92.66,92.73,92.85,92.91,93.03,93.12,93.42,93.62,93.62,93.54],"k":45,"fill":46,"e":94.08,"s":92.49,"x":94.89,"xi":50,"r":0.45,"why":"obj"},{"p":"grail","name":"General Electric","b":[[140.56,141.76,139.7,140.85],[139.8,140.8,139.27,140.61],[140.04,140.56,138.55,138.6],[138.69,140.9,138.41,140.9],[139.99,142.77,139.84,141.81],[141.62,142.77,141.19,141.57],[141.23,142.53,140.47,142.05],[141.09,143.53,140.18,143.39],[142.62,143.53,140.8,142.58],[142,145.07,141.9,144.35],[144.73,147.7,144.73,146.98],[145.74,148.09,144.3,144.54],[143.1,146.12,142.86,145.12],[143.2,146.65,142.67,145.5],[146.5,147.37,143.77,145.31],[144.83,146.5,144.25,146.27],[145.59,146.22,144.97,145.07],[145.02,148.52,144.78,146.94],[146.6,147.7,145.02,146.6],[145.35,147.94,145.12,146.94],[146.84,146.89,145.21,145.5],[145.07,145.59,144.68,145.5],[145.35,145.93,143.49,143.49],[143.73,144.97,143.15,144.59],[144.2,144.88,143.2,143.63],[144.2,144.97,143.63,143.92],[144.11,146.27,143.58,146.12],[145.79,145.88,144.35,145.55],[144.11,145.59,143.34,144.68],[143.87,146.6,143.58,146.03],[145.88,148.23,145.55,146.89],[145.31,146.7,144.49,145.02],[145.02,145.98,142.67,145.02],[145.69,146.7,144.83,145.31],[145.98,149.67,145.79,148.47],[148.28,148.81,146.31,146.41],[145.64,146.55,145.12,145.12],[145.79,146.65,144.49,145.69],[146.12,146.79,144.54,146.12],[146.27,148.57,146.27,148.33],[148.09,148.23,147.08,147.75],[147.32,148.57,146.7,148.09],[148.61,150.87,148.57,149.91],[149.91,150.67,148.61,148.81],[147.89,150.91,147.56,149.28],[146.41,147.42,144.97,147.18],[147.03,147.8,145.93,147.32],[145.07,147.22,144.01,144.97],[142.1,143.58,138.26,138.84],[139.94,140.42,135.82,136.34],[136.78,143.39,135.39,136.97],[137.83,138.41,135.82,137.26],[138.55,139.27,135.15,135.34],[135.67,140.18,135.58,139.27]],"d":["2015-10-28","2015-10-29","2015-10-30","2015-11-02","2015-11-03","2015-11-04","2015-11-05","2015-11-06","2015-11-09","2015-11-10","2015-11-11","2015-11-12","2015-11-13","2015-11-16","2015-11-17","2015-11-18","2015-11-19","2015-11-20","2015-11-23","2015-11-24","2015-11-25","2015-11-27","2015-11-30","2015-12-01","2015-12-02","2015-12-03","2015-12-04","2015-12-07","2015-12-08","2015-12-09","2015-12-10","2015-12-11","2015-12-14","2015-12-15","2015-12-16","2015-12-17","2015-12-18","2015-12-21","2015-12-22","2015-12-23","2015-12-24","2015-12-28","2015-12-29","2015-12-30","2015-12-31","2016-01-04","2016-01-05","2016-01-06","2016-01-07","2016-01-08","2016-01-11","2016-01-12","2016-01-13","2016-01-14"],"ema":[135.25,135.76,136.03,136.49,137,137.43,137.87,138.4,138.8,139.32,140.05,140.48,140.92,141.36,141.73,142.17,142.44,142.87,143.23,143.58,143.76,143.93,143.89,143.95,143.92,143.92,144.13,144.27,144.31,144.47,144.7,144.73,144.76,144.81,145.16,145.28,145.26,145.3,145.38,145.66,145.86,146.07,146.44,146.66,146.91,146.94,146.97,146.78,146.03,145.1,144.33,143.66,142.86,142.52],"k":45,"fill":46,"e":147.44,"s":144.94,"x":144.94,"xi":47,"r":-1.06,"why":"stop"},{"p":"soup","name":"IBM","b":[[143.04,144.58,142.69,143.25],[143.12,143.45,142.21,143.12],[143.05,143.37,141.8,141.91],[141.5,142.31,141.2,141.87],[141.7,142.09,140.56,140.64],[141.01,142.66,140.6,140.66],[140,141.83,139.76,141.41],[141.42,142.39,141.11,142.28],[142.66,143.23,141.3,141.49],[141.72,143.48,141.58,143.41],[143.51,144.47,143.22,143.55],[144.18,145.47,143.5,145.35],[145.41,146.74,145.21,146.02],[146.3,146.73,145.62,146.45],[146.42,146.92,145.75,146.86],[146.94,147.73,146.54,146.83],[147.26,148.1,146.92,147.94],[147.91,149,147.57,148.13],[147.66,148.33,147.12,148.06],[148.13,148.78,147.4,147.52],[147.35,148.59,147.26,147.68],[148.57,148.78,147.58,148.38],[147.92,148,145.8,146.3],[145.95,146.98,145.92,146.55],[147.38,147.73,146.48,147.35],[147.11,147.85,145.53,145.99],[145.77,146.48,145.06,145.09],[145,146.72,144.66,146.52],[148.36,151.93,148.13,149.83],[149,149.25,147.31,147.38],[147.41,148.1,146.82,146.91],[146.57,147.43,146.25,146.48],[145.51,146.17,143.02,143.24],[143.67,143.82,141.76,143.17],[142.14,142.28,140.21,141.58],[142,142.13,139.61,140.3],[140.04,141.45,139.86,140.8],[140.87,141.64,140,140.39],[140.37,141.2,139.99,141.07],[140.9,141.7,140.19,141.52],[141.4,142.94,140.11,142.03],[142.3,142.4,140.68,142.2],[142.6,143.42,141.72,142.11],[142.51,143.34,142.14,143.23],[142.51,142.93,140.95,141.24],[139.77,140.12,138.27,138.46],[139.28,139.78,138.52,139.21],[137.12,140.62,136.31,140.32],[140,140.43,139.58,139.97],[138.64,139.41,137.93,138.01],[138.15,139.27,137.12,137.16],[136.63,137.68,135.87,136.38],[136.74,137.98,136.05,137.79],[137.5,138.49,136.33,137.08]],"d":["2023-08-10","2023-08-11","2023-08-14","2023-08-15","2023-08-16","2023-08-17","2023-08-18","2023-08-21","2023-08-22","2023-08-23","2023-08-24","2023-08-25","2023-08-28","2023-08-29","2023-08-30","2023-08-31","2023-09-01","2023-09-05","2023-09-06","2023-09-07","2023-09-08","2023-09-11","2023-09-12","2023-09-13","2023-09-14","2023-09-15","2023-09-18","2023-09-19","2023-09-20","2023-09-21","2023-09-22","2023-09-25","2023-09-26","2023-09-27","2023-09-28","2023-09-29","2023-10-02","2023-10-03","2023-10-04","2023-10-05","2023-10-06","2023-10-09","2023-10-10","2023-10-11","2023-10-12","2023-10-13","2023-10-16","2023-10-17","2023-10-18","2023-10-19","2023-10-20","2023-10-23","2023-10-24","2023-10-25"],"k":45,"fill":46,"e":139.61,"s":138.24,"x":137.12,"xi":47,"r":-1.92,"why":"gap","lo":139.61},{"p":"soup","name":"General Electric","b":[[302.31,303.44,296.8,299.45],[299.46,302.75,295.46,297],[295.8,299.29,294.75,298.22],[298.07,302.74,297.89,301.74],[303.4,304.67,299.59,302.56],[302.71,304,296.1,299.35],[299,300,291.49,291.49],[296,297.58,293.12,297.53],[294.84,302.29,292.01,300.08],[301.54,304.95,295.72,300.12],[301.67,303.05,297.76,299.84],[298.17,302.96,297.34,300.14],[303.86,305.43,301.67,302.68],[307.3,316.53,303.03,306.63],[307.6,309,294.8,297.89],[299.15,307.09,298.68,306.39],[309.19,310.3,303.57,303.87],[307.49,313.33,304.5,312.84],[312.1,316.67,309.45,309.79],[310,315.12,309.02,314.28],[310.41,314.84,308.5,310.75],[311.74,314.92,307.18,308.95],[309.1,311.69,306.28,308.62],[305.82,309.23,303.07,304.2],[303.45,308.54,302.5,305.11],[303.73,308.03,301.44,305.27],[304.03,308.92,297.7,307.27],[309.94,313.76,308.92,311.94],[310.5,312.72,307.05,310.72],[310.78,312.45,302,309.02],[309.98,311.38,302.58,304.17],[300.97,306.8,296.25,304.82],[306.82,308.82,298.55,300.13],[295.83,301.08,293.75,296.01],[295.86,301.67,295.5,300.82],[305.4,307.08,290.48,290.62],[290.62,291.71,284.04,287.44],[289.48,294.82,287.37,294.05],[294.49,295.98,286.21,293.44],[295.21,298.61,293.46,296.62],[297.01,298.68,295.26,298.45],[295.75,296.4,288.03,288.45],[290.8,292,288.46,289.32],[288.04,289.35,284.5,288.49],[288.85,294.54,287.66,291.86],[291.67,293.28,282.15,283.94],[285,288.84,283.3,287.19],[287.2,290.45,284.77,285.31],[285.45,285.88,281.31,283.6],[282.08,289.36,279.64,288.42],[290.93,304.01,290.7,299.81],[300,308.06,299.91,300.98],[297.66,301.4,296.86,298.73],[299.12,301.23,291.62,292.18]],"d":["2025-10-02","2025-10-03","2025-10-06","2025-10-07","2025-10-08","2025-10-09","2025-10-10","2025-10-13","2025-10-14","2025-10-15","2025-10-16","2025-10-17","2025-10-20","2025-10-21","2025-10-22","2025-10-23","2025-10-24","2025-10-27","2025-10-28","2025-10-29","2025-10-30","2025-10-31","2025-11-03","2025-11-04","2025-11-05","2025-11-06","2025-11-07","2025-11-10","2025-11-11","2025-11-12","2025-11-13","2025-11-14","2025-11-17","2025-11-18","2025-11-19","2025-11-20","2025-11-21","2025-11-24","2025-11-25","2025-11-26","2025-11-28","2025-12-01","2025-12-02","2025-12-03","2025-12-04","2025-12-05","2025-12-08","2025-12-09","2025-12-10","2025-12-11","2025-12-12","2025-12-15","2025-12-16","2025-12-17"],"k":45,"fill":46,"e":285,"s":282.09,"x":282.09,"xi":48,"r":-1.1,"why":"stop","lo":284.04},{"p":"soup","name":"McDonald's","b":[[156.28,156.53,155.16,155.52],[155.09,155.88,154.01,154.91],[155.41,156.75,155.27,156.58],[156.49,156.54,154.34,155.04],[154.99,155.5,154.73,155.28],[155.43,155.44,154.7,155.26],[155,155.27,153.37,153.96],[154.13,154.46,153.48,153.89],[154.03,155.22,153.55,154.21],[154.06,154.7,153.29,153.92],[154,154.22,151.77,151.85],[157.75,159.98,156.54,159.07],[158.76,159,155.68,156.51],[156.42,157.43,155.54,156.95],[156.36,156.66,155.07,155.85],[155.92,156.42,154.85,155.14],[154.98,155.9,153.71,154.04],[153.76,156.65,153.71,156.59],[156.56,156.77,154.41,154.72],[154.61,154.82,153.23,153.82],[154.14,155.39,154,154.97],[154.67,155.25,154.1,154.92],[155.3,155.68,154.35,154.92],[154.33,157.2,154.25,156.62],[156.88,158.4,156.63,157.3],[157.45,157.9,156.46,157.26],[157.84,158.58,157.34,157.62],[157.89,159.38,157.6,158.9],[158.75,159.53,157.81,157.89],[157.99,158.28,157.02,157.76],[158.17,158.64,157.54,158.36],[158.5,159.94,158.39,159.64],[159.3,159.37,158.38,158.81],[159.11,159.68,158.33,158.41],[158.89,159.34,158.53,158.82],[159.04,159.96,158.66,159.67],[159.2,159.76,158.73,159.38],[158.4,159.64,158.32,159.53],[159.77,160,159.35,159.97],[159.87,160.2,159.5,159.81],[159,159.78,158.07,159.1],[159.23,159.37,158.22,158.22],[158.47,160.07,158.33,159.9],[159.53,160.38,159.18,159.71],[160,161.72,159.92,161.53],[160.21,160.72,155.77,156.33],[156.74,157.78,156,157],[157,157.35,156.05,157],[157.79,158,156.88,156.92],[157.72,157.79,156.35,156.68],[157.27,157.9,156.33,157.43],[157.9,159.89,157.76,159.88],[159.87,160.09,158.51,159.03],[158.88,159.74,158.56,158.91],[158.47,158.69,156.1,156.26],[156.25,156.84,153.27,153.35]],"d":["2017-07-10","2017-07-11","2017-07-12","2017-07-13","2017-07-14","2017-07-17","2017-07-18","2017-07-19","2017-07-20","2017-07-21","2017-07-24","2017-07-25","2017-07-26","2017-07-27","2017-07-28","2017-07-31","2017-08-01","2017-08-02","2017-08-03","2017-08-04","2017-08-07","2017-08-08","2017-08-09","2017-08-10","2017-08-11","2017-08-14","2017-08-15","2017-08-16","2017-08-17","2017-08-18","2017-08-21","2017-08-22","2017-08-23","2017-08-24","2017-08-25","2017-08-28","2017-08-29","2017-08-30","2017-08-31","2017-09-01","2017-09-05","2017-09-06","2017-09-07","2017-09-08","2017-09-11","2017-09-12","2017-09-13","2017-09-14","2017-09-15","2017-09-18","2017-09-19","2017-09-20","2017-09-21","2017-09-22","2017-09-25","2017-09-26"],"k":45,"fill":46,"e":156.74,"s":155.74,"x":159.03,"xi":52,"r":2.13,"why":"time","lo":156.46},{"p":"soup","name":"Exxon Mobil","b":[[90.1,90.98,89.76,90.89],[91.52,91.67,90.64,91.18],[91.38,91.54,90.2,90.42],[90.51,90.85,90.29,90.43],[90.68,90.9,90.18,90.28],[90.02,90.9,90.02,90.87],[90.89,90.96,90.52,90.71],[90.83,91.11,90.58,90.75],[90.68,91.11,90.26,90.3],[90.1,90.6,90.03,90.35],[90.03,90.7,90.01,90.26],[90.94,91.34,90.15,90.89],[91.12,91.15,89.75,89.89],[90.19,90.3,88.44,88.55],[88.79,88.98,87.82,88.5],[88.22,88.22,86.55,87.04],[87.17,87.31,85.91,85.93],[85.9,86.95,85.86,86.81],[87.27,87.38,86.07,86.34],[86.27,86.68,86.17,86.35],[86.58,87.39,86.25,87.36],[87.06,87.41,86.05,86.28],[85.97,86.1,84.59,84.73],[85.44,85.96,85.05,85.89],[85.68,85.88,84.75,84.97],[84.98,85.47,84.83,85.09],[85.34,85.88,85.25,85.34],[85.69,85.83,85.12,85.6],[85.3,85.75,85.04,85.51],[85.42,85.45,84.18,84.86],[85.04,85.07,83.13,83.89],[84,84.16,82.54,82.94],[83.21,83.53,82.55,83.45],[83.7,83.72,82.9,83.54],[83.55,83.65,82.93,83.31],[83.23,83.62,82.45,82.77],[81.99,82.12,81.17,81.48],[81.48,82.05,81.48,81.84],[82.26,82.77,82.13,82.52],[82.77,83.18,82.35,83],[82.91,83.1,82.06,82.82],[82.64,83.18,82.46,83.16],[83.12,83.42,82.17,82.3],[82.09,82.19,81.44,81.76],[82.12,82.15,81.3,81.89],[81.65,81.7,80.87,80.93],[81.42,82.22,81.03,81.78],[81.6,81.8,80.76,81.08],[81.13,81.71,80.81,81.54],[81.53,81.99,81.05,81.32],[81.7,83.33,81.7,83.02],[82.8,84.25,82.79,83.3],[83.3,83.6,82.26,82.46],[82.44,82.9,82.33,82.83]],"d":["2016-12-15","2016-12-16","2016-12-19","2016-12-20","2016-12-21","2016-12-22","2016-12-23","2016-12-27","2016-12-28","2016-12-29","2016-12-30","2017-01-03","2017-01-04","2017-01-05","2017-01-06","2017-01-09","2017-01-10","2017-01-11","2017-01-12","2017-01-13","2017-01-17","2017-01-18","2017-01-19","2017-01-20","2017-01-23","2017-01-24","2017-01-25","2017-01-26","2017-01-27","2017-01-30","2017-01-31","2017-02-01","2017-02-02","2017-02-03","2017-02-06","2017-02-07","2017-02-08","2017-02-09","2017-02-10","2017-02-13","2017-02-14","2017-02-15","2017-02-16","2017-02-17","2017-02-21","2017-02-22","2017-02-23","2017-02-24","2017-02-27","2017-02-28","2017-03-01","2017-03-02","2017-03-03","2017-03-06"],"k":45,"fill":46,"e":81.42,"s":80.85,"x":80.85,"xi":47,"r":-1.14,"why":"stop","lo":81.17},{"p":"hour","name":"the S&P 500 fund","day":"2022-04-19","b":[[436.22,436.45,436.05,436.17],[436.19,436.66,436.15,436.6],[436.6,436.76,436.47,436.56],[436.55,436.69,436.38,436.54],[436.55,437.14,436.49,437.13],[437.13,437.56,437.12,437.2],[437.17,437.19,436.53,436.56],[436.57,437.13,436.47,436.95],[436.97,437.3,436.87,437.29],[437.27,438.6,437.2,438.6],[438.6,439,438.52,438.92],[438.92,439.13,438.82,439.09],[439.08,439.38,438.83,439.26],[439.25,439.36,439.01,439.31],[439.32,439.74,438.98,439.15],[439.14,439.56,439.04,439.23],[439.23,439.3,438.87,438.99],[438.99,439.01,438.67,439],[438.99,439.44,438.28,438.62],[438.63,439.56,438.52,439.51],[439.53,439.75,438.76,438.95],[438.94,439.3,438.91,439.25],[439.24,439.54,439.01,439.14],[439.12,439.29,438.75,438.85],[438.87,438.92,438.41,438.71],[438.67,439.12,438.56,438.91],[438.87,438.91,438.33,438.37],[438.38,438.56,438.04,438.08],[438.1,438.4,437.89,437.99],[438,438.36,437.53,437.78],[437.78,438.05,437.52,437.58],[437.6,437.85,437.15,437.28],[437.29,437.34,437.03,437.07],[437.07,437.07,436.19,436.31],[436.3,436.41,435.99,436.16],[436.16,436.59,435.87,436.35],[436.33,436.33,435.76,435.87],[435.86,436.65,435.63,436.49],[436.49,438.01,436.42,437.99],[437.86,438.93,437.68,438.66],[438.67,438.87,437.97,438.02],[437.99,439.76,437.82,439.43],[439.41,440.05,439.13,439.65],[439.66,440.9,439.34,440.72],[440.73,441.46,440.7,441.42],[441.4,441.69,441.15,441.55],[441.56,441.91,441.37,441.9],[441.9,442.61,441.87,442.13],[442.13,442.34,441.69,442.04],[442.07,442.5,441.88,442.39],[442.39,442.88,442.37,442.72],[442.71,443.03,442.65,442.81],[442.82,443.05,442.49,442.99],[443,443.43,442.89,443.31],[443.32,443.85,443.28,443.59],[443.58,443.66,443.01,443.05],[443.06,443.45,442.94,443.16],[443.16,443.25,442.76,443.21],[443.23,443.63,443.14,443.39],[443.39,443.49,443.23,443.32],[443.31,443.89,443.19,443.28],[443.29,443.88,443.12,443.83],[443.83,443.85,443.47,443.72],[443.72,443.87,443.27,443.39],[443.39,443.84,443.35,443.81],[443.79,443.97,443.63,443.85],[443.85,443.91,443.66,443.79],[443.79,444.28,443.79,444.12],[444.12,444.12,443.64,443.71],[443.72,443.78,443.39,443.69],[443.7,443.86,443.54,443.84],[443.84,443.86,443.59,443.65],[443.67,443.75,443.51,443.72],[443.72,443.99,443.69,443.91],[443.9,444.03,443.48,443.57],[443.57,443.73,443.44,443.69],[443.68,443.75,443.1,443.14],[443.15,443.46,443.09,443.33],[443.33,443.45,443.18,443.37],[443.38,443.72,443.34,443.59],[443.57,443.68,443.34,443.38],[443.38,443.67,443.33,443.48],[443.49,443.63,443.27,443.28],[443.27,443.39,443.18,443.39],[443.39,443.57,443.29,443.46],[443.45,443.67,443.34,443.37],[443.35,443.38,442.65,442.69],[442.7,443.27,442.68,443.17],[443.18,443.23,443.08,443.2],[443.19,443.22,442.94,442.97],[442.97,443.43,442.79,443.38],[443.39,443.87,443.37,443.71],[443.71,443.87,443.54,443.57],[443.57,443.65,443.36,443.46],[443.48,443.66,443.16,443.32],[443.33,443.33,442.49,442.88],[442.89,442.91,442.56,442.57],[442.59,443.07,442.44,442.97],[442.96,443.04,442.54,442.99],[442.99,443.27,442.77,442.87],[442.88,443.48,442.81,443.39],[443.4,443.62,443.29,443.51],[443.52,443.58,443.37,443.52],[443.54,443.86,443.39,443.5],[443.51,443.86,443.49,443.79],[443.78,443.96,443.63,443.7],[443.71,444.18,443.53,444.16],[444.17,444.97,444,444.94],[444.95,445.24,444.88,445.09],[445.1,445.35,444.93,445.29],[445.29,445.35,445.03,445.11],[445.13,445.55,445.03,445.25],[445.23,445.67,445.16,445.46],[445.46,445.46,444.78,444.91],[444.92,444.98,444.46,444.79],[444.79,445.8,444.79,444.93],[444.92,445.27,444.23,445.01]],"d":["y 12:45","y 12:50","y 12:55","y 13:00","y 13:05","y 13:10","y 13:15","y 13:20","y 13:25","y 13:30","y 13:35","y 13:40","y 13:45","y 13:50","y 13:55","y 14:00","y 14:05","y 14:10","y 14:15","y 14:20","y 14:25","y 14:30","y 14:35","y 14:40","y 14:45","y 14:50","y 14:55","y 15:00","y 15:05","y 15:10","y 15:15","y 15:20","y 15:25","y 15:30","y 15:35","y 15:40","y 15:45","y 15:50","y 15:55","09:30","09:35","09:40","09:45","09:50","09:55","10:00","10:05","10:10","10:15","10:20","10:25","10:30","10:35","10:40","10:45","10:50","10:55","11:00","11:05","11:10","11:15","11:20","11:25","11:30","11:35","11:40","11:45","11:50","11:55","12:00","12:05","12:10","12:15","12:20","12:25","12:30","12:35","12:40","12:45","12:50","12:55","13:00","13:05","13:10","13:15","13:20","13:25","13:30","13:35","13:40","13:45","13:50","13:55","14:00","14:05","14:10","14:15","14:20","14:25","14:30","14:35","14:40","14:45","14:50","14:55","15:00","15:05","15:10","15:15","15:20","15:25","15:30","15:35","15:40","15:45","15:50","15:55"],"k":50,"split":39,"fill":51,"e":442.9,"s":437.68,"x":445.01,"xi":116,"r":0.39,"why":"time"},{"p":"hour","name":"the S&P 500 fund","day":"2026-08-07","b":[[768.07,768.42,767.91,768.41],[768.42,768.66,768.23,768.35],[768.35,769.04,768.34,768.96],[768.99,769.18,768.69,768.77],[768.76,769.14,768.19,768.34],[768.33,768.58,768.09,768.17],[768.14,768.46,768.03,768.34],[768.34,768.41,767.9,767.97],[767.97,768.27,767.81,767.83],[767.83,768.21,767.72,768.1],[768.11,768.28,767.97,768.02],[768.04,768.14,767.83,768.14],[768.15,768.38,767.98,767.98],[767.99,768.51,767.96,768.43],[768.46,768.64,768.28,768.63],[768.65,768.9,768.5,768.89],[768.89,768.98,768.66,768.86],[768.87,769.24,768.7,769.18],[769.19,769.73,768.45,769.33],[769.33,769.62,769.3,769.56],[769.55,769.62,769.19,769.43],[769.43,769.47,769.07,769.12],[769.11,769.29,768.8,768.83],[768.85,768.93,768.51,768.78],[768.78,769.17,768.72,768.88],[768.88,769.01,768.74,768.88],[768.87,769.08,768.81,768.96],[768.97,769.58,768.95,769.58],[769.56,769.71,769.26,769.7],[769.71,769.79,769.28,769.33],[769.33,769.35,769.05,769.16],[769.17,769.49,768.82,768.82],[768.83,768.99,768.57,768.66],[768.65,769,768.41,768.96],[768.96,768.99,768.53,768.53],[768.54,768.61,768.1,768.31],[768.31,768.52,767.96,768.44],[768.43,768.77,767.7,768.64],[768.62,768.89,768.13,768.53],[771.02,771.62,770.62,771.48],[771.5,771.55,770.68,771.13],[771.13,772.09,770.88,771.99],[771.99,772.37,771.13,771.73],[771.73,772.24,771.6,771.98],[771.98,772.13,770.46,771.04],[771.07,771.61,770.4,770.43],[770.4,771.07,770.37,770.5],[770.48,770.79,769.61,769.85],[769.87,771.83,769.68,771.82],[771.83,772.28,771.53,772.04],[772.04,773.29,772.04,773.19],[773.16,773.35,772.39,772.61],[772.6,772.8,771.72,771.89],[771.91,772.44,771.71,771.98],[771.95,772.71,771.95,772.39],[772.39,772.51,771.87,772.21],[772.21,773,772.16,772.88],[772.88,772.9,772.37,772.76],[772.78,773.03,772.71,772.96],[772.97,773.4,772.65,773.09],[773.09,773.16,772.78,772.88],[772.87,773.61,772.84,773.53],[773.53,773.89,773.48,773.65],[773.66,773.91,773.4,773.42],[773.46,773.55,773.21,773.39],[773.4,773.63,772.89,773.16],[773.18,773.59,773.04,773.58],[773.55,773.64,773.05,773.3],[773.31,773.33,772.83,773.03],[773.04,773.16,772.75,773.15],[773.16,773.38,773.03,773.16],[773.17,773.36,773,773.01],[772.99,773.22,772.87,772.97],[772.98,773.33,772.24,772.25],[772.26,772.33,771.33,771.73],[771.74,771.97,771.06,771.93],[771.94,772.33,771.71,772.29],[772.28,772.63,772.24,772.59],[772.6,772.75,772.42,772.64],[772.63,772.86,772.09,772.2],[772.21,772.39,771.95,771.97],[771.96,772.3,771.77,772.04],[772.03,772.3,772.03,772.26],[772.26,772.37,771.99,772.05],[772.05,772.38,771.99,772.3],[772.29,772.41,771.9,771.9],[771.89,772.23,771.74,772.09],[772.11,772.23,771.73,771.93],[771.93,772.39,771.88,772.37],[772.39,772.42,772.13,772.17],[772.18,772.44,772.09,772.29],[772.28,772.46,771.99,772.3],[772.31,772.4,772.17,772.17],[772.16,772.28,772.08,772.14],[772.15,772.18,771.83,772.04],[772.05,772.12,771.45,771.58],[771.58,771.81,771.47,771.73],[771.72,771.8,771.54,771.66],[771.66,771.76,771.45,771.48],[771.48,771.64,771.34,771.39],[771.39,771.51,771.19,771.3],[771.3,771.38,770.89,770.96],[770.97,771.28,770.91,771.25],[771.25,771.49,771.22,771.32],[771.33,771.81,771.21,771.71],[771.68,772.47,771.66,772.05],[772.05,772.68,772.03,772.65],[772.66,773.06,772.66,772.9],[772.91,773.45,772.8,772.84],[772.86,773.22,772.84,772.9],[772.91,773.12,772.86,773.08],[773.08,773.09,772.66,772.72],[772.74,773.1,772.61,772.91],[772.92,772.96,772.52,772.57],[772.57,772.98,772.55,772.87],[772.85,773.05,772.65,772.85],[772.86,773.83,772.82,773.2]],"d":["y 12:45","y 12:50","y 12:55","y 13:00","y 13:05","y 13:10","y 13:15","y 13:20","y 13:25","y 13:30","y 13:35","y 13:40","y 13:45","y 13:50","y 13:55","y 14:00","y 14:05","y 14:10","y 14:15","y 14:20","y 14:25","y 14:30","y 14:35","y 14:40","y 14:45","y 14:50","y 14:55","y 15:00","y 15:05","y 15:10","y 15:15","y 15:20","y 15:25","y 15:30","y 15:35","y 15:40","y 15:45","y 15:50","y 15:55","09:30","09:35","09:40","09:45","09:50","09:55","10:00","10:05","10:10","10:15","10:20","10:25","10:30","10:35","10:40","10:45","10:50","10:55","11:00","11:05","11:10","11:15","11:20","11:25","11:30","11:35","11:40","11:45","11:50","11:55","12:00","12:05","12:10","12:15","12:20","12:25","12:30","12:35","12:40","12:45","12:50","12:55","13:00","13:05","13:10","13:15","13:20","13:25","13:30","13:35","13:40","13:45","13:50","13:55","14:00","14:05","14:10","14:15","14:20","14:25","14:30","14:35","14:40","14:45","14:50","14:55","15:00","15:05","15:10","15:15","15:20","15:25","15:30","15:35","15:40","15:45","15:50","15:55"],"k":50,"split":39,"fill":51,"e":773.33,"s":769.61,"x":773.2,"xi":116,"r":-0.08,"why":"time"},{"p":"hour","name":"the S&P 500 fund","day":"2020-04-01","b":[[259.48,260.14,259.29,260.07],[260.09,260.38,259.71,260.27],[260.26,260.28,259.24,259.38],[259.36,260.18,259.26,259.33],[259.33,259.65,258.79,259.52],[259.52,259.83,259.1,259.38],[259.37,259.42,258.74,258.92],[258.92,259.04,257.94,258.47],[258.46,258.95,258.41,258.68],[258.66,259.4,258.06,258.93],[258.97,259.63,258.88,259.33],[259.32,259.86,259.3,259.34],[259.36,259.89,259.36,259.71],[259.71,259.74,259.04,259.2],[259.2,260.31,259.14,260.1],[260.09,260.18,259.63,259.87],[259.85,260.25,259.51,260.06],[260.06,260.08,259.31,259.32],[259.33,259.57,258.77,259.18],[259.2,259.58,259.05,259.33],[259.33,259.89,259.27,259.84],[259.84,260.14,259.48,259.89],[259.91,260.64,259.78,260.41],[260.41,260.51,260.11,260.19],[260.21,260.26,259.18,259.69],[259.74,260.5,259.61,259.96],[259.94,260.31,259.66,259.81],[259.81,260.44,259.35,259.42],[259.43,259.69,258.86,259.2],[259.18,259.2,257.56,257.94],[257.94,258.29,257.18,257.31],[257.33,257.56,256.22,256.32],[256.33,257.36,256.31,256.71],[256.71,257.95,256.68,257.92],[257.93,258.39,257.35,258.09],[258.1,258.64,257.53,258.26],[258.26,258.29,256.57,256.7],[256.69,258.5,256.47,257.96],[257.96,258.27,256.91,257.7],[247.98,248.62,247.61,248.35],[248.34,249.8,247.74,249.01],[249.01,249.88,248.62,249.31],[249.31,249.55,248.33,249.06],[249.04,249.69,248.88,249.34],[249.32,249.38,248.79,248.89],[248.92,249.47,248.22,248.25],[248.25,249.92,248.18,249.54],[249.54,249.98,249.32,249.85],[249.88,250.45,249.56,249.61],[249.6,250.23,249.29,249.38],[249.37,249.55,249.3,249.45],[249.45,250.31,249.04,250.04],[250.04,250.39,249.7,249.83],[249.82,250.25,249.47,249.85],[249.86,250.69,249.86,250.59],[250.57,250.72,250.06,250.15],[250.15,250.27,249.5,250.23],[250.22,250.97,250.03,250.85],[250.87,251.26,250.67,251.17],[251.16,251.44,250.75,250.97],[250.95,251.18,250.5,251.01],[251,251.24,250.19,250.19],[250.2,250.39,249.29,249.41],[249.42,249.87,249.13,249.74],[249.76,250.03,249.16,249.19],[249.19,249.33,248.49,248.85],[248.82,249.01,248.27,248.68],[248.67,248.97,248.51,248.77],[248.77,249.27,248.61,248.75],[248.72,248.76,247.98,248.01],[248.02,248.44,247.75,247.82],[247.83,248.43,247.74,248.42],[248.42,248.59,247.68,247.75],[247.74,248.28,247.68,247.86],[247.85,248.17,247.2,247.31],[247.31,247.94,247.28,247.63],[247.64,247.66,246.6,246.84],[246.83,246.94,246.29,246.57],[246.55,246.78,245.81,245.86],[245.86,246.67,245.85,246.56],[246.56,246.86,246.24,246.24],[246.22,247.13,245.94,246.94],[246.94,247.06,246.47,246.67],[246.67,246.98,246.38,246.46],[246.45,246.81,246.2,246.58],[246.56,247.45,246.47,247.32],[247.32,247.55,246.65,247.1],[247.1,247.1,246.42,246.48],[246.48,246.97,246.44,246.94],[246.97,247.48,246.83,247.36],[247.36,247.65,246.73,247.3],[247.3,247.88,247,247.67],[247.66,248.15,247.66,247.9],[247.9,248.42,247.54,248.28],[248.22,248.71,248.08,248.12],[248.13,248.26,247.69,247.69],[247.7,247.79,247.21,247.38],[247.39,247.67,246.92,246.98],[246.96,247.53,246.96,247.21],[247.21,247.21,246.33,246.59],[246.59,247.34,246.36,247.25],[247.25,247.25,246.64,246.7],[246.7,247.28,246.7,246.91],[246.91,247.03,246.36,246.46],[246.45,246.52,245.73,245.79],[245.78,246.48,245.77,245.94],[245.95,246.24,245.63,245.71],[245.72,245.93,245.52,245.61],[245.6,246.08,245.49,246.06],[246.07,246.07,245.22,245.29],[245.3,245.41,245.01,245.01],[245.02,245.54,245.01,245.14],[245.17,245.19,244.15,244.29],[244.28,244.68,243.9,244.23],[244.24,246.5,244.24,246.07],[246.08,246.63,245.27,246.51],[246.52,247.24,245.75,246.12]],"d":["y 12:45","y 12:50","y 12:55","y 13:00","y 13:05","y 13:10","y 13:15","y 13:20","y 13:25","y 13:30","y 13:35","y 13:40","y 13:45","y 13:50","y 13:55","y 14:00","y 14:05","y 14:10","y 14:15","y 14:20","y 14:25","y 14:30","y 14:35","y 14:40","y 14:45","y 14:50","y 14:55","y 15:00","y 15:05","y 15:10","y 15:15","y 15:20","y 15:25","y 15:30","y 15:35","y 15:40","y 15:45","y 15:50","y 15:55","09:30","09:35","09:40","09:45","09:50","09:55","10:00","10:05","10:10","10:15","10:20","10:25","10:30","10:35","10:40","10:45","10:50","10:55","11:00","11:05","11:10","11:15","11:20","11:25","11:30","11:35","11:40","11:45","11:50","11:55","12:00","12:05","12:10","12:15","12:20","12:25","12:30","12:35","12:40","12:45","12:50","12:55","13:00","13:05","13:10","13:15","13:20","13:25","13:30","13:35","13:40","13:45","13:50","13:55","14:00","14:05","14:10","14:15","14:20","14:25","14:30","14:35","14:40","14:45","14:50","14:55","15:00","15:05","15:10","15:15","15:20","15:25","15:30","15:35","15:40","15:45","15:50","15:55"],"k":50,"split":39,"fill":54,"e":250.46,"s":247.61,"x":247.61,"xi":74,"r":-1.02,"why":"stop"},{"p":"hour","name":"the S&P 500 fund","day":"2025-07-21","b":[[627.17,627.32,626.88,627.11],[627.1,627.38,627.03,627.09],[627.12,627.13,626.51,626.68],[626.67,626.85,626.46,626.68],[626.68,626.97,626.62,626.8],[626.8,627.17,626.51,627.17],[627.18,627.21,626.82,626.83],[626.82,627.11,626.71,626.89],[626.9,627.1,626.72,626.94],[626.94,627.3,626.93,627.29],[627.29,627.43,627.14,627.43],[627.44,627.53,627.18,627.2],[627.2,627.25,626.89,627.06],[627.04,627.06,626.79,626.98],[626.98,627.16,626.86,627.08],[627.09,627.39,627.04,627.36],[627.36,627.4,627.07,627.18],[627.17,627.19,626.87,626.93],[626.93,627.06,626.66,627.06],[627.05,627.35,627.05,627.31],[627.31,627.34,627.01,627.12],[627.11,627.38,627.04,627.14],[627.15,627.28,627.07,627.18],[627.19,627.38,627.15,627.29],[627.29,627.41,627.2,627.39],[627.39,627.41,627.21,627.28],[627.27,627.29,627.06,627.22],[627.21,627.37,627.06,627.07],[627.07,627.25,627.04,627.19],[627.19,627.2,627.02,627.15],[627.14,627.5,627.14,627.49],[627.49,627.6,627.42,627.48],[627.48,627.48,627.28,627.39],[627.38,627.43,627.09,627.12],[627.12,627.29,627.05,627.14],[627.13,627.22,627.03,627.13],[627.14,627.32,627.01,627.28],[627.28,627.57,627.26,627.54],[627.53,627.76,627.37,627.58],[628.76,629.2,628.67,629.1],[629.1,629.37,629.02,629.33],[629.32,629.52,629.26,629.46],[629.46,630.18,629.45,630.09],[630.09,630.32,629.89,630.32],[630.33,630.7,630.33,630.57],[630.58,631.03,630.58,630.88],[630.88,630.89,630.57,630.58],[630.58,630.72,630.38,630.62],[630.63,630.68,630.43,630.63],[630.64,631.18,630.6,631.16],[631.16,631.33,631.01,631.25],[631.25,631.39,631,631.02],[631.01,631.14,630.95,631.02],[631.01,631.08,630.78,631.02],[631.01,631.05,630.77,630.87],[630.86,630.96,630.64,630.79],[630.79,631.09,630.74,631.02],[631.02,631.1,630.89,631],[631,631.1,630.88,631.03],[631.03,631.22,630.93,631.15],[631.15,631.18,630.95,630.98],[630.98,631.24,630.98,631.21],[631.21,631.35,631.18,631.27],[631.27,631.51,631.26,631.45],[631.45,631.54,631.29,631.35],[631.34,631.43,631.25,631.35],[631.35,631.47,631.25,631.3],[631.3,631.41,631.17,631.17],[631.17,631.36,631.08,631.18],[631.17,631.17,630.94,631.12],[631.14,631.14,630.71,630.96],[630.97,630.99,630.7,630.89],[630.88,631.07,630.71,630.89],[630.89,630.89,630.57,630.63],[630.63,630.83,630.53,630.77],[630.78,631.01,630.73,631],[631,631.12,630.8,630.85],[630.85,631.01,630.73,630.96],[630.95,631.07,630.89,631.04],[631.05,631.27,631.04,631.27],[631.27,631.32,631.2,631.25],[631.25,631.49,631.24,631.36],[631.36,631.41,631.26,631.26],[631.27,631.43,631.22,631.36],[631.37,631.47,631.25,631.42],[631.43,631.46,631.36,631.38],[631.38,631.45,631.31,631.39],[631.39,631.52,631.36,631.46],[631.45,631.45,631.26,631.29],[631.29,631.33,631.17,631.21],[631.21,631.33,631.18,631.29],[631.29,631.29,631.11,631.21],[631.22,631.33,631.14,631.17],[631.16,631.2,631.07,631.17],[631.17,631.2,631.11,631.14],[631.14,631.17,631.04,631.13],[631.13,631.21,631.11,631.19],[631.19,631.27,631.09,631.25],[631.25,631.26,631.11,631.19],[631.2,631.2,630.99,631.01],[631.01,631.04,630.97,631.01],[631.01,631.07,630.78,630.88],[630.88,630.88,630.34,630.5],[630.5,630.63,630.33,630.6],[630.59,630.6,630.32,630.36],[630.37,630.4,629.98,630.12],[630.11,630.22,629.57,629.64],[629.64,629.74,629.11,629.58],[629.58,629.82,629.55,629.7],[629.7,629.82,629.6,629.71],[629.68,629.72,629.34,629.45],[629.45,629.68,629.35,629.36],[629.36,629.5,629.21,629.41],[629.42,629.46,628.77,628.85],[628.85,628.92,628.46,628.77],[628.77,629.15,628.64,628.79],[628.8,628.89,628.34,628.76]],"d":["y 12:45","y 12:50","y 12:55","y 13:00","y 13:05","y 13:10","y 13:15","y 13:20","y 13:25","y 13:30","y 13:35","y 13:40","y 13:45","y 13:50","y 13:55","y 14:00","y 14:05","y 14:10","y 14:15","y 14:20","y 14:25","y 14:30","y 14:35","y 14:40","y 14:45","y 14:50","y 14:55","y 15:00","y 15:05","y 15:10","y 15:15","y 15:20","y 15:25","y 15:30","y 15:35","y 15:40","y 15:45","y 15:50","y 15:55","09:30","09:35","09:40","09:45","09:50","09:55","10:00","10:05","10:10","10:15","10:20","10:25","10:30","10:35","10:40","10:45","10:50","10:55","11:00","11:05","11:10","11:15","11:20","11:25","11:30","11:35","11:40","11:45","11:50","11:55","12:00","12:05","12:10","12:15","12:20","12:25","12:30","12:35","12:40","12:45","12:50","12:55","13:00","13:05","13:10","13:15","13:20","13:25","13:30","13:35","13:40","13:45","13:50","13:55","14:00","14:05","14:10","14:15","14:20","14:25","14:30","14:35","14:40","14:45","14:50","14:55","15:00","15:05","15:10","15:15","15:20","15:25","15:30","15:35","15:40","15:45","15:50","15:55"],"k":50,"split":39,"fill":51,"e":631.36,"s":628.67,"x":628.67,"xi":114,"r":-1.05,"why":"stop"}] },
+  "note": "Only long trades since 2010 took part in the draw, and for the two daily patterns only days on which the order of prices leaves no doubt. Costs are included.",
+  "source": "Yahoo Finance daily bars; one-minute bars of the consolidated tape" }
+```
 
-**Investing.** Almost nothing here concerns a long-term index investor; she herself does not believe that prices can be forecast months ahead. Two of the charts carry a general point: a low that holds for a week is not a bottom, and an order to sell at a price is not a promise of that price.
+> [!evidence] The rules of all the named patterns, with the source of each
+> | Pattern | What must be there | Buy order | Stop and exit |
+> |---|---|---|---|
+> | Holy Grail | 14-day ADX above 30 and rising, then a fall to the 20-day exponential average | Above the high of the previous bar | At the low of the pause, trailed as the profit grows; a retest of the old high as objective |
+> | Turtle Soup | A new 20-day low, with the old one at least four sessions back | A few ticks above the old low, the same day | One tick under the day's low; a trailing stop |
+> | Turtle Soup Plus One | A new 20-day low that also closes there; the old low at least three sessions back | At the old low, next day only | One tick under the lower of the two lows; part sold within two to six bars |
+> | 80-20 | Yesterday opened in the top fifth of its range and closed in the bottom fifth; today trades under yesterday's low | At yesterday's low | Near today's low; out the same day |
+> | Momentum Pinball | A 3-day index of the daily price change under 30 | Next day, above the high of the first hour | The low of the first hour; out by the next session |
+> | The Anti | Her oscillator's slow line has just turned up and the fast line dips toward it | None is spelled out | A swing equal to the one before the pause |
+>
+> All are mirrored for short sales. The book itself was not opened. The first row is from a [rule box printed beside her 1997 interview](https://lindaraschke.net/wp-content/uploads/2026/01/august1997.pdf), the Anti from her [course manual](https://web.archive.org/web/20111005074048/http://www.lbrgroup.com:80/images/Linda%27s%20Trading%20Techniques%202011/TechnicaltradingManual-1.pdf), Plus One from the [co-author's firm](https://tradingmarkets.com/recent/breakout_after_failure-654653), the others from [her old question page](https://web.archive.org/web/20030210191756/http://www.lbrgroup.com/index.asp?page=FAQ) and a [programmer's restatement](https://www.mql5.com/en/articles/2785). Her own site lists the Holy Grail, the Anti, the 80-20 bars and Momentum Pinball as her concepts. Turtle Soup is not on that list.
+>
+> Her oscillator is the gap between a 3-day and a 10-day average, with a 16-day average of that gap. She has used it since 1981. Behind the short swings stands a book of 1950, *The Taylor Trading Technique*: a rhythm of two to three days, with the previous day's high and low as the reference points.
 
-**Process apart from outcome.** She tells beginners to forget about profit until placing and managing orders has become routine (Active Trader, February 2004). The time stop is the same idea as a rule: a trade is judged by whether it did what the setup said it would, in the time the setup allows.
+## On paper the Holy Grail paid for three decades, and stopped soon after the book
 
-> [!test] Hypotheses for a trade log
-> - In a log of 5-minute opening range trades, the average result in R is higher on days that follow the narrowest daily range of the past seven than on all other days.
-> - Trades that are not in profit 30 minutes after entry have a negative average final result in R. If so, closing them at that point would have raised the log's expectancy.
-> - The trades marked as unplanned or reactive, taken together, have a negative total in R, and they cluster after a missed trade or after a new high in the account.
+A test needs exact rules, and she leaves some choices open. Fixed here in advance: 22 companies that were in the Dow Jones index at the end of 1995, both long and short, every signal since 1963, sold at the old high, at the stop, or after ten sessions. What she adds by judgment is not in it. Results are in [R](def:r), multiples of the amount risked.
 
-> [!test] Hypotheses for price history
-> - Among leading shares, the first touch of the 20-day average after the 14-day ADX has passed 30 is followed by a new high more often than later touches in the same advance, and more often than touches made with the ADX under 20.
-> - On intraday data for one index future, a purchase at the previous 20-day low on the day it is broken and recovered, sold at the close of the second session, has a positive average result after costs. On daily closes alone the count in this note found none.
+```figure
+{ "kind": "line", "title": "Three counts, one turn",
+  "sub": "What the Holy Grail earned: running total in R for the average share, 1963 to 2026, after costs of 0.1% a trade",
+  "x": ["1963","1964","1965","1966","1967","1968","1969","1970","1971","1972","1973","1974","1975","1976","1977","1978","1979","1980","1981","1982","1983","1984","1985","1986","1987","1988","1989","1990","1991","1992","1993","1994","1995","1996","1997","1998","1999","2000","2001","2002","2003","2004","2005","2006","2007","2008","2009","2010","2011","2012","2013","2014","2015","2016","2017","2018","2019","2020","2021","2022","2023","2024","2025","2026"], "unit": "R",
+  "series": [ { "name": "22 Dow shares, strict count", "values": [0.5,1.3,2.8,4.1,5.4,5.9,6.1,6.7,7.6,8.6,9.4,10.1,11.9,12.5,12.6,13.7,13.4,14.2,14.7,15.2,16,16.8,18.3,19.7,20.7,20.9,21.2,22.2,22.3,22.7,22.8,22.4,24.2,23.8,23.7,23.1,22.7,22.5,20.7,20.5,20.4,19.6,19.3,18.8,18.6,17.6,16.6,15.7,15.4,14.7,13.8,13.2,12.7,12.2,11.8,11.8,11.8,11.9,11.4,10.5,9.6,10,9.4,8.9] }, { "name": "22 Dow shares, kind count", "values": [0.6,1.6,3.1,4.6,6.4,7.1,7.4,8.2,9.1,10.3,11.4,12.3,14.5,15.4,15.9,17.4,17.5,18.8,19.5,21,21.9,22.7,24.4,26.2,27.8,28.3,28.8,30,30.4,31.1,31.5,31.6,33.7,33.8,34.7,34.5,34.4,34.4,32.9,32.7,32.7,32.2,32,32.2,32.4,31.7,31.4,30.7,30.5,30.2,30.1,29.9,29.9,29.6,29.3,29.7,29.8,30.4,30.3,29.5,29,29.5,29.4,29.2], "dash": true }, { "name": "38 other large companies, strict", "values": [-0.8,-1.2,0.7,0.4,2.4,4.1,8.9,7.6,9.2,13.3,15.2,16.9,18.1,18.7,19.1,21.4,21.4,24.4,25.4,26.5,26.9,27.6,27.9,29.1,29.2,28.7,28.5,30,29.8,30.3,30.2,29.6,30.9,31.4,33.2,33.5,33.3,32.9,31.8,31.1,31.1,30.5,29.7,29.1,28.3,28.2,27.7,27.3,26.7,26.3,26.2,25.2,24.8,24.5,23.5,23,22.3,21.7,21.5,21,21.2,20.5,19.8,18.2] } ],
+  "marks": [["1995", "The book"]],
+  "note": "Daily bars hide the order of prices. Strict: when the day of the purchase also touches the stop, the loss is assumed. Kind: the day's low is assumed to have come before the purchase, and the stop goes under it. The second group starts with five companies in 1963 and has all 38 from 1983.",
+  "source": "Computed from Yahoo Finance daily bars" }
+```
 
-## What cannot be copied
+Before 1996 the pattern won 42% of the time on the Dow shares and made about a quarter of the risk per trade. Since then it has won 34% and lost a sixth. That is the strict count; on the kind one the loss is 0.05R, too small to tell from zero.
 
-- **The floor years.** Six years of being paid the spread and watching orders arrive built both her capital and her feel for price. Neither the venue nor the inefficiency exists now.
-- **The hours.** A full session at the screen, hours more after the close, a nightly plan for 20 markets, for four decades.
-- **The execution.** She puts at least half of her result down to how orders are placed and managed. The published setups do not contain that skill.
-- **The size of the edge per trade.** Her 1992 figures belong to the pit era of the S&P contract. Nothing public shows what the same patterns earn on a screen today.
+The short sales did the damage. Since 1996 they lost 0.2 to 0.3R each. The purchases about broke even, between −0.04R and +0.08R, after +0.28R to +0.40R before. They also made a little less than holding the same shares for the same number of days.
 
-## Where to study this style further
+The exact peak depends on the count: 1995 on the strict one, 1997 on the kind one, 1998 for a second group of 38 large companies that was chosen before it was tested. None of the three has seen a new high since.
 
-1. **Schwager, *The New Market Wizards* (1992), the chapter on Raschke.** Twenty pages; the 1982 loss, the 1987 trade, her figures.
-2. **Her course manual, *Professional Trading Techniques*,** in the archived copy linked above: the sections on trade management and record keeping and the appendix on day trading the S&P.
-3. **The two Active Trader interviews of 2004:** a full day beside her, with the indicator settings.
-4. **Wilder, *New Concepts in Technical Trading Systems* (1978)**, for the ADX, and **Taylor, *The Taylor Trading Technique* (1950)**, for the rhythm behind her swing trades. Neither was opened for this note.
-5. **A test.** The two price-history hypotheses above, on a few years of intraday data for one index future.
-6. **The [trading styles primer](/research/trading-styles-primer)** for the cost and streak arithmetic and the day-trading studies. In this series, [Jesse Livermore](/research/jesse-livermore) is on her reading list; [Paul Tudor Jones](/research/paul-tudor-jones) and [Steve Cohen](/research/steve-cohen) show short-term trading at fund scale.
+It is tempting to say the book killed it. The data say something wider. The same trade after a *weak* trend reading decayed as well, only from a lower level. Joining after a pause in a large American share looked like a good habit for decades and then stopped being one.
 
-## Sources
+```figure
+{ "kind": "bar", "title": "With a strong trend or without one, the trade stopped paying",
+  "sub": "Average result per trade in R, by the trend reading (ADX) before the pause. 22 Dow shares, strict count, after costs",
+  "x": ["1963–1979", "1980–1995", "1996–2010", "2011–2026"], "unit": "R", "dp": 2,
+  "series": [ { "name": "Above 30: the Holy Grail", "values": [0.32, 0.21, -0.19, -0.14] }, { "name": "Under 20: no trend", "values": [0.25, 0.09, -0.03, -0.19] } ],
+  "source": "Computed from Yahoo Finance daily bars" }
+```
 
-Sources are linked after each claim.
+There is one more catch: the good years are good only at today's costs. Before any costs, they earned about 0.6% of the price per trade. From 1953 to 1975 a New York share cost at least 1% to buy and another 1% to sell, and each side fell under 0.5% only in 1991 ([Jones, 2002](https://business.columbia.edu/sites/default/files-efs/pubfiles/4048/A%20century%20of%20Market%20Liquidity%20and%20Trading%20Costs.pdf)). Charge the old trades what trading cost at the time, and the gain before 1996 turns into a loss of 0.3 to 0.4R. An ordinary customer could see this edge and not collect it. A few years after costs fell, the edge had gone.
 
-- **Her own words:** the Schwager interview (1992); interviews in Stocks & Commodities (1993), AIQ Opening Bell (1997) and Active Trader (2000, two in 2004); her article in SFO magazine (2003); her course manual and three pages of her old site, in archived copies; the first chapter of *Trading Sardines*; a podcast transcript published by CMC Markets; her present site.
-- **Others:** TradingMarkets (2006, and search snippets of two of its books of 1999 and 2001) and MQL5 (2016 to 2018) for restated rules of *Street Smarts*; Traders Magazine (2014); the International Federation of Technical Analysts (2026); Macro Ops (2019) on the memoir.
-- **Prices:** Yahoo Finance daily and 5-minute bars, stored with the post. Share prices are shown as traded at the time.
-- **Calculated for this note:** the ADX readings; every entry, stop and R-multiple on a chart; the position sizes; the streak chances; the cost and break-even figures; the count of failed 20-day lows on the S&P 500 fund.
-- **Limits of this research.** *Street Smarts* was not opened: every rule comes from a restatement. For Turtle Soup the co-author's firm gives four sessions for the basic version and three for Plus One, and a programmer's restatement gives three for both. Only the first chapter of *Trading Sardines* was read, so the losses and the fund years told there are missing. Her registrations and regulatory history at the regulator's register are not verified, and the source of the fund ranking was not found. A MarketWatch interview of November 2025 and a 2009 Stocks & Commodities interview could not be opened. The chart examples were chosen after the fact; the two from 1997 are hers and the three others are this note's. The cost assumption is an illustration.
+A study of 97 patterns from academic papers found the same thing on average: returns were 58% lower after publication ([McLean and Pontiff, 2016](https://rpc.cfainstitute.org/research/cfa-digest/2016/06/does-academic-research-destroy-stock-return-predictability-digest-summary)).
 
-This is a study of a trading method. It is not advice to buy or sell anything.
+> [!evidence] How the test was done, what was varied, and what it cannot show
+> **Signal.** ADX (14 days) above 30 on the day before, in the direction of the trend. Five sessions wholly on one side of the 20-day exponential average, then a day that touches it. A buy order just above the high of the previous bar, moved each day, for five sessions. A stop just under the lowest low since the touch. The mirror image for short sales.
+>
+> **Order of prices.** Daily bars do not show whether the low or the high came first. The strict count takes the loss whenever the entry day also touches the stop. The kind count assumes that the day's low came before the purchase, so the stop goes under that low and cannot be hit on the first day. The truth lies between the two.
+>
+> | | Trades | Won | Average, R | Standard error |
+> |---|---|---|---|---|
+> | 1963–1995, strict | 2,064 | 42.4% | +0.26 | 0.04 |
+> | 1963–1995, kind | 2,061 | 46.0% | +0.36 | 0.05 |
+> | 1996–2026, strict | 2,025 | 33.8% | −0.17 | 0.04 |
+> | 1996–2026, kind | 2,020 | 38.5% | −0.05 | 0.04 |
+> | 38 other companies to 1995, strict | 2,601 | 41.7% | +0.21 | 0.05 |
+> | The same since 1996, strict | 3,546 | 35.8% | −0.14 | 0.03 |
+> | The same since 1996, kind | 3,541 | 40.3% | −0.03 | 0.03 |
+>
+> **Where the test departs from the printed rule.** Her rule box also asks for a *rising* trend reading and for a stop that follows the profit, without saying how. Both were run separately, before and since 1996:
+>
+> | | Strict, before | Strict, since | Kind, before | Kind, since |
+> |---|---|---|---|---|
+> | As tested above | +0.26 | −0.17 | +0.36 | −0.05 |
+> | Trend reading must have risen into the pause | +0.21 | −0.18 | +0.31 | −0.05 |
+> | No objective; stop under the low of the last three days once in profit | +0.35 | −0.15 | +0.46 | −0.05 |
+> | Purchases only | +0.28 | −0.04 | +0.40 | +0.08 |
+> | Short sales only | +0.22 | −0.33 | +0.30 | −0.21 |
+> | Costs of the time: 2% a round trip to 1975, 1% to 1990, 0.5% to early 2001 | −0.42 | −0.19 | −0.29 | −0.07 |
+> | Order placed an eighth of a dollar above a $50 share until 2001 | +0.13 | −0.17 | +0.21 | −0.06 |
+>
+> **Other variations.** With a limit of 25 or 40 for the trend reading, with an order good for one day only, and with no costs at all, the strict count is positive before 1996 and negative after, every time. The year of the split hardly matters: cut anywhere from 1993 to 2003, the strict count is +0.18R to +0.27R before and −0.14R to −0.17R after.
+>
+> **Hindsight in the list.** The 22 were members of the index at the end of 1995. For the years before, that is a list of companies already known to have done well, which flatters purchases. It cannot be the whole story: short sales in the same shares gained 0.22R in those years, and the trades beat holding the same shares for the same number of days by 0.4% of the price.
+>
+> **Limits.** Eight of the 30 Dow companies of 1995 have no usable price history and are missing (Bethlehem Steel, Eastman Kodak, the old General Motors, Sears, Texaco, Union Carbide, Westinghouse, Woolworth). Several of them went bankrupt or were bought, and how they would change the result is unknown. The other 38 all still trade today, which is hindsight too. Many opening prices before 1980 are copies of the last close; without the trades entered on such days, the early result is higher. The strict and the kind count disagree on the size of the loss since 1996, and the kind one is not clearly different from zero. She trades index futures, which had no large market before 1982, and by judgment. On the S&P 500 fund alone the pattern gives only 105 trades since 1993, with an average between −0.07R and 0.00R. A test of the rule is no test of her.
+>
+> Scripts: `daily.js`, `robust.js` and `review-variants.js`, kept with this note. Rules were written down before the first run. The controls with weaker trends, the second group one correction (a smaller price step for the split-adjusted prices of the 1960s) and the table of departures came after it.
+
+## Turtle Soup is won or lost inside a single day
+
+Turtle Soup bets on a failure. The price falls under its low of the last 20 days, the trend followers sell, and an order waits just above to buy if the fall is taken back.
+
+Here the daily chart gives no verdict at all. On the same shares since 1996 there were 4,282 signals. In half of them, the day that filled the order also touched the stop. Assume the stop came last, and the pattern loses 0.36R a trade. Assume it came first, and it gains 0.13R. The whole question of profit or loss is hidden inside one bar.
+
+That matters because the setups have been tested in print, which the first edition of this note failed to find. The analyst Davide Pandini ran four patterns from the book and the original Turtle rule on 17 funds and 14 currency pairs for 2005 to 2021 and called nearly all of them statistically significant ([IFTA Journal, 2023](https://www.ifta.org/assets/docs/journal_23.pdf)). He worked with daily bars, does not say how he ordered the prices inside a day, and does not mention trading costs. Oxford Capital Strategies tested Plus One on 42 futures markets over 32 years. Its page shows the mark D, on a scale from A to D, without a comment ([page](https://oxfordstrat.com/?p=5614)).
+
+> [!warn] What to ask of any back-test with a tight stop
+> When the stop is closer than one day's range, daily bars cannot say what happened. Ask what the test assumed, and what the result is under the opposite assumption.
+
+One-minute bars do show the order. For the S&P 500 fund they were at hand for 958 days between 2019 and 2026. The patterns are rare, so the samples are small.
+
+> [!evidence] The small samples: Turtle Soup, 80-20 and Momentum Pinball minute by minute
+> | Pattern, held to the close | Trades | Won | Average, R | Standard error | Typical risk, % of price |
+> |---|---|---|---|---|---|
+> | Turtle Soup, same day | 23 | 22% | −0.12 | 0.47 | 0.11 |
+> | Turtle Soup Plus One | 28 | 36% | −0.27 | 0.13 | 0.88 |
+> | 80-20 | 52 | 23% | +0.05 | 0.39 | 0.11 |
+> | Momentum Pinball | 112 | 46% | −0.07 | 0.08 | 0.63 |
+>
+> Held for up to six sessions, the longest the printed rule allows, the 28 Plus One trades averaged +0.91R with a standard error of 1.13: a few large winners and no evidence either way.
+>
+> None shows an edge, and none reaches the 200 cases that she asks for herself. Long and short together, S&P 500 fund, after costs of 0.02%. The days fall between September 2019 and December 2026; 2023, 2024 and parts of 2022 and 2025 are missing.
+>
+> On four index funds with daily bars since 1993, Plus One lost under both assumptions: −0.51R and −0.07R a trade over about 800 signals.
+>
+> **A stop is not a guarantee.** On 31 March 2025 the S&P 500 fund gave a basic Turtle Soup signal near 549.78 with a stop at 546.86. Two sessions later the trade was five times its risk ahead. The next morning opened at 545.11, under the stop. Whoever still held everything lost 1.6R against a plan of 1R; whoever had sold half the evening before ended 1.7R ahead.
+
+## Her counts are right, and a right count can say nothing
+
+Raschke does not test complete systems. She counts tendencies: how often does one thing follow another? In 2004 she gave examples from her notebooks. Here are three, checked on the S&P 500 fund since 1993.
+
+```figure
+{ "kind": "check", "title": "Three counts from her notebooks", "sub": "S&P 500 fund, 8,533 days from 1993 to 2026", "items": [
+  { "q": "The market closes in the top fifth of its daily range. How often does it trade above that day's high on the next day?", "min": 0, "max": 100, "step": 1, "unit": "%", "answer": 78, "why": "She said about 75%. It is 78%, against 54% after any day. For a trader who is already long, that is a reason to stay overnight." },
+  { "q": "After the same strong close, how often does the next day also close above that high?", "min": 0, "max": 100, "step": 1, "unit": "%", "answer": 47, "why": "She said 50%. The new high comes often and holds less than half the time. The two counts together say: take the push, do not expect it to last." },
+  { "q": "She also wrote that after a lower close, the price is lower still at some point the next morning about 80% of the time. How often does the market trade under the last close on any day at all?", "min": 0, "max": 100, "step": 1, "unit": "%", "answer": 80, "why": "80% of all days trade under the previous close at some point, and 79% of days after a lower close. For the morning alone it is 69% and 68%, on 958 days with minute bars. Either way the lower close adds no information." }
+] }
+```
+
+The third one is a trap for every trade log. A high percentage means nothing until it is set beside the percentage of all days.
+
+The same care applies to her favourite condition for a big day. A quiet day, she says, is often followed by a wide one, and after the narrowest range of seven days she almost always places orders on both sides of the early range. On the S&P 500 fund the day after such a quiet day was indeed wider 81% of the time. Wider than a very narrow day is a low bar, though. Against a usual day it was 9% *narrower*.
+
+```figure
+{ "kind": "hbar", "title": "Big days follow big days", "sub": "How often the next day has at least 1.5 times the usual range. S&P 500 fund, 1993 to 2026", "unit": "%", "dp": 1,
+  "rows": [["After the narrowest day of seven", 9.5, "1,362 cases"], ["After an ordinary day", 13.9, "5,887 cases"], ["After the widest day of seven", 21.0, "1,264 cases"]],
+  "highlight": ["After the narrowest day of seven"],
+  "note": "The usual range is the average of the 20 days before the signal day, gaps included. On 22 Dow shares since 1990 the three figures are 8.4%, 12.0% and 20.7%.",
+  "source": "Computed from Yahoo Finance daily bars" }
+```
+
+As a filter for breakouts it made no difference either. First-hour breakouts after a quiet day averaged −0.01R, on other days −0.04R, well inside chance. With 143 such days, a small effect could still hide. One of her own findings did repeat: it hardly matters whether the early range is 45 minutes or an hour.
+
+> [!evidence] Trend days, range days, and how she tells them apart
+> A trend day opens near one end of its range and closes near the other. She counts two or three a month in index futures. Taking "near" as the outer fifth, the S&P 500 fund has had 4.4 a month since 1993. They came no more often after a quiet day (21.0%) than after any day (20.9%).
+>
+> The count of lower prices after a lower close stays empty when only the morning is used: in 958 days with minute bars, the price was under the last close before noon on 68% of days after a lower close and on 69% of all days.
+>
+> | | Trend day | Range day |
+> |---|---|---|
+> | Signs | A narrow day before, a large opening gap, or a 20-day high or low close by; a first 15-minute bar larger than those of the past week | Back and forth after the open, flat volume; usual after a trend day |
+> | Entry | With the move, at the market, when price leaves the first hour | At the edges, with an order at a set price |
+> | Stop | The far end of the last hour | Small and fixed: 3 S&P points |
+> | Exit | Held to the close, part overnight | A point or two, in one piece |
+>
+> From interviews in Active Trader ([2000](https://lindaraschke.net/wp-content/uploads/2026/01/rituals.pdf), [2004](https://lindaraschke.net/wp-content/uploads/2026/01/raschke0204.pdf)) and her course manual. With the ADX under 20 and falling she avoids a market. With it above 32 and rising she does not trade against the trend ([1993](https://lindaraschke.net/wp-content/uploads/2026/01/Discerning-trader.pdf)).
+
+## A tighter stop changes how often a trade wins, and little else
+
+She keeps a small, fixed stop. What does that do to the results? The next figure takes 916 breakouts of the first hour on the S&P 500 fund, long and short, and lets the stop move. Nothing else changes. This is one index fund. A single stock with news behind it moves differently and needs its own test.
+
+```figure
+{ "kind": "custom", "module": "linda-raschke-dial", "title": "Move the stop",
+  "sub": "916 first-hour breakouts on the S&P 500 fund, sold at the close unless stopped. Three points in S&P futures were about 0.2% of the price when she named them in 2000",
+  "height": 590, "alt": "With no stop, 49% of the trades win and the average result is about zero. With a stop of 0.2% of the price, 31% win. With a stop of 0.05%, 9% win, with 51 losses in a row. The average result per trade stays between plus 0.00% and minus 0.02% at every distance.",
+  "table": { "head": ["Stop, % of price", "Won", "Average trade", "Longest losing run"], "rows": [["0.05", "9%", "−0.02%", "51"], ["0.10", "17%", "−0.02%", "25"], ["0.20", "31%", "−0.01%", "21"], ["0.50", "44%", "0.00%", "17"], ["1.00", "48%", "−0.02%", "8"], ["None", "49%", "−0.02%", "7"]] },
+  "data": { "start": 3, "cost": 2, "stops": [5, 10, 15, 20, 25, 30, 40, 50, 75, 100, 150, 0], "sets": [{ "name": "First hour", "t": [[32,32],[8,0],[7,75],[0,36],[18,66],[2,57],[30,-27],[97,18],[75,-38],[44,-3],[58,-54],[24,-20],[4,9],[26,-12],[9,6],[12,20],[10,6],[65,-61],[21,15],[40,-30],[0,19],[23,-12],[22,-13],[1,23],[37,-33],[12,9],[11,-1],[23,-6],[37,-2],[52,-33],[9,22],[3,6],[57,-31],[11,11],[31,-27],[0,25],[6,11],[23,-5],[83,-28],[41,-23],[18,-17],[9,12],[14,4],[7,23],[8,2],[27,6],[15,22],[21,-16],[8,-3],[39,-30],[18,-17],[15,-1],[21,-20],[4,25],[5,1],[18,-13],[7,22],[70,-70],[26,-16],[2,47],[25,-17],[16,13],[30,4],[10,26],[3,37],[28,-10],[47,-20],[17,27],[23,6],[23,-8],[50,-43],[37,28],[18,67],[39,-36],[5,8],[59,-57],[112,-104],[9,89],[8,-2],[69,-60],[18,-3],[43,-24],[15,40],[66,-50],[11,3],[3,7],[43,-2],[37,-23],[7,-4],[0,16],[42,-2],[73,13],[41,227],[213,-186],[247,154],[177,100],[33,333],[111,149],[6,182],[228,-148],[216,26],[325,-292],[271,-269],[81,148],[442,-426],[618,-612],[363,-339],[98,272],[240,-203],[209,-113],[618,-600],[335,-25],[181,176],[146,-99],[105,151],[110,-63],[38,161],[256,-199],[262,-173],[127,111],[17,66],[6,159],[173,155],[26,188],[184,-85],[142,-104],[44,2],[144,-78],[140,-19],[140,-119],[97,-88],[13,84],[25,9],[137,-126],[177,-154],[31,28],[11,95],[12,37],[122,-61],[3,50],[5,54],[95,-78],[64,-44],[27,32],[26,43],[2,168],[263,-168],[28,188],[34,41],[7,27],[133,-131],[59,-20],[4,49],[21,19],[37,40],[144,-141],[89,-65],[127,-101],[28,16],[68,30],[3,39],[115,-44],[10,18],[117,-112],[19,1],[118,-12],[3,302],[15,58],[23,189],[251,-84],[97,-6],[58,-4],[8,132],[12,32],[71,8],[26,93],[49,76],[28,68],[30,67],[10,85],[64,-15],[27,44],[117,-105],[63,-61],[31,5],[19,80],[218,-197],[33,113],[105,-24],[40,10],[86,-58],[10,53],[43,16],[83,-71],[20,79],[76,-26],[54,8],[68,-57],[5,53],[16,48],[131,-129],[28,-16],[43,20],[29,-3],[93,-89],[55,13],[33,-26],[157,-132],[18,7],[64,-34],[39,-2],[18,-9],[70,-55],[77,-59],[17,27],[27,19],[49,-47],[50,-47],[2,76],[86,-35],[63,-57],[46,-38],[6,33],[37,76],[7,187],[187,-104],[141,-130],[80,-3],[0,213],[165,-73],[34,19],[69,56],[114,-29],[10,70],[143,-140],[120,-102],[28,189],[87,-35],[16,136],[32,-12],[14,31],[102,-42],[56,-44],[51,-45],[10,56],[92,121],[30,35],[47,8],[7,21],[3,63],[35,14],[25,60],[25,52],[103,-99],[20,139],[113,-9],[59,12],[108,-90],[40,-40],[0,61],[62,-54],[65,46],[51,15],[61,-50],[45,-38],[95,-62],[96,-87],[91,-38],[53,-4],[49,162],[93,-62],[44,0],[140,-84],[109,-85],[52,26],[12,13],[141,-140],[35,37],[67,-42],[0,60],[15,-8],[36,-25],[54,-40],[12,27],[67,-36],[5,29],[49,-11],[4,37],[11,68],[51,-24],[64,-55],[4,102],[87,-86],[28,1],[25,-24],[48,-16],[0,39],[60,-28],[50,-46],[34,7],[9,1],[12,7],[15,8],[0,43],[5,88],[2,10],[31,-12],[26,-6],[71,-64],[45,-29],[89,-25],[6,11],[15,46],[59,-43],[19,25],[41,-17],[56,-24],[31,-29],[31,-1],[14,31],[77,-68],[222,-171],[1,47],[31,-27],[79,-30],[5,45],[29,-16],[40,16],[27,-5],[62,-37],[17,-11],[6,49],[15,12],[12,18],[94,-74],[70,-58],[46,-39],[59,72],[14,105],[12,175],[122,-119],[5,28],[58,25],[33,43],[300,-174],[239,-208],[143,-135],[46,-39],[77,-29],[7,6],[75,-72],[85,-80],[65,-43],[110,-87],[118,-102],[21,-18],[8,21],[49,52],[116,-116],[144,-121],[46,99],[93,-68],[34,1],[14,-8],[11,33],[2,20],[45,-28],[35,-7],[10,10],[5,53],[37,-29],[15,16],[72,-57],[2,30],[7,-2],[16,-5],[5,34],[6,48],[115,-87],[0,54],[41,-1],[44,-32],[13,2],[16,10],[61,-61],[55,-42],[16,66],[35,-14],[24,87],[79,-60],[10,119],[88,-30],[10,32],[38,-34],[4,59],[11,79],[8,37],[14,43],[10,-4],[11,22],[18,-4],[36,-34],[31,-26],[14,6],[41,-15],[0,13],[7,21],[23,-18],[34,-18],[16,16],[28,-16],[23,-21],[46,-46],[18,-6],[11,47],[85,-22],[28,26],[1,38],[3,39],[19,10],[21,-9],[3,1],[39,-35],[30,-17],[11,0],[19,18],[2,41],[37,-24],[52,-44],[11,31],[8,25],[9,14],[44,-37],[15,11],[20,-18],[26,40],[56,-55],[6,36],[8,19],[31,10],[0,51],[41,-40],[24,-22],[23,8],[2,1],[18,-10],[5,8],[34,7],[14,7],[3,0],[25,-15],[85,-80],[16,70],[25,-25],[27,21],[17,52],[86,-59],[18,23],[31,-5],[60,16],[26,2],[19,-13],[13,0],[40,-26],[40,27],[72,-58],[15,126],[206,-163],[1,26],[22,-18],[52,83],[31,3],[10,51],[32,-4],[5,34],[8,2],[4,32],[4,20],[33,-3],[25,25],[26,-5],[6,26],[15,17],[14,24],[2,34],[8,9],[6,66],[40,-3],[5,10],[14,-2],[29,-27],[6,35],[19,8],[0,44],[12,3],[3,3],[30,-20],[15,8],[37,-28],[35,69],[60,-50],[17,40],[54,46],[89,-47],[186,-174],[278,-274],[44,22],[26,2],[39,10],[41,1],[56,-46],[35,25],[59,-55],[27,16],[33,-11],[211,-205],[24,71],[62,-54],[70,-61],[145,-141],[0,66],[12,-6],[5,55],[13,4],[6,25],[17,162],[71,-53],[30,13],[184,-179],[5,91],[21,-4],[19,126],[95,-86],[39,13],[43,99],[274,-224],[195,-194],[344,-333],[29,-5],[126,115],[78,130],[31,202],[3,89],[94,-76],[158,-137],[174,-83],[102,-71],[3,76],[23,24],[214,-166],[13,173],[91,-33],[59,6],[132,-99],[51,63],[35,37],[221,-134],[50,143],[68,243],[10,125],[89,48],[17,78],[40,63],[50,31],[109,-83],[28,154],[276,-13],[39,24],[0,92],[40,81],[40,-39],[22,18],[92,-91],[10,77],[90,3],[94,-93],[20,24],[153,-142],[54,-47],[18,41],[36,61],[93,-23],[122,-78],[34,-13],[14,55],[49,93],[0,70],[31,59],[70,-29],[10,48],[46,-7],[10,219],[30,155],[119,109],[21,126],[172,-35],[269,-225],[28,212],[240,-11],[57,3],[368,-351],[13,91],[3,165],[47,18],[15,45],[21,102],[3,33],[62,170],[105,9],[118,50],[64,6],[28,10],[171,189],[52,-49],[215,-47],[0,41],[120,-9],[40,35],[49,5],[15,53],[68,-45],[54,-27],[22,61],[69,8],[28,49],[3,37],[115,-82],[44,-17],[17,-8],[37,29],[93,-58],[19,17],[82,-57],[43,-25],[82,-68],[77,-60],[18,18],[117,-110],[8,21],[4,3],[3,31],[76,-11],[54,-32],[42,-22],[9,27],[10,0],[7,28],[40,-11],[26,-23],[2,22],[25,-11],[7,16],[5,50],[50,-41],[1,27],[15,-6],[48,-41],[27,-6],[7,38],[18,-16],[1,22],[9,2],[2,31],[81,-35],[10,89],[59,-34],[15,24],[19,18],[4,32],[10,13],[31,5],[33,16],[6,43],[18,-14],[31,5],[27,-4],[23,-12],[5,34],[86,-70],[35,-20],[20,-5],[37,-35],[14,28],[15,4],[10,12],[24,-22],[35,-24],[22,-13],[5,13],[42,21],[26,-9],[30,9],[4,18],[44,-41],[50,-37],[33,-2],[109,-94],[78,27],[45,-26],[31,-10],[12,-10],[9,0],[5,8],[87,-75],[44,-10],[26,-3],[13,19],[29,5],[96,-19],[32,60],[2,14],[69,-63],[3,157],[53,-26],[129,-97],[67,-32],[32,-30],[24,-1],[11,27],[19,14],[3,15],[75,-67],[37,10],[36,14],[16,46],[35,-17],[34,-17],[48,-29],[9,160],[38,-26],[24,-18],[49,29],[4,81],[66,-19],[12,12],[35,63],[59,4],[42,45],[126,-105],[37,-6],[57,-17],[154,-149],[56,70],[1,41],[208,-187],[37,-14],[0,73],[119,-113],[40,-29],[108,-89],[52,-39],[15,88],[7,48],[18,41],[27,3],[7,8],[9,-7],[7,64],[127,-40],[7,39],[30,10],[20,-13],[47,-1],[18,51],[94,-51],[9,1],[3,42],[74,-49],[20,-1],[20,-5],[59,-50],[2,47],[1,23],[56,-49],[20,-14],[81,-28],[15,37],[102,-73],[43,-35],[47,-19],[26,-17],[6,7],[31,-12],[12,21],[1,12],[18,7],[0,36],[8,144],[85,-70],[1,32],[18,83],[188,-156],[54,6],[10,7],[13,35],[19,114],[0,27],[94,-63],[241,-71],[6,13],[23,23],[25,-18],[10,30],[12,17],[44,-22],[48,-37],[4,32],[49,-42],[5,16],[24,0],[24,-21],[87,-49],[37,29],[17,17],[28,-27],[17,3],[36,-15],[29,-12],[21,17],[115,64],[107,-97],[15,6],[2,38],[6,76],[9,59],[10,6],[32,-2],[37,-19],[5,28],[23,-9],[50,-19],[5,10],[12,29],[17,2],[32,-21],[75,-67],[15,-6],[24,-18],[21,-15],[35,-18],[10,15],[63,-49],[60,-31],[17,-6],[85,-74],[8,6],[16,0],[46,-27],[28,0],[70,-34],[12,-3],[143,-84],[43,-39],[8,55],[19,1],[9,8],[70,-48],[5,12],[34,18],[13,4],[91,-87],[79,-57],[70,-37],[2,25],[23,-20],[66,-41],[79,-35],[5,21],[9,-6],[19,-11],[7,38],[13,48],[1,93],[38,-33],[51,-36],[12,22],[37,-11],[24,-19],[22,-7],[2,17],[28,7],[43,-6],[11,21],[9,87],[19,-7],[24,155],[5,42],[59,-39],[4,24],[35,-23],[8,44],[0,50],[75,-24],[21,199],[24,254],[114,-66],[3,165],[28,67],[83,-33],[21,7],[23,35],[20,11],[16,14],[51,-38],[42,-38],[42,139],[16,-12],[2,131],[41,79],[150,-113],[13,87],[19,78],[46,-40],[44,-39],[6,39],[16,-7]] }],
+    "presets": [["Very tight, 0.05%", 0, 5], ["Her 3 points, 0.2%", 0, 20], ["0.5%", 0, 50], ["No stop", 0, 0]] },
+  "note": "958 days between September 2019 and December 2026, with gaps; costs of 0.02% a trade. The trade is closed at the stop price; a jump through it would cost more. In the minute of the purchase the stop counts only if that minute closes beyond it. Counted against the trader, the tightest stop wins 7% and averages −0.04%; from 0.2% on nothing changes.",
+  "source": "Computed from one-minute bars of the consolidated tape" }
+```
+
+On these trades the stop decides the shape of the results: many small losses and a few large wins, or the reverse. It does not create a profit where the entry has none. A trader with a tight stop needs an entry that is right quickly, and the nerve for twenty losses in a row.
+
+She has made the point about losing runs herself. A pattern that wins 60% of the time, she said in 2004, has about a 90% chance of five straight losses within 200 trades. The exact figure is 71%, which is still most of the time. In 2005 she advised placing the first stop well outside the noise, because a tight one gets hit by ordinary jiggles ([SFO](https://lindaraschke.net/wp-content/uploads/2026/01/Rashke_0406.pdf)).
+
+Her second stop is a clock. "Prove it or lose it!" says her manual: a trade that is not in profit after a set time is closed. The time is about one average swing of the chart in use: roughly 30 minutes on a 10-minute chart, less on a faster one ([Active Trader, 2004](https://lindaraschke.net/wp-content/uploads/2026/01/raschke0204.pdf)). This one can be tested too.
+
+```figure
+{ "kind": "bar", "title": "On the index fund, five minutes was too soon to give up", "sub": "S&P 500 fund only. Trades not in profit after so many minutes: what they earned from then on if they were kept, in R",
+  "x": ["5 min", "10 min", "15 min", "30 min", "60 min"], "unit": "R", "dp": 2,
+  "series": [ { "name": "Breakout of the first 5 minutes", "values": [0.29, 0.21, 0.24, -0.04, -0.10] }, { "name": "Breakout of the first hour", "values": [-0.01, 0.01, -0.04, -0.07, -0.04] } ],
+  "note": "Above zero, closing the trade was a mistake; under zero, it saved money. S&P 500 fund, stop at the other side of the range. Between 91 and 464 trades behind each bar; the standard error is about 0.1R for the 5-minute breakout and 0.04R for the first hour.",
+  "source": "Computed from one-minute bars" }
+```
+
+At 30 minutes the clock helped a little. Applied to every first-hour breakout it moved the average from −0.03R to 0.00R, most of it on the long side. That is about twice its standard error, and it is the best of several clocks tried, so chance can explain it. Applied after five minutes to the fast breakout of the first five minutes, it cost 0.12R a trade: many of the good ones dip first. Both effects have the same sign in 2019–2022 and in 2025–2026. For the fast breakout, the 30-minute clock does not: it helped in the first period and hurt in the second. 
+
+All this is one index fund on 958 days. It is no evidence about opening range breakouts in single stocks, on 1-minute or 5-minute charts. A fund averages 500 companies, while a stock in play has its own news, volume and spread. The question carries over. The numbers do not.
+
+> [!evidence] Size, adding, and how she gets out
+> - **Size.** One unit per market, more only when a trend gains speed, less when prices swing more. In stocks, no more than 2% of capital at risk ([2003](https://web.archive.org/web/20030210191756/http://www.lbrgroup.com/index.asp?page=FAQ)). Futures: $500 a contract. She has not stated her risk per futures trade as a share of the account.
+> - **One position worked out.** With $100,000 and 2% at risk, the American Express trade above allows 843 shares: an entry at 76.06, a stop at 73.69, 2.37 at risk per share. The old high was a gain of 1.6R, the close of 3 July 2.9R.
+> - **Orders.** By her own count about nine trades in ten go in at the market. The waiting orders of this note belong to the named patterns and to breakouts; in a quiet range she uses limit orders (Active Trader, 2000).
+> - **The price of a small target.** With a 3-point stop, a target of 0.75 point needs 80% winners before costs and 89% after costs of 0.35 point (computed; the cost is an assumption). It is why she insists on buying at the bid and selling at the offer more than half the time.
+> - **No averaging down.** She did it in the 1980s. She stopped when she began to manage money and says the swings in her account fell to a fifth (Active Trader, 2000).
+> - **Two pieces.** Half at the objective, the rest with the trend. A scalp, a trade for a quick small gain, goes out in one piece.
+> - **Overnight.** Winners may stay. Losers never do. In 2000 she planned to be out of everything at each quarter end.
+> - **After losses.** No daily limit that sends her home. The position gets smaller. After a long run of gains she trades less, never larger.
+> - **The clock in her own words.** In July 1997 Eaton, another of her examples, fell back almost to its 20-day average and then stood still for five sessions. There was "no reason to be in this trade", she said. It fell by as much as 4.9% in the next two days and stood at a new high six sessions after her remark. A time stop saves slow losses and gives up some late winners.
+
+## The evening decides the morning
+
+She plans when nothing is moving. For decades she has written down by hand, every evening, the closing prices of about 25 markets with a few momentum readings. She rarely looks at them again. If she skips it, she wrote in 2004, she does not trade as well the next day ([SFO](https://lindaraschke.net/wp-content/uploads/2026/01/SFO_July04.pdf)).
+
+```figure
+{ "kind": "flow", "title": "Her day, from one close to the next",
+  "note": "Put together from interviews and articles of 1993 to 2017. Details changed over the years, the order did not.",
+  "steps": [
+    ["After the close: write it down", "Every trade, the capital left, the open positions."],
+    ["Evening: numbers by hand", "Closing prices of about 25 markets, momentum, breadth. Quiet or wild?"],
+    ["Evening: the plan", "Three to five ideas. For each: buyer or seller first, the level, the stop. About half ever trigger."],
+    ["Before the open: nothing new", "Machines checked, a test trade. No research, no calls."],
+    ["First two hours: carry it out", "The first 15 to 30 minutes show whether it is a trend day or a range day."],
+    ["Later: less", "Only planned trades. Then horses, and the evening again."]
+  ],
+  "source": "Active Trader (2000, 2004); SFO (2004); Stocks & Commodities (1993); CMC Markets", "sourceUrl": "https://lindaraschke.net/wp-content/uploads/2026/01/SFO_July04.pdf" }
+```
+
+The same article holds two surprises. For all her records, she keeps no statistics on her own trades, no win rate and no average win, because they make her anxious. She watches the account from month to month. And she puts "very little value" on any research with fewer than 200 cases.
+
+By that second rule, her own patterns on a single market fall short. The Holy Grail gave 105 trades on the S&P 500 fund in 33 years.
+
+She also expects patterns to die. Scalping the gap between bid and offer by hand had almost disappeared by 2005, she wrote: when a trader finds the key, the lock is changed. Her best research, by her account, came after losing periods.
+
+> [!more] How she reviews the trader: four exercises that cost nothing
+> - **Circle the reactions.** Log every trade for three days, circle those that were reactions and not plans, and add up what the circled ones cost ([CMC Markets transcript](https://assets.cmcmarkets.com/pdfs/theartfultrader-transcription_episode3cmc.docx.pdf)).
+> - **Look at what came before.** When three weeks of profit go in two days, find the event before it. It is often a new high in the account, or a distraction outside trading ([SFO, 2003](https://lindaraschke.net/wp-content/uploads/2026/01/SFO_raschke_0803.pdf)).
+> - **Twenty more examples.** Print the ten favourite patterns, then find 20 further cases of each by hand and note how each ended.
+> - **A friend with the statement.** Someone who sees the daily result and says one thing only: whether the plan was followed. Wanting an opinion on a position is, to her, the sign to close it.
+>
+> Asked by Schwager about women as traders, she said that being one had never held her back, and that women seemed to her less likely to use trading as an ego trip. It was one trader's impression in 1992.
+
+## One number survives from the money she managed
+
+What did all this earn? In 1992 she told Schwager that about 70% of her trades won, with an average gain of $450 a contract and an average loss of just over $200. Those are her own figures, from before the patterns were printed, and nobody checked them.
+
+The first edition of this note said that no return had ever been published. A scan on her own site corrects that. In September 1997 the magazine Financial Trader reported that her advisory business "showed a net gain of 116 percent" over three and a half years to October 1996, with at most $34.5m under management.
+
+That is 24.6% a year. The S&P 500 with dividends made roughly 70% over a similar stretch, about 16% a year (computed; the exact months are not given). It is a good result, if the figure is right. The magazine names no source, and the yearly numbers and the falls on the way are missing.
+
+> [!evidence] What is claimed, who says it, and what could be checked
+> | Claim | Who says so | Checked |
+> |---|---|---|
+> | Floor trader from 1981 on two exchanges | Herself, Schwager | Told the same way for 30 years; no exchange record sought |
+> | 70% winners, $450 against $200 | Herself, 1992 | No. In 2004 she wrote that she keeps no such statistics |
+> | +116% in 3.5 years, at most $34.5m | Financial Trader, 1997 | No document behind it found |
+> | Her later fund ranked 17th of 4,500 over five years by BarclayHedge | [Her biography](https://lindaraschke.net/bio-linda/) | No. The year, the return and the list were not found |
+> | About $145m managed at the peak | [Traders Magazine, 2014](https://www.tradersmagazine.com/departments/buyside/lbrs-raschke-says-trading-options-provides-more-bang-for-the-buck/), an estimate | No |
+> | Advisor from 1992, fund operator from 2002, both ended 2015 | Herself | Not verified: the regulator's [public register](https://www.nfa.futures.org/BasicNet/) could not be read by script |
+> | An S&P scalp with 66% winners by rule and 90% live, as counted by members of her paid trading room | Her old site, 2003 | No. It is a seller's count of its own product |
+>
+> In 2005 she described herself as principal trader of the Granat Fund and president of its operator, LBR Asset. No regulatory or court matter involving her turned up in the searches for this note. That is weaker than a look at the register.
+>
+> Grades used in this series: record **C** (self-reported), method **M1** for the named patterns (tested by independent researchers, with results that disagree; the first edition said M3, untested). The scale is explained in the [method post](/research/investor-styles-method).
+
+> [!evidence] The case against her, and five common misreadings
+> No named critic was found. The record itself raises these points.
+>
+> - **Win rates from the seller.** The highest ones come from her paid services.
+> - **The rules are sold by others as systems.** She has always said that she uses them as signals and manages the trade by judgment. Her old site stated that she had no part in courses built on her material.
+> - **The written method is not the early one.** In 1992 she bought into falls and nursed bad trades to a better exit. By 2000 she traded pauses within trends, with less borrowed money.
+> - **The floor cannot be copied.** For six years she was paid the spread and saw the orders arrive.
+>
+> **Misread:** any touch of the average is a Holy Grail (it needs a strong trend first, and usually there is one per trend); Turtle Soup calls the bottom (it is a trade of days); she is only a scalper (she says most of the profit comes from a few trades that run); judgment means no rules (entry, stop, size and plan are fixed before the open); the book is out of date and so is she (she was still teaching and trading in [October 2026](https://www.fxstreet.com/education/how-market-wizard-linda-raschke-finds-the-best-trade-of-the-day-step-by-step-breakdown-video-202610071327)).
+
+## What carries over is the clock, the count and the log
+
+**Day trading.** Her clock deserves a test in any log of opening range trades, because the figures here come from the S&P 500 fund alone and single stocks may behave in the opposite way. On that fund a breakout of the first five minutes was worth keeping when it stood at a loss after five, and a first-hour breakout without profit was, by a small margin, worth closing after 30. The narrow day before, a popular filter, made no visible difference. Yesterday's wide range said more about today's.
+
+A stop should be judged by the average result in R and by the longest losing run. The win rate alone only says how close the stop is.
+
+**Swing trading.** The pause to the 20-day average is still a popular way to join a leading stock. In large, old companies the plain rule has not paid for thirty years, and on the short side it has been costly. Whoever uses it needs something the rule does not have: a better list of stocks, a better day, or a better exit. The number to beat for purchases is between −0.04R and +0.08R, depending on how the first day is counted.
+
+> [!test] Four tests for a trade log or for price history
+> - Mark every opening range trade by its profit or loss at 5, 15 and 30 minutes. Compare what the losing ones earned from that moment on. On the S&P 500 fund it was +0.29R after 5 minutes and −0.04R after 30 for the fast breakout; a log of single stocks may well differ.
+> - Tag each trade with the range of the day before, as the narrowest of seven, the widest of seven or neither. Compare the averages in R.
+> - Among leading growth stocks, buy the first touch of the 20-day average with the trend reading above 30, by the rule in this note. It has to beat +0.08R after costs, the kinder of the two counts, and it has to beat the same purchase with a reading under 20.
+> - Circle the unplanned trades of three days and add them up. Her claim is that the total is negative.
+
+**Investing.** Little of this concerns a long-term investor, with one exception. A pattern that gained on paper for three decades in some of the largest companies in the world stopped within a few years, and no bell rang. An index fund does not depend on any pattern going on.
+
+The names made her famous. The page she fills in every evening has no names on it, only prices, copied by hand.
+
+> [!evidence] Sources, methods, and what was not opened
+> - **Her own words:** Schwager's interview (1992); Stocks & Commodities (1993); AIQ Opening Bell (1997); Active Trader (2000, two in [2004](https://lindaraschke.net/wp-content/uploads/2026/03/raschke_pt2_0304.pdf)); articles in SFO (2003, 2004, 2005); her course manual and old site in archived copies; the first chapter of *Trading Sardines*; a CMC Markets transcript.
+> - **New in this edition:** the magazine report of 1997, the SFO articles of 2004 and 2005, the two published tests of the setups, the court record that dates the Cities Service bid, and all tests of the rules.
+> - **Prices:** Yahoo Finance daily bars; one-minute bars from Alpaca's consolidated feed for 958 days. Dividends are left out of the trades.
+> - **Not opened:** *Street Smarts* itself, chapters 2 to 46 of *Trading Sardines*, two scanned interviews on her site, a MarketWatch interview of November 2025, the futures register.
+> - **Further reading:** the [trading styles primer](/research/trading-styles-primer) for costs and losing runs; [Jesse Livermore](/research/jesse-livermore), who is on her reading list; [Paul Tudor Jones](/research/paul-tudor-jones) and [Steve Cohen](/research/steve-cohen) for short-term trading at fund scale.
+
+*This is a study of a trading method. It is not advice to buy or sell anything.*

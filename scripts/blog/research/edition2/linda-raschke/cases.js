@@ -1,0 +1,20 @@
+// The twelve charts of the pattern trainer, drawn by lot (seed 1995) from the long trades of daily.js and intraday.js since 2010.   node cases.js <folder> <out.json>
+// Daily patterns: only trades on which the entry day itself leaves no doubt about the order of prices (same result in the strict and the kind count) and, for the Holy Grail, filled on the first session after the touch.
+const fs=require("fs"),[,,D,OUT]=process.argv;let s=1995;const rnd=()=>{s=(s+0x6D2B79F5)|0;let t=Math.imul(s^(s>>>15),1|s);t=(t+Math.imul(t^(t>>>7),61|t))^t;return((t^(t>>>14))>>>0)/4294967296};
+const J=f=>JSON.parse(fs.readFileSync(D+"/"+f)),T=J("daily.out").trades,N={};const bars=k=>{if(!N[k]){const j=J(k+".json");N[k]=j}return N[k]};
+const pick=(a,n)=>{const o=[],b=a.slice();while(o.length<n&&b.length){const x=b.splice(Math.floor(rnd()*b.length),1)[0];if(!o.some(y=>y.sym===x.sym))o.push(x)}return o};const r2=x=>+x.toFixed(2);const out=[],stat={};
+for(const[set,p]of[["GRAIL","grail"],["SOUP6","soup"]]){const best={};T.filter(t=>t.setup===set&&t.mode==="best"&&t.dir>0).forEach(t=>best[t.sym+t.d]=t);
+ let v=T.filter(t=>t.setup===set&&t.mode==="worst"&&t.dir>0&&t.d>="2010"&&t.d<"2026-11"&&best[t.sym+t.d]&&Math.abs(best[t.sym+t.d].r-t.r)<1e-6);
+ v=v.filter(t=>{const b=bars(t.sym).bars,i=b.findIndex(x=>x[0]===t.d);t.i=i;return b[i-1][0]===t.sd});stat[p]=[v.length,(100*v.filter(t=>t.r>0).length/v.length).toFixed(1),(v.reduce((a,t)=>a+t.r,0)/v.length).toFixed(3)];
+ for(const t of pick(v,4)){const j=bars(t.sym),b=j.bars,i=t.i,a=i-46,z=Math.min(b.length-1,i+Math.max(t.h,4)+3);let e=b[0][4];const em=b.map((x,k)=>e=k?x[4]*2/21+e*19/21:x[4]);
+  const ex=t.why==="time"?i+t.h:(()=>{const st=t.e*(1-t.R),x=t.e*(1+t.gross);for(let k=i;k<b.length;k++)if((t.why==="obj"&&b[k][2]>=x-0.005)||(t.why!=="obj"&&b[k][3]<=st+0.005))return k})();
+  let lo=null;if(p==="soup"){lo=Infinity;for(let k=i-21;k<i-1;k++)lo=Math.min(lo,b[k][3])}
+  const f=x=>r2(x);out.push({p,sym:t.sym,name:j.name,b:b.slice(a,z+1).map(x=>x.slice(1,5).map(f)),d:b.slice(a,z+1).map(x=>x[0]),ema:p==="grail"?em.slice(a,z+1).map(f):undefined,k:46-1,fill:46,e:f(t.e),s:f(t.e*(1-t.R)),x:f(t.e*(1+t.gross)),xi:ex-a,r:r2(t.r),why:t.why,lo:lo==null?undefined:f(lo)})}}
+{const M=J("SPY_min.json"),I=J("intra.json").orb.filter(o=>o.sym==="SPY"&&o.w===60&&o.dir>0&&o.nr7),P=J("intra.json.paths.json").filter(p=>p.sym==="SPY"&&p.w===60);stat.hour=[I.length];const days=Object.keys(M),b0=bars("SPY").bars;
+ const five=m=>{const o={};m.forEach(q=>{const k=570+Math.floor((q[0]-570)/5)*5;const x=o[k];if(!x)o[k]=[q[1],q[2],q[3],q[4]];else{x[1]=Math.max(x[1],q[2]);x[2]=Math.min(x[2],q[3]);x[3]=q[4]}});return Object.keys(o).map(Number).sort((a,b)=>a-b).map(k=>[k,o[k]])};
+ const good=I.filter(o=>{const i=b0.findIndex(x=>x[0]===o.day);return M[b0[i-1][0]]&&M[o.day].length>380});let c=[];const pool=good.slice();while(c.length<4&&pool.length)c.push(pool.splice(Math.floor(rnd()*pool.length),1)[0]);
+ for(const o of c){const i=b0.findIndex(x=>x[0]===o.day),y=five(M[b0[i-1][0]]).slice(-39),t=five(M[o.day]),all=y.concat(t),hh=Math.max(...M[o.day].filter(q=>q[0]<630).map(q=>q[2])),ll=Math.min(...M[o.day].filter(q=>q[0]<630).map(q=>q[3]));const st=ll;let x=null,xm=null;const m=M[o.day],k0=m.findIndex(q=>q[0]===o.t);
+  for(let k=k0;k<m.length;k++){if(k>k0?m[k][3]<=st:m[k][4]<=st){x=k>k0?Math.min(m[k][1],st):st;xm=m[k][0];break}}const why=x==null?"time":"stop";if(x==null){x=m[m.length-1][4];xm=m[m.length-1][0]}
+  const R=o.e-st,ix=mm=>39+t.findIndex(q=>q[0]===570+Math.floor((mm-570)/5)*5);const hm=k=>String(Math.floor(k/60)).padStart(2,"0")+":"+String(k%60).padStart(2,"0");
+  out.push({p:"hour",sym:"SPY",name:"S&P 500 fund (SPY)",day:o.day,b:all.map(q=>q[1].map(r2)),d:all.map((q,n)=>(n<39?"y ":"")+hm(q[0])),k:39+11,split:39,fill:ix(o.t),e:r2(o.e),s:r2(st),x:r2(x),xi:ix(xm),r:r2((x-o.e)/R-2e-4*o.e/R),why})}}
+fs.writeFileSync(OUT,JSON.stringify(out));console.log(stat);out.forEach(c=>console.log(c.p,c.sym,c.day||c.d[c.fill],"e",c.e,"s",c.s,"x",c.x,c.why,"r",c.r,"bars",c.b.length,"fill",c.fill,"exit",c.xi));console.log("bytes",JSON.stringify(out).length);

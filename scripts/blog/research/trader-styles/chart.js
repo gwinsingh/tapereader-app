@@ -138,7 +138,8 @@ async function gather(s, fresh) {
 }
 
 function specsIn(file) {
-  const text = fs.readFileSync(file, "utf8");
+  // figures inside a fold carry "> " in front of every line
+  const text = fs.readFileSync(file, "utf8").replace(/^> ?/gm, "");
   if (/\.json$/.test(file)) return [].concat(JSON.parse(text));
   const out = [];
   text.replace(/```figure\r?\n([\s\S]*?)```/g, (m, json) => { let s; try { s = JSON.parse(json); } catch (e) { out.push({ bad: e.message, n: out.length + 1 }); return ""; } s._n = out.length + 1; out.push(s); return ""; });

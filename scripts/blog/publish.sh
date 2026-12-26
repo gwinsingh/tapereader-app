@@ -44,7 +44,8 @@ if [ -f "$SRC/scripts/blog/research/edition2/in-progress.txt" ]; then
     echo "kept as published: $slug"
   done < "$SRC/scripts/blog/research/edition2/in-progress.txt"
 fi
-rm -f "$WT"/scripts/blog/research/edition2/in-progress.txt "$WT"/scripts/blog/interactive/demo-*
+rm -f "$WT"/scripts/blog/research/edition2/in-progress.txt "$WT"/scripts/blog/research/edition2/*.sh "$WT"/scripts/blog/interactive/demo-*
+find "$WT/scripts/blog/research/edition2" -type f -size +200k -delete   # raw downloads: the scripts beside them fetch them again
 # the home page: six views of one front door (scripts/home)
 rm -rf "$WT/scripts/home"; mkdir -p "$WT/scripts/home"
 ( cd "$SRC/scripts/home" && tar cf - --exclude=preview --exclude=shots --exclude='*.md' --exclude='chooser*' . ) | ( cd "$WT/scripts/home" && tar xf - )

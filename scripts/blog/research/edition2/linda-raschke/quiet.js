@@ -1,0 +1,20 @@
+// Her counted sentences, and quiet days, on daily bars.  node quiet.js <folder>
+const fs=require("fs"),D=process.argv[2],load=s=>JSON.parse(fs.readFileSync(`${D}/${s}.json`)).bars.filter(b=>b[1]>0&&b[2]>=b[3]&&b[3]>0);
+const p=(a,b)=>(100*a/b).toFixed(1)+"% ("+a+"/"+b+")",avg=a=>a.reduce((s,x)=>s+x,0)/a.length;
+const DOW="AA HON AXP BA CAT CVX DD DIS GE GT IBM IP JPM KO MCD MMM MO MRK PG T RTX XOM".split(" ");
+for(const s of["KO","GE","IBM","MCD"]){const b=load(s);for(const[a,z]of[["1963","1979"],["1980","1995"],["1996","2026~"]]){let n=0,e=0;for(let i=1;i<b.length;i++)if(b[i][0]>=a&&b[i][0]<=z){n++;if(Math.abs(b[i][1]-b[i-1][4])<1e-9)e++}console.log(s,a,"open = previous close:",p(e,n))}}
+for(const[s,from,to]of[["SPY","1993","2004-03"],["SPY","2004-03","2027"],["SPY","1993","2027"],["ES=F","2000","2027"],["QQQ","1999","2027"]]){const b=load(s.replace(/[^A-Z]/g,"")).filter(x=>x[0]>=from&&x[0]<to),R=b.map(x=>x[2]-x[3]);let c={n:0,ab:0,cl:0,n2:0,be:0,cl2:0,all:0,abA:0,clA:0,dn:0,dnlow:0,dnopen:0,dnc:0,alllow:0,allopen:0,td:0,mon:new Set()};
+ for(let i=1;i<b.length-1;i++){if(!R[i])continue;const loc=(b[i][4]-b[i][3])/R[i],n=b[i+1];c.all++;if(n[2]>b[i][2])c.abA++;if(n[4]>b[i][2])c.clA++;if(n[3]<b[i][4])c.alllow++;if(n[1]<b[i][4])c.allopen++;
+  if(loc>=0.8){c.n++;if(n[2]>b[i][2])c.ab++;if(n[4]>b[i][2])c.cl++}if(loc<=0.2){c.n2++;if(n[3]<b[i][3])c.be++;if(n[4]<b[i][3])c.cl2++}
+  if(b[i][4]<b[i-1][4]){c.dn++;if(n[3]<b[i][4])c.dnlow++;if(n[1]<b[i][4])c.dnopen++}
+  const o=(b[i][1]-b[i][3])/R[i];if((o<=0.2&&loc>=0.8)||(o>=0.8&&loc<=0.2))c.td++;c.mon.add(b[i][0].slice(0,7))}
+ console.log(`\n${s} ${from}-${to} n=${c.all}\n close in top fifth: next day trades above high ${p(c.ab,c.n)}, closes above ${p(c.cl,c.n)} | any day: ${p(c.abA,c.all)}, ${p(c.clA,c.all)}\n close in bottom fifth: next day trades below low ${p(c.be,c.n2)}, closes below ${p(c.cl2,c.n2)}\n lower close: next day trades lower ${p(c.dnlow,c.dn)}, opens lower ${p(c.dnopen,c.dn)} | any day trades under the close ${p(c.alllow,c.all)}, opens lower ${p(c.allopen,c.all)}\n trend days (open in one end fifth, close in the other): ${c.td}, per month ${(c.td/c.mon.size).toFixed(1)}`)}
+// quiet days: TR against the mean TR of the 20 sessions before
+function quiet(b,from){const T=b.map((x,i)=>i?Math.max(x[2]-x[3],Math.abs(x[2]-b[i-1][4]),Math.abs(x[3]-b[i-1][4])):x[2]-x[3]),H=b.map(x=>x[2]-x[3]),o={nr7:[],wr7:[],oth:[],all:[]};
+ for(let i=21;i<b.length-1;i++){if(b[i][0]<from||!H[i])continue;const m=avg(T.slice(i-20,i));if(!m)continue;const w=H.slice(i-6,i+1),k=H[i]<=Math.min(...w)?"nr7":H[i]>=Math.max(...w)?"wr7":"oth",n=b[i+1],r=n[2]-n[3];if(!r)continue;const op=(n[1]-n[3])/r,cl=(n[4]-n[3])/r;
+  const e={up:H[i+1]>H[i],rel:T[i+1]/m,today:T[i]/m,big:T[i+1]/m>=1.5,trend:(op<=.2&&cl>=.8)||(op>=.8&&cl<=.2),brk:n[2]>b[i][2]||n[3]<b[i][3],both:n[2]>b[i][2]&&n[3]<b[i][3],follow:null};
+  if(n[2]>b[i][2]&&n[3]>=b[i][3])e.follow=n[4]>b[i][2];else if(n[3]<b[i][3]&&n[2]<=b[i][2])e.follow=n[4]<b[i][3];o[k].push(e);o.all.push(e)}
+ return o}
+const show=(name,o)=>{console.log("\n"+name);for(const k in o){const v=o[k],f=v.filter(e=>e.follow!=null);console.log(` ${k.padEnd(4)} n ${v.length} | day itself ${avg(v.map(e=>e.today)).toFixed(2)} of a usual day | next day wider than it ${(100*avg(v.map(e=>+e.up))).toFixed(1)}% | next day ${avg(v.map(e=>e.rel)).toFixed(2)} of usual | next >=1.5x usual ${(100*avg(v.map(e=>+e.big))).toFixed(1)}% | next is trend day ${(100*avg(v.map(e=>+e.trend))).toFixed(1)}% | leaves range ${(100*avg(v.map(e=>+e.brk))).toFixed(1)}%, both sides ${(100*avg(v.map(e=>+e.both))).toFixed(1)}%, one side and closes outside ${(100*avg(f.map(e=>+e.follow))).toFixed(1)}%`)}};
+show("SPY 1993-2026",quiet(load("SPY"),"1993"));show("QQQ",quiet(load("QQQ"),"1999"));show("S&P index 1983-2026",quiet(load("GSPC"),"1983"));
+const all={nr7:[],wr7:[],oth:[],all:[]};DOW.forEach(s=>{const o=quiet(load(s),"1990");for(const k in o)for(const e of o[k])all[k].push(e)});show("22 Dow shares 1990-2026",all);

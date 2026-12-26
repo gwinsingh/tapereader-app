@@ -25,5 +25,7 @@
   "cds": "A credit default swap: insurance that pays when a borrower fails to pay its debt.",
   "float": "Money an insurer holds between collecting premiums and paying claims, and can invest meanwhile.",
   "liquidity": "How much can be bought or sold quickly without moving the price.",
-  "vwap": "The average price of the day so far, weighted by how many shares changed hands at each price."
+  "vwap": "The average price of the day so far, weighted by how many shares changed hands at each price.",
+  "ladder": "Building a position in steps: a small first purchase, then more as the price moves the right way.",
+  "atr": "Average true range: how far a price typically travels in one day, gaps included."
 }
