@@ -1,0 +1,12 @@
+// Step 17 (reviewer): what a partial buys and costs, trade by trade, among the trades that reached 2R. Own walk of the bars, not the code of step 6.
+// Options: all = every breakout; forgive = entry-day low ignored when the order filled during the day; stop=0.08; cost=0.003; once = no second purchase of a share still held.
+const fs = require("fs"), L = require("./lib.js"), { days } = L, A = process.argv.slice(2), has = (x) => A.includes(x), num = (k, d) => +((A.find((a) => a.startsWith(k + "=")) || "=" + d).split("=")[1]);
+const ST = num("stop", 0.05), SL = num("cost", 0.001), con = (t) => t.n >= 2 && t.ratio <= 0.5 && t.dry < 1, mean = (a) => a.reduce((x, y) => x + y, 0) / a.length, med = (a) => a.slice().sort((x, y) => x - y)[a.length >> 1];
+const T = JSON.parse(fs.readFileSync(L.D + "/trades.json")).filter((t) => (has("all") || con(t)) && t.d < days.length - 252).sort((a, b) => a.k - b.k || a.i - b.i); let k0 = -1, q, m, free = -1; const X = [];
+function walk(t, fr, g) { const p = (t.p / 1.001) * (1 + SL), R = ST * p, r = (x) => (x * (1 - SL) - p) / R, S = p - R; let left = 1, res = 0, hit = 0; const end = Math.min(q.n, t.i + 252);
+  for (let i = t.i; i < end; i++) { const f = i === t.i; if (!f && q.o[i] <= S) return [res + left * r(q.o[i]), hit, i]; if (q.l[i] <= S && !(has("forgive") && f && !t.gapped && q.c[i] > S)) return [res + left * r(f && has("forgive") && !t.gapped ? q.c[i] : S), hit, i];
+    if (q.h[i] >= p + 2 * R) hit = 1; if (fr && left === 1 && q.h[i] >= p + g * R) { res += fr * r(!f && q.o[i] > p + g * R ? q.o[i] : p + g * R); left -= fr; } if (q.c[i] < m[i] && i + 1 < q.n) return [res + left * r(q.o[i + 1]), hit, i + 1]; }
+  return [res + left * r(q.c[end - 1]), hit, end - 1]; }
+for (const t of T) { if (t.k !== k0) { q = L.load(t.k); m = L.sma(q.c, 50); k0 = t.k; free = -1; } const h = walk(t, 0, 2); if (has("once")) { if (t.i <= free) continue; free = h[2]; } X.push([h[0], walk(t, 0.5, 2)[0], h[1]]); }
+const H = X.filter((x) => x[2]), d = H.map((x) => x[1] - x[0]), up = d.filter((x) => x > 0), dn = d.filter((x) => x <= 0);
+console.log((A.join(" ") || "as published").padEnd(22), "trades", X.length, "| all: run", mean(X.map((x) => x[0])).toFixed(3), "half", mean(X.map((x) => x[1])).toFixed(3), "| reached 2R", H.length, "half better", ((100 * up.length) / d.length).toFixed(1) + "% by", mean(up).toFixed(2) + "R, worse by", mean(dn).toFixed(2) + "R | median of these: run", med(H.map((x) => x[0])).toFixed(2), "half", med(H.map((x) => x[1])).toFixed(2));

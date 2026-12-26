@@ -27,5 +27,7 @@
   "liquidity": "How much can be bought or sold quickly without moving the price.",
   "vwap": "The average price of the day so far, weighted by how many shares changed hands at each price.",
   "ladder": "Building a position in steps: a small first purchase, then more as the price moves the right way.",
-  "atr": "Average true range: how far a price typically travels in one day, gaps included."
+  "atr": "Average true range: how far a price typically travels in one day, gaps included.",
+  "follow-through": "A strong up day on rising volume, a few days after a market low, read as a sign that the low may hold.",
+  "base": "A stretch of weeks in which a share rests and moves sideways after a rise."
 }

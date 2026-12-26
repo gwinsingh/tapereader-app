@@ -1,0 +1,9 @@
+first under 2% 2018-12-24 1.0 | lowest 2018-12-24 1.0 14 of 1354 | index low in the stretch 2018-12-24 2351.1 | back above 15% 2019-03-11 51 sessions, index then 18.4% above its low | index after lowest: 63 19.3 126 23.9 252 37.1
+first under 2% 2020-03-12 1.1 | lowest 2020-03-16 0.9 12 of 1267 | index low in the stretch 2020-03-23 2237.4 | back above 15% 2020-06-10 62 sessions, index then 42.6% above its low | index after lowest: 63 28.5 126 41.8 252 66.1
+first under 2% 2022-06-17 1.2 | lowest 2022-06-17 1.2 18 of 1522 | index low in the stretch 2022-10-12 3577.03 | back above 15% 2022-11-30 114 sessions, index then 14.1% above its low | index after lowest: 63 6.1 126 4.8 252 18.8
+first under 2% 2025-04-07 1.9 | lowest 2025-04-08 1.8 28 of 1588 | index low in the stretch 2025-04-08 4982.77 | back above 15% 2025-05-20 30 sessions, index then 19.2% above its low | index after lowest: 63 26.0 126 35.5 252 36.8
+0-5% 78 days; index 63 sessions later mean 9.6 126: 15.4
+5-12% 334 days; index 63 sessions later mean 4.9 126: 9.1
+12-18% 608 days; index 63 sessions later mean 3.4 126: 7.3
+18-22% 687 days; index 63 sessions later mean 3.0 126: 5.6
+22-30% 739 days; index 63 sessions later mean 2.2 126: 5.4

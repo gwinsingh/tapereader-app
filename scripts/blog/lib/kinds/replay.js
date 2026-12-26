@@ -27,7 +27,8 @@ function solve(s, H) {
   let trM = null, isIn, isOut, inStep, outStep, inRef, outRef;
   if (tr) {
     isIn = (q) => (tr.side === "long" ? q.act === "buy" : q.act === "short"); isOut = (q) => (tr.side === "long" ? q.act === "sell" : q.act === "cover");
-    inRef = refs(tr.entry)[0] || (steps.filter(isIn)[0] || {}).at;
+    // the trade opens on the later of the two: the date inside the entry (often the bar whose high is the trigger) and the first step that opens it
+    inRef = [refs(tr.entry)[0], (steps.filter(isIn)[0] || {}).at].filter(Boolean).sort().pop();
     if (!inRef) bad(`"trade.entry" has no date and no step has "act": "${tr.side === "long" ? "buy" : "short"}"`);
     outStep = steps.filter(isOut).pop(); outRef = outStep && outStep.at;
     trM = { in: at(inRef), out: outRef ? at(outRef) : null };

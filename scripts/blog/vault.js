@@ -24,7 +24,12 @@ const noteName = (p) => path.basename(p.vault);
 
 function convert(p) {
   let n = 0;
-  let md = p.body.replace(/```figure\r?\n([\s\S]*?)```/g, (m, json) => { n += 1; return fig.toMarkdown(JSON.parse(json), n); });
+  // a figure inside a fold carries "> " in front of every line: taken off to read it, put back on its text version
+  let md = p.body.replace(/\r\n/g, "\n").replace(/^(> ?)?```figure\n([\s\S]*?)```/gm, (m, pre, json) => {
+    n += 1;
+    const text = fig.toMarkdown(JSON.parse(pre ? json.replace(/^> ?/gm, "") : json), n);
+    return pre ? text.split("\n").map((l) => ("> " + l).trimEnd()).join("\n") : text;
+  });
   // callouts: the blog's own types → Obsidian's built-in ones
   md = md.replace(/^> \[!(\w+)\][ \t]*(.*)$/gm, (m, type, title) => `> [!${CALLOUT[type] || "note"}] ${title.trim() || DEFAULT_TITLE[type] || ""}`.trimEnd());
   md = md.replace(/\[([^\]]+)\]\(def:[a-z0-9-]+\)/g, "$1");

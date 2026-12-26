@@ -1,0 +1,5 @@
+const {execSync}=require('child_process');const get=u=>{try{return execSync(`curl -sL --max-time 25 -A "Mozilla/5.0" "${u}"`,{maxBuffer:5e7}).toString()}catch(e){return ''}};
+let u='https://financial-competitions.com/previousstandings',links=new Set(),seen=new Set();
+while(u&&!seen.has(u)){seen.add(u);const h=get(u);(h.match(/href="\/previousstandings\/20[^"]+"/g)||[]).forEach(x=>links.add(x.slice(6,-1).split('?')[0].split('#')[0]));const m=h.match(/href="(\/previousstandings\?offset=[^"]+)"/g);const nx=m&&m.map(x=>x.slice(6,-1).replace(/&amp;/g,'&')).find(x=>!/reversePaginate/.test(x));u=nx?'https://financial-competitions.com'+nx:null}
+console.log(links.size);const out={};for(const l of links){const h=get('https://financial-competitions.com'+l);const t=h.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/g,'').replace(/<br[^>]*>|<\/p>|<\/h\d>|<\/li>|<\/div>/g,'\n').replace(/<[^>]+>/g,'').replace(/&nbsp;/g,' ').replace(/&amp;/g,'&').replace(/[ \t]+/g,' ').replace(/\n\s*\n+/g,'\n');out[l]=t}
+require('fs').writeFileSync('fc.json',JSON.stringify(out));console.log(Object.keys(out).length)
