@@ -108,7 +108,7 @@ function bar(s) {
   }).join("");
   // a few long category names: give each label its slot and let it wrap, so nothing overlaps on a phone
   const wrap = n <= 6 && Math.max.apply(null, s.x.map((t) => String(t).length)) > 7;
-  const xs = s.x.map((lab, i) => (wrap ? `<span style="left:${r2(((i + 0.5) / n) * 100)}%;width:${r2(100 / n)}%">${esc(lab)}</span>` : xl.show(i) ? `<span style="left:${r2(((i + 0.5) / n) * 100)}%">${esc(lab)}</span>` : "")).join("");
+  const xs = s.x.map((lab, i) => (wrap ? `<span style="left:${r2(((i + 0.5) / n) * 100)}%;width:${r2(100 / n)}%">${esc(lab)}</span>` : xl.show(i) ? (i === n - 1 && n > 6 && String(lab).length > 4 ? `<span class="a1" style="left:100%">${esc(lab)}</span>` : `<span style="left:${r2(((i + 0.5) / n) * 100)}%">${esc(lab)}</span>`) : "")).join("");
   const head = [s.xName || ""].concat(series.map((r) => r.name || s.yName || "Value"));
   const rows = s.x.map((lab, i) => [lab].concat(series.map((r) => fmt(r.values[i], unit, signed, s.dp))));
   return `${s.sign ? "" : legend(series.map((r) => r.name))}<div class="chart col" style="--h:${s.height || 250}px"><div class="plot">${grid}${slots}</div><div class="xaxis${wrap ? " wrap" : ""}">${xs}</div></div>${dataTable(head, rows)}`;

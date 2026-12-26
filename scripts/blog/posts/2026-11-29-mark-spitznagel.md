@@ -1,546 +1,415 @@
 ---
-title: "Mark Spitznagel: small losses bought on purpose, for a crash payoff"
+title: "Mark Spitznagel: crash insurance must pay back about twelve times its cost"
 date: 2026-11-29
+updated: 2026-12-26
+edition: 2
+short: Mark Spitznagel
 tags: [research, profile, trader-styles, options]
-summary: Spitznagel's firm buys far out-of-the-money index puts as standing crash insurance and argues that a few percent in such a hedge raises the compound growth of a share portfolio; the headline returns are stated on a small capital base, the portfolio-level figures come from the firm's own letters, and outsiders can check only fragments, while the mechanical version of the rule has cost money in published tests.
 series: trader-styles
+summary: Mark Spitznagel's firm buys options that pay when the stock market crashes, and says a few percent spent this way makes a share portfolio grow faster. This note runs his own published example on 98 real years, works out what the famous 3,612% was earned on, and compares his insurance with two cheaper defences.
+hook: "His firm reported +3,612% for one month. Its example portfolio gained 0.4%, and that was the better number."
+accent: "#0f5e66"
+accentDark: "#6cc5cc"
+cover: mark-spitznagel-cover
+coverAlt: Every large fall of the S&P 500 since 1927 drawn as a pit below a line, and above the line the gain needed to climb out. The pit of 1932 is 86% deep and its hill is 624% high.
 vault: Studies/35 Trader Styles/20 Profiles/Mark Spitznagel
 ---
 
-Mark Spitznagel is the founder of Universa Investments, a Miami firm that sells one thing: protection for share portfolios against a market crash. The method in one line: keep buying put options (rights to sell at a set price until a set date) on the S&P 500 far below the market, lose a little on them in every calm stretch, and sell them for many times their cost when the market breaks. His claim is not that the hedge makes money by itself. It is that a small hedge lets the rest of the portfolio stay in shares and so raises the growth of the whole. The one thing worth taking is the measuring stick: a loss-limiting rule is judged by what it does to the compound growth of the whole account, not by its own profit and loss.
+> [!short]
+> - In March 2020 Mark Spitznagel's firm reported a gain of **3,612%**. By this note's estimate it was earned on about a third of 1% of the portfolio being protected. The firm's example portfolio as a whole gained **0.4%** while the S&P 500 lost 12.4%.
+> - His argument is arithmetic. A loss of 50% needs a gain of 100% to repair, so insurance can lose money by itself and still make the whole account grow faster.
+> - His own published example spends 3% a year on insurance that pays back **ten times** its cost in a crash year. Run on every calendar year since 1928, it ended behind the plain index. It needed about **twelve times** to draw level, a figure that rests on seven bad years.
+> - Puts bought by a fixed monthly rule, at market prices, would have turned the index's 11% a year since 1986 into **7.9%**. Holding 60% in the index and the rest in Treasury bills grew as fast and fell less.
+> - His own results may be much better than that rule's. Nobody outside can check them: they come from the firm's letters and from unnamed people.
+> - What carries over is his measuring stick. Judge any defence by the growth of the whole account with it and without it.
 
-The vocabulary of options (strike, expiry, premium, implied volatility, the VIX) is explained in the [options primer](/research/options-primer). The terms of trading (R, stop, expectancy) and the general evidence on buying and selling options are in the [trading styles primer](/research/trading-styles-primer). How a record is graded from A to D is in the [method post](/research/investor-styles-method).
+## In 2019 a pension fund dropped its crash insurance, months before the crash
 
-## At a glance
+On 18 March 2020 the board of CalPERS, the pension fund of California's public employees, met by telephone. Share prices had fallen by a quarter in four weeks. A board member, Margaret Brown, asked the chief investment officer how the fund's "left-tail investments" were doing, meaning the ones built to pay in a crash.
+
+They should do well in a market like this, Ben Meng answered, and most were "performing as anticipated" ([board transcript](https://www.calpers.ca.gov/docs/board-agendas/202003/full/transcript-boa_a.pdf)). He did not say that the best known of them was gone. The fund had given notice to Universa, Mark Spitznagel's firm, in October. By January the position was closed. Kept, it would have paid more than $1bn, according to people with knowledge of the decision ([Bloomberg in the Los Angeles Times](https://www.latimes.com/business/story/2020-04-09/calpers-forfeited-a-1-billion-payday-by-scrapping-market-hedge)).
+
+The next figure goes back to the start of the contract.
 
 ```figure
 {
- "kind": "tiles",
- "title": "One firm, three ways to state a result",
- "tiles": [
-  ["+4,144%", "(a) on the capital required for the hedge", "first quarter of 2020, client letter as reported by Bloomberg and Yahoo Finance; +3,612% for March alone"],
-  ["about +12.8%", "(b) on the whole client portfolio", "March 2020, an estimate by the columnist Aaron Brown, not a figure from the firm"],
-  ["11.5% against 7.9% a year", "(b) the letter's example portfolio against the index, as reported", "the firm's own illustration: 96.7% S&P 500 and 3.3% hedge, March 2008 to March 2020"],
-  ["$21.3bn", "protection size, 31 December 2025", "the share value clients want protected, not money held; 45 funds"],
-  ["C", "record grade", "client letters seen by named outlets; no public return series"],
-  ["M1 / M4", "method grades", "the mechanical version is tested and costs money; his own version is not public"]
+ "kind": "replay",
+ "title": "Two and a half years of paying for a crash",
+ "sub": "S&P 500, weekly bars, from the month CalPERS hired Universa",
+ "symbol": "^GSPC", "name": "S&P 500", "interval": "1wk", "from": "2017-06-01", "to": "2020-04-30", "start": "2017-08-28",
+ "ma": ["sma40"], "volume": false,
+ "steps": [
+  { "at": "2017-08-28", "act": "note", "say": "August 2017. CalPERS adds options that pay in a crash, as an experiment. The index stands at {c}. In time the Universa part covers about $5bn of shares." },
+  { "at": "2018-02-05", "act": "note", "say": "February 2018. The index falls {size:2018-01-22,2018-02-05} in two weeks. By one account the hedge passes its first test and is enlarged." },
+  { "at": "2018-12-24", "act": "note", "say": "Christmas 2018. The index has lost almost a fifth since September, then turns. In January Ben Meng takes over as investment chief. A review of risks and costs follows." },
+  { "at": "2019-10-14", "act": "note", "say": "October 2019. The index is at {c}, close to a record. The new chief reckons with a cost of 3% to 5% of the protected amount, every year.", "ask": { "q": "The review is on the table. What now?", "options": ["Keep paying", "Stop, and use bonds and calmer shares instead"], "best": null, "after": "CalPERS stopped. The index rose for four more months, and the decision looked right." } },
+  { "at": "2020-02-18", "act": "note", "say": "February 2020. A record on the 19th. The Universa position has been gone since January." },
+  { "at": "2020-03-16", "act": "sell", "say": "Week of 16 March 2020. The index closes at {c}. On the Wednesday the board asks its question.", "ring": "c" },
+  { "at": "2020-03-23", "act": "note", "say": "The low is {l}, on Monday 23 March. By Friday the index has moved {chg} in the week. The time to collect was short." }
  ],
- "note": "The first three tiles describe overlapping results with different denominators and different periods. None of the three has been checked by an outside party. They are kept apart throughout this note as (a), (b) and (c): what outsiders can check. Only the fourth tile is of kind (c).",
- "source": "Bloomberg, 8 April 2020; Yahoo Finance, 9 April 2020; Brown, Bloomberg Opinion, 29 May 2020; Universa Form ADV, 31 March 2026",
- "sourceUrl": "https://reports.adviserinfo.sec.gov/reports/ADV/146052/PDF/146052.pdf"
+ "source": "Yahoo Finance; CalPERS transcripts of March and April 2020; Institutional Investor, 14 April 2020; Bloomberg, 9 April 2020",
+ "sourceUrl": "https://www.calpers.ca.gov/docs/board-agendas/202004/invest/transcript-ic_a.pdf"
 }
 ```
 
-| What | Detail |
-|---|---|
-| Markets | Put options on the S&P 500 index, struck far below the market. A 2011 profile also lists calls, commodities and single stocks |
-| Time frame | No chart setup. The hedge is always on |
-| Holding time | Until an option is rolled (replaced by a later-dated one) or sold into a fall. Reported option lives run from about a month to a year |
-| Trade frequency | Not public |
-| Risk per trade | The premium paid, and no more. As presented to clients, 2% to 3.33% of the portfolio is set aside for the hedge |
-| Whose money | Institutions, in 45 private funds at the end of 2025 |
-| Record grade | C |
-| Method grade | M1 that a mechanical put-buying rule costs money; M4 (too vague to test, because the rules are not public) for his own version |
-| Status, November 2026 | Founder, president and chief investment officer of Universa |
+In April Meng defended the decision at length. Such options were expected to cost 3% to 5% of the protected amount a year, he said, more than half of what the shares themselves were expected to earn. Bonds and lower-risk shares had saved the fund $11bn in the fall. Even knowing that a crash was coming, he said, he would have ended the programme and sold shares short instead ([committee transcript, 20 April 2020](https://www.calpers.ca.gov/docs/board-agendas/202004/invest/transcript-ic_a.pdf)).
 
-The size and the fund count are from the firm's regulatory filing ([Form ADV, 31 Mar 2026](https://reports.adviserinfo.sec.gov/reports/ADV/146052/PDF/146052.pdf)). The same filing explains that its assets figure is mostly "protection size", the amount of share-market risk a client wants covered, and that some funds pay fees on that amount. The money actually put up is far smaller.
+The true cost is less clear. For the year to June 2019 the press reported 0.04% of the whole fund, about $140m, for Universa and a second manager together. Meng told the committee 0.07%. This note could not reconcile the two.
 
-> [!define] Three kinds of return, kept apart in this note
-> - **(a) Return on the capital committed:** the gain divided by the premium or by the small sum a client has funded. This is where figures in the thousands of percent come from.
-> - **(b) Effect on the whole portfolio:** what the hedge added to, or took from, a portfolio that holds a few percent in the hedge and the rest in shares. This is the measure Spitznagel himself argues for.
-> - **(c) What an outside party can verify:** filings, audits, results published as a series. For this firm that is almost nothing.
+Now put cost and payout side by side. On the $5bn of shares that Universa covered, 3% to 5% is $150m to $250m a year. A payout of $1bn is worth four to seven such years. Whether the insurance was a good purchase depends on how often a crash like that comes. This is the question of the whole note.
 
-## How he got started
+> [!evidence] What CalPERS paid, in three versions, and what each side said afterwards
+> **The cost.** The 0.07% is from Meng's statement of 20 April 2020 and covers the option strategies as a whole. The 0.04% is from Bloomberg and covers the two outside managers, with $22.5m in fees to Universa and $3.2m to the second one, LongTail Alpha. CalPERS also ran a small programme of its own, which may explain part of the gap. LongTail's hedge was kept until 31 March 2020 and made several hundred million dollars by Bloomberg's account.
+>
+> **The board's question.** In April Meng told the committee that he had understood it as a question about the fund's whole plan against losses. He had said "most" because one part, long Treasury bonds, was not working as expected. He said that he had answered truthfully.
+>
+> **The replies.** Meng warned against "resulting bias", judging a decision by how it turned out ([Los Angeles Times](https://www.latimes.com/business/story/2020-04-09/calpers-forfeited-a-1-billion-payday-by-scrapping-market-hedge)). Nassim Taleb, who advises Universa, estimated on the back of an envelope that the fund's other defences would have lost about $30bn in the year before ([Institutional Investor](https://www.institutionalinvestor.com/article/b1nhg4w9k5hjp0/Nassim-Taleb-and-Universa-Versus-the-World)). Neither the $11bn nor the $30bn has been checked by an outsider. The early test and the growth of the programme are from the [same magazine's reconstruction](https://www.institutionalinvestor.com/article/2bsxabrnayd009kkvsd1c/portfolio/the-inside-story-of-calpers-untimely-tail-hedge-unwind).
 
-Spitznagel learned to trade from one man in one place. As a boy he visited the Chicago Board of Trade with his father, whose friend Everett Klipp traded corn futures (contracts to buy or sell later at a price fixed now) there. He clerked for Klipp's traders in his college holidays, then leased a membership with money from his grandmother and entered the bond pit at 22 as its youngest trader ([The Dao of Capital, chapter 1, publisher's sample](https://catalogimages.wiley.com/images/db/pdf/9781118347034.excerpt.pdf)).
+> [!more] Who he is: a corn trader's pupil, in eleven dates
+> ```figure
+> {"kind":"timeline","title":"From a corn trader's clerk to $21bn of protection","events":[["1980s","Clerk for Everett Klipp's traders","Chicago Board of Trade, during school and college holidays."],["Early 1990s","Enters the bond pit at 22","Trades his own account under Klipp's one-tick rule."],["1994","Bond market fall","The first test of the small-loss rule."],["1999","Empirica Capital with Nassim Taleb","Partner and head trader. Closed about six years later."],["January 2007","Founds Universa Investments","With Taleb as adviser. Later moved from California to Miami."],["2008","About +115% for investors, as reported","On capital; from a person familiar with the results."],["6 May 2010","Flash crash","Puts bought near $2 are sold above $60, as reported."],["2013","The Dao of Capital"],["2017","CalPERS hires Universa","The pension fund gives notice in October 2019."],["March 2020","+3,612% on capital reported for the month"],["2021","Safe Haven"]]}
+> ```
+>
+> Spitznagel learned from one man, Everett Klipp, a corn trader at the Chicago Board of Trade. He clerked for Klipp's traders in his holidays and entered the bond pit at 22, backed by his grandmother. Klipp had one rule for losses: when a trade turns, close it at once for one tick, $31.25 on a bond contract. He warned what it would feel like: "looking like a jerk, feeling like a jerk" ([The Dao of Capital, publisher's sample](https://catalogimages.wiley.com/images/db/pdf/9781118347034.excerpt.pdf)). An option bought for a small fixed price is the same idea in another form.
+>
+> With Taleb he ran Empirica Capital from 1999. It closed after about six years, by one account after several lacklustre ones ([Wall Street Journal, 2007](https://www.wsj.com/articles/SB118429436433665637)), by another because Taleb wanted to write and for reasons of health ([Bloomberg Markets, 2011](https://www.investmentnews.com/black-swan-manager-returning-23-anticipating-bear-market-39390)). Universa opened in January 2007. It differs in one way that matters: the hedge is sold as a small slice of a share portfolio, so the client has the shares to live on while waiting.
 
-Klipp's teaching fits in two rules, which he called a pit trader's only privileges. The first: buy at the bid and sell at the offer, and never pay up. The second: when a trade turns against the trader, close it at once for a loss of one tick (the smallest price step, $31.25 on one bond contract). Klipp held that only a big loss can end a trader's career, so every loss had to be taken while it was small. He told his pupils they had to learn to love losing money. The price of the rule was social. A trader who keeps stepping out of positions that then recover is, in Klipp's phrase, "looking like a jerk, feeling like a jerk" (same sample).
+## He starts from one piece of arithmetic: lose half, and it takes double
 
-Spitznagel says this trained one habit: to treat trading as many very small losses and a few very large gains, which he calls the opposite of how most funds work ([Yahoo Finance, 7 Sep 2021](https://news.yahoo.com/mark-spitznagel-univesa-cio-on-risk-mitigation-204157461.html)). His second book compresses it into Klipp's words, "a small loss is a good loss" ([Safe Haven, chapter 1, publisher's sample](https://catalogimages.wiley.com/images/db/pdf/9781119401797.excerpt.pdf)). No blow-up of his own is on record. The formative loss was other people's. In the bond market fall of 1994 traders around him were ruined, and by a journalist's later account he made a profit because he never held a losing position ([Fortune, 13 Jun 2023, from Scott Patterson's book](https://fortune.com/2023/06/13/chaos-kings-book-nassim-taleb-black-swan-spitznagel-scott-patterson/)).
+Gains and losses do not add up. They multiply. After a fall of 10% a gain of 11% repairs the damage. After 50% it takes 100%. After the 86% that the S&P 500 lost from 1929 to 1932 it took 624%, and until 1954.
 
-He moved to New York in 1997 and met Nassim Taleb at New York University, where Taleb taught and he studied mathematics. In 1999 the two started Empirica Capital, a fund built on options that pay in extreme moves, with Spitznagel as head trader. It closed after about six years (Bloomberg, 3 Apr 2023, linked below). One account says the fund had several lacklustre years while shares rose ([Wall Street Journal, 13 Jul 2007](https://www.wsj.com/articles/SB118429436433665637)). Another says Taleb closed it to write and for health reasons ([Bloomberg Markets, 6 Oct 2011, reprint](https://www.investmentnews.com/black-swan-manager-returning-23-anticipating-bear-market-39390)). Yearly results that circulate for one Empirica fund (a gain of about 57% in 2000, then three losing years) could not be traced to an opened source (not verified).
-
-Spitznagel founded Universa in January 2007, first in California and later in Miami, with Taleb as scientific adviser ([Universa, about the firm](https://www.universa.net/aboutus.html)). The next year gave the method its first public result.
+So an average can lie. A year of −50% followed by +100% averages 25% a year, and the investor has made nothing. Spitznagel calls the difference the [volatility tax](https://web.archive.org/web/20180209063006/https://www.universa.net/UniversaResearch_SafeHavenPart4_VolatilityTax.pdf). His book *Safe Haven* teaches it with dice. The game below is built on that model.
 
 ```figure
 {
- "kind": "timeline",
- "title": "Spitznagel's career",
- "note": "Dated from his own book sample, the firm's site and filing, and press reports named in the text.",
- "events": [
-  ["1980s", "Clerk for Everett Klipp's traders", "Chicago Board of Trade, during school and college holidays."],
-  ["Early 1990s", "Enters the bond pit at 22", "Trades his own account under Klipp's one-tick rule."],
-  ["1994", "Bond market fall", "The first test of the small-loss rule."],
-  ["1997", "Moves to New York"],
-  ["1999", "Empirica Capital with Nassim Taleb", "Partner and head trader. Closed about six years later."],
-  ["January 2007", "Founds Universa Investments"],
-  ["2008", "About +115% for investors, as reported", "Kind (a); from a person familiar with the results."],
-  ["6 May 2010", "Flash crash", "Puts bought near $2 are sold above $60, as reported."],
-  ["2013", "The Dao of Capital"],
-  ["August 2015", "A gain of about $1bn in a week reported", "From a person familiar with the matter."],
-  ["2017", "CalPERS hires Universa", "The pension fund gives notice in October 2019."],
-  ["March 2020", "+3,612% on capital reported for the month"],
-  ["2021", "Safe Haven"],
-  ["Early 2023", "Rival managers dispute how the returns are stated", "On Twitter after the January letter; reported by Bloomberg on 3 April."],
-  ["April 2025", "About +100% on capital reported", "From one investor; not confirmed by the firm."],
-  ["31 December 2025", "$21.3bn of protection in 45 funds"]
- ]
+ "kind": "custom", "module": "mark-spitznagel-dice", "height": 535,
+ "title": "A game with a good average that ruins most players",
+ "sub": "Start with $100 and roll a die 100 times. A one halves the stake, a six adds half, every other number adds 5%.",
+ "data": { "say": [
+  "The average roll gains 3.3%, and the middle player goes nearly broke. One bad roll undoes fourteen ordinary ones.",
+  "Betting less makes the average roll worse and the middle player richer. The rest simply sits in cash.",
+  "The insurance earns nothing by itself: it costs 9 and pays back 54 once in six rolls. The middle player does best with it."
+ ] },
+ "alt": "A dice game played 100 times. Staking everything has an average gain of 3.3% a roll, yet $100 typically shrinks to about $21. Staking 40% typically turns it into about $190. Staking 91% and paying 9% for insurance that returns six times its cost on a one typically turns it into about $790.",
+ "table": { "head": ["Way of playing", "Average roll", "Growth a roll over many rolls", "$100 after 100 typical rolls"], "rows": [["Stake everything", "+3.3%", "−1.5%", "$21"], ["Stake 40%, keep 60%", "+1.3%", "+0.6%", "$190"], ["Stake 91%, insure with 9%", "+3.0%", "+2.1%", "$791"]] },
+ "note": "All three ways of playing get the same rolls. Simulated dice. The payoffs are this note's illustration; the later chapters of the book were not opened, so whether it uses the same ones was not checked."
 }
 ```
 
-The edge has three parts. The instrument: a bought put cannot lose more than its price. Behaviour: the firm and its clients accept years of small losses that most committees will not. Execution: which options, when they are sold, what is sold against them. The last part is not public.
+The insurance has no profit of its own in this game, and it still beats sitting in cash. That is the heart of his case, and as arithmetic it is right. A hedge should be judged by what it does to the whole account.
 
-## The method on a chart
+The catch is in the price. Here the insurance is sold at a fair one. In a market somebody sets it, and wants to be paid.
 
-There is no setup in the chart sense. The position is insurance that is always in force. What can be drawn is the instrument.
+## The tool is an option that almost always dies worthless
 
-A put struck far below the index is called far out of the money. It is cheap, because the index must fall a long way before the put has any value at expiry. Its price is driven by implied volatility (the size of move the market is pricing in). In a crash two things happen together: the index drops toward the strike, and implied volatility jumps. Both raise the put's price, so a far put can multiply many times in days. In a calm market the opposite happens every day. Time passes, nothing breaks, and the put loses value until it expires worthless. The trade calls this steady loss the bleed.
+Universa mostly buys [puts](def:put) on the S&P 500: rights to sell the index at a set price until a set date. It picks prices far below the market. Such a put is cheap, because the index has to fall a long way before it is worth anything on its last day.
 
-One real trade is on record. In April 2010 Universa paid about $2 each for S&P 500 puts that expired in May, with a strike of 1,100 while the index stood near 1,200. On 6 May 2010 the index fell as low as 1,066 within minutes, and the firm sold the puts above $60 (Bloomberg Markets, 2011, quoted by [Fortune, 25 Sep 2013](https://fortune.com/2013/09/25/waiting-for-the-next-stock-market-crash/)). That is 30 times the premium on a position that had about a month to live.
+One trade is on record with prices. In April 2010 the firm paid about $2 each for puts that gave the right to sell at 1,100, with the index near 1,200. On 6 May 2010 the index broke down within minutes, in what is now called the flash crash, and touched 1,066. The firm sold above $60, thirty times the cost ([Fortune, quoting Bloomberg Markets](https://fortune.com/2013/09/25/waiting-for-the-next-stock-market-crash/)).
 
-The largest reported result came in early 2020. The index fell by a third in 23 sessions.
+Two things lift such a put in a crash. The index comes closer to the set price, and frightened buyers pay more for every option. The figure below lets both be moved by hand.
+
+```figure
+{"kind":"explorer","title":"One far put through the crash of 2020","sub":"A put on the S&P 500 at 2,435, a quarter below the market. The buttons jump to days of 2020.","type":"put","strike":2435,"contracts":3,"cost":10.08,"underlying":"S&P 500","rate":0.01,"price":{"min":2100,"max":3500,"value":3249,"step":1},"days":{"max":122,"value":122,"step":1},"iv":{"min":10,"max":100,"value":30.5,"step":0.5},"presets":[["3 Feb: bought",3249,122,30.5],["19 Feb: index record",3386,106,28.5],["28 Feb",2954,97,49],["16 Mar: peak value",2386,80,82.5],["1 Apr",2471,64,58],["30 Apr",2912,35,42.5]],"ymax":450,"note":"A model, with the volatility on each button assumed by this note: real far puts are priced differently, and this is not the firm's position. Three contracts cover about $1m of shares. Move the volatility slider alone to see how much of the gain was fear.","source":"Computed: Black-Scholes, 1% interest, no dividends; index and VIX from Yahoo Finance"}
+```
+
+On the button for 19 February the put has lost most of its price. Less than four weeks later it is worth almost forty times what it cost. Six weeks after that nearly all of the gain is gone, because the market recovered.
+
+The sale decides the result. Far puts hardly ever pay to those who hold them to the end. Take one 25% below the market with three months to run, bought every month since 1928. On its last day it would have been worth something in 1.1% of cases, and the average payout was 0.3% of the index a year. Almost all of the value has to come from selling to someone who is afraid. Universa's letter of April 2020 said it had cashed in many positions ([Bloomberg](https://www.bloomberg.com/news/articles/2020-04-08/taleb-advised-universa-tail-risk-fund-returned-3-600-in-march)). It gave no rule.
+
+> [!evidence] The same put day by day, and how a fixed selling date ruins it
+> ```figure
+> {"kind":"line","title":"Lost three quarters, gained forty times, died worthless","sub":"Model value in index points of one put on the S&P 500 at 2,435, bought on 3 February 2020, last day 4 June. Not traded prices, not the firm's position.","unit":" pts","x":["3 Feb","4 Feb","5 Feb","6 Feb","7 Feb","10 Feb","11 Feb","12 Feb","13 Feb","14 Feb","18 Feb","19 Feb","20 Feb","21 Feb","24 Feb","25 Feb","26 Feb","27 Feb","28 Feb","2 Mar","3 Mar","4 Mar","5 Mar","6 Mar","9 Mar","10 Mar","11 Mar","12 Mar","13 Mar","16 Mar","17 Mar","18 Mar","19 Mar","20 Mar","23 Mar","24 Mar","25 Mar","26 Mar","27 Mar","30 Mar","31 Mar","1 Apr","2 Apr","3 Apr","6 Apr","7 Apr","8 Apr","9 Apr","13 Apr","14 Apr","15 Apr","16 Apr","17 Apr","20 Apr","21 Apr","22 Apr","23 Apr","24 Apr","27 Apr","28 Apr","29 Apr","30 Apr","1 May","4 May","5 May","6 May","7 May","8 May","11 May","12 May","13 May","14 May","15 May","18 May","19 May","20 May","21 May","22 May","26 May","27 May","28 May","29 May","1 Jun","2 Jun","3 Jun","4 Jun"],"series":[{"name":"Model value of the put","values":[10.1,6.3,4.7,4.3,4.9,3.9,3.8,2.5,2.7,2.3,2.8,2.3,3.1,4.5,18,28.7,28.1,78.2,84.1,43.7,62.1,35.3,68.1,81.7,169.1,111.2,164.6,331.9,185.8,391.7,308.4,354.7,328.1,350.4,363.3,258.3,256.5,196.1,238.4,173.3,168.5,216.6,171.5,165.8,106.6,111.3,79.6,66.2,63.9,41.5,56.8,51.2,36,52.3,68.7,48.1,45.4,27.7,16.9,17.5,9.5,13.6,23.1,17.1,11.5,12.5,7.4,3.1,2,6,9.4,5.1,3.8,0.7,0.9,0.2,0.3,0.2,0,0,0,0,0,0,0,0]}],"marks":[["19 Feb","Index at its record: the put has lost three quarters of its cost"],["16 Mar","Peak: 391.7 points"],["1 Apr","216.6"],["4 Jun","Expires worthless"]],"source":"Computed for this note: Black-Scholes, 1% interest, no dividends, index and VIX closes from Yahoo Finance, plus the allowance for far strikes described in the text"}
+> ```
+>
+> **What the model assumes.** Black-Scholes, 1% interest, no dividends. The volatility input is the VIX plus half a point for every 1% that the set price lies below the index. That allowance is an assumption. With a quarter of a point the put costs 2.7 index points and not 10.1; with three quarters it costs 23.1. The 391.7 points at the peak are the same in every case. So a multiple such as "39 times" says more about the assumed price than about the money made.
+>
+> **The date of sale.** Sold by the calendar on 1 April, the put brings 216.6 points. The next one then costs 117.0, because everybody is afraid, and is worth 0.8 on 1 June. Together the two still end 90 points ahead. Start the same calendar rule one month earlier, in January, and the first put is sold on 2 March, before the worst of the fall. That pair ends 6.5 points ahead.
+>
+> **The far puts since 1928.** Month-end closes of the S&P 500, a new put each month, value on the last day only. Since 1950 the 25% put paid 0.05% of the index a year, since 1986 0.08%.
+
+## The 3,612% was earned on about a third of 1% of the portfolio
+
+The number that made the firm famous is in its letter of 7 April 2020: 3,612% for March, and 4,144% for the year to date, "net return on capital". The capital meant is what the positions required at the start of the year ([Yahoo Finance](https://finance.yahoo.com/news/universa-investments-march-performance-164113528.html)). The same letter showed what it meant for a client. A portfolio with 96.67% in the S&P 500 and 3.33% in the hedge gained 0.4% in March. The index lost 12.4% ([Institutional Investor](https://institutionalinvestor.com/article/b1l3mc0vs25szy/If-You-Used-This-Hedging-Strategy-You-d-Be-Sleeping-at-Night-Right-Now)).
+
+These two statements give away the sum behind the percentage. To lift a loss of 12% to a gain of 0.4%, the hedge had to add about 12.4 points. A return of 3,612% makes 12.4 points out of 0.34.
 
 ```figure
 {
- "kind": "price",
- "title": "The S&P 500, January to April 2020",
- "sub": "Daily bars. A documented episode: the quarter for which Universa's letter reported its largest return. The horizontal level is 25% below the close of 3 February, where the model put used below is struck (rounded to 2,435). It is not a position of the firm.",
- "symbol": "^GSPC", "name": "S&P 500", "from": "2020-01-13", "to": "2020-04-30",
- "marks": [
-  ["2020-02-03", "note", "Model put bought at this close, {c}."],
-  ["2020-02-19", "note", "Record close at {c}.", "c"],
-  ["2020-02-27", "sell", "{chg} in a day; {move:2020-02-19,2020-02-27} from the record in six sessions."],
-  ["2020-03-12", "sell", "{chg}, close {c}."],
-  ["2020-03-16", "sell", "{chg}: the largest one-day fall of the episode. The close is under the model strike."],
-  ["2020-03-23", "buy", "The closing low, {c}: {move:2020-02-19,2020-03-23} from the record.", "c"]
+ "kind": "flow", "dir": "h",
+ "title": "One million dollars in March 2020",
+ "sub": "The firm's example portfolio, worked backwards from its two published figures",
+ "steps": [
+  ["$966,700 in the index", "It loses 12.35% in the month: −$119,400"],
+  ["About $3,400 at work in puts", "The sum on which 3,612% is counted"],
+  ["The puts gain $123,400", "3,612% of $3,400"],
+  ["The whole gains $4,000", "+0.4%, in a month when the index lost an eighth"]
  ],
- "levels": [["c@2020-02-03 * 0.75", "25% below the close of 3 February: {=c@2020-02-03 * 0.75}", "2020-02-03", "2020-04-30"]],
- "note": "From the record close to the close of 23 March the index lost {size:2020-02-19,2020-03-23}. By the end of April it had recovered more than half of that."
+ "note": "An estimate by this note. It uses the weights of the example as they stood at the start of the month. If they had drifted since January, the sum at work is about $3,100.",
+ "source": "Computed from the letter of 7 April 2020 as reported by Yahoo Finance and Institutional Investor"
 }
 ```
 
-What a far put does through such a fall can be modelled. The next figure prices one put day by day with the Black-Scholes formula, as the options primer does. The put is bought at the close of 3 February 2020, the first trading day of the month, with the index at 3,248.92 (Yahoo Finance daily bars). Its strike is 2,435, about 25% below the index, and it expires on 4 June, 122 days later.
+If the letter is right, both numbers describe the same month, and the small one is the impressive one. The columnist Aaron Brown reached the same place by another road. He put the gain at about 12.8% of the client's whole portfolio, roughly five years of premium ([Bloomberg Opinion](https://www.wealthmanagement.com/alternative-investments/those-astronomical-returns-aren-t-what-they-seem)).
 
-Three warnings. It is a model value, not a traded price. It is not Universa's position, which is not public. And its volatility input is rough: the VIX is the implied volatility of options near the index level, while far strikes trade at a higher implied volatility. Priced with the VIX alone, this put would cost 0.22 index points, which is far too little. So the model adds half a volatility point for every 1% that the strike sits below the index, and nothing once the index is at or under the strike. That allowance is an assumption of this note, and every model figure below depends on it. It was checked against one trade only, the documented one of 2010. The day of that purchase is not reported. On the trading days from 13 to 23 April 2010 the put is worth $2 in the model at an implied volatility of 18% to 24%, when the VIX closed between 15.6 and 18.4 and the rule gives 20% to 22%. That strike was less than 10% below the index. For a strike 25% below, the rule is an extrapolation, and real far-out puts price differently.
+The firm has also said what its payout should look like. If the index drops 10% in a month, the letter of January 2023 expected a return of 402% on the capital. If it drops 30%, 10,251% ([Bloomberg in Fortune](https://fortune.com/2023/01/30/black-swan-investment-manager-mark-spitznagel-debt-time-bomb-great-depression/)). The report does not say how much capital that is for a given portfolio.
 
-How much the assumption matters can be stated. With a quarter of a point in place of a half, the same put costs 2.7 points on 3 February. With three quarters it costs 23.1 points, and with a full point 41.2. Its value at the top of the crash is the same in every case, because the index was then under the strike.
+Counted on the same third of 1%, the first is worth about 1.4 points of the portfolio and the second about 35. On that reading a 10% drop is mostly the client's own problem, and a 30% drop is more than covered: insurance with a large excess, the first part of the damage that the client bears alone. On a larger base both payouts grow in proportion.
+
+> [!evidence] Why managers quarrel about this percentage, and how the firm defends it
+> **The objection.** In 2023 Boaz Weinstein of Saba Capital and Derek Kaufman, formerly of Citadel, objected on Twitter to the way the returns are stated. Bloomberg asked eight managers of such funds. Seven report in the ordinary way, and six said that a return on required capital is not a standard measure. The report added that the firm's numbers are not technically wrong ([Bloomberg, 3 Apr 2023](https://www.bloomberg.com/news/articles/2023-04-03/black-swans-angry-hedge-funds-and-how-to-make-a-3-612-return)).
+>
+> **The defence.** Ordinary fund accounting misleads here, the firm says. Its example: $5m hedges $1bn. A gain of 4,000% in March leaves $205m. The client takes out $200m, and the remaining $5m is lost in the recovery. The year's profit is $195m, yet compounding the months would show a total loss.
+>
+> **Its size.** The firm's regulatory filing gives $21.3bn for the end of 2025, across 45 funds. The filing explains that this is mostly "protection size", the share-market risk that clients want covered. Some funds pay their fees on that amount. The money actually put up is far smaller ([Form ADV](https://reports.adviserinfo.sec.gov/reports/ADV/146052/PDF/146052.pdf)).
+>
+> **The estimate above** gives a base of 0.31% to 0.34% of the portfolio for March 2020, against 3.33% set aside. Brown wrote that the percentage was computed on a tenth of the 3.33%, which is the same size. In his column the 4,144% belongs to March; the outlets that quoted the letter give it for the year to date.
+
+## On 98 real years, his own example had to pay back twelve times its cost
+
+In October 2017 Spitznagel published a simple test. Put 97% in the S&P 500 and 3% in insurance, and refill it every year. In a year when the index loses 15% or more, the insurance makes a profit of 900%: ten dollars back for each one spent. In every other year it loses everything. Over the 20 years to 2016 this portfolio beat the index by 0.67 points a year ([Safe Haven Investing, Part One](https://web.archive.org/web/20190511134515/https://www.universa.net/UniversaResearch_SafeHavenPart1_RiskMitigation.pdf)).
+
+He called it a cartoon and invited readers to check it in a spreadsheet. The check works: with public data this note gets 0.65. Then it can be run on other years.
 
 ```figure
 {
- "kind": "line",
- "title": "A model put through the crash of 2020",
- "sub": "Value in index points of one put with a strike of 2,435, expiring 4 June 2020, bought on 3 February. Model values, not traded prices and not the firm's position.",
- "unit": " pts",
- "x": ["3 Feb","4 Feb","5 Feb","6 Feb","7 Feb","10 Feb","11 Feb","12 Feb","13 Feb","14 Feb","18 Feb","19 Feb","20 Feb","21 Feb","24 Feb","25 Feb","26 Feb","27 Feb","28 Feb","2 Mar","3 Mar","4 Mar","5 Mar","6 Mar","9 Mar","10 Mar","11 Mar","12 Mar","13 Mar","16 Mar","17 Mar","18 Mar","19 Mar","20 Mar","23 Mar","24 Mar","25 Mar","26 Mar","27 Mar","30 Mar","31 Mar","1 Apr","2 Apr","3 Apr","6 Apr","7 Apr","8 Apr","9 Apr","13 Apr","14 Apr","15 Apr","16 Apr","17 Apr","20 Apr","21 Apr","22 Apr","23 Apr","24 Apr","27 Apr","28 Apr","29 Apr","30 Apr","1 May","4 May","5 May","6 May","7 May","8 May","11 May","12 May","13 May","14 May","15 May","18 May","19 May","20 May","21 May","22 May","26 May","27 May","28 May","29 May","1 Jun","2 Jun","3 Jun","4 Jun"],
- "series": [{"name": "Model value of the put", "values": [10.1,6.3,4.7,4.3,4.9,3.9,3.8,2.5,2.7,2.3,2.8,2.3,3.1,4.5,18,28.7,28.1,78.2,84.1,43.7,62.1,35.3,68.1,81.7,169.1,111.2,164.6,331.9,185.8,391.7,308.4,354.7,328.1,350.4,363.3,258.3,256.5,196.1,238.4,173.3,168.5,216.6,171.5,165.8,106.6,111.3,79.6,66.2,63.9,41.5,56.8,51.2,36,52.3,68.7,48.1,45.4,27.7,16.9,17.5,9.5,13.6,23.1,17.1,11.5,12.5,7.4,3.1,2,6,9.4,5.1,3.8,0.7,0.9,0.2,0.3,0.2,0,0,0,0,0,0,0,0]}],
- "marks": [["19 Feb", "Index at its record: the put has lost three quarters of its cost"], ["16 Mar", "Peak: 391.7 points"], ["1 Apr", "216.6"], ["4 Jun", "Expires worthless"]],
- "note": "Bought for 10.1 points, worth 2.3 at the index record, 391.7 at the close of 16 March and nothing at expiry. The value stood above 150 points on all but one day from 9 March to 3 April, about four weeks. The volatility input is an assumption of this note; real far-out puts price differently, and this is not Universa's position or result.",
- "source": "Computed for this note: Black-Scholes, 1% interest, no dividends, index and VIX closes from Yahoo Finance, plus the allowance for far strikes described in the text"
+ "kind": "custom", "module": "mark-spitznagel-ledger", "height": 490,
+ "title": "His insurance, on the years that really happened",
+ "sub": "The insured account divided by the plain index. Move the payout, then change the years.",
+ "data": { "from": 1928, "r": [43.81,-8.3,-25.12,-43.84,-8.64,49.98,-1.19,46.74,31.94,-35.34,29.28,-1.1,-10.67,-12.77,19.17,25.06,19.03,35.82,-8.43,5.2,5.7,18.3,30.81,23.68,18.15,-1.21,52.56,32.6,7.44,-10.46,43.72,12.06,0.34,26.64,-8.81,22.61,16.42,12.4,-9.97,23.8,10.81,-8.24,3.56,14.22,18.76,-14.31,-25.9,37,23.83,-6.98,6.51,18.52,31.74,-4.7,20.42,22.34,6.15,31.24,18.49,5.81,16.54,31.48,-3.06,30.23,7.49,9.97,1.33,37.2,22.68,33.1,28.34,20.89,-9.03,-11.85,-21.97,28.36,10.74,4.83,15.61,5.48,-36.55,25.94,14.82,2.1,15.89,32.15,13.52,1.38,11.77,21.61,-4.23,31.21,18.02,28.47,-18.04,26.06,24.88,17.78], "presets": [["1928 to 2025", 1928, 2025], ["1950 to 2025", 1950, 2025], ["His 20 years: 1997 to 2016", 1997, 2016], ["2008 to 2025", 2008, 2025]] },
+ "alt": "The insured portfolio divided by the plain S&P 500, year by year. With ten dollars back for each dollar it ends 2025 about a third behind the index when started in 1928. It draws level at about twelve dollars. Started in 1950 it needs nearly nineteen, started in 1997 and stopped in 2016 about eight.",
+ "table": { "head": ["Years", "Crash years", "Index a year", "Insured, $10 back", "Needed to draw level"], "rows": [["1928–2025", "7 of 98", "10.0%", "9.6%", "$12.0"], ["1950–2025", "4 of 76", "11.6%", "10.3%", "$18.7"], ["1997–2016", "2 of 20", "7.6%", "8.3%", "$8.1"], ["2008–2025", "2 of 18", "11.0%", "12.0%", "$7.3"]] },
+ "note": "Orange: calendar years in which the index with dividends lost 15% or more. 3% is spent at the start of each year. No taxes or trading costs. The insurance is his illustration; no such contract was for sale in these years.",
+ "source": "Computed from the yearly S&P 500 returns of Aswath Damodaran, NYU Stern", "sourceUrl": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/histretSP.html"
 }
 ```
 
-For two weeks the put did what it does most of the time: it lost, from 10.1 points to 2.3. Then it rose to 391.7 points in 18 sessions. Then, because the market recovered, it went back to nothing. A holder who did not sell near the middle of March ended with a loss of the premium.
+Over all 98 years the insured account ends a third behind the plain index. It needed about $12 back for each dollar to draw level. Start the insurance year in another month and the answer moves between $9.50 and $13.60. The whole answer hangs on seven years: 1930, 1931, 1937, 1974, 2002, 2008 and 2022. Leave out any one of them and the need rises to about $14 or $15. Add a second 1931 and it falls to $10.
 
-The same 391.7 points can be stated in the three ways of this note. As a multiple of the premium it is 38.9 times, a return of about 3,800%: kind (a). Against the index level it protected, it is 12.1%: kind (b). The multiple is the least reliable of these numbers, because it rests on the assumed cost. With the VIX alone as the input, the cost would have been 0.22 points and the multiple about 1,800. With a quarter-point allowance the multiple is about 147, with three quarters about 17. The 391.7 points at the peak are the same each time. A percentage on premium says more about how cheap the option was than about how much money was made.
+Twelve dollars once in fourteen years is 86 cents back for each dollar spent. So insurance that loses money by itself can still draw level, and this is the strongest thing in his favour. It asks for patience: between the third and the fourth of those years lie 36 years of paying. Anyone who began in 1950 and stopped at the end of 1973 never collected once.
+
+His own follow-up paper is consistent with this. It says that over a hundred years to 2016 the profit had to be about eight times the stake, nine dollars back ([Part Three](https://web.archive.org/web/20190511142119/https://www.universa.net/UniversaResearch_SafeHavenPart3_Tenbaggers.pdf)). His century begins in 1917 and so includes two more crash years, 1917 and 1920.
+
+A second problem hides in the calendar. The test pays in years that end badly. The index finished 1987 up almost 6% and 2020 up 18%, dividends included, so the test pays nothing for either crash. It pays in full for 2022, a slow decline, about which Spitznagel wrote that it was not much of a favourable year for the firm. The cartoon and the real thing collect in different years.
+
+The last ingredient is luck. At the real frequency, 7 crash years in 98, an investor has about one chance in nine of seeing none in 30 years.
 
 ```figure
 {
- "kind": "explorer",
- "title": "The model put, to try by hand",
- "sub": "A put on the S&P 500 with a strike of 2,435. The buttons jump to dates of 2020 with the model's inputs, rounded.",
- "type": "put", "strike": 2435, "contracts": 3, "cost": 10.08, "underlying": "S&P 500", "rate": 0.01,
- "price": {"min": 2100, "max": 3500, "value": 3249, "step": 1},
- "days": {"max": 122, "value": 122, "step": 1},
- "iv": {"min": 10, "max": 100, "value": 30.5, "step": 0.5},
- "presets": [["3 Feb: bought", 3249, 122, 30.5], ["19 Feb: index record", 3386, 106, 28.5], ["28 Feb", 2954, 97, 49], ["16 Mar: peak value", 2386, 80, 82.5], ["1 Apr", 2471, 64, 58], ["30 Apr", 2912, 35, 42.5]],
- "ymax": 450,
- "note": "A Black-Scholes model with a 1% interest rate and no dividends. Three contracts cover about $1m of index exposure at the starting level. The volatility on each button is this note's assumption (the VIX plus an allowance for the far strike), rounded to half a point, so the values differ slightly from the figure above. Real far-out puts price differently, and this is not Universa's position or result. Move the volatility slider alone to see how much of the gain came from fear and how much from the fall."
+ "kind": "sim", "model": "hedge",
+ "title": "Thirty years with the insurance, and without",
+ "sub": "Crash frequency and returns as in 1928 to 2025. Each run draws new years.",
+ "params": {
+  "payoff": { "value": 10, "min": 0, "max": 30, "step": 1 },
+  "crash": { "value": 7, "min": 0, "max": 20, "step": 1 },
+  "spend": { "value": 3, "min": 0, "max": 10, "step": 0.5 },
+  "rest": { "value": 14, "fixed": true }, "fall": { "value": 30, "fixed": true }, "years": { "value": 30, "fixed": true }
+ },
+ "presets": [["His example: $10 back", { "payoff": 10, "crash": 7, "spend": 3 }], ["$12 back", { "payoff": 12, "crash": 7, "spend": 3 }], ["$20 back", { "payoff": 20, "crash": 7, "spend": 3 }]],
+ "say": "Raise the payout until the insured line grows faster. Then look at the typical worst fall: that is what the money buys.",
+ "note": "A simulation. Every crash year loses 30% here, and crash years come at random; in history they came in clusters. The other 91 years are given one average return of 14%."
 }
 ```
 
-The second driver, the price of options themselves, is visible in the VIX.
+> [!evidence] How the 98 years were counted, and what would change the answer
+> **Data.** Yearly returns of the S&P 500 with dividends, 1928 to 2025, from Aswath Damodaran of NYU. Script and data are kept with this note.
+>
+> **The payout needed**, in dollars back per dollar spent, by share of the portfolio: $10.4 at 1%, $11.1 at 2%, $12.0 at 3%, $13.9 at 5%. By trigger: if the insurance paid from a yearly loss of 10%, which happened in 12 years, $7.0 would do. At 20%, six years, $14.1.
+>
+> **The starting month.** With month-end prices and Shiller's dividends, insurance years starting in January to December need between $9.5 (September) and $13.6 (March). The middle value is $11.2. Six to nine of the 97 or 98 years are crash years.
+>
+> **His century.** With Shiller's yearly data for 1917 to 2016, this note finds nine crash years (his monthly average prices also make 1973 one) and a need of $9.4, in line with his "about an eightbagger", which is $9 back. For a profit of ten times he reports a lead of 1.01 points a year, averaged over five-year periods. This note finds 0.48 for the whole century.
+>
+> **Real holding periods.** Of the 69 periods of 30 calendar years since 1928, the insured account with $10 back ended ahead in 7, with $12 in 8, and with $15 in 24. The periods overlap, so these are not independent tests.
+>
+> **The limits.** This is a test of the example, and says nothing about the firm's trades. The real hedge can pay within a year, can be sold at a peak and can be refilled at other times. Seven events are few. Draw 98 years at random from these 98, two thousand times, and nine out of ten draws need between $6 and $39. The middle one needs $12.
+
+## Bought by rule at real prices, the insurance cost three points a year
+
+There is a public record of what plain puts would have cost. The options exchange Cboe publishes an index, called PPUT, that holds the S&P 500 and buys a put 5% below the market every month. It was launched in August 2015 and calculated back to June 1986 from the option prices of those years ([Cboe](https://cdn.cboe.com/api/global/us_indices/governance/PPUT_Methodology.pdf)).
 
 ```figure
 {
- "kind": "price",
- "title": "The VIX through the same weeks",
- "sub": "Daily bars of the Cboe Volatility Index, January to April 2020. A documented episode.",
- "symbol": "^VIX", "name": "VIX", "from": "2020-01-13", "to": "2020-04-30", "volume": false,
- "marks": [
-  ["2020-02-19", "note", "{c} on the day of the index record: options are cheap.", "c"],
-  ["2020-02-28", "note", "{c} after seven falling sessions for the index."],
-  ["2020-03-16", "sell", "The highest close of the episode, {c}.", "c"],
-  ["2020-04-01", "note", "Still {c}: protection now costs far more than it did in February."],
-  ["2020-04-30", "note", "{c} at the end of April."]
- ],
- "note": "Protection is cheapest when nobody wants it and dearest just after it has paid. A hedger who buys after the fall pays the right-hand side of this chart."
+ "kind": "scatter",
+ "title": "What each defence cost, and what it saved",
+ "sub": "Growth a year against the worst fall, July 1986 to November 2026, dividends included. Up is richer, left is calmer.",
+ "xName": "Worst fall, month-end, %", "yName": "Growth a year, %", "xUnit": "%", "yUnit": "%",
+ "groups": ["S&P 500", "Puts every month", "Less in shares", "Trend filter"],
+ "points": [[50.9, 11.05, 0, "S&P 500"], [38.9, 7.86, 1, "Puts every month"], [42.8, 9.61, 2, "80% shares"], [33.6, 8.09, 2, "60% shares"], [24.0, 8.82, 3, "Trend filter"]],
+ "notes": [[50.9, 11.7, "plain index", "l"], [42.8, 10.25, "80% shares", "l"], [33.6, 7.15, "60% shares", "l"], [38.9, 7.05, "monthly puts"], [24.0, 9.6, "trend filter"]],
+ "note": "Less in shares: the rest in Treasury bills, restored monthly. Trend filter: in the index when the last month-end close is above the average of ten month-ends, else in bills, with 0.5% a switch before 2001 and 0.1% after. No taxes, which would weigh on the filter most. Averages of six to twelve months give the filter 7.7% to 9.8%. Cboe's index before August 2015 is its own back-calculation. No fund fees anywhere.",
+ "source": "Computed from Cboe (PPUT), Yahoo Finance, Robert Shiller and Federal Reserve data"
 }
 ```
 
-## Entry, stop and size
+The index grew 11.0% a year. With the monthly puts it was 7.9%. $10,000 became about $690,000 without them and $213,000 with them. A portfolio with 60% in shares and the rest in Treasury bills grew 8.1% and had the smaller worst fall. Whoever wanted less risk got it cheaper by owning less. The same holds from 1988, from 1990 and from 2000. In the long rise since April 2009 it takes 80% in shares to beat the puts on both counts.
 
-**Entry.** There is no trigger. Spitznagel says the hedge needs no forecast. In 2011 he called the market absurdly expensive and added that with his position, "I don't have to time the next sell-off" (Bloomberg Markets, 2011, above). Ten years later he said investing should not rest on grand forecasts at all (Yahoo Finance, 2021, above). The entry is therefore a schedule, and the schedule is not public.
+Researchers have found the same. At AQR, a fund manager that sells competing strategies, four authors tested such a put from 1985 to March 2020. It gained in all ten fast falls, and the years between cost more ([Ilmanen and others](https://www.aqr.com/-/media/AQR/Documents/Journal-Articles/Journal-of-Systematic-Investing-Vol-1-Issue-1--Tail-Risk-Hedging-AQR.pdf?sc_lang=en)). A study co-written by Campbell Harvey of Duke puts the loss from always holding one-month puts, struck at the market's own level, at 7.4% a year from 1985 to 2018 ([2019](https://people.duke.edu/~charvey/Research/Published_Papers/P140_The_best_of.pdf)).
 
-**Stop.** The stop is built into the instrument. A bought put can lose its premium and nothing more, so the premium is the risk unit, the 1R of each purchase. Klipp's one-tick loss has become a loss fixed in advance.
+Spitznagel would not be surprised. A naive copy of his idea would very likely fall short, he warned in 2017 ([Part Three](https://web.archive.org/web/20190511142119/https://www.universa.net/UniversaResearch_SafeHavenPart3_Tenbaggers.pdf)). His puts are much further from the market, and he sells in the storm instead of waiting for the last day. In January 2015 the firm did print a simple rule of its own: each month, buy puts 30% to 35% below the market with about three months to run. By its account this beat the index by roughly 7 points a year from 2004 to mid-2014, a period with the crash of 2008 inside ([archived paper](https://web.archive.org/web/20150906054951/http://www.universa.net:80/Universa_SpitznagelResearch_201501.pdf)).
 
-**Size.** Two sizes appear in the firm's letters as reported: 3.33% of the portfolio in the hedge and the rest in the S&P 500 (2020), and 2% (January 2023) ([Bloomberg, 8 Apr 2020](https://www.bloomberg.com/news/articles/2020-04-08/taleb-advised-universa-tail-risk-fund-returned-3-600-in-march); [Bloomberg, 3 Apr 2023](https://www.bloomberg.com/news/articles/2023-04-03/black-swans-angry-hedge-funds-and-how-to-make-a-3-612-return)). The columnist Aaron Brown reads the 3.33% as a premium that is used up. By his estimate it lasts about 15 months without a crash, and clients typically fund about a tenth of it at a time ([Brown, Bloomberg Opinion, 29 May 2020](https://www.wealthmanagement.com/alternative-investments/those-astronomical-returns-aren-t-what-they-seem)). The firm's own example is smaller still: $5m of capital to hedge $1bn (Bloomberg, 2023, above).
+So the public tests show that the easy version loses. They do not show that his does. None of these tests, on either side, is a look at the firm's own trades.
 
-A worked example with the model put shows how size follows from what is protected. Take $1,000,000 in the index on 3 February 2020. One index option covers 100 times the index, here $324,892, so three contracts cover the portfolio. They cost 3 × 100 × 10.08 = $3,024, which is 0.30% of the portfolio and the most that can be lost on them. At the close of 16 March the shares are down 26.6% and the three puts are worth $117,522 in the model. The whole is down 15.0% instead of 26.6%.
+> [!evidence] The best evidence on his side, and why this note could not settle it
+> **An outside test with real option prices.** Michael Edesess bought Cboe option data for 2006 to 2020 and tested a strategy meant to resemble Universa's, with 3.33% a year in very distant puts. From the firm's start in March 2008 to spring 2020 he got 11.0% a year, against the firm's 11.5% and 7.9% for the index. He noted that such options trade thinly. (Advisor Perspectives, 13 July 2020; the article could not be opened and is given here from search extracts.)
+>
+> **The rule of 2015, after 2015.** Testing it forward needs the real prices of puts a third below the market, which are not free. This note tried it with model prices. The result swung from ahead of the index to far behind it when the assumed price of the puts was changed a little. No verdict is drawn from that.
+>
+> **What insurance of this kind is said to cost a year:**
+>
+> ```figure
+> {
+>  "kind": "hbar", "title": "The price of protection, by who was asked", "sub": "Percent of the protected portfolio a year without a crash", "unit": "%", "dp": 1,
+>  "rows": [["A risk consultant", 0.5, "$5m for each $1bn"], ["Universa, as heard at a presentation", 1.7], ["Aaron Brown's estimate", 2.6, "0.22% a month"], ["CalPERS, low end", 3], ["CalPERS, high end", 5]],
+>  "note": "Different products and definitions, so this is a range of claims and not a ranking.",
+>  "source": "Los Angeles Times, 9 April 2020; Bloomberg, 3 April 2023; Bloomberg Opinion, 29 May 2020; CalPERS transcript, 20 April 2020"
+> }
+> ```
+>
+> **A close cousin did better.** Cboe also runs an index that keeps the S&P 500 and spends up to 1% a month on options on the VIX, the market's fear gauge. From April 2006 to November 2026 it grew 9.5% a year, against 10.8% for the index and 9.2% for a portfolio with 80% in shares.
+>
+> **A fund anyone could buy.** The Cambria Tail Risk ETF, which holds Treasury bonds and buys puts on the index, lost 7.1% a year from May 2017 to November 2026, dividends included.
 
-A put struck 25% below the market does not make a portfolio whole in a 27% fall. It pays for the part of the fall beyond the strike, plus the jump in implied volatility. To leave a portfolio unhurt in a month like March 2020, as the firm's letter said its example portfolio was, takes more contracts, nearer strikes or both. Which of these Universa uses is not public.
+> [!more] What the critics said, and where they agree with him
+> **AQR and Taleb, May 2020.** After AQR's papers Taleb wrote that a firm criticising this kind of insurance should have done better with its own. AQR's founder Cliff Asness replied that he was comparing unlike things. The exchange became personal ([Bloomberg, reprint](https://www.fa-mag.com/news/black-swan-author-spars-with-quant-legend-over-tail-risk-hedges-55887.html)). The report quotes nothing from Spitznagel.
+>
+> **Aaron Brown** has known Taleb for 35 years and worked for Asness for ten. He thinks that their published views overlap more than the insults suggest, and that one difference remains: AQR's data can be downloaded, Universa's cannot. Until it publishes, he regards the claim as unproven ([Bloomberg Opinion, reprint](https://uk.finance.yahoo.com/news/taleb-asness-black-swan-spat-131503756.html)).
+>
+> **What AQR's paper concedes.** Skilled managers may beat the simple rule and some have. Cash in a crash has a value of its own. A hedge may be worth holding even if its own expected return is slightly negative.
+>
+> **What Universa says about the trend followers.** Its own paper of November 2022 finds that adding trend-following funds to the S&P 500 from 2000 to 2022 changed the growth by almost nothing, and cost up to 2.5 points a year in the 2010s ([Universa](https://www.universa.net/UniversaResearch_CTAs_202211.pdf)). It concedes that they raised growth and reduced the falls in the 2000s.
 
-## Adding, reducing and getting out
+## Puts did best in sudden falls, a trend filter in long ones
 
-**Rolling.** Options expire, so a standing hedge is a chain of purchases. Each roll sells what is left of the old option and buys a new one further out. This is the bleed in practice: the old option is usually sold for a fraction of its cost.
-
-**Monetising.** The exit is the part of the method that decides the result, and the part about which least is known. The April 2020 letter said the firm had cashed in many positions and kept protection against further falls in place, which it called "one of the tricks of the trade" (Bloomberg, 8 Apr 2020, above). No rule has been published.
-
-The model shows why it matters. Suppose the put of 3 February is simply held to a fixed roll date two months later, and the next put is bought that day.
-
-```figure
-{
- "kind": "hbar",
- "title": "The same crash, with a fixed roll date",
- "sub": "Model values in index points. A put bought on 3 February 2020 and rolled on 1 April into a new four-month put 25% below the market.",
- "unit": " pts", "dp": 1,
- "rows": [
-  ["Put bought 3 February: premium", 10.1],
-  ["The same put at the close of 16 March", 391.7, "the best close"],
-  ["The same put on the roll date, 1 April", 216.6, "45% lower than the best"],
-  ["Next put, bought 1 April: premium", 117.0, "the VIX is at 57"],
-  ["That put on its roll date, 1 June", 0.8]
- ],
- "highlight": ["The same put at the close of 16 March"],
- "note": "A calendar rule kept 216.6 points of a possible 391.7 and then spent 117.0 on the next put, which was worth 0.8 on its own roll date. Model values, not traded prices. The volatility input is an assumption of this note; real far-out puts price differently, and this is not Universa's position or result.",
- "source": "Computed for this note, same model as above"
-}
-```
-
-The second half of that figure is the critics' main point in small: after a crash options are expensive, and a hedger who rolls mechanically hands much of the gain back to the sellers. Even so, these two puts together left the February schedule 90 points ahead, about 2.8% of the index level at the start. Shift the same calendar rule by one month, with purchases from January, and almost nothing is left: the January put is sold on 2 March, before the worst of the fall, and its dear replacement peaks on 16 March and is worth less than it cost by the next roll date. Those two puts together end about 6.5 points ahead, against 90. The same rule in the same crash, one month apart.
-
-**Rebalancing.** In the firm's example portfolio the split is restored every quarter. Money is added to the hedge after it has lost, and gains are moved into shares after a fall (Bloomberg, 2023, above). This is where the claimed benefit comes from. The payoff arrives when shares are cheap, and it is used to buy them.
-
-**Speed.** August 2015 shows how short the window can be.
-
-```figure
-{
- "kind": "price",
- "title": "August 2015: a fall that was over in a week",
- "sub": "S&P 500, daily bars. A documented episode: the Wall Street Journal reported a gain of about $1bn for Universa that week, citing a person familiar with the matter.",
- "symbol": "^GSPC", "name": "S&P 500", "from": "2015-07-01", "to": "2015-10-30",
- "marks": [
-  ["2015-08-17", "note", "Close {c}, inside a quiet summer range."],
-  ["2015-08-21", "sell", "{chg} on Friday, the fourth falling session in a row."],
-  ["2015-08-24", "sell", "Monday: low {l}, close {c} ({chg}). The day of the reported gain.", "l"],
-  ["2015-08-25", "note", "Closing low, {c}: {move:2015-08-17,2015-08-25} in six sessions."],
-  ["2015-08-27", "buy", "Two sessions later the index closes at {c}."]
- ],
- "note": "About half of a fall of {size:2015-08-17,2015-08-25} was recovered within two sessions. A put that was not sold on 24 or 25 August gave back much of its gain."
-}
-```
-
-The firm was reported to be up roughly 20% on Monday 24 August ([Wall Street Journal, 28 Aug 2015](https://www.wsj.com/articles/nassim-talebs-black-swan-fund-made-1-billion-this-week-1440793953)). What the 20% was measured on is not stated in the part of the report that could be read.
-
-## The market filter and what gets traded
-
-There is no filter. The hedge is on in every market, and Spitznagel presents that as the point: an investor who is always insured does not have to decide when to be afraid.
-
-He does hold strong views. They are opinion, not part of the method, and their record is one-sided.
-
-| Date | What he said | S&P 500 that day | Since then |
-|---|---|---|---|
-| 6 Oct 2011 | Could not be more bearish on shares (Bloomberg Markets) | 1,164.97 | Index at 6.3 times that level |
-| 25 Sep 2013 | A severe crash must be expected; losses could pass 40% (Fortune, citing his book) | 1,692.77 | 2.2% lower two weeks later, and no close below that level since 10 October 2013; 4.3 times |
-| 8 Apr 2020 | The world is in the largest financial bubble ever (client letter, Bloomberg) | 2,749.98 | 2.7 times |
-| Jan 2023 | Markets are the most dangerous set-up in financial history (Bloomberg, 2023) | 4,017.77 on 30 Jan | 1.8 times |
-| 1 Apr 2025 | A euphoric high first, then a fall of about 80% ([Fortune](https://fortune.com/2025/04/01/black-swan-investor-mark-spitznagel-stock-market-outlook-euphoric-high-largest-bubble-bursting-crash/)) | 5,633.07 | +30% |
-| 24 Sep 2025 | The index could pass 8,000, then fall on the scale of 1929 ([Reuters via Hedgeweek](https://hedgeweek.com/news/universa-flags-20-us-stock-surge-followed-by-historic-crash)) | 6,637.97 | High of 7,844.52 on 6 Oct 2026 |
-
-Index levels are closes from Yahoo Finance daily bars; the comparison is with the close of 27 November 2026, 7,297.49. For the 2011 profile the date is that of the article, not of the interview. The largest falls since October 2011, measured on closes, were 33.9% in early 2020, 25.4% in 2022, 19.8% in late 2018, 18.9% from February to April 2025 and 14.2% from May 2015 to February 2016, which includes the 11.2% of August 2015. None reached the 40% or 80% he named. The rise he predicted in 2025 has largely happened: the index came within 2% of 8,000 in October 2026. From the record close of 6 October 2026 it then fell 11.6% to the close of 20 November and had recovered about four tenths of that by 27 November. That is far short of the crash he attached to the rise. He repeated the view in February 2026 ([Business Insider via Stocktwits, 10 Feb 2026](https://stocktwits.com/news-articles/markets/equity/ai-rally-hedge-fund-mark-spitznagel-trouble-ahead/cZbUPMiR4Yk)) and again in September 2026, when he expected one more large rally first ([Business Insider, 7 Sep 2026, as republished by DNYUZ](https://dnyuz.com/2026/09/07/black-swan-investor-mark-spitznagel-says-the-crash-of-a-lifetime-is-coming-after-one-more-euphoric-rally/)).
-
-In fairness, he has called himself bullish for the near term since 2022, as the Fortune piece notes, and the fund does not need the warnings to come true. The gains reported for 2015, 2020 and 2025 came in falls smaller than the ones he describes.
-
-What gets traded is narrow: mostly options on the S&P 500. Programmes are tailored to each client, so one client's result may differ from another's (Bloomberg, 2023, above).
-
-## The numbers of the method
-
-No win rate, average win, average loss or drawdown has been published. What exists is a set of reported fragments.
-
-- **Hit rate.** An adviser whose firm invests only with Universa tells clients to hope for a payoff worth celebrating every five or seven years (Bloomberg, 2023, above). The model below gives a feel for the proportions. In the four years without a crash (2017, 2018, 2019 and 2021) its puts were sold for 13% of what they had cost, taken together, and the typical one for about 4%. The rule cost 1.3% of the index value a year on average. The put of February 2020 gained 11.7% of the index value at its best close. One such gain, sold on the best day, pays for about nine of those years. That is arithmetic on a model with an assumed volatility input, not a measurement of the firm.
-- **Cost in calm years, stated four ways.** A risk consultant put the price of such a hedge at about $5m a year for each $1bn protected, 0.5% ([Bloomberg in the Los Angeles Times, 9 Apr 2020](https://www.latimes.com/business/story/2020-04-09/calpers-forfeited-a-1-billion-payday-by-scrapping-market-hedge)). The firm's own estimate is about 1.7% of the protected portfolio a year, according to a person who heard its presentation (Bloomberg, 2023, above). Brown estimates 0.22% of the client's portfolio a month, about 2.6% a year (Brown, above). CalPERS, the California pension fund, calculated about $140m in the year to June 2019 for its two managers. Set against the roughly $5bn that the Universa hedge covered at its peak, that is about 2.8%. The figure is rough: the second manager's cover is not known, and the hedge grew during those years (Los Angeles Times, above).
-- **Losing years.** The firm's clients lost about 4% in 2009 and again in 2010, according to a person familiar with the results; the report does not say on what base (Bloomberg Markets, 2011, above).
-- **Streaks, as arithmetic.** If a paying crash arrives in one year out of six, five calm years in a row have a 40% chance and ten in a row a 16% chance. A client has to be able to sit through that. CalPERS, as shown below, did not.
-
-The cost side can also be modelled. The rule: on the first trading day of every second month, buy a put struck 25% below the index with four months to run, and sell the old one. One put per unit of index, so the cost reads directly as a share of what is protected.
-
-```figure
-{
- "kind": "hbar",
- "title": "A mechanical put-buying rule, year by year",
- "sub": "Net result of six rolls a year, in percent of the index value protected. Model values, not traded prices and not the firm's results.",
- "unit": "%", "sign": true, "dp": 2,
- "rows": [
-  ["2017", -0.43, "the VIX near 11 all year"],
-  ["2018", -0.98],
-  ["2019", -1.52],
-  ["2020, rolls from January", -4.66, "sold before the low, replaced at crash prices"],
-  ["2020, rolls from February", -1.04, "a large gain, then dear puts that lost nearly all their cost"],
-  ["2021", -2.43],
-  ["2022", -3.35, "index down 20%; no strike reached"]
- ],
- "note": "Each roll is counted in percent of the index on its purchase day, and the six are added. With the half-point allowance the rule lost in every year, including the crash year, because it sells on a calendar. In 2020 the best close of one put was worth about 12% of the index value protected; the difference between that and these bars is the exit. The volatility input is an assumption of this note and sets the size of every bar, and for the February schedule of 2020 also its sign (see the text). Real far-out puts price differently. Not Universa's positions or results.",
- "source": "Computed for this note, same model as above"
-}
-```
-
-Three caveats. First, the size of the cost depends heavily on the allowance for far strikes. With the VIX alone, the calm years would cost almost nothing (0.1% a year or less from 2017 to 2019). With a full point for each 1%, they would cost 3.5% to 7% a year. The half point puts 2018 and 2019 at 1.0% and 1.5%, near the range of the outside estimates above (0.5% to 2.8%), which is one reason for choosing it, not a proof.
-
-Second, one conclusion changes with the assumption, not just its size. The February schedule of 2020 shows a loss of 1.0% at the half point, a gain of 1.4% at a quarter point and a gain of 3.2% with the VIX alone. Measured in index points on a hedge of fixed size, it comes out at zero even at the half point. So the model does not show that a calendar rule lost money in the crash year. It shows that the result in that year turned on the roll dates: the January schedule loses under every allowance tried, from 1.2% with the VIX alone to 9.4% with a full point. What holds under every allowance is narrower: the calm years cost money, and the crash-year result is set by the day of sale.
-
-Third, an individual would do worse than the model, because far strikes trade thinly and the gap between buying and selling prices is wide, as the options primer explains.
-
-## Trades and episodes
-
-**2008.** The firm's first full crash. It returned about 115% to investors that year, according to a person familiar with the matter (Bloomberg Markets, 2011, above). That is kind (a), from one unnamed source.
-
-**The flash crash, 6 May 2010.** The one trade with prices: puts bought near $2 and sold above $60 a few weeks later, 30 times the premium. Holding time: weeks. Exit: into the spike, the same day.
-
-**March 2020.** The letter of 7 April 2020 gave 3,612% for the month and 4,144% for the year to the end of March, as reported by outlets that obtained it (Bloomberg, 8 Apr 2020, above; [Yahoo Finance, 9 Apr 2020](https://finance.yahoo.com/news/universa-investments-march-performance-164113528.html)). Both are kind (a). Yahoo Finance gives the letter's wording as a net return on capital, based on required invested capital at the start of the year. Bloomberg later explained the term as the capital needed to put on the positions over the period, not the assets protected, and compared it to working out the return on an insurance policy from one month of premium (Bloomberg, 2023, above). The same letter showed its example portfolio, 3.33% in the hedge and the rest in the S&P 500, up 0.4% in March while the index fell 12.4% ([Institutional Investor, 8 Apr 2020](https://institutionalinvestor.com/article/b1l3mc0vs25szy/If-You-Used-This-Hedging-Strategy-You-d-Be-Sleeping-at-Night-Right-Now)). That is kind (b), and it is an illustration by the firm, not a client's account.
-
-**April 2025.** After the tariff shock the firm was reported up about 100% on capital for the month. The source was one investor, and Spitznagel declined to confirm it ([Reuters via Hedgeweek, 13 May 2025](https://hedgeweek.com/news/black-swan-hedge-fund-universa-up-100-amid-april-volatility-says-allocator)).
-
-**A failure of the first firm.** Empirica ran the same idea from 1999 and closed, by one account, after several lacklustre years. Universa differs in one respect that matters here (an inference of this note, not his statement): the hedge is sold as a small part of a client's share portfolio, so the client is paid by the shares while waiting.
-
-**A failure of a client: CalPERS.** In 2017 the pension fund hired Universa and a second manager, LongTail Alpha, to protect part of its shares. The Universa hedge grew to cover about $5bn of some $200bn in shares. In the year to June 2019 the two programmes cost about $140m, of which $22.5m was fees to Universa. A new investment chief, Ben Meng, ordered a review. CalPERS gave Universa notice in October 2019, and the position was gone by January 2020. Weeks later it would have paid more than $1bn, according to people with knowledge of the decision. The second hedge was kept until 31 March and made several hundred million dollars (Bloomberg in the Los Angeles Times, above). Meng's stated explanation was that the hedges were costly and that other risk tools were more effective, cheaper and better suited to a fund of that size. He warned against "resulting bias", judging a decision by its outcome. A spokesperson later said the fund's risk-mitigation strategies had offset $11bn of losses in February and March 2020. Taleb replied that, by his own rough estimate, those strategies would have lost about $30bn the year before ([Institutional Investor, 22 Sep 2020](https://www.institutionalinvestor.com/article/b1nhg4w9k5hjp0/Nassim-Taleb-and-Universa-Versus-the-World)). Neither figure has been checked by an outside party. The episode shows the method's real failure mode: the buyer stops paying just before the claim.
-
-**A failure of the rule: 2022.** The chart is an example chosen for this note, not a trade by the firm. It shows the model rule in a market that fell far, but slowly.
-
-```figure
-{
- "kind": "price",
- "title": "2022: a falling market that never reached the strikes",
- "sub": "S&P 500, daily bars, February to July 2022. An example of the rule costing money, chosen for this note; not Universa's positions. The levels are the strikes of two model puts, each 25% below the close on its purchase day.",
- "symbol": "^GSPC", "name": "S&P 500", "from": "2022-02-14", "to": "2022-07-15",
- "marks": [
-  ["2022-03-01", "buy", "Model put bought 25% below this close ({c})."],
-  ["2022-03-29", "note", "A rally to {c}."],
-  ["2022-05-02", "buy", "Roll: the March put is sold for about a third of its cost. A new one is bought 25% below {c}."],
-  ["2022-06-16", "sell", "Closing low, {c}: {move:2022-03-29,2022-06-16} from the March high, and still {=c@2022-06-16 - c@2022-05-02 * 0.75} points above the strike.", "c"],
-  ["2022-07-01", "note", "Roll: the May put is sold for about a third of its cost."]
- ],
- "levels": [
-  ["c@2022-03-01 * 0.75", "Strike of the March put, {=c@2022-03-01 * 0.75}", "2022-03-01", "2022-05-02"],
-  ["c@2022-05-02 * 0.75", "Strike of the May put, {=c@2022-05-02 * 0.75}", "2022-05-02", "2022-07-01"]
- ],
- "note": "The index lost {size:2022-03-29,2022-06-16} in under three months and the model hedge still lost money, because the fall was orderly and each new put started 25% below a lower market. The sale values come from the model, whose volatility input is an assumption; real far-out puts price differently."
-}
-```
-
-Over the whole of 2022 the index fell 25.4% from its first close of the year to its lowest (Yahoo Finance daily bars), and the model rule lost 3.35% of the value protected. A slow decline is the regime that hurts this method. Bloomberg's 2023 report said of tail-risk strategies in general that the grinding fall of 2022 did not bring enough volatility for most of them to pay out, and that Universa describes this as intended (Bloomberg, 2023, above). What Universa itself made or lost in 2022, 2023 and 2024 was not found in any public source, and nothing in this note should be read as a figure for those years.
-
-## The record
-
-**Grade C.** The figures are numerous and come from good outlets, but every one traces back to the firm's own letters or to unnamed people. Nothing is filed, and no return series is published.
-
-What is reported, by kind:
-
-- **(a), all as reported.** About 115% in 2008, from one unnamed person. 3,612% in March 2020 and 4,144% for the first quarter of 2020, from the client letter. About 100% in April 2025, from one investor. A "life-to-date" average yearly return on invested capital of 105.2% across the firm's Black Swan Protection Protocol funds from 1 January 2008 to 31 December 2019: Institutional Investor attributes this to an audited performance statement that it received from a source close to the firm, and Yahoo Finance reported the same figure from documents it reviewed (Institutional Investor, above; Yahoo Finance, 2021, above). The statement is not public, and the period ends before the gain of 2020. Whether the figure is a plain average of yearly returns or a compound rate is not stated.
-- **(b), all the firm's own illustrations, as reported.** The example portfolio with 3.33% in the hedge: 11.5% a year since March 2008, as of the end of March 2020, against 7.9% for the S&P 500 (Institutional Investor, both articles above; Bloomberg, 8 Apr 2020, above). The example with 2%: 11.8% a year against 9.6% over the firm's 15-year history, in the letter of January 2023, which called that equal to an annuity of 114% a year on the 2%. Another letter seen by the same reporters gave 79% instead of 114% (Bloomberg, 2023, above). His book says that the firm's hedged portfolios, over their life of a decade and more to the time of writing, beat the S&P 500 by more than three points a year after fees (Safe Haven sample, above).
-- **(c)** The filing confirms the size, the fund count and how assets are counted. CalPERS's public figures show what one client paid. That is all.
-
-The two kinds of figure are of the same order, which is a check on consistency and no more. A slice of 3.33% that earns 105.2% a year adds 3.5 points a year to the whole portfolio, and the letter's gap is 3.6 points. The periods differ, though: the 105.2% stops at the end of 2019 and the gap runs to March 2020. A slice of 2% at 114% adds 2.3 points against a gap of 2.2, but that match is by construction, since the letter derived the 114% from the gap. So the large numbers and the small ones are best read as one claim in two units. The claim itself, about three points a year over the index for the example portfolio, is the firm's own and cannot be recomputed by anyone outside.
-
-Brown's restatement is the most useful public check, and it needs careful reading, because his column and the news reports label the periods differently. Brown calls the 4,144% a return for March. Bloomberg's news report and Yahoo Finance give 4,144% for the year to the end of March and 3,612% for March alone. His own figure is for March 2020: a gain of about 12.8% on the whole client portfolio, which he equates to roughly five years of premium. It matches the gap, in the letter's example, between the portfolio's 0.4% and the index's fall of 12.4% in that month (the match is this note's observation; Brown does not show his working). The 4,144%, he estimates, is computed on a tenth of the 3.33%, the amount a typical client funds at one time, which he puts at about six weeks of premium. In other months he estimates a cost of 0.22% of the portfolio. By his count the 2008 payoff covered about 20 years of premium, so a client from 2008 to 2020 had paid for a little over 12 years and collected about 25. All of these are one columnist's estimates from the firm's own example, not measurements. He adds that the firm's numbers are not fully transparent and that his calculations may be off (Brown, above).
-
-The firm's reply is that standard fund accounting misleads for a strategy like this. Its example: a client hedges $1bn with $5m. A 4,000% gain in March leaves $205m. The client takes out $200m, the remaining $5m is lost in the rally, and the year's profit is $195m. A method that compounds the months would show a loss of $5m for the year (Bloomberg, 2023, above).
-
-## The evidence for the method itself
-
-**The mechanical version costs money.** Researchers at AQR tested the simplest rule: buy a one-month S&P 500 put 5% below the market every month, from 1985 to March 2020. It lost persistently. It made money in seven of eight slow falls and in all ten fast ones, and the cost of the years between outweighed those gains. An index of eight specialist tail-risk funds lost about 2% a year from 2008 and about 8% a year in the 2010s; the authors note that the index was created in 2015, so its early years may be flattered. That index is an average of funds and says nothing about any one of them. The paper's own summary of far puts is that "most deep OTM puts will expire worthless" ([Ilmanen, Thapar, Tummala and Villalon, 2021](https://www.aqr.com/-/media/AQR/Documents/Journal-Articles/Journal-of-Systematic-Investing-Vol-1-Issue-1--Tail-Risk-Hedging-AQR.pdf?sc_lang=en)). The reason is the volatility risk premium described in the [trading styles primer](/research/trading-styles-primer): index options have cost more than the moves that followed, so the buyer pays and the seller collects. The seller's side of this trade, with its steady income and its loss in a fall, is the subject of the [Karen Bruton](/research/karen-bruton) review.
-
-The paper concedes more to specialists than its headline suggests: active managers may beat the benchmark, some have, a payoff turned into cash in a crash has real value, and a hedge can earn its place even if its own expected return is slightly negative. Its limits: the authors' firm sells trend following, the alternative it recommends, and the test covers a rule that Spitznagel does not claim to follow. Hence two grades: **M1** that mechanical put buying loses, and **M4** for his version, which cannot be tested because its rules are not public.
-
-**The growth argument is arithmetic, and it is sound as far as it goes.** Losses and gains do not add; they multiply. He puts it this way: after a loss of half, it takes almost two years of 50% gains to get back ([Universa research note, January 2019](https://www.universa.net/UniversaResearch_SafeHaven_AmorFati.pdf)).
-
-```figure
-{
- "kind": "hbar",
- "title": "The gain needed to recover from a loss",
- "unit": "%", "dp": 1,
- "rows": [["After −10%", 11.1], ["After −20%", 25.0], ["After −30%", 42.9], ["After −40%", 66.7], ["After −50%", 100.0], ["After −60%", 150.0]],
- "highlight": ["After −50%"],
- "note": "The deeper the loss, the faster the required gain grows. This is why cutting the worst year matters more to compound growth than adding the same amount to a good year.",
- "source": "Arithmetic"
-}
-```
-
-His book *Safe Haven* (2021) builds on that. Its central claim is that a hedge should be judged by one number only: the compound growth rate of the whole portfolio with the hedge in it. A hedge that loses money by itself can still raise that number, if it pays enough in the years that would otherwise do the damage. The book ties this to the Kelly criterion, the rule that a bettor's capital grows fastest when stakes are sized to the compound result (the subject of the [Ed Thorp](/research/ed-thorp) review), and to Daniel Bernoulli's work of 1738. The book teaches this with a dice game. The following illustration was written for this note on the model of that game; the book's later chapters were not opened, so how closely these payoffs follow the book's own was not checked, and the arithmetic is this note's own. A die costs half the stake on a one, pays 50% on a six and 5% on the other four faces. The plain (arithmetic) average of the six results is +3.3% a roll. The compound (geometric) average, which is what a player who stakes everything on every roll actually earns over many rolls, is a loss of 1.5% a roll. Staking 40% and keeping the rest in cash turns that into growth of 0.6% a roll. Staking 91% and putting the other 9% into a side bet that makes five times its cost on a one and is lost otherwise, so that it has no expected profit of its own, lifts growth to 2.1% a roll. The side bet is the hedge.
-
-His earlier book, *The Dao of Capital* (2013), gives the philosophy: the roundabout path, accepting a worse position now to gain a better one later, drawn from Klipp and from the Austrian school of economics. It also argues that central banks distort markets and make crashes likely (Fortune, 2013, above).
-
-**Whether the arithmetic works in practice depends on one ratio.** Take 97% in shares and 3% in a hedge that is used up each year.
+The averages hide something useful. Bear markets come in more than one kind, and each defence has its own. Nine falls are few, so read the next figure as a pattern and not as a law.
 
 ```figure
 {
  "kind": "bar",
- "title": "Illustration: 97% shares and 3% hedge in two kinds of year",
- "sub": "Return of the whole portfolio in percent. The hedge is assumed to make a profit of ten times its cost in the crash year and to expire worthless in the calm year. Invented numbers, not the firm's results.",
- "unit": "%", "dp": 1,
- "x": ["Crash year: index −30%", "Calm year: index +15%"],
- "series": [{"name": "Index alone", "values": [-30, 15]}, {"name": "97% index, 3% hedge", "values": [0.9, 11.6]}],
- "note": "In the calm year the hedge costs about 3.5 points. In the crash year it turns a loss of 30% into a small gain.",
- "source": "Computed for this note"
+ "title": "How much of each fall was avoided",
+ "sub": "Percentage points saved from peak to low, against the index. Each fall is named by the year it began.",
+ "unit": "", "dp": 1,
+ "x": ["1987", "1998", "2000", "2007", "2018", "2020", "2022", "2025", "2026"],
+ "series": [{ "name": "Puts every month", "values": [12.7, 6.8, 10.4, 13.7, 5.1, 22.0, 2.8, 8.0, 0.9] }, { "name": "Trend filter", "values": [8.5, 0.0, 41.3, 51.6, -1.6, 21.0, 8.5, 10.2, 5.8] }],
+ "note": "The falls, with dividends: 33%, 19%, 47% (to 2002), 55% (to 2009), 19%, 34%, 25%, 19%, and 12% from 6 October to 15 December 2026. Same rules as in the figure above, on daily closes.",
+ "source": "Computed from Cboe, Yahoo Finance and Federal Reserve data"
 }
 ```
+
+In the two long declines after 2000 and 2007 the simple trend filter saved about four times as much as the puts. It was out of the market for most of the way down. In a long fall each new put starts from a lower market.
+
+In the sudden falls of 1987, 1998 and 2018 the puts did better. The filter looks once a month, and a crash does not wait for it. In 2020 the two were level, partly by luck: the filter's month ended on 28 February. A version that looks at the 200-day average every evening sold on 27 February 2020 with the index already 12% down. In spring 2025 the filter was slightly ahead.
+
+The price of the filter is paid in the good years. It grew 8.8% a year against 11.0%. Over the full periods none of the defences tried here beat the plain index. Each bought calm with growth, and they differ in how much.
+
+> [!evidence] The same defences since 1928, with the trading costs of the time
+> From November 1928 to November 2026 the index grew 10.0% a year and lost 83% at its worst. The trend filter grew 8.8% and lost 48%. Holding 80% in shares grew 8.9% and lost 75%. The filter is charged 1% for each switch before 1975, 0.5% to 2000 and 0.1% since; it switched 146 times and was invested 68% of the time. Without costs it would have grown 9.9%. Taxes on its sales are left out and would lower it.
+>
+> From 2000 on the filter was level with the index, 8.2% against 8.1%, with a worst fall of 22% against 51%. From 1950 to 1999 it trailed by 2.6 points a year. One index and one rule: the ten-month average was popular before this test, but it was also chosen because it had worked.
+>
+> Two smaller falls are not in the figure. In 1990 the puts saved 2.2 points and the filter 7.7. In 2011 it was 7.7 and 8.6.
+
+## Since 2020 the firm claims a lead, and shows no yearly figures
+
+No result of the firm for any full year since 2020 was found in public. There are hints.
+
+In January 2023 Spitznagel wrote to clients that even 2022 "wasn't much of a favorable year", and that other years had more than made up for it. With 2% in the hedge, a portfolio would have grown 10.4% a year over five years ([Bloomberg in Fortune](https://fortune.com/2023/01/30/black-swan-investment-manager-mark-spitznagel-debt-time-bomb-great-depression/)). The S&P 500 with dividends made 9.4% from 2018 to 2022.
+
+How much rests on single months can be worked out from the older figures. To March 2020 the example portfolio had grown 11.5% a year and the index 7.9%. That is 49% more money after twelve years. A third of the lead, measured in growth, came in the last month. Without it the gap was 2.2 points a year.
+
+For April 2025, when tariffs shook the markets, one investor told Reuters that the firm had made about 100% on its capital. Spitznagel would not confirm it ([Hedgeweek](https://hedgeweek.com/news/black-swan-hedge-fund-universa-up-100-amid-april-volatility-says-allocator)). On a base of 2% that is two points of a portfolio. On a base like that of March 2020 it is a third of a point.
+
+This autumn was the kind of fall that such a hedge is not built for. The S&P 500 lost 11.8% between its record on 6 October 2026 and 15 December, in ten weeks. By 24 December more than half of that was back. The monthly puts of PPUT saved less than one point. No figure from Universa for these months was found up to 26 December.
 
 ```figure
 {
- "kind": "bar",
- "title": "Illustration: ten years, nine calm and one crash",
- "sub": "Compound growth a year of the same portfolio. The multiple is the profit of the hedge in the crash year, in times its yearly cost",
- "unit": "%", "dp": 2,
- "x": ["Index alone", "Hedge makes 5 times", "7 times", "10 times", "20 times"],
- "series": [{"name": "Compound growth a year", "values": [9.43, 8.67, 9.41, 10.44, 13.35]}],
- "note": "With these invented years the hedge has to make about seven times its yearly cost in the crash to break even. The average of the yearly returns is the same 10.5% for the index and for the ten-times case; only the compounding differs.",
- "source": "Computed for this note"
+ "kind": "price",
+ "title": "Autumn 2026: ten weeks down, then most of it back",
+ "sub": "S&P 500, daily bars",
+ "symbol": "^GSPC", "name": "S&P 500", "from": "2026-08-17", "to": "2026-12-24", "volume": false, "ma": ["sma50", "sma200"],
+ "marks": [
+  ["2026-10-06", "note", "Record close, {c}.", "c"],
+  ["2026-11-05", "sell", "{chg} in a day."],
+  ["2026-11-20", "sell", "{chg}, close {c}. The VIX ends at 35.9, its highest close of the autumn."],
+  ["2026-12-15", "note", "The low close: {c}, {move:2026-10-06,2026-12-15} from the record.", "c"],
+  ["2026-12-24", "note", "{c}. Still {size:2026-10-06,2026-12-24} below the record."]
+ ],
+ "note": "A 25% put bought at the record would have been struck at {=c@2026-10-06 * 0.75}. The index never came near it. The green line is the average of 200 days."
 }
 ```
 
-The dispute between Spitznagel and his critics is about where his firm sits on that last chart. He says well to the right. The published tests of simple rules sit to the left. The firm's own data would settle it and are not public.
+> [!more] He has warned of a historic crash since 2011. The index is six times higher
+> | Date | What he said | S&P 500 then | On 24 December 2026 |
+> |---|---|---|---|
+> | 6 Oct 2011 | Could not be more bearish on shares ([Bloomberg Markets](https://www.investmentnews.com/black-swan-manager-returning-23-anticipating-bear-market-39390)) | 1,164.97 | 6.4 times |
+> | 25 Sep 2013 | Losses could pass 40% ([Fortune](https://fortune.com/2013/09/25/waiting-for-the-next-stock-market-crash/)) | 1,692.77 | 4.4 times |
+> | 8 Apr 2020 | The largest financial bubble ever (client letter) | 2,749.98 | 2.7 times |
+> | 1 Apr 2025 | A last high, then a fall of about 80% ([Fortune](https://fortune.com/2025/04/01/black-swan-investor-mark-spitznagel-stock-market-outlook-euphoric-high-largest-bubble-bursting-crash/)) | 5,633.07 | +32% |
+> | 24 Sep 2025 | Above 8,000 first, then a crash like 1929 ([Hedgeweek](https://hedgeweek.com/news/universa-flags-20-us-stock-surge-followed-by-historic-crash)) | 6,637.97 | High of 7,844.52 on 6 October 2026 |
+>
+> In fairness, he has been positive about the near term since 2022, and the rally he expected in 2025 largely came. He [repeated](https://dnyuz.com/2026/09/07/black-swan-investor-mark-spitznagel-says-the-crash-of-a-lifetime-is-coming-after-one-more-euphoric-rally/) the call in September 2026. The method does not need the forecasts. An investor who is always insured does not have to choose the day. The largest closing falls since 2011 were 34% in 2020 and 25% in 2022.
 
-## Criticism, mistakes and common misreadings
+> [!evidence] Every return the firm is reported to have made, and who said so
+> | Period | Reported | Measured on | Source |
+> |---|---|---|---|
+> | 2008 | about 115% | capital | one unnamed person ([Bloomberg Markets, 2011](https://www.investmentnews.com/black-swan-manager-returning-23-anticipating-bear-market-39390)) |
+> | 2009 and 2010 | about −4% each | not stated | the same unnamed person |
+> | January to August 2011 | +20% to +25% | not stated | Bloomberg Markets, 2011 |
+> | August 2015 | about $1bn in a week | dollars | one unnamed person ([Wall Street Journal](https://www.wsj.com/articles/nassim-talebs-black-swan-fund-made-1-billion-this-week-1440793953)) |
+> | 2008 to 2019 | 105.2% a year on average | invested capital | an audited statement shown to a magazine, not public ([Institutional Investor](https://www.institutionalinvestor.com/article/b1nhg4w9k5hjp0/Nassim-Taleb-and-Universa-Versus-the-World)) |
+> | March 2020 | 3,612% | required capital | client letter, seen by [Yahoo Finance](https://finance.yahoo.com/news/universa-investments-march-performance-164113528.html) |
+> | March 2008 to March 2020 | 11.5% a year, index 7.9% | example portfolio, 3.33% hedge | client letter, seen by Institutional Investor |
+> | March 2008 to 2022 | 11.8% a year, index 9.6% | example portfolio, 2% hedge | client letter, seen by Bloomberg ([2023](https://www.bloomberg.com/news/articles/2023-04-03/black-swans-angry-hedge-funds-and-how-to-make-a-3-612-return)) |
+> | April 2025 | about 100% | capital | one unnamed investor |
+>
+> The index figures in these letters are right: this note gets 7.9% and 9.6%. The hedge figures cannot be recomputed. Whether the 105.2% is a plain average or a compound rate is not stated.
+>
+> **Record grade: C.** The numbers are many and printed by good outlets, and all of them start with the firm or with unnamed people. No legal or regulatory action against him or the firm was found; the search was limited. On 21 May 2026 the firm gave notice of three new funds, each with nothing sold yet ([SEC filing](https://www.sec.gov/Archives/edgar/data/2136238/000093583626000296/0000935836-26-000296-index.htm)).
 
-```figure
-{
- "kind": "compare",
- "title": "The argument and the objections",
- "cols": [
-  { "title": "Spitznagel's case", "tag": "From his books, letters and interviews",
-    "items": [
-     "Large losses do the damage to compound growth, so they are worth paying to avoid",
-     "A hedge is judged by the growth of the whole portfolio, not by its own profit",
-     "A small, explosive hedge lets the rest stay fully in shares; bonds and hedge funds cost more in lost return",
-     "Any trade can gain in a crash; what counts is the cost over the long stretches between",
-     "The example portfolio beat the index by about three points a year since 2008 (the firm's own figures)"
-    ] },
-  { "title": "The critics' case", "tag": "AQR, Brown, Weinstein, Kaufman",
-    "items": [
-     "Puts are dear on average: the buyer pays a premium to the seller year after year",
-     "After a crash, option prices rise and the gains are handed back",
-     "Slow bear markets do more harm than fast crashes, and puts help least there",
-     "A return on premium is not a return on assets; most tail funds asked do not report that way",
-     "Most buyers give up in the calm years and miss the payoff"
-    ] },
-  { "title": "What can be checked", "tag": "As of November 2026",
-    "items": [
-     "The arithmetic of losses: yes",
-     "The loss of the mechanical rule: yes, in published tests",
-     "The firm's size and how it counts assets: yes, in its filing",
-     "The firm's returns of either kind: no",
-     "The exit rule that would separate his method from the mechanical one: no"
-    ] }
- ]
-}
-```
+## What carries over is his measure: the growth of the whole account
 
-**AQR and the exchange of May 2020.** The exchange was between Taleb, the firm's adviser, and AQR; Spitznagel was not a party to it. After AQR's reports on tail hedging, Taleb wrote on Twitter that they were flawed. His point, in his own words there, was that a firm which criticises risk mitigation with out-of-the-money options would be expected to do better with its own, and that AQR's had not. He added that he had named the firm, not Asness personally. Bloomberg reported that the dispute descended into personal insults after Taleb insulted one of the paper's authors, and that AQR's founder Cliff Asness then joined in. Asness's quoted reply was that Taleb was comparing unlike things and that he hides nothing about his firm's recent difficulties in value-based products, which he said have no relation to crisis insurance. Bloomberg added that Asness is not against tail-risk insurance and that AQR runs such a product itself ([Bloomberg, 21 May 2020, reprint](https://www.fa-mag.com/news/black-swan-author-spars-with-quant-legend-over-tail-risk-hedges-55887.html)). Brown, who says he has known Taleb for 35 years and worked for Asness for ten, wrote that their published views overlap more than the tweets suggest. He named a final difference: AQR publishes its results and its data can be downloaded and checked, while for Universa there is only "selective leaked information" that is not entirely consistent. Until the firm publishes actual results he regards its claim as unproven ([Brown, Bloomberg Opinion, 26 May 2020, reprint](https://uk.finance.yahoo.com/news/taleb-asness-black-swan-spat-131503756.html)).
+**Day trading.** Everett Klipp, the corn trader who taught Spitznagel, closed a losing trade at once, one price step against him. The loss was known before the entry. That habit fits anyone who makes many trades. A position closed by the evening carries no overnight risk, so crash insurance has nothing to do there.
 
-**The dispute of 2023, as reported by Bloomberg.** After the January 2023 letter, Boaz Weinstein of Saba Capital and Derek Kaufman, formerly of Citadel, objected on Twitter to the way the firm states returns, and Asness passed Weinstein's message on to his own followers. Weinstein, who runs a tail hedge of his own in credit markets, challenged readers to name another fund that reports returns on premium spent in place of a return on assets. Kaufman's point was simpler: "On average there's a drag because it's insurance." Bloomberg asked eight managers of tail-risk funds. Seven report conventionally, and six said return on required invested capital is not a standard measure, though several agreed that conventional reporting does not suit such strategies either. The report also said the firm's numbers are not technically wrong (Bloomberg, 2023, above). The firm's answer, from its chief operating officer, was that it cannot comment on returns and that the purpose is to raise a portfolio's rate of return by lowering its risk.
+**Swing trading.** Overnight is where a [stop](def:stop) fails, because the market opens beyond it. How often that happens can be counted. In 8,534 nights since 1993 the oldest S&P 500 fund, SPY, opened at least 2% lower 84 times. On 22 of those evenings it had closed above its 200-day average, so the market gave no warning.
 
-**His replies, in sum.** Anyone can build a trade that gains in a crash; what counts is the result over the long stretches between (Yahoo Finance, 2021, above). A cost-effective hedge allows more risk elsewhere (Safe Haven sample, above). On the way returns are stated, the firm's reply is the worked example in the record section above. A direct written reply by Spitznagel to the monthly-put benchmark was not found; the reply above from Taleb is the nearest. What is reported about the firm (it sells positions into a fall, and it both buys and sells contracts) differs from a rule that holds each put to expiry. Whether that difference is large enough is the open question.
+The seven nights that cost 5% or more all began below that average. Seven cases are few, and single shares gap far more often, on their own news. The hint is still worth testing. Holding less overnight in a market under its 200-day average costs no premium, though it will also miss some of the best mornings.
 
-**Common misreadings.**
+> [!test] Three checks for a trade log
+> - **The worst months.** Compute the average monthly result and the compound one. Halve the worst month and compute again. If that helps the compound figure more than adding the same amount to the best month, limiting losses is where the growth is.
+> - **The gap, counted in risk.** For every trade held overnight, note the opening gap against the position in multiples of the planned loss. If more than one night in a hundred costs over twice the plan, the gap is the real risk unit and the stop is not.
+> - **The defence on trial.** Take any defence in use: a filter, a smaller size, a put. Rebuild the account without it over the whole record. Keep it if the account compounded faster with it, or if the smaller worst fall was worth the stated difference in growth.
 
-- **"The fund made 4,144%."** The reported figure is a return on the capital required for the positions, not on the assets protected. By Brown's estimate the gain on a client's whole portfolio in March 2020 was about an eighth.
-- **"$21bn under management."** That is the share value protected. The capital at work is a small fraction of it.
-- **"He is a bear."** The position is bearish; the client, who stays in shares, is not.
-- **"Buying puts protects a portfolio."** The mechanical version has lost money in the tests, including in 2022, when the market fell.
+**Investing.** For the long-term owner of an index fund, the choice is what to do about a fall of half. The records above rank the plain answers. Owning less was cheaper than buying simple puts. Doing nothing grew fastest, for those who could sit still through −51%, and in the 1930s −83%.
 
-No regulatory action or lawsuit against him or the firm was found; the search was limited.
+Spitznagel's answer is a third one: stay fully in shares and pay a specialist for the disaster. By his numbers it wins. By the arithmetic it can win, if each dollar comes back about twelvefold in the bad years. An individual cannot buy it from him, and cannot see the record that would show whether it does.
 
-## Routine, review and mind
+> [!more] The method as rules, and what is missing from them
+> ```figure
+> {
+>  "kind": "compare", "title": "His rules, as far as they are public", "sub": "Stated by him or his firm unless marked",
+>  "cols": [
+>   { "title": "Putting it on", "items": ["Always in force. No signal and no forecast", "Puts on the S&P 500 far below the market. Reported lives run from a month to a year", "The premium is the whole risk", "2% to 3.33% of the portfolio set aside, the rest in shares", "The published simple version: each month, about three months to run, 30% to 35% below, as many as make a month of −20% break even"] },
+>   { "title": "Running it", "items": ["Sell into the storm and keep some protection. No rule is given", "Restore the split every quarter, so that gains buy shares after a fall", "Roll before the last day (inferred)", "Judge by the growth of the whole portfolio, never by the hedge alone"] },
+>   { "title": "Not public", "items": ["Which options, at what price", "When they are sold", "What is sold against them", "Any yearly return"] }
+>  ]
+> }
+> ```
+> **Method grades.** M1 for the simple version: independent tests exist and it cost money. M3 for the firm's printed rule of 2015: stated exactly, tested only by its author. M4 for what the firm really does: too little is public to test it.
+>
+> **What cannot be copied.** The prices an institution gets. The margin terms that let $5m cover $1bn. The clients: the method needs a buyer who goes on paying through ten calm years, and CalPERS, with a professional staff, stopped after two.
 
-Little is public about his day. What he has published is an attitude to loss, in three parts.
+> [!more] Four things often said that the sources do not support
+> - **"The fund made 3,612%."** That was one month, on the capital needed for the options.
+> - **"He manages $21bn."** That is the value of the shares being protected.
+> - **"He is a bear."** The hedge gains in a crash. The client who holds it stays 97% or 98% in shares.
+> - **"The rules are secret, so nothing can be tested."** The firm has published both an example and a simple rule. The first is tested above.
 
-- **Being wrong is the normal state.** Under Klipp's rule about half of all trades were closed at once for a tick, and many of the rest went on to show a loss too (Dao sample, above). The method expects to lose most of the time and sizes each loss so that this does not matter.
-- **No single trade may decide anything.** He blames two things for making traders impatient: positions that are too large and positions that are costly to carry (same sample).
-- **Judge by the one path actually lived.** His test for any plan is whether the investor could accept the result if it had to be lived through again and again, bad years included. He takes the idea from Nietzsche (Universa research note, above). It is a process test: the plan is graded before the outcome is known.
-
-On forecasting, his writing and his interviews differ. The method needs no forecast; the interviews, as the table above shows, are full of them. No source describes a journal, a review routine or a rule for trading smaller after losses.
-
-## The playbook card
-
-```figure
-{
- "kind": "compare",
- "title": "The method as rules",
- "sub": "Each rule is marked as stated by the trader or inferred for this note. The inferred rules are the nearest testable versions, not his practice.",
- "cols": [
-  { "title": "Putting it on",
-    "items": [
-     "Setup: none. The hedge is always in force (stated by the trader)",
-     "Trigger: a schedule, not a signal. No forecast is used (stated by the trader)",
-     "Instrument: puts on the S&P 500 far below the market; reported lives from a month to a year (stated in press profiles)",
-     "Stop: the premium. Nothing more can be lost (inferred from the instrument)",
-     "Size: 2% to 3.33% of the portfolio set aside for the hedge, the rest in shares (stated in client letters as reported)"
-    ] },
-  { "title": "Running it",
-    "items": [
-     "Add: roll into a later option before the old one expires (inferred)",
-     "Exit: sell into the spike and keep some protection on (stated in the 2020 letter, without a rule)",
-     "After a payoff: move the gain into shares; top the hedge up after losses; quarterly in the example portfolio (stated in client letters as reported)",
-     "Filter: none (stated by the trader)",
-     "Review: judge by the compound growth of the whole portfolio, never by the hedge alone (stated by the trader)"
-    ] }
- ]
-}
-```
-
-## What carries over
-
-**Day trading.** Klipp's rules were written for a trader making many trades a day. Do not pay up to get in. Take the loss the moment the trade is wrong. Keep size small enough that no trade decides the day. A fixed risk unit and a daily trade limit are the same idea. This fits 5-minute opening range breakout strategies, where the stop is known before the entry.
-
-**Swing trading.** A swing trader's standing problem, giving back gains when the market turns, is a problem of large losses, and the loss table above is its arithmetic. The lesson is not that puts solve it: the tests say a standing put costs more than it saves unless it is sold well. The lesson is the yardstick. Any defence (cutting exposure under a moving average, a tighter stop, a put) can be judged by one question: over the whole record, did the account compound faster with it or without it?
-
-**Investing.** For a long-term index investor the cheap version of the idea is in the dice example: holding back part of the stake raised growth with no option at all. Cash or bonds play that part in a plain portfolio. Spitznagel argues that they cost too much in calm years and that insurance is cheaper per unit of protection. That is the claim that cannot be checked from outside.
-
-> [!test] Hypothesis for a trade log: the worst months explain the gap
-> In a record of monthly results, the compound monthly return sits below the average monthly return, and most of the gap comes from the two or three worst months. Test: compute both; then halve the worst month and recompute. If the compound figure moves more than it does when the best month is raised by the same amount, the record is one where limiting the worst case pays.
-
-> [!test] Hypothesis for a trade log: the early small loss
-> Trades that are closed as soon as they move a set distance against the entry (for example 0.5R) cost less in total than the same trades held to the full stop. Test: from the largest adverse move recorded for each trade, count how many trades that went 0.5R against the entry finished with a gain, and what they earned, against what the early exit would have saved.
-
-> [!test] Hypothesis for price history: the exit decides
-> A rule that buys a four-month S&P 500 put 25% below the market every two months loses in most years. Its result in a crash year depends on the day the put is sold. Test with real option quotes in place of the model: compare a fixed roll date with a rule that sells half whenever the put is worth ten times its cost.
-
-## What cannot be copied
-
-- **The execution.** Strikes, expiries, the timing of sales and whatever is sold against the puts are the method, and none of it is published.
-- **The prices.** An institution trading in size does not pay the retail gap between buying and selling prices on far strikes.
-- **The capital efficiency.** Hedging $1bn with $5m, as in the firm's example, relies on margin terms an individual does not get.
-- **The clients.** The method needs a buyer who keeps paying through five or ten calm years. CalPERS, with a professional staff, did not manage it.
-- **The check.** An individual who copies the idea has no way to know whether the firm's own results are as described.
-
-## Where to study this style further
-
-- **The first chapters of both books**, free as publisher's samples and linked above. Chapter 1 of *The Dao of Capital* is the best account of Klipp's rules.
-- **The AQR paper**, linked above: the mechanical rule, with slow and fast falls separated.
-- **Brown's column of 29 May 2020**, linked above: a short lesson in choosing a denominator.
-- **The mirror trade.** The Cboe put-selling index in the trading styles primer is the other side of every put bought here.
-- **Kelly's 1956 paper**, discussed in the Ed Thorp review: the origin of the growth argument.
-
-Related: [Michael Burry](/research/michael-burry) bought another kind of crash insurance and also paid for years before it worked; [Anatomy of a drop](/research/anatomy-of-a-drop) compares how large falls have unfolded.
-
-## Sources
-
-- Universa Investments L.P., [Form ADV](https://reports.adviserinfo.sec.gov/reports/ADV/146052/PDF/146052.pdf), annual amendment of 31 March 2026, figures as of 31 December 2025; [the firm's site](https://www.universa.net/aboutus.html); research notes of [January 2019](https://www.universa.net/UniversaResearch_SafeHaven_AmorFati.pdf) and [2020](https://www.universa.net/Universa_Spitznagel_SafeHaven_HedgeFunds.pdf).
-- Mark Spitznagel, *The Dao of Capital* (Wiley, 2013), [chapter 1 sample](https://catalogimages.wiley.com/images/db/pdf/9781118347034.excerpt.pdf); *Safe Haven* (Wiley, 2021), [chapter 1 sample](https://catalogimages.wiley.com/images/db/pdf/9781119401797.excerpt.pdf). The later chapters were not opened; the dice illustration here was written for this note on the model of the book's game, and its arithmetic was computed here.
-- The client letter of 7 April 2020, as reported by outlets that obtained it: [Yahoo Finance, 9 Apr 2020](https://finance.yahoo.com/news/universa-investments-march-performance-164113528.html); [Institutional Investor, 8 Apr 2020](https://institutionalinvestor.com/article/b1l3mc0vs25szy/If-You-Used-This-Hedging-Strategy-You-d-Be-Sleeping-at-Night-Right-Now). The letter itself is not public.
-- Bloomberg News: [8 Apr 2020](https://www.bloomberg.com/news/articles/2020-04-08/taleb-advised-universa-tail-risk-fund-returned-3-600-in-march) (the client letter; behind a paywall, read in a reprint); [9 Apr 2020 in the Los Angeles Times](https://www.latimes.com/business/story/2020-04-09/calpers-forfeited-a-1-billion-payday-by-scrapping-market-hedge) (CalPERS); [21 May 2020, reprint](https://www.fa-mag.com/news/black-swan-author-spars-with-quant-legend-over-tail-risk-hedges-55887.html); [3 Apr 2023](https://www.bloomberg.com/news/articles/2023-04-03/black-swans-angry-hedge-funds-and-how-to-make-a-3-612-return), read in an archived reprint; Bloomberg Markets, 6 Oct 2011, [reprint](https://www.investmentnews.com/black-swan-manager-returning-23-anticipating-bear-market-39390).
-- Aaron Brown, Bloomberg Opinion: [29 May 2020, reprint](https://www.wealthmanagement.com/alternative-investments/those-astronomical-returns-aren-t-what-they-seem); [26 May 2020, reprint](https://uk.finance.yahoo.com/news/taleb-asness-black-swan-spat-131503756.html).
-- Julie Segal, [Institutional Investor, 22 Sep 2020](https://www.institutionalinvestor.com/article/b1nhg4w9k5hjp0/Nassim-Taleb-and-Universa-Versus-the-World).
-- Ilmanen, Thapar, Tummala and Villalon, ["Tail Risk Hedging: Contrasting Put and Trend Strategies"](https://www.aqr.com/-/media/AQR/Documents/Journal-Articles/Journal-of-Systematic-Investing-Vol-1-Issue-1--Tail-Risk-Hedging-AQR.pdf?sc_lang=en), *Journal of Systematic Investing*, 2021.
-- Fortune: [25 Sep 2013](https://fortune.com/2013/09/25/waiting-for-the-next-stock-market-crash/); [13 Jun 2023](https://fortune.com/2023/06/13/chaos-kings-book-nassim-taleb-black-swan-spitznagel-scott-patterson/); [1 Apr 2025](https://fortune.com/2025/04/01/black-swan-investor-mark-spitznagel-stock-market-outlook-euphoric-high-largest-bubble-bursting-crash/). [Yahoo Finance, 7 Sep 2021](https://news.yahoo.com/mark-spitznagel-univesa-cio-on-risk-mitigation-204157461.html). Hedgeweek, citing Reuters: [13 May 2025](https://hedgeweek.com/news/black-swan-hedge-fund-universa-up-100-amid-april-volatility-says-allocator) and [24 Sep 2025](https://hedgeweek.com/news/universa-flags-20-us-stock-surge-followed-by-historic-crash). Wall Street Journal, [13 Jul 2007](https://www.wsj.com/articles/SB118429436433665637) and [28 Aug 2015](https://www.wsj.com/articles/nassim-talebs-black-swan-fund-made-1-billion-this-week-1440793953), opening paragraphs only.
-- Prices: Yahoo Finance daily bars for the S&P 500 and the VIX, stored with this note.
-- **How the model numbers were made.** Every option value is a Black-Scholes value computed for this note (interest rate 1%, no dividends, index and VIX closes). Implied volatility for a far strike is the VIX plus half a point for each 1% that the strike is below the index, and the VIX alone once the index is at or under the strike. This is an assumption, checked only against the documented trade of 2010, whose strike was less than 10% below the index. Strikes are 25% below the close on the purchase day, rounded to the nearest 5 points, and each put has 122 days to run. Yearly results add six rolls, each in percent of the index on its purchase day. The model was recomputed independently in review, with allowances of zero, a quarter, a half, three quarters and one point; the text says where the answer changes. These are not traded prices and not the positions or results of any firm.
-- **Not verified:** the yearly results of the Empirica fund; the firm's results for 2022 to 2024 and for 2025 as a whole; the content of the January 2026 client letter; the year of the firm's move to Miami.
+> [!more] Sources, and what was not opened
+> **New in this edition, primary.** CalPERS transcripts of [18 March](https://www.calpers.ca.gov/docs/board-agendas/202003/full/transcript-boa_a.pdf) and [20 April 2020](https://www.calpers.ca.gov/docs/board-agendas/202004/invest/transcript-ic_a.pdf). Universa papers from its website, most of them read in the Internet Archive: January 2015, the four parts of *Safe Haven Investing* (2017 and 2018), November 2022 and [August 2025](https://web.archive.org/web/20250815213635/https://www.universa.net/UniversaResearch_TotalPortfolioApproach_202508.pdf). The firm's letters to its clients are used only as far as the press reported them. The [methodology](https://cdn.cboe.com/api/global/us_indices/governance/PPUT_Methodology.pdf) of Cboe's PPUT index.
+>
+> **Kept from the first edition.** The [Form ADV](https://reports.adviserinfo.sec.gov/reports/ADV/146052/PDF/146052.pdf) of 31 March 2026; the publisher's samples of [The Dao of Capital](https://catalogimages.wiley.com/images/db/pdf/9781118347034.excerpt.pdf) and [Safe Haven](https://catalogimages.wiley.com/images/db/pdf/9781119401797.excerpt.pdf); the press reports linked in the text; the [Universa note](https://www.universa.net/UniversaResearch_SafeHaven_AmorFati.pdf) of January 2019.
+>
+> **Data.** Damodaran (yearly returns since 1928); Yahoo Finance (S&P 500 daily since 1927, with dividends since 1988, VIX, SPY); Cboe (PPUT and the VIX tail index); Shiller (dividends); Federal Reserve (bill rates). All to November or 24 December 2026.
+>
+> **Not opened.** The letters of 2020 and 2023 themselves; the later chapters of *Safe Haven*; the Wall Street Journal beyond its first paragraphs; Edesess's article; Brown's column of April 2023. The Bloomberg report of 8 April 2020 was read in a reprint for the first edition and could not be opened again. The yearly results that circulate for Empirica could not be traced to a source.
+>
+> Related: [Ed Thorp](/research/ed-thorp) on betting less than everything, [Karen Bruton](/research/karen-bruton) on the seller's side of the same options, [Michael Burry](/research/michael-burry) on paying for years before a payoff, and the [options primer](/research/options-primer).
