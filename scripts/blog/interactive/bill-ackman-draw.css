@@ -1,0 +1,16 @@
+.bad { display: grid; gap: 14px; }
+.bad-chips { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.bad-chips button { min-width: 44px; min-height: 40px; border: 1px solid var(--line); border-radius: 999px; background: transparent; color: var(--ink); font: 600 15px/1 inherit; font-family: inherit; cursor: pointer; }
+.bad-chips button[aria-pressed="true"] { background: var(--note, var(--accent)); border-color: transparent; color: var(--page); }
+.bad-lab { font-size: 14px; color: var(--ink2); margin-left: 6px; }
+.bad-stat { display: grid; grid-template-columns: 1fr 1.35fr 1.5fr; gap: 14px; }
+.bad-stat b { display: block; font-size: 24px; line-height: 1.2; font-variant-numeric: tabular-nums; }
+.bad-stat span { font-size: 13.5px; line-height: 1.35; color: var(--ink2); display: block; }
+.bad-plot { position: relative; height: 240px; }
+.bad-plot canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+.bad-one { display: flex; gap: 16px; align-items: flex-start; }
+.bad-go { flex: none; min-height: 44px; padding: 0 18px; border: 0; border-radius: 999px; background: var(--ink); color: var(--page); font: inherit; font-weight: 600; font-size: 15px; cursor: pointer; }
+.bad-say { margin: 0; font-size: 14.5px; line-height: 1.45; min-height: 5.8em; }
+.bad-say span { color: var(--ink2); }
+.bad button:focus-visible { outline: 2px solid var(--note, var(--accent)); outline-offset: 2px; }
+@media (max-width: 600px) { .bad-stat { grid-template-columns: 1fr 1.5fr; } .bad-stat div:last-child { grid-column: 1 / -1; } .bad-stat b { font-size: 21px; } .bad-plot { height: 210px; } .bad-one { flex-direction: column; gap: 10px; } .bad-lab { flex-basis: 100%; margin-left: 0; } }

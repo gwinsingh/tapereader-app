@@ -1,0 +1,20 @@
+// Ten shares or fifty, drawn at random from the S&P 500 of 31 Dec 2015, equal sums, never touched, to 24 Dec 2026.
+const fs=require('fs');const M=JSON.parse(fs.readFileSync(__dirname+'/data/members.json'));const names=Object.keys(M.g),G=names.map(s=>M.g[s]),T=M.mon.length-1,N=names.length;
+let sd=20261226;const rnd=()=>{sd|=0;sd=sd+0x6D2B79F5|0;let t=Math.imul(sd^sd>>>15,1|sd);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296};
+const pick=n=>{const s=new Set();while(s.size<n)s.add(Math.floor(rnd()*N));return[...s]};
+const yrs=T/12*1,pa=x=>((Math.pow(x,1/(10.98))-1)*100);const q=(a,p)=>a[Math.min(a.length-1,Math.floor(p*a.length))];
+const fin=G.map(g=>g[T]),mean=fin.reduce((a,b)=>a+b)/N,spy=M.spy[T];const med=[...fin].sort((a,b)=>a-b)[N>>1];
+console.log('N',N,'list average',mean.toFixed(2),pa(mean).toFixed(1),'median share',med.toFixed(2),pa(med).toFixed(1),'SPY',spy.toFixed(2),pa(spy).toFixed(1),'shares ahead of SPY',fin.filter(x=>x>spy).length,'lost',fin.filter(x=>x<1).length,'lost half',fin.filter(x=>x<.5).length);
+const srt=[...fin].sort((a,b)=>b-a);const tot=fin.reduce((a,b)=>a+b-1,0);for(const k of [1,5,10,25,50])console.log('best',k,'made',(srt.slice(0,k).reduce((a,b)=>a+b-1,0)/tot*100).toFixed(0)+'% of all gains');
+const noNV=(fin.reduce((a,b)=>a+b)-srt[0])/(N-1);console.log('average without the best share',noNV.toFixed(2),pa(noNV).toFixed(1));
+const R=40000,out={};
+for(const n of [1,2,3,4,5,6,8,10,12,15,20,25,30,40,50,75,100,200]){const a=[],dd=[];for(let r=0;r<R;r++){const p=pick(n);let v=0;for(const i of p)v+=fin[i];a.push(v/n)}a.sort((x,y)=>x-y);
+ out[n]={p5:q(a,.05),p25:q(a,.25),p50:q(a,.5),p75:q(a,.75),p95:q(a,.95),beat:a.filter(x=>x>spy).length/R,beatMean:a.filter(x=>x>mean).length/R,half:a.filter(x=>x<spy/2).length/R,lose:a.filter(x=>x<1).length/R};
+ const o=out[n];console.log(String(n).padStart(3),[o.p5,o.p25,o.p50,o.p75,o.p95].map(x=>x.toFixed(2)+' ('+pa(x).toFixed(1)+')').join('  '),'beat SPY',(o.beat*100).toFixed(0)+'%','beat avg',(o.beatMean*100).toFixed(0)+'%','under half of SPY',(o.half*100).toFixed(1)+'%','lost',(o.lose*100).toFixed(1)+'%')}
+// robustness: without the single best share in the list
+{const i0=fin.indexOf(srt[0]);for(const n of[5,10,20,50]){let c=0;const a=[];for(let r=0;r<20000;r++){const p=pick(n+1).filter(i=>i!==i0).slice(0,n);let v=0;for(const i of p)v+=fin[i];a.push(v/n)}a.sort((x,y)=>x-y);console.log('without',names[i0],n,q(a,.05).toFixed(2),q(a,.5).toFixed(2),q(a,.95).toFixed(2),'beat SPY',(a.filter(x=>x>spy).length/200).toFixed(0)+'%')}}
+// one calendar year: gap between n random shares and the average of the list
+const E=[0];for(let i=1;i<=T;i++)if(M.mon[i].endsWith('-12'))E.push(i);const sdv=a=>{const m=a.reduce((x,y)=>x+y)/a.length;return Math.sqrt(a.reduce((x,y)=>x+(y-m)**2,0)/a.length)};
+for(const n of[1,5,10,20,50]){const gaps=[],yrsd=[];for(let y=1;y<E.length;y++){const alive=[];G.forEach((g,i)=>{if(g[E[y-1]]>0&&!(M.end[names[i]]&&M.end[names[i]]<=M.mon[E[y-1]]))alive.push(g[E[y]]/g[E[y-1]]-1)});const m=alive.reduce((a,b)=>a+b)/alive.length;const a=[];for(let r=0;r<4000;r++){const s=new Set();while(s.size<n)s.add(Math.floor(rnd()*alive.length));let v=0;for(const i of s)v+=alive[i];a.push((v/n-m)*100)}gaps.push(...a);yrsd.push([M.mon[E[y]].slice(0,4),+(m*100).toFixed(1),+sdv(a).toFixed(1),alive.length])}const s=[...gaps].sort((a,b)=>a-b);console.log('one-year gap, n =',n,'sd',sdv(gaps).toFixed(1),'5-95%',q(s,.05).toFixed(1),q(s,.95).toFixed(1),n==10?JSON.stringify(yrsd):'');if(n==10)console.log('  share of years with a gap beyond 20 points',(gaps.filter(g=>Math.abs(g)>=20).length/gaps.length*100).toFixed(1)+'%')}
+const F=[9.6,40.4,-20.5,-13.5,-4,-.7,58.1,70.2,26.9,-8.8,26.7,10.2,20.9],P=[32.4,13.7,1.4,12,21.8,-4.4,31.5,18.4,28.7,-18.1,26.3,25,17.9];const g=F.map((x,i)=>x-P[i]);console.log('PSH gaps',g.map(x=>x.toFixed(1)).join(' '),'sd',sdv(g).toFixed(1),'beyond 20:',g.filter(x=>Math.abs(x)>=20).length,'of',g.length);
+fs.writeFileSync(__dirname+'/data/draws.json',JSON.stringify(out));

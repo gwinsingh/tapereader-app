@@ -30,7 +30,7 @@ const iso = (t) => new Date(t * 1000).toISOString().slice(0, 10);
 
 function httpGet(url) {
   return new Promise((resolve, reject) => {
-    const req = https.get(url, { headers: { "User-Agent": "Mozilla/5.0 (research-notes chart helper)", Accept: "application/json" }, timeout: 30000 }, (res) => {
+    const req = https.get(url, { headers: { "User-Agent": "research-notes helper", Accept: "application/json" }, timeout: 30000 }, (res) => {
       let body = "";
       res.setEncoding("utf8");
       res.on("data", (c) => (body += c));
@@ -46,7 +46,7 @@ async function getJson(url, fresh) {
   if (!fresh && fs.existsSync(f) && Date.now() - fs.statSync(f).mtimeMs < 12 * 3600e3) return JSON.parse(fs.readFileSync(f, "utf8"));
   let body;
   try { body = await httpGet(url); } catch (e) {
-    try { body = execFileSync("curl", ["-s", "--max-time", "30", "-A", "Mozilla/5.0", url], { encoding: "utf8", maxBuffer: 64e6 }); } catch (e2) { throw new Error(`download failed (${e.message}): ${url}`); }
+    try { body = execFileSync("curl", ["-s", "--max-time", "30", "-A", "research-notes helper", url], { encoding: "utf8", maxBuffer: 64e6 }); } catch (e2) { throw new Error(`download failed (${e.message}): ${url}`); }
   }
   const j = JSON.parse(body);
   if (!j.chart || j.chart.error || !j.chart.result) throw new Error(`Yahoo: ${j.chart && j.chart.error ? j.chart.error.description : "no result"} (${url})`);

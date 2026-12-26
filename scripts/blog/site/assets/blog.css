@@ -249,7 +249,7 @@ table.t th:last-child, table.t td:last-child { padding-right: 0; }
 .sw.ln { height: 2px; width: 16px; border-radius: 1px; }
 .s1 { background: var(--s1); } .s2 { background: var(--s2); } .s3 { background: var(--s3); } .s4 { background: var(--s4); }
 .s5 { background: var(--s5); } .s6 { background: var(--s6); } .s7 { background: var(--s7); } .s8 { background: var(--s8); }
-.neg { background: var(--neg); }
+i.neg { background: var(--neg); }
 .s9 { background: var(--muted); }
 
 .chart .plot { position: relative; height: var(--h, 250px); margin-top: 16px; }
