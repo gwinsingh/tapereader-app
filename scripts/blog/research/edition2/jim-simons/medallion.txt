@@ -1,0 +1,17 @@
+gross avg, sd [ '66.0', '31.8' ] net [ '39.1', '20.4' ]
+profit $m total 104529 1988-99 2373 2000-09 38345 2010-18 63811 share before 2000 2.3
+gross 15.0, 0.0, 76.7, 54.8, 47.3, 54.1, 93.5, 52.8, 44.4, 31.5, 57.1, 35.6, 128.1, 56.6, 51.1, 44.1, 49.5, 57.7, 84.1, 136.6, 152.1, 74.6, 57.5, 71.1, 56.8, 88.8, 75.0, 69.3, 68.6, 85.4, 76.4
+2002 2009 avg gross 81.2 avg profit 4.22bn
+2010 2018 avg gross 72.1 avg profit 7.09bn
+1988 1999 avg gross 46.9 avg profit 0.20bn
+2008 profit per order if all 129m orders were Medallion's: $ 61
+2000-13 profit 65756 options 34.2bn share 52%
+50.75% even edge 0.015 sd 1.00 trades 17774
+45% 2R edge 0.350 sd 1.49 trades 73
+40% 2R edge 0.200 sd 1.47 trades 216
+50% 1.1R edge 0.050 sd 1.05 trades 1764
+45% 1.5R edge 0.125 sd 1.24 trades 396
+48% 1.2R edge 0.056 sd 1.10 trades 1541
+52% 1R edge 0.040 sd 1.00 trades 2496
+RIEF Aug 2005-Dec 2020 32947 index 41028
+minutes for 17,776 trades at 100,000 in a 390-minute day 69 ; years at 2 trades a day, 250 days 35.6

@@ -1,0 +1,57 @@
+=== top 500
+days 2740 2016-02-03 2026-12-24 bets 1369733 right 691947 50.517% splits undone 220
+z if bets were independent 12.1  t with days as the unit 3.2
+average move when right 1.453% when wrong 1.468%
+year   bets  right%   per $ of positions, hundredths of 1%: close-close  t  | overnight | next day open-close  t
+2016   115481  50.78    2.40   0.7 |   0.19   0.1 |   2.20   0.8   sd/day 55  equal bets 1.14 0.6
+2017   125468  50.57    1.59   0.6 |  -0.77  -0.6 |   2.49   1.1   sd/day 40  equal bets 1.11 1.0
+2018   125475  50.78    3.75   1.2 |  -1.86  -0.8 |   5.68   2.2   sd/day 48  equal bets 1.87 1.4
+2019   125968  50.64   -1.81  -0.7 |  -2.22  -1.4 |   0.39   0.2   sd/day 44  equal bets 0.55 0.4
+2020   126468  49.99  -14.18  -2.0 | -23.01  -4.1 |   7.99   1.5   sd/day 114  equal bets -4.07 -1.0
+2021   125963  51.01    5.47   0.6 | -14.34  -1.8 |  17.95   2.7   sd/day 142  equal bets 4.58 1.4
+2022   125472  49.69   -6.84  -1.0 |   0.41   0.1 |  -7.40  -1.3   sd/day 108  equal bets -3.98 -1.1
+2023   124977  50.78    4.13   0.8 |  -1.53  -0.4 |   5.61   1.4   sd/day 79  equal bets 1.76 0.9
+2024   125989  50.56   -0.28  -0.1 |  -4.26  -0.7 |   2.94   0.9   sd/day 75  equal bets 1.15 0.7
+2025   124986  50.44    0.12   0.0 |  -0.35  -0.1 |   0.43   0.1   sd/day 91  equal bets 2.10 0.7
+2026   123486  50.46    2.64   0.3 |   7.06   1.1 |  -4.13  -0.7   sd/day 133  equal bets 1.88 0.4
+all   1369733  50.52   -0.31  -0.2 |  -3.76  -2.7 |   3.13   2.3   sd/day 91  equal bets 0.73 0.9
+break-even round trip (hundredths of 1% per $ of position, all positions replaced every day): -0.31
+worst days 2021-01-27 -1222; 2024-05-14 -679; 2020-03-18 -464; 2025-01-15 -460; 2020-12-22 -435 best 2020-03-19 483; 2026-11-23 563; 2026-07-30 601; 2023-05-05 647; 2021-01-28 905
+=== top 200
+days 2740 2016-02-03 2026-12-24 bets 547930 right 276499 50.462% splits undone 98
+z if bets were independent 6.8  t with days as the unit 2.6
+average move when right 1.476% when wrong 1.490%
+year   bets  right%   per $ of positions, hundredths of 1%: close-close  t  | overnight | next day open-close  t
+2016    46193  50.72    3.65   1.0 |   0.57   0.3 |   3.09   1.0   sd/day 54  equal bets 1.45 0.8
+2017    50192  50.51    0.79   0.3 |  -2.50  -1.4 |   3.29   1.4   sd/day 44  equal bets 0.64 0.5
+2018    50186  51.06    1.96   0.4 |  -4.81  -1.1 |   6.74   1.9   sd/day 72  equal bets 2.61 1.7
+2019    50387  50.80   -2.54  -0.8 |  -2.53  -1.3 |  -0.11  -0.0   sd/day 53  equal bets 0.72 0.5
+2020    50593  50.05   -7.25  -0.9 | -26.59  -3.9 |  18.69   3.0   sd/day 133  equal bets -1.45 -0.4
+2021    50395  51.22   -5.23  -0.4 | -18.92  -1.5 |  12.84   1.5   sd/day 214  equal bets 4.04 1.1
+2022    50197  49.43   -9.70  -1.3 |  -1.96  -0.5 |  -8.00  -1.2   sd/day 117  equal bets -4.28 -1.0
+2023    49993  50.33    5.07   0.9 |   2.29   0.5 |   3.92   0.8   sd/day 85  equal bets 1.78 0.9
+2024    50398  50.59    5.96   1.0 |  -1.72  -0.4 |   8.10   1.6   sd/day 95  equal bets 1.53 0.7
+2025    49997  50.08    0.96   0.1 |   0.30   0.1 |   0.51   0.1   sd/day 120  equal bets 0.25 0.1
+2026    49399  50.32    2.35   0.3 |   8.29   1.1 |  -5.72  -0.8   sd/day 148  equal bets 0.30 0.1
+all    547930  50.46   -0.40  -0.2 |  -4.40  -2.5 |   3.98   2.4   sd/day 114  equal bets 0.68 0.7
+break-even round trip (hundredths of 1% per $ of position, all positions replaced every day): -0.40
+worst days 2021-01-27 -2229; 2025-01-15 -750; 2021-06-02 -511; 2020-03-18 -485; 2021-01-26 -479 best 2026-11-23 608; 2026-07-30 625; 2024-06-07 650; 2025-01-14 651; 2021-01-28 1406
+=== top 1000
+days 2740 2016-02-03 2026-12-24 bets 2739075 right 1380961 50.417% splits undone 418
+z if bets were independent 13.8  t with days as the unit 2.9
+average move when right 1.498% when wrong 1.511%
+year   bets  right%   per $ of positions, hundredths of 1%: close-close  t  | overnight | next day open-close  t
+2016   230934  50.50    3.79   1.0 |   0.84   0.4 |   2.98   1.0   sd/day 57  equal bets 1.19 0.6
+2017   250917  50.30   -0.42  -0.2 |  -1.16  -1.1 |   0.82   0.4   sd/day 34  equal bets 0.49 0.5
+2018   250926  50.47    2.76   1.1 |  -0.34  -0.2 |   3.26   1.5   sd/day 40  equal bets 1.28 1.0
+2019   251924  50.53   -1.35  -0.5 |  -1.42  -1.0 |   0.02   0.0   sd/day 40  equal bets 0.28 0.2
+2020   252913  49.86  -10.83  -1.6 | -16.29  -3.4 |   4.75   0.9   sd/day 107  equal bets -3.89 -1.0
+2021   251783  50.71    7.20   1.1 |  -8.21  -1.6 |  14.19   2.5   sd/day 108  equal bets 3.45 1.2
+2022   250900  49.86   -6.14  -1.0 |   1.51   0.5 |  -7.55  -1.4   sd/day 95  equal bets -2.83 -0.9
+2023   249941  50.72    4.43   1.2 |   0.39   0.1 |   4.67   1.5   sd/day 59  equal bets 1.32 0.8
+2024   251949  50.60    0.59   0.2 |  -1.32  -0.4 |   1.48   0.5   sd/day 56  equal bets 1.12 0.7
+2025   249951  50.41    0.51   0.1 |  -0.47  -0.2 |   0.80   0.2   sd/day 77  equal bets 2.28 0.9
+2026   246937  50.65    3.83   0.5 |   7.53   1.4 |  -3.57  -0.6   sd/day 114  equal bets 2.40 0.6
+all   2739075  50.42    0.36   0.2 |  -1.77  -1.7 |   1.99   1.7   sd/day 77  equal bets 0.63 0.8
+break-even round trip (hundredths of 1% per $ of position, all positions replaced every day): 0.36
+worst days 2021-01-27 -773; 2020-03-09 -492; 2020-03-18 -448; 2025-12-31 -368; 2022-03-16 -363 best 2026-11-04 390; 2020-03-19 483; 2026-11-23 498; 2026-07-30 510; 2021-01-28 687
