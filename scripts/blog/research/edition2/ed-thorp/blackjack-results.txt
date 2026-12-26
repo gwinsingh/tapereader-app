@@ -1,0 +1,25 @@
+40000000 rounds, reshuffle under 10 cards, 21s; flat bet 0.903% ± 0.018, spread of one round 1.134; first round of a fresh deck 0.070% ± 0.052 (Thorp 1961: −0.21%); reshuffles inside a round 2173
+tens 0.0%  share of rounds 0.09%  edge 2.50%  ± 0.50  spread 0.97
+tens 7.5%  share of rounds 0.27%  edge -1.52%  ± 0.30  spread 0.97
+tens 10.0%  share of rounds 0.50%  edge -1.89%  ± 0.22  spread 0.98
+tens 12.5%  share of rounds 0.44%  edge -2.69%  ± 0.24  spread 0.99
+tens 15.0%  share of rounds 0.88%  edge -2.34%  ± 0.17  spread 1.02
+tens 17.5%  share of rounds 1.60%  edge -2.68%  ± 0.13  spread 1.07
+tens 20.0%  share of rounds 3.02%  edge -1.83%  ± 0.10  spread 1.09
+tens 22.5%  share of rounds 4.20%  edge -1.69%  ± 0.09  spread 1.11
+tens 25.0%  share of rounds 7.24%  edge -1.28%  ± 0.07  spread 1.12
+tens 27.5%  share of rounds 13.28%  edge -0.49%  ± 0.05  spread 1.14
+tens 30.0%  share of rounds 28.70%  edge 0.19%  ± 0.03  spread 1.14
+tens 32.5%  share of rounds 17.26%  edge 1.12%  ± 0.04  spread 1.15
+tens 35.0%  share of rounds 8.49%  edge 2.37%  ± 0.06  spread 1.15
+tens 37.5%  share of rounds 5.65%  edge 3.92%  ± 0.08  spread 1.15
+tens 40.0%  share of rounds 3.37%  edge 5.26%  ± 0.10  spread 1.14
+tens 42.5%  share of rounds 1.78%  edge 6.48%  ± 0.14  spread 1.14
+tens 45.0%  share of rounds 1.36%  edge 8.00%  ± 0.16  spread 1.15
+tens 47.5%  share of rounds 0.51%  edge 8.70%  ± 0.26  spread 1.16
+tens 50.0%  share of rounds 0.72%  edge 10.90%  ± 0.21  spread 1.15
+tens 52.5%  share of rounds 0.13%  edge 11.37%  ± 0.50  spread 1.14
+tens 55.0%  share of rounds 0.21%  edge 12.73%  ± 0.39  spread 1.13
+tens 57.5%  share of rounds 0.10%  edge 13.65%  ± 0.56  spread 1.13
+tens 60.0%  share of rounds 0.08%  edge 14.36%  ± 0.62  spread 1.13
+edge above zero in 68.5% of rounds, above 4% in 8.3% (Thorp 1961: "almost half", "about a tenth")

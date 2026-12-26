@@ -1,0 +1,2 @@
+{"hour":125,"cut":10,"lucky":1,"mean":50,"sd":9277,"p5":-9967,"p50":-2810,"p95":18837,"lose":61.2,"below11":87.3,"broke":7.7,"half":60.1,"avgBet":111,"above50":36.8}
+no edge, won 11,000 or more: 12.7% ahead 38.8

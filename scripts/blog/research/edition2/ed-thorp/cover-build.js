@@ -1,0 +1,4 @@
+// node cover-build.js <paths.json> : puts the first 200 simulated trips (in hundreds of dollars, every second point; a player who ran out of money stays where he stopped) into interactive/ed-thorp-cover.js
+const fs = require("fs"), path = require("path"), P = JSON.parse(fs.readFileSync(process.argv[2])).slice(0, 200).map(p => { const L = 80, q = []; for (let k = 0; k <= 40; k++) q.push(Math.round(p[Math.min(p.length - 1, Math.round(k * L / 40))] / 100)); return q; });
+console.log(P.length, "paths, losers", P.filter(p => p[40] < 0).length, "top", Math.max(...P.map(p => p[40])), "max", Math.max(...P.flat()), "min", Math.min(...P.flat()));
+fs.writeFileSync(path.join(__dirname, "../../../interactive/ed-thorp-cover.js"), fs.readFileSync(path.join(__dirname, "cover.src.js"), "utf8").replace("/*PATHS*/[]", JSON.stringify(P)));

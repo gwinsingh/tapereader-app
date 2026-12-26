@@ -1,0 +1,3 @@
+.edt-k1, .edt-k2, .edt-k3 { display: inline-block; width: 14px; height: 4px; border-radius: 2px; margin-right: 7px; vertical-align: 4px; background: var(--s1); } .edt-k2 { background: var(--s2); } .edt-k3 { background: var(--note, var(--accent)); }
+.edt-pic + .islide { margin-top: 10px; }
+@media (max-width: 760px) { [data-custom="ed-thorp-hedge"] .edt-n b { font-size: 19px; white-space: nowrap; } }

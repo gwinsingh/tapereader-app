@@ -1,0 +1,18 @@
+log 50, all real: straight from the log 2.06% (shrinks for 3%) | half of it 2.04% (shrinks for 0%) | shortened 1.89% (shrinks for 2%) | shortened, then halved 1.66% (shrinks for 0%) | 1% 0.36% (shrinks for 0%)
+log 50, half real, half empty: straight from the log 0.80% (shrinks for 25%) | half of it 0.96% (shrinks for 23%) | shortened 0.84% (shrinks for 24%) | shortened, then halved 0.81% (shrinks for 23%) | 1% 0.18% (shrinks for 23%)
+log 50, one in five real: straight from the log 0.04% (shrinks for 38%) | half of it 0.31% (shrinks for 37%) | shortened 0.21% (shrinks for 38%) | shortened, then halved 0.29% (shrinks for 37%) | 1% 0.07% (shrinks for 37%)
+log 50, one in five real, best log of 5 kept: straight from the log 0.16% (shrinks for 48%) | half of it 1.08% (shrinks for 45%) | shortened 0.65% (shrinks for 47%) | shortened, then halved 1.03% (shrinks for 45%) | 1% 0.20% (shrinks for 45%)
+log 50, all empty: straight from the log -0.47% (shrinks for 47%) | half of it -0.12% (shrinks for 47%) | shortened -0.21% (shrinks for 47%) | shortened, then halved -0.05% (shrinks for 47%) | 1% -0.01% (shrinks for 47%)
+log 100, all real: straight from the log 2.50% (shrinks for 1%) | half of it 2.15% (shrinks for 0%) | shortened 2.36% (shrinks for 0%) | shortened, then halved 1.89% (shrinks for 0%) | 1% 0.38% (shrinks for 0%)
+log 100, half real, half empty: straight from the log 1.13% (shrinks for 25%) | half of it 1.04% (shrinks for 25%) | shortened 1.13% (shrinks for 25%) | shortened, then halved 0.93% (shrinks for 25%) | 1% 0.19% (shrinks for 25%)
+log 100, one in five real: straight from the log 0.32% (shrinks for 40%) | half of it 0.38% (shrinks for 40%) | shortened 0.39% (shrinks for 40%) | shortened, then halved 0.35% (shrinks for 40%) | 1% 0.07% (shrinks for 40%)
+log 100, one in five real, best log of 5 kept: straight from the log 1.20% (shrinks for 38%) | half of it 1.38% (shrinks for 37%) | shortened 1.36% (shrinks for 38%) | shortened, then halved 1.30% (shrinks for 37%) | 1% 0.23% (shrinks for 37%)
+log 100, all empty: straight from the log -0.24% (shrinks for 50%) | half of it -0.06% (shrinks for 50%) | shortened -0.11% (shrinks for 50%) | shortened, then halved -0.03% (shrinks for 50%) | 1% -0.01% (shrinks for 50%)
+log 250, all real: straight from the log 2.80% (shrinks for 0%) | half of it 2.23% (shrinks for 0%) | shortened 2.76% (shrinks for 0%) | shortened, then halved 2.12% (shrinks for 0%) | 1% 0.38% (shrinks for 0%)
+log 250, half real, half empty: straight from the log 1.35% (shrinks for 25%) | half of it 1.10% (shrinks for 25%) | shortened 1.35% (shrinks for 25%) | shortened, then halved 1.05% (shrinks for 25%) | 1% 0.19% (shrinks for 25%)
+log 250, one in five real: straight from the log 0.48% (shrinks for 40%) | half of it 0.42% (shrinks for 40%) | shortened 0.51% (shrinks for 40%) | shortened, then halved 0.41% (shrinks for 40%) | 1% 0.07% (shrinks for 40%)
+log 250, one in five real, best log of 5 kept: straight from the log 1.75% (shrinks for 32%) | half of it 1.54% (shrinks for 32%) | shortened 1.80% (shrinks for 32%) | shortened, then halved 1.48% (shrinks for 32%) | 1% 0.25% (shrinks for 32%)
+log 250, all empty: straight from the log -0.09% (shrinks for 49%) | half of it -0.02% (shrinks for 49%) | shortened -0.04% (shrinks for 49%) | shortened, then halved -0.01% (shrinks for 49%) | 1% -0.01% (shrinks for 49%)
+log 50: best constant multiple 0.76
+log 100: best constant multiple 0.86
+log 250: best constant multiple 0.94

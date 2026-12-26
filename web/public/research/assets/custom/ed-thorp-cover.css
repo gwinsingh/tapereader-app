@@ -1,0 +1,9 @@
+/* shared by the four figures of this note (edt-) */
+.edt-read { margin: 0 0 6px; } .edt-read p { margin: 0; font: 400 16px/1.5 var(--sans); color: var(--ink2); font-variant-numeric: tabular-nums; } .edt-read b { color: var(--ink); }
+.edt-top { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px 18px; margin-bottom: 14px; } .edt-n b { display: block; font: 700 30px/1.1 var(--sans); letter-spacing: -0.02em; color: var(--ink); font-variant-numeric: tabular-nums; } .edt-n span { display: block; margin-top: 4px; font: 500 14px/1.35 var(--sans); color: var(--ink2); } .edt-n.edt-hot b { color: var(--note, var(--accent)); }
+.edt-pic { position: relative; height: 320px; } .edt-pic canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.edt-say { margin: 10px 0 6px; font: 400 16.5px/1.5 var(--sans); color: var(--ink); min-height: 50px; }
+.edt-btn { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0 4px; } .edt-btn .ibtn { min-height: 44px; padding: 0 15px; font-size: 14.5px; } .edt-btn .ibtn[aria-pressed="true"] { border-color: var(--note, var(--accent)); box-shadow: inset 0 0 0 1px var(--note, var(--accent)); color: var(--note, var(--accent)); }
+.edt-dials { display: grid; grid-template-columns: 1fr 1fr; gap: 8px 30px; margin-top: 12px; } .edt-dials .islide { font-size: 15px; } .edt-dials .islide output { font-size: 16px; }
+.edt-mod :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+@media (max-width: 760px) { .edt-top { gap: 10px 12px; } .edt-n b { font-size: 24px; } .edt-n span { font-size: 13.5px; } .edt-pic { height: 270px; } .edt-say { min-height: 76px; } .edt-dials { grid-template-columns: 1fr; gap: 4px; } }

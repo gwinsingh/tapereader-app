@@ -1,0 +1,11 @@
+winners: spread / average 0.90  losers: 0.40  payoff 1.49  win 0.402
+share of logs, average below -0.4, -0.4 to -0.3 … above +0.4: 0.2 1.4 6.8 16.9 25.9 24.8 15.1 6.4 2.0 0.6
+positive 48.9  at least +0.10R 24.1  +0.20R 9.0 log 95%: -0.28 to 0.30
+best of 1: middle -0.01R, positive 48.3%, at least +0.10R 24%, at least +0.20R 9%
+best of 3: middle 0.12R, positive 86.4%, at least +0.10R 56%, at least +0.20R 25%
+best of 5: middle 0.17R, positive 96.6%, at least +0.10R 75%, at least +0.20R 38%
+best of 10: middle 0.23R, positive 99.9%, at least +0.10R 94%, at least +0.20R 61%
+true edge +0.1R, spread 1.46: 824 trades
+true edge +0.2R, spread 1.46: 206 trades
+true edge +0.3R, spread 1.46: 92 trades
+true edge +0.4R, spread 1.46: 52 trades
