@@ -1,0 +1,12 @@
+// node chance.js <folder with French's files> : what chance alone would give (written by the reviewer)
+// 1. Starting CAPE against later returns when the price does NOT care about value: real price, dividend and profit changes of Shiller's months are drawn again in blocks of 12 (or 60) months.
+const M=require("./horizon.js"),fs=require("fs");let s=11;const rnd=()=>{s=(s*1664525+1013904223)>>>0;return s/4294967296};
+const X=M.filter(x=>x.e!=null&&x.cpi).map(x=>({p:Math.log(x.p/x.cpi),t:Math.log(x.tr),e:Math.log(x.e/x.cpi)})),N=X.length-1,d=X.slice(1).map((x,i)=>[x.p-X[i].p,x.t-X[i].t,x.e-X[i].e]);
+function r2(P,T,E,h){const c=[];let sum=0;const n=P.length;for(let i=0;i<n;i++){sum+=Math.exp(E[i]);if(i>=120)sum-=Math.exp(E[i-120]);c[i]=i>=119?P[i]-Math.log(sum/120):null}
+ let a=0,b=0,k=0,i;for(i=119;i+12*h<n;i++){a+=c[i];b+=T[i+12*h]-T[i];k++}a/=k;b/=k;let u=0,v=0,w=0;for(i=119;i+12*h<n;i++){const x=c[i]-a,y=T[i+12*h]-T[i]-b;u+=x*y;v+=x*x;w+=y*y}return[u*u/v/w,u<0]}
+console.log("months",N+1,"real data, same sum:",[1,10,20].map(h=>h+"y "+(r2(X.map(x=>x.p),X.map(x=>x.t),X.map(x=>x.e),h)[0]*100).toFixed(0)+"%").join(", "));
+for(const B of [12,60]){const O={1:[],10:[],20:[]};for(let k=0;k<2000;k++){const P=[0],T=[0],E=[Math.log(Math.exp(X[0].e-X[0].p))];while(P.length<=N){const j=Math.floor(rnd()*(N-B));for(let m=0;m<B&&P.length<=N;m++){const q=d[j+m],l=P.length-1;P.push(P[l]+q[0]);T.push(T[l]+q[1]);E.push(E[l]+q[2])}}for(const h of [1,10,20]){const [r,neg]=r2(P,T,E,h);O[h].push(neg?r:-r)}}
+ for(const h of [1,10,20]){const v=O[h].sort((a,b)=>a-b),real=r2(X.map(x=>x.p),X.map(x=>x.t),X.map(x=>x.e),h)[0];console.log("blocks of",B,h+"y: middle",(v[1000]*100).toFixed(0)+"%","95th",(v[1900]*100).toFixed(0)+"%","as high as the real one in",(v.filter(x=>x>=real).length/20).toFixed(0)+"% of rounds")}}
+// 2. HML cut at a date that owes nothing to the outcome: the paper of June 1992
+if(process.argv[2]){const mo=fs.readFileSync(process.argv[2]+"/F-F_Research_Data_Factors_CSV/F-F_Research_Data_Factors.csv","utf8").split(/\r?\n/).filter(l=>/^\d{6},/.test(l)).map(l=>l.split(",").map(Number));
+ for(const [a,b] of [[192701,199206],[199207,202610],[200001,202610],[200701,202610],[192701,202610]]){const v=mo.filter(r=>r[0]>=a&&r[0]<=b).map(r=>r[3]),m=v.reduce((x,y)=>x+y)/v.length,sd=Math.sqrt(v.reduce((x,y)=>x+(y-m)**2,0)/(v.length-1));console.log("HML",a,b,(m*12).toFixed(2),"±",(1.96*12*sd/Math.sqrt(v.length)).toFixed(1))}}

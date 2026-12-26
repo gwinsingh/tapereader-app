@@ -1,688 +1,476 @@
 ---
-title: "Value investing: a primer on buying businesses for less than they are worth"
+title: "Value investing primer: what a share's price already contains"
 date: 2026-11-23
+updated: 2026-12-26
+edition: 2
 order: 5
 tags: [research, primer, investor-styles, value-investing]
 series: investor-styles
 short: Value investing primer
-summary: Value investing means buying a share of a business for well below a careful estimate of its worth, and the record shows the idea is sound while cheap stocks lagged for most of 2007 to 2025 and most stock pickers trail an index.
+summary: A share's price already holds a forecast. This primer values one real company with three dials, shows what 145 years of market prices say about the next year and the next twenty, and measures how cheap shares did against dear ones, before and after 2007.
+hook: Costco reported 26% more profit and its share fell the next day. The forecast was already in the price, and so are about twenty more good years.
+accent: "#3d6b1f"
+accentDark: "#a5cf7c"
+cover: value-investing-primer-cover
+coverAlt: A heap of 756 dots. Each dot is one answer to the question what a Costco share is worth, from $243 to $7,091, depending on growth, years and the return wanted. A vertical line marks the price of $1,052; about three quarters of the dots lie to its left.
 vault: Studies/30 Investor Styles/10 Primers/Value Investing — Primer
 ---
 
-Value investing is the style of buying shares as part-ownership of a business, at a price well below what the business is worth, and holding them for years. [Warren Buffett](/research/warren-buffett) and [Peter Lynch](/research/peter-lynch), both profiled in this series, built their records this way. The one thing worth taking from the style: over long periods a share returns what the business earns, and the price paid decides how much of that the buyer keeps. Everything needed to check both is free and public.
+> [!short]
+> - A share's price already contains a forecast. On 10 December 2026 Costco reported **26% more profit a share than a year before. The next day the share fell 1.6%.** About half of the rise was one-time gains, and the rest had been forecast.
+> - Value depends on three guesses: how fast profit grows, for how long, and what return the buyer wants. **A careful reader gets $451 for one Costco share, a hopeful one $1,784.** The price was $1,052.
+> - A good business can be a poor purchase. Twelve years after 1999 Walmart earned 3.6 times as much a share, and **the share price stood 14% lower**.
+> - What the whole market costs says almost nothing about next year. It has said more about the next twenty, but the evidence is thin: only about six separate spans of twenty years exist, and chance alone can draw a similar picture.
+> - Cheap shares beat dear ones by 5.6 points a year from 1927 to 2006, then **trailed them for fourteen years**. Since the end of 2020 they lead again, by an amount that could be chance. All of this is before trading costs.
+> - What carries over: before asking whether news is good, ask what the price had already assumed.
 
-This primer is the background for those two profiles. It is a study of a style, not advice.
+## Costco's profit rose 26%, and the share fell the next day
 
-## What value investing is
-
-A share is a piece of a business. The price of that piece and its value are different things. The value investor buys only when the price is well below the value.
-
-A trader working from price movement asks where the price is likely to go next. A macro trader asks whether a whole market is priced for the wrong economy (see the [global macro primer](/research/global-macro-primer)). A value investor asks what one business will earn over the next ten years and what that is worth today.
-
-```figure
-{
- "kind": "compare",
- "title": "Three ways to approach the same share",
- "cols": [
-  {
-   "title": "Value investing",
-   "tag": "What is the business worth?",
-   "items": [
-    "Reads company accounts",
-    "Holds for years",
-    "Usually no borrowed money",
-    "Wrong when the business earns less than expected"
-   ]
-  },
-  {
-   "title": "Trading on price",
-   "tag": "Where is the price going next?",
-   "items": [
-    "Reads charts and volume",
-    "Holds for minutes to weeks",
-    "Risk set by a stop price",
-    "Wrong when the price moves against the position"
-   ]
-  },
-  {
-   "title": "Global macro",
-   "tag": "Is the whole market mispriced?",
-   "items": [
-    "Reads central banks, rates and currencies",
-    "Holds for weeks to months",
-    "Borrowed money through futures",
-    "Wrong when timing is off"
-   ]
-  }
- ],
- "note": "General descriptions, not measurements. Many investors mix the three."
-}
-```
-
-## What a share is and where the return comes from
-
-A share (also called a stock) is a fraction of a company. Its owner has a claim on a fraction of the profits. The return from holding it has three parts:
-
-- **Dividends:** cash the company pays out to its owners.
-- **Growth in earnings:** earnings is another word for profit. If profit per share doubles and nothing else changes, the share price doubles.
-- **Change in the multiple:** the multiple is the price divided by yearly earnings, written P/E. If buyers pay 20 times earnings today and 25 times later, the price rises 25% with no change in the business.
-
-The first two come from the business. The third comes from the mood of buyers. John Bogle, the founder of the index fund firm Vanguard, called the first two the investment return and the third the speculative return. By his figures, US stocks returned 9.1% a year from 1900 to 2009: 4.3 points from dividends, 4.5 from earnings growth and 0.3 from the multiple ([Bogle's table, as reported by Ben Carlson](https://awealthofcommonsense.com/2025/06/expected-returns-in-the-stock-market/)).
-
-The same split can be worked out for the S&P 500, an index of 500 large US companies, from year-end data kept by Aswath Damodaran of New York University ([index, earnings and dividends](https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/histimpl.html); [yearly returns](https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/histretSP.html)). The figures below were calculated for this primer from those tables. From 1961 to 2025 the index returned 10.65% a year. Dividends gave 2.82 points, earnings growth 7.12 and the multiple 0.46, as the P/E rose from 18.7 to 25.2.
-
-Over one decade the multiple can dominate. In the 1970s earnings grew 9.08% a year, but the P/E fell from 15.1 to 7.4 and the return was only 5.92%. In the 1990s the P/E doubled from 14.5 to 28.4. The next ten years returned −0.95% a year.
+On the evening of Thursday, 10 December 2026, Costco published its results for the autumn. The warehouse chain had earned $5.66 a share, against $4.50 a year before. Here are the weeks around that evening.
 
 ```figure
 {
- "kind": "bar",
- "title": "Where the S&P 500's return came from, by decade",
- "sub": "Percentage points a year. The three parts add up to roughly the total return.",
- "unit": "%",
- "x": ["1970s", "1980s", "1990s", "2000s", "2010s", "2020–25"],
- "xName": "Period",
- "series": [
-  {"name": "Dividends", "values": [4.24, 4.22, 2.37, 1.82, 1.99, 1.41]},
-  {"name": "Earnings growth", "values": [9.08, 5.27, 7.83, 1.44, 10.53, 8.95]},
-  {"name": "Change in the P/E multiple", "values": [-6.86, 6.95, 6.94, -4.11, 0.63, 4.02]}
- ],
- "note": "Total return a year: 5.92% (1970s), 17.34% (1980s), 18.05% (1990s), −0.95% (2000s), 13.44% (2010s), 14.93% (2020–25). The multiple took away about 7 points a year in the 1970s and added about 7 in the 1980s and 1990s. Calculated here; the parts multiply, so they do not sum exactly.",
- "source": "Damodaran, NYU Stern (year-end index level, earnings, dividends and total returns)",
- "sourceUrl": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/histimpl.html"
-}
-```
-
-In the 2010s almost all of the 13.44% a year came from the business: earnings grew 10.53% a year from a low base after the 2008 crisis, and the multiple added 0.63. From 2020 to 2025 the return was 14.93% a year, and 4.02 points of it, about a quarter, came from the P/E rising from 19.9 to 25.2.
-
-> [!take] What to take from it
-> - Dividends and earnings growth have been the steady part of the return. The multiple swings both ways and has added little over 65 years.
-> - A period that begins at a high multiple starts with the speculative part working against it.
-
-## Reading the three financial statements from zero
-
-Every US listed company files an annual report, called a 10-K, with the Securities and Exchange Commission (SEC, the US markets regulator). The reports are free on its EDGAR site. Each holds three statements. The example here is Costco Wholesale, a retailer that sells groceries and general goods in bulk from 939 warehouses to 84.1 million paying members. All figures are from its 10-K for the 52 weeks ended 30 August 2026 ([Costco 10-K, filed 7 Oct 2026](https://www.sec.gov/Archives/edgar/data/909832/000090983226000093/cost-20260830.htm)).
-
-### The income statement: what it earned
-
-The income statement starts with revenue (everything customers paid) and subtracts costs until profit is left.
-
-```figure
-{
- "kind": "flow",
- "title": "From revenue to profit: Costco, fiscal 2026",
+ "kind": "replay",
+ "title": "A record quarter arrives",
+ "sub": "Costco shares, daily bars, autumn 2026",
+ "symbol": "COST", "name": "Costco Wholesale", "from": "2026-08-03", "to": "2026-12-24", "interval": "1d", "start": "2026-11-10",
+ "ma": ["sma50"], "volume": true,
  "steps": [
-  ["Revenue: $303,154 million", "Sales of goods $297,247 million plus membership fees $5,907 million."],
-  ["Minus merchandise costs: $264,279 million", "What Costco paid for the goods it sold."],
-  ["Minus selling and running costs: $27,190 million", "Wages, buildings, administration."],
-  ["Operating income: **$11,685 million**", "Profit from the business itself, before interest and tax."],
-  ["Plus interest earned, minus interest paid: +$566 million", "Interest and other income $711 million; interest expense $145 million."],
-  ["Minus income tax: $3,025 million", "24.7% of the $12,251 million before tax."],
-  ["Net income: **$9,226 million**", "What is left for the owners. Divided by 444.4 million shares: $20.76 a share."]
+  {"at": "2026-11-10", "act": "note", "ring": "c", "say": "Close: {c}. Costco announces a special dividend of $30 a share, cash paid out to its owners."},
+  {"at": "2026-11-24", "act": "note", "ring": "o", "say": "From today a buyer no longer gets the $30. The share opens at {o}, after a close of {c@2026-11-23}. The cash has moved from the price to the owners."},
+  {"at": "2026-12-10", "act": "note", "ring": "c", "say": "A bad day for the market: the S&P 500 loses 2.9%, Costco {chg}. Close {c}. After the bell comes the news: $5.66 a share, 26% more than a year ago.", "ask": {"q": "Profit up 26%. What does the share do the next day?", "options": ["It jumps", "It falls a little", "It falls hard"], "best": 1, "after": "It closed at **{c@2026-12-11}**, {chg@2026-12-11}, on a day when the S&P 500 rose 0.3%."}},
+  {"at": "2026-12-11", "act": "note", "ring": "c", "say": "The figure held 73 cents of one-time gains from taxes and refunded tariffs. Without them it was $4.93, and profit had grown 13.5%. Analysts had forecast $4.93."},
+  {"at": "2026-12-24", "act": "note", "ring": "c", "say": "Two weeks later the share stands at {c}, close to where it was that Friday. The good quarter had been expected."}
  ],
- "source": "Costco 10-K for the year ended 30 August 2026",
- "sourceUrl": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000093/cost-20260830.htm"
+ "note": "The grey line is the average of 50 days. One company and one evening: an example, not a rule.",
+ "source": "Yahoo Finance daily bars; results and forecast from StockAnalysis, 10 December 2026",
+ "sourceUrl": "https://stockanalysis.com/news/costco-q1-fy2027-earnings/"
 }
 ```
 
-Of every $100 that came in, $87.18 paid for the goods and $8.97 ran the company. Operating income was $3.85. The membership fees of $5,907 million equal 51% of operating income: the fees are about half the profit, and the goods are sold near cost.
+A price is a forecast with money behind it. What moves it is the part of the news that nobody expected. Here the profit held no such part: $4.93 forecast, $4.93 delivered once the one-time gains are taken out. Measured that way profit grew 13.5%, about half of the headline ([StockAnalysis](https://stockanalysis.com/news/costco-q1-fy2027-earnings/)). Why the share then slipped by 1.6%, no report found for this note explains.
+
+Even "better than expected" is expected. Over five years 78% of the large US companies have beaten the analysts' forecast ([FactSet, 20 Nov 2026](https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_112026A.pdf)). Those that beat it rose 0.9% on average in the days around the report. Those that missed fell 3.1% ([FactSet, 26 Nov 2026](https://insight.factset.com/market-is-punishing-negative-eps-surprises-less-than-average-for-sp-500-companies-for-q3)).
+
+The market as a whole shows it too. Since 1950 the profits of the S&P 500 companies fell in 25 calendar years. In 17 of those years the index went up. When profits rose, it went up in 38 years of 51. The two rates, 68% and 75%, are too close to call different (computed from [Shiller's data](https://shillerdata.com/)).
+
+> [!more] The dictionary: every accounting and valuation word used in this series
+> | Word | Meaning |
+> |---|---|
+> | Share, stock | A fraction of a company, with a claim on the same fraction of its profits |
+> | Earnings, net income, profit | What is left of the sales after all costs and tax |
+> | Earnings per share (EPS) | Profit divided by the number of shares |
+> | P/E, the multiple | Price divided by yearly earnings per share: the years of today's profit a buyer pays for |
+> | Forward P/E | The same with next year's forecast profit |
+> | Earnings yield | The P/E upside down: profit as a percentage of the price |
+> | CAPE, Shiller P/E | Price divided by the average profit of ten years, after inflation. It smooths out booms and recessions |
+> | PEG | P/E divided by the yearly growth of profit in percent. At 1 the two are equal |
+> | Dividend, dividend yield | Cash paid to owners; the same as a percentage of the price |
+> | Buyback | A company buying its own shares, so that fewer share the profit |
+> | Book value, equity | What the company owns minus what it owes |
+> | Price-to-book | Price divided by book value per share |
+> | Capital spending | Money spent on buildings and equipment |
+> | Depreciation | The price of a building or machine, charged to profit bit by bit over its life |
+> | Free cash flow | Cash from the business minus capital spending: what owners could take out |
+> | EBITDA | Operating income with depreciation added back |
+> | Return on equity (ROE) | Profit divided by the owners' money in the company |
+> | Return on invested capital (ROIC) | After-tax operating profit divided by all money put in, by owners and lenders |
+> | Cost of capital | The return that owners and lenders ask for |
+> | Intrinsic value | An estimate of worth from the cash the business will produce |
+> | Discount rate | The yearly return used to turn future money into today's money |
+> | Discounted cash flow (DCF) | All future cash, each year turned into today's money, added up |
+> | Margin of safety | The gap between the price paid and the estimated worth |
+> | Compounding | Earning a return on past returns |
+> | Float | Money an insurer holds between the day it is paid and the day it pays claims |
+> | Moat | An advantage that keeps competitors away from a company's profit |
+> | Value trap | A share that looks cheap and stays cheap, or gets cheaper, because the business is shrinking |
+> | Net-net | A share priced below cash, stock and unpaid bills, minus every debt |
+> | HML | "High minus low": the return of cheap shares minus dear ones, by book value |
+> | 10-K | The yearly report a US listed company files with the regulator |
+
+## Three pages of accounts say what the buyer gets
+
+To judge a price, start with what is being bought. Costco sells groceries and tyres in bulk from 939 warehouses to 84 million paying members. Its yearly report fills a book, and a private reader can get far with about twenty lines of it.
 
 ```figure
-{
- "kind": "stack",
- "title": "Where each $100 of Costco's revenue went",
- "sub": "Fiscal 2026, US dollars per $100 of revenue",
- "unit": "$",
- "parts": [
-  ["Merchandise costs", 87.18],
-  ["Selling and running costs", 8.97],
-  ["Operating income", 3.85]
- ],
- "note": "Calculated here from the income statement. After interest and tax, net income was $3.04 per $100.",
- "source": "Costco 10-K for the year ended 30 August 2026",
- "sourceUrl": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000093/cost-20260830.htm"
-}
+{ "kind": "custom", "module": "value-investing-primer-accounts", "title": "Six questions to a set of accounts",
+  "sub": "Costco Wholesale, year to 30 August 2026, millions of dollars. Choose a question and see which lines answer it.",
+  "height": 640,
+  "alt": "Costco kept $3.04 of every $100 of sales. Membership fees of $5,907 million equal half of its operating profit of $11,685 million. After $6,435 million of new buildings the business produced $9,382 million of cash, about as much as its profit of $9,226 million. Suppliers were owed $22,591 million, more than the $19,324 million of goods on the shelves. Cash of $20,207 million was three times the long-term debt of $6,162 million.",
+  "table": { "head": ["Question", "Answer"], "rows": [["What stays of a sale?", "$3.04 of every $100"], ["Where does the profit come from?", "Membership fees equal 51% of operating profit"], ["Is the profit real money?", "Free cash $9,382m against profit $9,226m"], ["Who pays for the goods?", "Suppliers: owed $22,591m, stock $19,324m"], ["Could a bad year sink it?", "Cash $20,207m against debt $6,162m"], ["Does the owners' money work hard?", "28% a year on average equity"]] },
+  "data": {
+   "s": [
+    ["What it earned", "Income statement, the whole year", [["sales", "Sales of goods", 297247], ["fees", "Membership fees", 5907], ["rev", "Revenue", 303154, 1], ["goods", "Cost of the goods", -264279], ["run", "Wages, buildings, running costs", -27190], ["op", "Operating profit", 11685, 1], ["int", "Interest earned, less paid", 566], ["tax", "Income tax", -3025], ["net", "Net income: the profit", 9226, 1]]],
+    ["What arrived in cash", "Cash flow statement, the whole year", [["cnet", "Profit", 9226], ["dep", "Costs that used no cash", 3598], ["tim", "Supplier credit and timing", 2993], ["cfo", "Cash from the business", 15817, 1], ["capex", "New warehouses, equipment", -6435], ["fcf", "Free cash", 9382, 1]]],
+    ["What it owns and owes", "Balance sheet, one day: 30 August 2026", [["cash", "Cash", 20207], ["inv", "Goods in stock", 19324], ["land", "Land, buildings, equipment", 35633], ["oth", "Everything else it owns", 13881], ["ass", "Total owned", 89045, 1], ["sup", "Owed to suppliers", 22591], ["debt", "Long-term debt", 6162], ["pre", "Fees paid in advance", 3006], ["ol", "Everything else it owes", 21483], ["eq", "Left for the owners: equity", 35803, 1]]]
+   ],
+   "q": [
+    ["What stays of a sale?", "$3.04 of every $100", "Goods took $87.18 and running the warehouses $8.97. A margin this thin leaves no room for mistakes, and it is what keeps prices low.", ["rev", "goods", "run", "net"]],
+    ["Where does the profit come from?", "Half of it from the membership card", "Fees of $5,907 million equal 51% of operating profit. The goods are sold close to cost; people pay to be allowed in.", ["fees", "op"]],
+    ["Is the profit real money?", "Yes: $9.4 billion in cash", "Profit is an opinion about one year. Free cash is what the owners could have taken out after paying for new warehouses. Here the two almost agree. If profit stays far above free cash for years, ask why.", ["net", "cnet", "cfo", "capex", "fcf"]],
+    ["Who pays for the goods?", "The suppliers do", "Costco owes them $22.6 billion and has $19.3 billion of goods in stock. Most of it is sold before the bill is due.", ["inv", "sup"]],
+    ["Could a bad year sink it?", "Hardly: over three times as much cash as debt", "Since this date $13.3 billion has gone out as a special dividend, so the cushion is thinner today. A balance sheet is one day's photograph.", ["cash", "debt"]],
+    ["Does the owners' money work hard?", "It earned 28% in the year", "Profit divided by the average equity of the year. High returns kept up for decades are the mark of a business that rivals cannot copy.", ["net", "eq"]]
+   ] },
+  "note": "Costs that used no cash are depreciation ($2,674 million) and pay in shares ($924 million). The timing line is the remainder.",
+  "source": "Costco 10-K for the year to 30 August 2026",
+  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000093/cost-20260830.htm" }
 ```
 
-### The balance sheet: what it owns and owes
+By these lines Costco is an excellent business. That says nothing yet about its share. In the last four quarters it earned $21.92 a share, or $21.19 without the one-time gains, and on 24 December 2026 one share cost $1,051.81. The buyer pays for almost fifty years of today's profit. This number, price divided by yearly profit, is the P/E. For the whole market its average since 1871 is about 16 ([multpl](https://www.multpl.com/s-p-500-pe-ratio)).
 
-The balance sheet is a list on one date. Assets are what the company owns. Liabilities are what it owes. The difference is equity (also called book value), the owners' share.
+Nobody pays for fifty years of the same profit. The buyers expect it to grow.
 
-| Owns (assets), $ million | | Owes (liabilities), $ million | |
-|---|---|---|---|
-| Cash | 20,207 | Bills owed to suppliers | 22,591 |
-| Goods in stock (inventories) | 19,324 | Long-term debt | 6,162 |
-| Land, buildings, equipment | 35,633 | Membership fees paid in advance | 3,006 |
-| Everything else | 13,881 | Everything else | 21,483 |
-| **Total assets** | **89,045** | **Total liabilities** | **53,242** |
-| | | **Equity (assets minus liabilities)** | **35,803** |
+> [!evidence] Ten measures, worked on Costco at $1,051.81
+> | Measure | What it asks | Working | Result |
+> |---|---|---|---|
+> | P/E | Years of today's profit paid for | $1,051.81 ÷ $21.92 | 48.0 |
+> | Earnings yield | Profit as a return on the price | $21.92 ÷ $1,051.81 | 2.1% |
+> | PEG | P/E against last year's growth of profit | 48.0 ÷ 14.0 | 3.4 |
+> | Price-to-book | Price against the owners' equity | $466.1bn ÷ $23.9bn | 19.5 |
+> | Dividend yield | Regular dividend against the price | $5.71 ÷ $1,051.81 | 0.5% |
+> | Free-cash yield | Free cash against the price | $9.47bn ÷ $466.1bn | 2.0% |
+> | Profit margin | Profit kept from sales | $9,226m ÷ $303,154m | 3.0% |
+> | Return on equity | Profit on the owners' money | $9,226m ÷ $32,484m | 28.4% |
+> | Return on invested capital | Profit on all money put in | $8,799m ÷ $38,459m | 22.9% |
+> | Debt against earnings | Years of EBITDA needed to repay debt | $6,162m ÷ $14,359m | 0.43 |
+>
+> The first six use the four quarters to 22 November 2026 ([StockAnalysis](https://stockanalysis.com/stocks/cost/financials/)) and 443.1 million shares. The last four use the year to August ([10-K](https://www.sec.gov/Archives/edgar/data/909832/000090983226000093/cost-20260830.htm)). All ratios are computed here. For comparison, a ten-year US government bond paid about 5.1% in December 2026 ([Shiller's file](https://shillerdata.com/)).
+>
+> **One date can mislead.** The $30 special dividend ([8-K](https://www.sec.gov/Archives/edgar/data/909832/000090983226000134/cost-20261107.htm)) cut the owners' equity from $35.8bn in August to $23.9bn in November. Price-to-book jumped, and nothing about the warehouses had changed. The same step will lift the return on equity next year without one more tyre sold.
 
-Costco owes its suppliers more ($22.6 billion) than the stock on its shelves cost ($19.3 billion), so suppliers pay for the inventory. Its cash is more than three times its debt.
+> [!more] Moats: why some companies keep high returns and most lose them
+> High profit attracts rivals until it is gone, unless something keeps them out. Buffett's letters made the word moat popular ([overview](https://en.wikipedia.org/wiki/Economic_moat)). The examples are chosen for this primer.
+>
+> - **Brand:** customers pay more for the name. Coca-Cola.
+> - **Switching costs:** leaving is expensive. Microsoft's office software.
+> - **Network:** each user makes it more useful to the others. Visa.
+> - **Low cost:** the company can sell for less and still earn. Costco.
+> - **Scale:** the market feeds only one or two. A railroad.
+> - **Licence or patent:** the law keeps others out. A new drug.
+>
+> The trace of a moat in the accounts is a return on capital far above its cost for many years. In January 2026 US soft-drink companies earned 29.0% on capital that cost 6.3%, and software companies 29.3% against 9.3%. Airlines earned 7.9% against 6.7%, steel makers 6.7% against 7.8% and car makers 2.3% against 9.4% ([Damodaran](https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/EVA.html)).
 
-### The cash flow statement: profit against cash
+## Three guesses turn the accounts into a value, and two fair readers end up fourfold apart
 
-Profit is an accounting figure. Cash is what arrived in the bank. They differ because some costs are not paid in cash that year (depreciation spreads the price of a building over its life), some pay is in shares, and the timing of payments moves cash without touching profit.
+A business is worth the cash it will pay its owners, counted in today's money. A dollar in ten years is worth less than a dollar now, because today's dollar can earn something in between. For a buyer who wants 9% a year, $100 due in ten years is worth $42 today. That step is called [discounting](def:discounting).
 
-Costco reported net income of $9,226 million but its operations brought in $15,817 million of cash. It then spent $6,435 million on new warehouses and equipment, which is called capital spending. What is left is **free cash flow**: cash from operations minus capital spending, the money the owners could take out without shrinking the business. For Costco that was $9,382 million. Dividends took $2,458 million and share buybacks (the company buying its own shares) $848 million.
+So a value needs three guesses. How fast will profit grow? For how many years? And what yearly return does the buyer want? After the fast years, this figure lets profit grow 3% a year for ever.
 
 ```figure
-{
- "kind": "hbar",
- "title": "From profit to free cash: Costco, fiscal 2026",
- "sub": "Millions of US dollars",
- "unit": "$m",
- "sign": true,
- "rows": [
-  ["Net income", 9226, "the accounting profit"],
-  ["Depreciation added back", 2674, "a cost that used no cash this year"],
-  ["Pay in shares added back", 924],
-  ["Supplier credit and other timing", 2993, "bills owed grew faster than stock on hand"],
-  ["Cash from operations", 15817],
-  ["Capital spending", -6435, "new warehouses and equipment"],
-  ["Free cash flow", 9382, "close to net income this year"]
- ],
- "note": "The first four rows add up to cash from operations. Free cash flow is cash from operations minus capital spending. The timing row is calculated here as the remainder.",
- "source": "Costco 10-K for the year ended 30 August 2026",
- "sourceUrl": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000093/cost-20260830.htm"
-}
+{ "kind": "custom", "module": "value-investing-primer-dials", "title": "What is one share worth? Three dials",
+  "sub": "Real profits and real prices; the future is yours to set. Move each dial by a little and watch the ruler fill.",
+  "height": 700,
+  "alt": "With 11% growth for 10 years and a wanted return of 9%, one Costco share is worth $671, against a price of $1,052. One point more growth gives $724, five more years $847, one point less return $821. To justify the price at 9%, profit has to grow 11.1% a year for 20 years.",
+  "table": { "head": ["Growth a year", "For", "Return wanted", "Worth of one Costco share"], "rows": [["8%", "10 years", "10%", "$451"], ["11%", "10 years", "9%", "$671"], ["12%", "10 years", "9%", "$724"], ["11%", "15 years", "9%", "$847"], ["11%", "10 years", "8%", "$821"], ["11%", "20 years", "9%", "$1,039"], ["13%", "20 years", "8%", "$1,784"]] },
+  "data": { "cases": [
+   ["Costco, December 2026", 21.19, 1051.81, 11, 10, 9, "What came: nobody knows. For comparison, Costco's profit a share grew 11.2% a year from 1999 to 2026."],
+   ["Walmart, December 1999", 1.25, 69.13, 11, 10, 9, "What came: profit a share grew 11.3% a year for the next twelve years, then about 4% a year. After twelve years the share was 14% lower. After 27 years it had made 8.3% a year with dividends, about as much as the index."],
+   ["Costco, December 1999", 1.18, 45.63, 11, 10, 9, "What came: profit a share grew 11.2% a year for 27 years. The share made 14.2% a year with dividends. The index made 8.1%."] ] },
+  "note": "Profit stands in for cash to the owners, which fitted Costco in 2026. Walmart in 1999 put most of its cash into new shops, so by this sum it looks better than it was. Prices and profits per share as counted at the time; Costco's of 1999 are adjusted for the share split of January 2000.",
+  "source": "Computed; profits from company reports, prices from Yahoo Finance" }
 ```
 
-A company whose profit stays well above its free cash flow for years is spending heavily to stand still, or is booking sales it has not collected.
+The dials do not say who is right. A careful reader takes 8% growth for ten years, wants 10%, and gets $451. A hopeful one takes 13% for twenty years, wants 8%, and gets $1,784. Both have read the same accounts.
 
-## The measures
+One point of growth or of return, or five more years, moves the answer by 8% to 26%. Turning all three over wide but arguable ranges gives 756 values for the same share. Half of them lie between $437 and $1,016. The heap at the top of this page is those 756 answers. It is a count of settings, and no measure of how likely each one is.
 
-Each measure below is worked for Costco at its closing price of $1,102.15 on Friday 20 November 2026 ([price history](https://stockanalysis.com/stocks/cost/history/)). There were 443.1 million shares, so the whole company was priced at $488.4 billion. All the results are calculations made for this primer from the 10-K.
+A valuation is therefore a range, and anyone who offers a single number has hidden the three guesses. A value investor lives with that by buying only when the price is well below even a careful answer. Graham called the gap the margin of safety. The sum has a second use: it can be run backwards.
 
-| Measure | What it asks | Working | Result |
-|---|---|---|---|
-| Earnings per share (EPS) | Profit for one share | $9,226m ÷ 444.4m shares | $20.76 |
-| Price-to-earnings (P/E) | Years of current profit paid for | $1,102.15 ÷ $20.76 | 53.1 |
-| Earnings yield | Profit as a return on the price | $20.76 ÷ $1,102.15 | 1.9% |
-| Price-to-book | Price against the owners' equity | $488.4bn ÷ $35.8bn | 13.6 |
-| Dividend yield | Yearly dividend against the price | $5.54 ÷ $1,102.15 | 0.5% |
-| Free-cash-flow yield | Free cash against the price | $9.38bn ÷ $488.4bn | 1.9% |
-| Profit margin | Profit kept from each dollar of sales | $9,226m ÷ $303,154m | 3.0% |
-| Return on equity (ROE) | Profit on the owners' money | $9,226m ÷ $32,484m average equity | 28.4% |
-| Return on invested capital (ROIC) | Profit on all money put in, owners' and lenders' | $8,799m after-tax operating profit ÷ $38,459m | 22.9% |
-| Debt against earnings | Years of earnings needed to repay debt | $6,162m ÷ $14,359m | 0.43 |
+> [!evidence] The sum, step by step, on an imaginary business
+> 1. It pays its owner $100 next year. The payment grows 6% a year and reaches $168.90 in year 10. After that it grows 3% a year for ever. The buyer wants 9%.
+> 2. Each of the first ten payments is turned into today's money: $91.70, $89.20, $86.80 and so on, down to $71.40. Together $812.
+> 3. Everything after year 10 is valued in one step. The payment of year 11, $174, divided by the gap between 9% and 3%, gives $2,900 at year 10. That is $1,225 today.
+> 4. The business is worth $812 + $1,225 = **$2,037**.
+>
+> Sixty percent of the answer comes from the years after year 10, the ones nobody can see. The same business with other rates:
+>
+> | Return wanted | Growth for ever 2% | 3% | 4% |
+> |---|---|---|---|
+> | 8% | $2,183 | $2,465 | $2,887 |
+> | 9% | $1,852 | $2,037 | $2,296 |
+> | 10% | $1,604 | $1,732 | $1,903 |
+>
+> The 756 settings for Costco are growth from 2% to 15% in steps of one point, fast growth for 5 to 30 years in steps of five, and a wanted return from 7% to 11% in steps of half a point. Lowest $243, middle $620, highest $7,091; 184 of the 756 are above the price. Changing the 3% that follows for ever would widen the range further.
 
-The last row uses EBITDA (operating income with depreciation added back). ROIC has no single definition: here invested capital is equity plus long-term debt, averaged over the year.
+> [!more] Margin of safety and Mr. Market: Graham's two answers to a range
+> Both ideas come from Benjamin Graham's *The Intelligent Investor* of 1949 ([overview](https://en.wikipedia.org/wiki/The_Intelligent_Investor)).
+>
+> **Margin of safety.** Since the estimate will be wrong, buy only well below it. For the imaginary business above, a buyer who insists on one third off the middle value pays at most $1,358, less than the lowest of the nine answers. The forecast can fail in every way shown and the price was still not too high.
+>
+> **Mr. Market.** Graham pictures the market as a business partner who comes to the door every day and names a price at which he will buy or sell. His mood swings. The owner may ignore him, and he returns tomorrow ([summary](https://en.wikipedia.org/wiki/Mr._Market)). In three sessions of November 2026 the S&P 500 fell 5.9%, from 7,340.53 to 6,910.39 ([FRED](https://fred.stlouisfed.org/series/SP500)). By Christmas Eve it stood at 7,430.93. The cash that 500 companies will earn over twenty years had hardly changed that much, twice, in five weeks.
 
-```figure
-{
- "kind": "tiles",
- "title": "Costco at $1,102.15 a share, 20 November 2026",
- "tiles": [
-  ["53.1", "Price-to-earnings", "the market as a whole: about 24.7"],
-  ["1.9%", "Earnings yield", "a 10-year US government bond paid 4.92%"],
-  ["13.6", "Price-to-book"],
-  ["0.5%", "Dividend yield", "regular dividend only"],
-  ["1.9%", "Free-cash-flow yield"],
-  ["3.0%", "Profit margin"],
-  ["28.4%", "Return on equity"],
-  ["22.9%", "Return on invested capital"],
-  ["0.43", "Debt ÷ EBITDA", "cash exceeds debt by $15.1 billion"]
- ],
- "note": "Calculated here from the 10-K and the closing price. The bond yield is the 10-year Treasury on 20 November 2026 (FRED, series DGS10).",
- "source": "Costco 10-K; stockanalysis.com; FRED",
- "sourceUrl": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000093/cost-20260830.htm"
-}
-```
+## The price of Costco needs twenty more years like the last twenty-seven
 
-The numbers describe two different things. The business is excellent: it earns 23% on the money invested in it and has almost no debt. The price is high: a buyer receives $1.88 of profit a year for each $100 paid, when a US government bond paid $4.92 ([FRED](https://fred.stlouisfed.org/series/DGS10)). The price assumes many more years of growth; profit grew 14% in fiscal 2026.
+Run the sum backwards and the question changes from "what is it worth?" to "what must happen?" That one can be checked against history.
 
-> [!warn] One year's dividend can mislead
-> On 10 November 2026 Costco declared a special dividend of $30 a share, payable on 4 December ([8-K](https://www.sec.gov/Archives/edgar/data/909832/000090983226000134/cost-20261107.htm)). That is 2.7% of the share price and about $13.3 billion, most of the cash surplus on the August balance sheet. Ratios taken from a single date need a look at what has happened since.
+At $1,052 a buyer who wants 9% a year needs Costco's profit a share to grow about **11% a year for 20 years**. By then it would be eight times today's, or some $76bn a year if the number of shares stays the same. From 1999 to 2026 it grew 11.2% a year, from a much smaller start. So the price calls for the last 27 years to go on until 2046, and it pays the buyer 9% a year if they do. If the growth lasts only ten more years, the same buyer gets about 7%.
 
-### The whole market
+This is an exercise with one formula and one price. It cannot say whether the growth will come, and it is no view on whether to buy the share.
 
-The same measures exist for the S&P 500. On 23 November 2026 its P/E was about 24.7, against an average of 16.2 since 1871 ([multpl](https://www.multpl.com/s-p-500-pe-ratio)). Its earnings yield was 4.05% and its dividend yield 1.12%, near the lowest on record.
-
-One year's earnings can be distorted by a recession. The economist Robert Shiller's fix is the cyclically adjusted P/E, or CAPE: the price divided by the average of ten years of earnings, adjusted for inflation. It stood at 38.2, against an average of 17.45. Its record is 44.19, in December 1999 ([multpl, from Shiller's data](https://www.multpl.com/shiller-pe)).
-
-```figure
-{
- "kind": "bar",
- "title": "The S&P 500's valuation now against its long-run average",
- "sub": "Multiples on 23 November 2026",
- "unit": "x",
- "x": ["Price-to-earnings", "Shiller P/E (CAPE)", "Price-to-book"],
- "series": [
-  {"name": "Now", "values": [24.69, 38.21, 5.74]},
-  {"name": "Long-run average", "values": [16.24, 17.45, 3.16]}
- ],
- "labels": "all",
- "note": "The averages for the two P/E measures run from the 1870s; the price-to-book average runs only from 1999, and the current reading is multpl's estimate. Read-outs are rounded to one decimal.",
- "source": "multpl.com, from Robert Shiller's and S&P's data",
- "sourceUrl": "https://www.multpl.com/shiller-pe"
-}
-```
-
-## Intrinsic value and discounting
-
-**Intrinsic value** is what a business is worth to an owner who keeps it: the cash it will pay out over its life, expressed in today's money. Buffett, following the economist John Burr Williams, defines it as the cash an asset will produce, discounted ([1992 letter](https://www.berkshirehathaway.com/letters/1992.html)).
-
-**Discounting** is the step that needs explaining. A dollar next year is worth less than a dollar today, because today's dollar can be invested in the meantime. If money can earn 9% a year, $91.74 today becomes $100 in a year. So $100 due in a year is worth $91.74 today, and $100 due in ten years is worth $42.24. The 9% is the **discount rate**: the return the buyer demands.
-
-A **discounted cash flow** (DCF) applies this to every future year. Take an imaginary business:
-
-1. It will pay its owner $100 next year.
-2. The payment grows 6% a year for ten years, reaching $168.90 in year 10.
-3. After that it grows 3% a year for ever.
-4. The buyer wants 9% a year.
-
-Each of the first ten payments is discounted to today: $91.70, $89.20, $86.80 and so on, down to $71.40 for year 10. They sum to $812. All payments after year 10 are valued in one step: the year-11 payment ($174) divided by the gap between the discount rate and the growth rate (9% − 3% = 6%) gives $2,900 at year 10, which is $1,225 today. The business is worth $812 + $1,225 = $2,037.
-
-Sixty percent of that answer comes from the years after year 10, and small changes in the two rates move it a long way.
-
-```figure
-{
- "kind": "bar",
- "title": "The same business valued nine ways",
- "sub": "Value today in US dollars, by long-run growth rate and discount rate",
- "unit": "$",
- "x": ["Long-run growth 2%", "Long-run growth 3%", "Long-run growth 4%"],
- "series": [
-  {"name": "Discount rate 8%", "values": [2183, 2465, 2887]},
-  {"name": "Discount rate 9%", "values": [1852, 2037, 2296]},
-  {"name": "Discount rate 10%", "values": [1604, 1732, 1903]}
- ],
- "labels": "all",
- "note": "The middle case is $2,037. One point less on the discount rate adds 21%; one point more removes 15%. One point on long-run growth moves it by +13% or −9%. The lowest and highest answers are $1,604 and $2,887. Calculated here for an imaginary business."
-}
-```
-
-The honest conclusion is that the method gives a range and not a number. Its use is to show what a price assumes. A price of $2,900 for this business assumes cheap money and fast growth for ever.
-
-## Margin of safety and "Mr. Market"
-
-Both ideas come from Benjamin Graham's book *The Intelligent Investor*, first published in 1949 ([overview](https://en.wikipedia.org/wiki/The_Intelligent_Investor)).
-
-**Margin of safety** (chapter 20) is the gap between the price paid and the estimated value. It exists because the estimate will be wrong. In the example above, a buyer who insists on paying one third less than the middle estimate pays at most $1,358. That is below the lowest of the nine values. The forecast can fail in every direction shown and the buyer has still not overpaid. Buffett writes that a value only slightly above the price is not enough to justify buying ([1992 letter](https://www.berkshirehathaway.com/letters/1992.html)).
-
-**Mr. Market** (chapter 8) is Graham's picture of the stock market as a business partner who offers every day to buy the investor's share or sell his own. His prices swing with his mood. The investor is free to ignore him, and a new offer comes tomorrow ([summary](https://en.wikipedia.org/wiki/Mr._Market)). A recent example: the S&P 500 closed at 7,340.53 on 17 November 2026 and at 6,910.39 three sessions later, a fall of 5.9% ([FRED](https://fred.stlouisfed.org/series/SP500)). The cash that 500 businesses will produce over the next twenty years did not change by 5.9% in three days. The price of it did.
-
-## How the style evolved
-
-**Graham: net-nets and cigar butts (1930s–1950s).** Graham bought shares priced below the company's net current asset value: cash, stock and money owed by customers, minus every debt. Such a "net-net" was cheaper than its own liquid assets, with the factories free. A study of these shares for 1971–1983 found 33.7% a year against 12.1% for the benchmark ([Oppenheimer, cited here](https://en.wikipedia.org/wiki/Net_current_asset_value)). Buffett later named the method the cigar butt approach: a discarded business with one profitable puff left ([1989 letter](https://www.berkshirehathaway.com/letters/1989.html)).
-
-**Fisher: growth at quality (1958).** Philip Fisher looked for outstanding companies that could grow for decades, checked them by talking to customers, suppliers and competitors, and held on. He bought Motorola in 1955 and kept it until his death in 2004 ([profile](https://en.wikipedia.org/wiki/Philip_Arthur_Fisher)).
-
-**Munger: a wonderful business at a fair price.** Buffett's 1989 letter sets out the change. A cheap price on a poor business turns out less cheap than it looks, because the business keeps earning poor returns. He credits his partner Charlie Munger with seeing this first, and concludes that it is better to buy "a wonderful company at a fair price" ([1989 letter](https://www.berkshirehathaway.com/letters/1989.html)).
-
-**Lynch: growth at a reasonable price.** Lynch's *One Up on Wall Street* (1989) made the PEG ratio popular: the P/E divided by the yearly growth rate of earnings in percent. By his rule of thumb a fairly priced company has a P/E equal to its growth rate, a PEG of 1 ([PEG ratio](https://en.wikipedia.org/wiki/PEG_ratio)). Costco's P/E of 53.1 against 14% growth is a PEG of 3.8.
-
-**Fama and French: value by formula (1992).** The economists Eugene Fama and Kenneth French sorted all US stocks by book value against price and found that the cheap group had earned more than the dear group. Their factor HML ("high minus low") measures that gap every month ([three-factor model](https://en.wikipedia.org/wiki/Fama%E2%80%93French_three-factor_model)).
-
-```figure
-{
- "kind": "timeline",
- "title": "Value investing in eight dates",
- "events": [
-  ["1934", "*Security Analysis*, Graham and Dodd", "Shares valued from the accounts; net current asset value."],
-  ["1949", "*The Intelligent Investor*, Graham", "Mr. Market (chapter 8) and margin of safety (chapter 20)."],
-  ["1958", "*Common Stocks and Uncommon Profits*, Fisher", "Buy outstanding growing companies and hold them."],
-  ["1965", "Buffett takes control of Berkshire Hathaway", "A cheap textile maker; he later called the purchase a mistake."],
-  ["17 May 1984", "\"The Superinvestors of Graham-and-Doddsville\"", "Buffett's talk at Columbia on nine records from Graham's school."],
-  ["1989", "Buffett's letter and Lynch's *One Up on Wall Street*", "A wonderful company at a fair price; the PEG ratio."],
-  ["June 1992", "Fama and French, \"The Cross-Section of Expected Stock Returns\"", "Cheap stocks by book value earned more: the value factor."],
-  ["2015", "Fama and French's five-factor model", "With profitability and investment added, the value factor adds nothing in US data for 1963–2013."]
- ],
- "note": "The direction of travel: from cheap assets, to good businesses, to a measurable factor.",
- "source": "Berkshire Hathaway letters; Wikipedia entries for each book and paper",
- "sourceUrl": "https://www.berkshirehathaway.com/letters/1989.html"
-}
-```
-
-## Moats
-
-A moat is a durable advantage that stops competitors from taking a company's profits. The term is associated with Buffett's letters ([overview](https://en.wikipedia.org/wiki/Economic_moat)). The usual kinds, with one example each chosen for this primer:
-
-| Kind | How it protects profit | Example |
-|---|---|---|
-| Brand | Customers pay more for the name | Coca-Cola |
-| Switching costs | Leaving is expensive or disruptive | Microsoft's office software |
-| Network effects | Each user makes the product more useful to the others | Visa's card network |
-| Cost advantage | The company can sell for less than rivals and still profit | Costco |
-| Scale | The market supports only one or two suppliers | A railroad such as Union Pacific |
-| Licences and patents | The law keeps others out | A drug under patent; a regulated utility |
-
-The evidence for a moat is a high return on invested capital held for many years. Without a moat, high returns attract competitors until they fall to the **cost of capital** (the return lenders and owners demand). In Damodaran's January 2026 data, US soft-drink companies earned 29.0% on capital against a cost of 6.3%, and software companies 29.3% against 9.3%. Airlines earned 7.9% against 6.7%, steel makers 6.7% against 7.8% and car makers 2.3% against 9.4% ([Damodaran](https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/EVA.html)).
-
-## Compounding
-
-Compounding is earning a return on past returns. At 10% a year, $10,000 becomes $11,000, and the next year's 10% is earned on $11,000.
-
-The **rule of 72** gives the doubling time: 72 divided by the yearly rate. At 10% money doubles in about 7.2 years, at 15% in 4.8, at 20% in 3.6.
-
-| $10,000 at | 10 years | 20 years | 30 years | 40 years |
-|---|---|---|---|---|
-| 10% a year | $25,937 | $67,275 | $174,494 | $452,593 |
-| 15% a year | $40,456 | $163,665 | $662,118 | $2,678,635 |
-| 20% a year | $61,917 | $383,376 | $2,373,763 | $14,697,716 |
-
-Two things follow. Small differences in rate become very large differences in money: 20% is twice 10%, and after 40 years it gives 32 times as much. And most of the money comes at the end: at 10%, 63% of the 40-year gain arrives in the last ten years. This is why the style prizes businesses that can reinvest at high returns for decades.
-
-Fees compound too. A 1% yearly fee turns 10% into 9%. Over 40 years $10,000 then grows to $314,094 in place of $452,593. The fee has taken $138,498, or 31% of the final sum.
+There is a record of what such a bet can do. At the end of 1999 investors paid 55 times yearly profit for another great shopkeeper. To earn 9% they needed 12% growth for twenty years. Walmart very nearly delivered it for twelve.
 
 ```figure
 {
  "kind": "line",
- "title": "What a 1% yearly fee takes out of $10,000 over 40 years",
- "sub": "Value in US dollars at 10% a year before fees",
- "unit": "$",
- "x": ["0", "10", "20", "30", "40"],
- "xName": "Years",
+ "title": "Walmart's buyers were right about the shops",
+ "sub": "Walmart, end of 1999 = 100. Profit a share for the year ending the following January; share price at the end of December, without dividends.",
+ "x": ["1999", "2000", "2001", "2002", "2003", "2004", "2005", "2006", "2007", "2008", "2009", "2010", "2011"],
+ "xName": "Year end",
  "series": [
-  {"name": "No fee: 10% a year", "values": [10000, 25937, 67275, 174494, 452593]},
-  {"name": "After a 1% fee: 9% a year", "values": [10000, 23674, 56044, 132677, 314094]}
+  {"name": "Profit a share", "values": [100, 111.2, 117.6, 143.2, 165.6, 192.8, 214.4, 216.8, 250.4, 271.2, 296.8, 357.6, 361.6]},
+  {"name": "Share price", "values": [100, 76.9, 83.3, 73.1, 76.7, 76.4, 67.7, 66.8, 68.8, 81.1, 77.3, 78, 86.5]}
  ],
- "note": "The lines are close for twenty years and far apart at forty. Calculated here; a steady 10% is an illustration, not a forecast."
+ "marks": [["1999", "55 times profit"], ["2011", "13 times profit"]],
+ "zero": true,
+ "note": "The start is close to the peak of the share. A month later the price was a fifth lower, and from there the twelve-year change would have been a gain of 12%. Reports after 2002 charge staff share options to profit, which lowers those years by a cent or two.",
+ "source": "Walmart annual reports for fiscal 2000, 2004, 2009 and 2012; prices from Yahoo Finance",
+ "sourceUrl": "https://stock.walmart.com/sec-filings/all-sec-filings/content/0001193125-12-134679/d270972dex13.htm"
 }
 ```
 
-## Does value work? The evidence
+Profit a share went from $1.25 to $4.52. The share went from $69 to $60. The buyers had bought a wonderful company, and the price had already been charged for the wonder. Over twelve years, dividends included, they made 2% in total.
 
-### The academic factor
+The other half of the story matters as much. On the same day Costco cost 39 times its profit, also far above the usual. Whoever paid it made 14.2% a year to Christmas 2026, against 8.1% for the index. Its price had asked for less, about 9% growth a year for twenty years, and the company delivered 11% for 27. A high price is a demand, and some companies more than meet it. Which ones is easier to say today than it was in 1999.
 
-Kenneth French publishes the HML factor back to 1927. Averaged by decade, cheap stocks beat dear ones in every decade until the 2010s. Over 1927–2006 the gap averaged 5.9 points a year. Then it reversed: over 2007–2020 it averaged −6.7 points a year and was positive in 4 of 14 years. In 2020 alone it was −46.9 ([French data library](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/data_library.html); averages calculated here).
+> [!evidence] Where the whole market's return came from, decade by decade
+> A share's return has three sources: dividends, the growth of profit, and the change in the multiple that buyers pay. John Bogle, founder of Vanguard, called the first two investment and the third speculation. By his figures US shares returned 9.1% a year from 1900 to 2009: 4.3 from dividends, 4.5 from profit growth, 0.3 from the multiple ([as reported by Ben Carlson](https://awealthofcommonsense.com/2025/06/expected-returns-in-the-stock-market/)).
+>
+> The same split for the S&P 500, from [Damodaran's tables](https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/histimpl.html): 10.65% a year from 1961 to 2025, of which 2.82 dividends, 7.12 profit growth and 0.46 the multiple. Over one decade the multiple can decide everything.
+>
+> ```figure
+> {
+>  "kind": "bar",
+>  "title": "The multiple gives and takes; profit does the long work",
+>  "sub": "S&P 500, percentage points a year from each source",
+>  "unit": "%",
+>  "x": ["1970s", "1980s", "1990s", "2000s", "2010s", "2020–25"],
+>  "xName": "Period",
+>  "series": [
+>   {"name": "Dividends", "values": [4.24, 4.22, 2.37, 1.82, 1.99, 1.41]},
+>   {"name": "Growth of profit", "values": [9.08, 5.27, 7.83, 1.44, 10.53, 8.95]},
+>   {"name": "Change in the multiple", "values": [-6.86, 6.95, 6.94, -4.11, 0.63, 4.02]}
+>  ],
+>  "note": "Total return a year: 5.92, 17.34, 18.05, −0.95, 13.44 and 14.93%. The parts multiply, so they do not add up exactly.",
+>  "source": "Computed from Damodaran, NYU Stern",
+>  "sourceUrl": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/histimpl.html"
+> }
+> ```
+
+> [!more] Compounding, the rule of 72, and what a 1% fee takes
+> Compounding is earning a return on past returns. Divide 72 by the yearly rate to get the years money needs to double: about 7 at 10%, 5 at 15%, 3.6 at 20%.
+>
+> | $10,000 at | 10 years | 20 years | 30 years | 40 years |
+> |---|---|---|---|---|
+> | 9% a year | $23,674 | $56,044 | $132,677 | $314,094 |
+> | 10% a year | $25,937 | $67,275 | $174,494 | $452,593 |
+> | 15% a year | $40,456 | $163,665 | $662,118 | $2,678,635 |
+> | 20% a year | $61,917 | $383,376 | $2,373,763 | $14,697,716 |
+>
+> Most of the money comes at the end. At 10%, 63% of the gain of forty years arrives in the last ten. The first two rows are the same investment with and without a yearly fee of 1%. The fee takes $138,498, or 31% of the final sum. (A steady rate is an illustration; real returns jump about.)
+
+## The market's price says little about next year and more about twenty years
+
+What holds for one shop can be asked of all shops together. Robert Shiller of Yale divides the price of the S&P 500 by the average profit of the past ten years, after inflation. The result is called [CAPE](def:cape). In December 2026 it was 38.3, against an average of 17.8 since 1881. It was higher in only 38 of the 1,752 months since 1881.
+
+Each dot below is one of those months: across, what the market cost; upward, what it returned afterwards, dividends in and inflation out. Start at one year, then pull the slider.
 
 ```figure
-{
- "kind": "bar",
- "title": "The value premium by decade, 1930s to 2020s",
- "sub": "Average yearly return of cheap stocks minus dear stocks (Fama–French HML), percentage points",
- "unit": "%",
- "sign": true,
- "x": ["1930s", "1940s", "1950s", "1960s", "1970s", "1980s", "1990s", "2000s", "2010s", "2020–25"],
- "xName": "Decade",
- "series": [
-  {"name": "HML, average per year", "values": [0.04, 10.77, 5.51, 4.12, 7.84, 7.25, 0.92, 8.28, -2.30, -1.56]}
- ],
- "note": "Positive in eight decades, then negative in the 2010s and so far in the 2020s. Within 2020–25 the yearly figures were −46.9, +25.6, +25.7, −14.0, −8.4 and +8.7. Averages calculated here from the annual factor file.",
- "source": "Kenneth R. French data library, Fama/French 3 Factors",
- "sourceUrl": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/data_library.html"
-}
+{ "kind": "custom", "module": "value-investing-primer-horizon", "title": "The same starting prices, one year and twenty years later",
+  "sub": "US shares, every month since 1881. Real return a year.",
+  "height": 640,
+  "alt": "At one year the dots form a shapeless cloud: the starting CAPE explains 4% of the differences in return. At ten years it explains 25% and at twenty years 38%, and the cloud slopes downward: dear starts were followed by lower returns.",
+  "table": { "head": ["CAPE at the start", "Next year: middle, and share of losses", "Next 10 years a year: worst, middle, best", "Next 20 years a year: worst, middle, best"], "rows": [["Under 10", "+13.6%, 26%", "1.8, 11.0, 20.0%", "5.4, 9.1, 13.6%"], ["10 to 15", "+12.7%, 29%", "−4.2, 7.8, 17.6%", "0.6, 8.0, 12.9%"], ["15 to 20", "+7.0%, 36%", "−4.6, 6.2, 16.1%", "1.1, 5.3, 10.5%"], ["20 to 25", "+6.3%, 34%", "−4.0, 4.9, 14.2%", "0.1, 2.8, 8.6%"], ["25 to 30", "+9.0%, 24%", "−1.2, 5.6, 11.8%", "−0.2, 6.9, 8.7%"], ["Over 30", "+7.7%, 34%", "−5.9, −1.1, 4.5%", "0.4, 4.3, 7.0%"]] },
+  "data": { "presets": [["August 1929", 1929, 8], ["July 1982", 1982, 7], ["Shiller's warning, December 1996", 1996, 12], ["December 1999", 1999, 12], ["December 2006", 2006, 12]] },
+  "note": "Neighbouring dots share almost all their years, so the picture looks far more certain than it is. The upright scale narrows as the years grow; values beyond it sit at the edge. Month averages; before 1926 the data are reconstructed.",
+  "source": "Computed from Robert Shiller's data, December 2026 edition",
+  "sourceUrl": "https://shillerdata.com/" }
 ```
 
-### The index version
+At one year the starting price explains 4% of the differences. After the dearest starts, a CAPE above 30, the next year brought a loss 34% of the time. After the cheapest, below 10, it was 26%. No one can trade on that.
 
-The Russell 1000 Value and Russell 1000 Growth indexes split large US companies by style. The chart uses the two iShares funds that track them, after their 0.18% yearly fee ([fund returns](https://totalrealreturns.com/n/IWD,IWF)).
+At ten years the figure is 25%, at twenty years 38%. Starts below a CAPE of 10 were followed by 11% a year in the middle case, starts above 30 by −1.1%. The spread inside each group stayed wide. The 57 dear starts with ten finished years also come from only two episodes, 1929 and 1997 to 2002.
+
+This is the strongest objection to the picture. The dots number more than a thousand, but the ten-year spans that do not overlap number about fourteen, and the twenty-year spans six. A test for this note shuffled the history so that the price knew nothing about later returns. Chance then explained 38% or more at twenty years in about one round out of eight. Jacob Boudoukh, Ronen Israel and Matthew Richardson argue that long-horizon studies of this kind have in truth very small samples, and that much of the claimed forecasting power fades when this is counted properly ([Financial Analysts Journal, 2019](https://rpc.cfainstitute.org/research/financial-analysts-journal/2018/0015198x-2018-1547056)).
+
+Shiller's own case shows both sides. In early December 1996 he and John Campbell warned the Federal Reserve that shares were dear. The trend in their data pointed to prices about 4% lower after ten years, inflation taken out. They rose about 4% a year ([San Francisco Fed, 2018](https://www.frbsf.org/research-and-insights/publications/economic-letter/valuation-ratios-for-households-and-businesses)). With dividends the market returned 30% after inflation in the next year alone, and 5.8% a year over the ten.
+
+Anyone who stayed out while CAPE was above its average so far would have been out of the market for 437 of the 444 months since January 1990. The seven others were November 2008 to May 2009. Over those 37 years shares returned 8% a year after inflation.
+
+> [!evidence] Two yardsticks that disagree, and what dear months did for a regular saver
+> **Dear or cheap?** At 38 times the average profit of the past ten years the market looks extremely dear. At 17.1 times the profit forecast for the next year it looked cheaper than its ten-year average of 19.1 on 20 November 2026 ([FactSet](https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_112026A.pdf)). The gap is the profit boom. Third-quarter profits were 32.9% higher than a year before, and analysts expected about 29% more for the fourth. The first yardstick asks whether such profits will last. The second takes it for granted.
+>
+> **Against cash.** Put money into the index in one month and leave it for ten years with dividends reinvested. Compare it with the same money in three-month Treasury bills ([FRED](https://fred.stlouisfed.org/series/TB3MS)). Both sides are in plain dollars, before inflation, costs and tax. For starts since 1934 with a CAPE under 20, shares won in 94% of 640 months. With a CAPE above 30 they won in 45% of 55 months. The middle result there was 1.5% a year, against 2.9% for bills. After twenty years all 55 were ahead, 6.6% against 1.7%. The 55 months all lie between 1997 and 2002 and share most of their years. That is one episode, so no rule.
+>
+> **Method.** Shiller's monthly file, read on 26 December 2026. Return: his real total return index, carried on from September 2026 with the last known dividend. Explained share: the squared correlation between the logarithm of CAPE and the return. Since 1950 alone it is 3%, 28% and 42% for one, ten and twenty years. In samples without overlap the ten-year correlation runs from −0.21 to −0.76, depending on the month one starts counting. At twenty years, with six or seven points, it runs from −0.17 to −0.98.
+>
+> **What chance gives.** The monthly changes of price, dividends and profits were drawn again at random in blocks of 12 months, 2,000 times, so that a dear start had no way to matter. The middle round explained 2% at ten years and 6% at twenty. The real 25% was reached in 7% of rounds and the real 38% in 11%. With blocks of 60 months it was 10% and 14%.
+>
+> **Costs.** No costs and no tax; in the early decades nobody could buy the index at all.
+
+> [!more] The five deepest falls of the index, and how long the way back took
+> | From, to | Fall with dividends | Way down | From the peak to a new high |
+> |---|---|---|---|
+> | Sep 1929 – Jun 1932 | −81.8% | 33 months | 184 months (Jan 1945) |
+> | Oct 2007 – Mar 2009 | −49.0% | 17 months | 58 months (Aug 2012) |
+> | Aug 2000 – Feb 2003 | −41.6% | 30 months | 74 months (Oct 2006) |
+> | Jan 1973 – Dec 1974 | −39.2% | 23 months | 42 months (Jul 1976) |
+> | Aug 1987 – Dec 1987 | −26.0% | 4 months | 21 months (May 1989) |
+>
+> Computed from Shiller's monthly averages, so the falls look shallower than on daily prices: the 33.9% of 2020 shows as 19%. Not adjusted for inflation. Without dividends the peak of 1929 was regained only in September 1954.
+
+## Cheap shares won for eighty years, then lost for fourteen
+
+Instead of judging one company, one can buy all the cheap ones. Kenneth French of Dartmouth sorts US shares every summer by book value against price. The figure divides the wealth of the cheapest 30% by that of the dearest 30%.
 
 ```figure
-{
- "kind": "bar",
- "title": "Large US value stocks against growth stocks, 2007–2026",
- "sub": "Total return in percent per calendar year. iShares Russell 1000 Value ETF and Russell 1000 Growth ETF. 2026 is to 20 November.",
- "unit": "%",
- "x": ["2007", "2008", "2009", "2010", "2011", "2012", "2013", "2014", "2015", "2016", "2017", "2018", "2019", "2020", "2021", "2022", "2023", "2024", "2025", "2026"],
- "xName": "Year",
- "series": [
-  {"name": "Value", "values": [-0.73, -36.48, 19.13, 15.48, 0.13, 17.46, 32.09, 13.17, -3.97, 17.25, 13.45, -8.45, 26.12, 2.73, 24.95, -7.75, 11.34, 14.17, 15.68, 18.88]},
-  {"name": "Growth", "values": [11.48, -38.22, 36.68, 16.51, 2.34, 15.21, 33.14, 12.79, 5.49, 7.01, 29.95, -1.67, 35.86, 38.25, 27.43, -29.31, 42.59, 33.12, 18.33, -13.80]}
- ],
- "note": "Value led in 5 of the 19 full years: 2008, 2012, 2014, 2016 and 2022. The widest gaps were 2020 (growth ahead by 35.5 points) and 2022 (value ahead by 21.6). In 2026 to 20 November value is ahead by 32.7 points.",
- "source": "totalrealreturns.com (fund total returns, data to 20 November 2026)",
- "sourceUrl": "https://totalrealreturns.com/n/IWD,IWF"
-}
+{ "kind": "story", "title": "Cheap against dear, one hundred years",
+  "sub": "What $1 in the cheapest 30% of US shares became, divided by $1 in the dearest 30%. End of 1926 = 1, log scale, before costs.",
+  "source": "Computed from the Kenneth French data library, data to October 2026", "sourceUrl": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/data_library.html",
+  "graphic": { "kind": "line", "log": true, "x": ["1926","1927","1928","1929","1930","1931","1932","1933","1934","1935","1936","1937","1938","1939","1940","1941","1942","1943","1944","1945","1946","1947","1948","1949","1950","1951","1952","1953","1954","1955","1956","1957","1958","1959","1960","1961","1962","1963","1964","1965","1966","1967","1968","1969","1970","1971","1972","1973","1974","1975","1976","1977","1978","1979","1980","1981","1982","1983","1984","1985","1986","1987","1988","1989","1990","1991","1992","1993","1994","1995","1996","1997","1998","1999","2000","2001","2002","2003","2004","2005","2006","2007","2008","2009","2010","2011","2012","2013","2014","2015","2016","2017","2018","2019","2020","2021","2022","2023","2024","2025","2026"], "xName": "Year end", "series": [ { "name": "Cheap ÷ dear", "values": [1,0.933,0.86,0.967,0.732,0.516,0.561,0.875,0.688,0.72,0.854,0.758,0.721,0.596,0.616,0.69,0.811,1.011,1.232,1.409,1.444,1.522,1.537,1.473,1.86,1.754,1.824,1.664,1.973,1.973,1.917,1.662,2.028,2.124,2.014,2.069,2.222,2.406,2.519,2.791,2.822,3.045,3.785,3.106,3.67,3.353,3.253,3.855,4.206,4.811,6.114,7.226,7.374,7.779,6.666,8.313,8.811,9.926,11.765,11.709,12.525,11.636,13.095,12.524,10.683,9.613,11.392,13.473,12.518,13.113,13.389,14.155,11.742,9.853,14.642,18.196,18.681,19.825,21.919,23.806,26.092,22.471,21.441,19.921,19.017,16.507,18.271,19.199,18.638,16.462,19.219,17.416,14.929,14.051,10.014,11.077,15.395,12.705,11.633,12.807,15.236] } ], "marks": [["2006", "26 times"], ["2020", "10 times"]] },
+  "steps": [
+   { "say": "When the line rises, cheap shares are winning. By the end of 2006 a dollar in them had become **26 times** as much as a dollar in the dear ones.", "focus": { "from": "1926", "to": "2006" } },
+   { "say": "It was never a smooth ride. After 1933 the cheap group needed more than ten years to make a new high. In 1998 and 1999 its lead shrank by 30%.", "focus": { "from": "1933", "to": "1944" } },
+   { "say": "Professors measured the pattern, funds were built on it, and then it stopped. From its peak in February 2007 the lead shrank by **66%** until September 2020.", "focus": { "from": "2006", "to": "2020" } },
+   { "say": "Since then cheap shares have won back about a third of the lost ground, with setbacks in 2023 and 2024. At the end of October the line was still 42% below its peak.", "focus": { "from": "2020", "to": "2026" } },
+   { "say": "Of 846 ten-year spans that ended by 2006, cheap shares won 760. Of the 118 that ended after 2016, they won **none**. The spans overlap: in truth there are about eight and two.", "focus": null }
+  ] }
 ```
 
-From 2007 to 2020 the value fund multiplied money 2.3 times and the growth fund 5.3 times (6.2% against 12.6% a year, calculated here). In 2022, when interest rates rose, value lost 7.75% and growth 29.31%. Growth then led again for three years. In 2026 to 20 November the value fund is up 18.88% and the growth fund down 13.80%, the largest lead for value in the period. French's HML was about +7% for January to September 2026 (monthly figures compounded here).
+By the usual measure cheap shares led by 5.6 points a year from 1927 to 2006, give or take 2.7 (a 95% range). From 2007 to 2020 they trailed by 5.3, give or take 5.2. Since 2021 they lead by 9.0, give or take 11.3, which leaves room for luck. All of this is before costs, and trading cost many times more in the early decades.
 
-### Two meanings of "value"
+Those dates were chosen after looking at the line, one cut near its peak and one near its low. That makes each stretch look cleaner than it was. A fairer cut is June 1992, when the famous paper on cheap shares appeared. Before it they led by 5.4 points a year, give or take 3.1. Since then it is 2.2, give or take 3.8, which cannot be told from zero.
 
-An index needs a rule. FTSE Russell sorts stocks mainly by book value against price, together with two measures of growth ([FTSE Russell](https://www.lseg.com/content/dam/ftse-russell/en_us/documents/other/ftse-russell-your-index-matters-styles.pdf)). On 20 November 2026 the value fund's holdings traded at 3.3 times book and 23.1 times earnings, the growth fund's at 12.8 times book and 32.7 times earnings ([iShares value fund](https://www.ishares.com/us/products/239708/ishares-russell-1000-value-etf); [growth fund](https://www.ishares.com/us/products/239706/ishares-russell-1000-growth-etf)).
+What happened in the drought? The dear shares became dearer still. Robert Arnott and co-authors find that this re-pricing explains more than the whole shortfall ([Financial Analysts Journal, 2021](https://people.duke.edu/~charvey/Research/Published_Papers/P149_Reports_of_values.pdf); their firm sells funds based on value). [Book value](def:book-value) had also gone blind in one eye. Money spent on software or research is a cost in the accounts, so firms that build such things look dear by this test even when they are not.
 
-Buffett means something else. In his 1992 letter he calls the term "value investing" redundant, says growth is one of the inputs to value, and says a low P/E, a low price-to-book or a high dividend yield does not settle whether a purchase is good value ([1992 letter](https://www.berkshirehathaway.com/letters/1992.html)). By his definition a company at 13.6 times book can be cheap and one at 0.5 times book can be dear. The drought in the charts above is a drought of the index test.
+The comeback depends on the ruler as well. Sorted by profit against price in place of book value, cheap shares gained only 4% on dear ones from the end of 2020 to October 2026.
 
-### Value traps
+> [!evidence] Three rulers for "cheap", the index funds, and two meanings of value
+> Wealth of the cheapest 30% divided by the dearest 30%, company size weighted, computed from French's monthly files:
+>
+> | Cheap measured by | 1964–2006, a year | 2007–2020, a year | End of 2020 to Oct 2026, in total | Now against the peak |
+> |---|---|---|---|---|
+> | Book value ÷ price | +5.7% | −6.6% | +52% | 58% (peak Feb 2007) |
+> | Profit ÷ price | +5.8% | −3.6% | +4% | 62% (peak Jul 2006) |
+> | Cash flow ÷ price | +5.0% | −4.7% | +19% | 53% (peak Jun 2008) |
+>
+> The points a year in the open text are the average monthly gap of French's HML factor times twelve, with a 95% range. Single years: 1999 −28.6, 2000 +45.4, 2007 −16.8, 2020 −46.9, 2021 +25.7, 2022 +25.6, 2023 −13.8, 2024 −7.6, 2025 +9.4, and +10.6 in the ten months to October 2026. How value and four other famous factors aged together is in the [quant primer](/research/quant-primer).
+>
+> **The funds.** From 2007 to 2020 the iShares fund of large US value shares made 6.2% a year and its growth twin 12.6%, after a fee of 0.18% ([returns](https://totalrealreturns.com/n/IWD,IWF)). In 2026 the tables turned: to 24 December the value fund had gained 23.7% and the growth fund had lost 3.1% (Yahoo Finance, adjusted for dividends). Since the end of 2020 the value fund is ahead, 110% against 96%.
+>
+> **Two meanings of value.** An index needs a rule and sorts mainly by book value. Buffett calls the term "value investing" redundant. For him growth is a part of value, and a low P/E or a high dividend settles nothing ([1992 letter](https://www.berkshirehathaway.com/letters/1992.html)). By his definition a share at 13 times book can be cheap. The drought above is a drought of the sorting rule.
 
-A value trap is a share that looks cheap on the measures and keeps falling because the business is shrinking.
+> [!more] From cigar butts to a formula: how the style changed in eighty years
+> - **1934, 1949. Benjamin Graham** bought shares for less than the company's cash, stock and unpaid bills, minus all debts. A study of such "net-nets" for 1971 to 1983 found 33.7% a year against 12.1% for its benchmark ([Oppenheimer, cited here](https://en.wikipedia.org/wiki/Net_current_asset_value)). Buffett later called them cigar butts: one free puff left.
+> - **1958. Philip Fisher** looked for companies that could grow for decades and asked their customers and rivals about them. He bought Motorola in 1955 and held it until he died in 2004 ([profile](https://en.wikipedia.org/wiki/Philip_Arthur_Fisher)).
+> - **1984. Buffett** answered the professors with nine records from Graham's school, in a talk at Columbia ([The Superinvestors](https://en.wikipedia.org/wiki/The_Superinvestors_of_Graham-and-Doddsville)).
+> - **1989. Charlie Munger's** influence: better "a wonderful company at a fair price" ([1989 letter](https://www.berkshirehathaway.com/letters/1989.html)). The chart of Walmart shows why the second half of that phrase matters. The rest is in the profile of [Warren Buffett](/research/warren-buffett).
+> - **1989. Peter Lynch** made the PEG popular: a fairly priced company has a P/E equal to its growth rate ([PEG](https://en.wikipedia.org/wiki/PEG_ratio)). His sorting of companies is in his [profile](/research/peter-lynch).
+> - **1992. Eugene Fama and Kenneth French** turned value into a formula, the factor HML. In 2015 they added profitability and investment, and found that HML then explained nothing extra in US data for 1963 to 2013 ([three-factor model](https://en.wikipedia.org/wiki/Fama%E2%80%93French_three-factor_model)).
 
-- **Eastman Kodak.** Revenue peaked near $16 billion in 1996. A Kodak engineer had built the first hand-held digital camera in 1975, and digital photography then removed the film business. Kodak filed for bankruptcy on 19 January 2012 ([history](https://en.wikipedia.org/wiki/Kodak)).
-- **Sears Holdings.** Formed in 2005 from Sears and Kmart, it was held by some investors for its property. Revenue fell from about $53.0 billion in 2007 to $16.7 billion in 2018. It filed for bankruptcy on 15 October 2018 ([history](https://en.wikipedia.org/wiki/Sears_Holdings)).
+## More than half of the cheap industries are still cheap five years later
 
-In both cases the assets were real and the earnings on them were vanishing. A low multiple of a falling number is not a margin of safety.
-
-## Can stock pickers beat an index? The base rates
-
-A base rate is how often something has happened in the past. Three matter here.
-
-**Most professional funds lag.** S&P's SPIVA scorecard compares actively managed funds (funds whose managers choose the stocks) with an index. Over the 20 years to December 2025, 92.9% of US large-company funds returned less than the S&P 500. Only 34.6% of the 760 funds that existed at the start still existed at the end ([SPIVA U.S. Year-End 2025](https://www.spglobal.com/spdji/en/spiva/article/spiva-us-year-end-2025/)). At mid-2026 the 15-year figure was 90.5% ([SPIVA data](https://www.spglobal.com/spdji/en/research-insights/spiva/)).
-
-```figure
-{
- "kind": "bar",
- "title": "Share of US large-company funds that lagged the S&P 500",
- "sub": "Percent of actively managed funds, periods ending 31 December 2025",
- "unit": "%",
- "x": ["1 year", "3 years", "5 years", "10 years", "15 years", "20 years"],
- "xName": "Period",
- "series": [
-  {"name": "Lagged the index", "values": [78.78, 66.84, 88.96, 85.59, 89.93, 92.89]}
- ],
- "note": "Funds that closed or merged count as having lagged. Large-company value funds measured against a value index did no better over long periods: 88.5% lagged over 10 years and 87.0% over 20.",
- "source": "S&P Dow Jones Indices, SPIVA U.S. Year-End 2025 scorecard, report 1a",
- "sourceUrl": "https://www.spglobal.com/spdji/en/spiva/article/spiva-us-year-end-2025/"
-}
-```
-
-**A few stocks produce the gains.** Hendrik Bessembinder studied every US common stock since 1926. Most had lifetime returns below those of one-month Treasury bills (short US government loans, the usual stand-in for cash). The best-performing 4% of companies account for the entire net gain of the US stock market over bills; the rest together matched bills ([Bessembinder, 2018](https://ideas.repec.org/a/eee/jfinec/v129y2018i3p440-457.html)). The net wealth created to December 2016 was $34.8 trillion, and 86 stocks produced half of it ([Arizona State University](https://wpcarey.asu.edu/department-finance/faculty-research/do-stocks-outperform-treasury-bills)).
-
-```figure
-{
- "kind": "tiles",
- "title": "How concentrated US stock market gains have been since 1926",
- "tiles": [
-  ["4%", "of listed companies account for all of the market's net gain over Treasury bills", "1926–2016"],
-  ["$34.8tn", "net wealth created for shareholders", "to December 2016; $47.4 trillion to December 2019"],
-  ["86", "stocks produced half of that wealth"],
-  ["58.6%", "of 28,114 stocks reduced shareholder wealth", "1926–2022 update; not verified on the paper itself"]
- ],
- "note": "An index holds every stock, so it always owns the few large winners. A portfolio of a few stocks usually does not.",
- "source": "Bessembinder, Journal of Financial Economics (2018), and Arizona State University",
- "sourceUrl": "https://wpcarey.asu.edu/department-finance/faculty-research/do-stocks-outperform-treasury-bills"
-}
-```
-
-**Investors earn less than their funds.** Morningstar's "Mind the Gap" study compares a fund's return with what the average dollar in it earned, which depends on when investors bought and sold. Over the ten years to December 2025, funds returned 9.9% a year and their investors earned 8.7%. The gap of 1.2 points a year came from buying after gains and selling after losses. It was 0.4 points for broad US stock funds and 1.2 for funds that hold one sector ([WealthManagement.com, 6 Aug 2026](https://www.wealthmanagement.com/investing-strategies/investors-miss-out-on-12-of-fund-returns-over-decade)).
-
-> [!warn] What the base rates do and do not say
-> They do not say that skill is absent: the records in the two profiles are real. They say that the starting assumption for any stock picker is a result below the index.
-
-## Holding structures in one page
-
-The legal wrapper around a portfolio decides who can take money out and when, what the manager is paid and how gains are taxed. Lynch ran a mutual fund. Buffett ran partnerships and then a holding company. The structure shaped what each could do.
-
-```figure
-{
- "kind": "compare",
- "title": "Three wrappers for the same stocks",
- "cols": [
-  {
-   "title": "Mutual fund",
-   "tag": "Open to the public",
-   "items": [
-    "Investors can put money in or take it out on any business day",
-    "The manager is paid a percentage of assets every year",
-    "Gains the fund realises are passed to investors and taxed each year",
-    "Money tends to arrive after good years and leave after bad ones, so the manager may be forced to sell at lows"
-   ]
-  },
-  {
-   "title": "Private partnership",
-   "tag": "A few invited investors",
-   "items": [
-    "Withdrawals only at set dates, often once a year",
-    "The manager usually takes a share of the profit",
-    "Each partner is taxed on their share of gains each year",
-    "Small size allows small, obscure stocks; the manager can close it at will"
-   ]
-  },
-  {
-   "title": "Holding company",
-   "tag": "A listed company that owns businesses and shares",
-   "items": [
-    "Nobody can withdraw: an owner who wants out sells the share to someone else",
-    "No fee; managers are paid salaries",
-    "The company pays tax when it sells at a gain; shareholders pay only when they sell their own shares",
-    "The capital is permanent, so nothing has to be sold in a panic"
-   ]
-  }
- ],
- "note": "General descriptions of US structures. The terms of the specific funds and partnerships are in the two profiles."
-}
-```
-
-### Insurance float
-
-Berkshire Hathaway, the holding company Buffett ran, owns insurers. An insurer is paid first and pays claims later. The money it holds in between is called **float**.
-
-A worked example: an insurer collects $1,000 of premiums on 1 January. Claims and costs of $970 are paid, on average, a year later. Meanwhile the $1,000 is invested at 5% and earns $50. The insurer makes $30 from insurance and $50 from investing other people's money. Even if claims and costs came to $1,020, a loss of $20 on insurance, it would have had the use of $1,000 for a year at a cost of 2%, less than a bank would charge.
-
-Berkshire's float was $176 billion at the end of 2025, up from $88 billion at the end of 2015 ([2025 annual report](https://www.berkshirehathaway.com/2025ar/2025ar.pdf)).
-
-## What an individual can and cannot take from the style
-
-The raw material is free:
-
-| Source | What it holds | Latest reading |
-|---|---|---|
-| [SEC EDGAR](https://www.sec.gov/edgar/search/) | Every annual report (10-K), quarterly report (10-Q) and news filing (8-K), with full-text search | Costco 10-K filed 7 Oct 2026 |
-| Company investor-relations pages | Results, presentations, transcripts of calls | varies |
-| [multpl](https://www.multpl.com/) | S&P 500 P/E, Shiller P/E, yields, back to 1871 | P/E 24.7; CAPE 38.2; dividend yield 1.12% (23 Nov 2026) |
-| [FRED](https://fred.stlouisfed.org/series/DGS10) | Interest rates and index levels | 10-year Treasury 4.92% (20 Nov 2026) |
-| [Kenneth French's library](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/data_library.html) | Value, size and other factor returns since 1926 | HML +8.71 in 2025 |
-| [Damodaran's data pages](https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/histretSP.html) | Yearly returns since 1928; margins, returns on capital and multiples by industry | S&P 500 +17.78% in 2025 |
-
-> [!take] What to take from it
-> - Over decades the return comes from the business. Over a year or two it comes mostly from the multiple.
-> - A valuation is a range. The margin of safety is the allowance for being wrong.
-> - "Cheap on the measures" and "worth more than the price" are different tests.
-> - The base rate for picking stocks is a result below the index.
-
-### For a long-term investor
-
-The base rates are the case for the index. An index fund holds every stock, so it owns the 4% that produce the gains, and its fee is a small fraction of 1%. The compounding table shows what a 1-point difference in fees is worth over 40 years.
-
-The cost of the index is sitting through its falls. The five deepest falls of the S&P 500 since 1929, with dividends reinvested:
+A low price tends to have a reason. To see how long it lasts, take 49 US industries and rank them each summer since 1927 by book value against price. Then look at the cheapest fifth again five years later.
 
 ```figure
 {
  "kind": "hbar",
- "title": "The S&P 500's five deepest falls since 1929, with dividends",
- "sub": "Fall from peak month to low month, percent. The small text gives the length of the fall and the time from the peak to a new high.",
+ "title": "A cheap industry was an even bet against the market",
+ "sub": "Share of cases in which an industry beat the US market over the next five years",
  "unit": "%",
- "sign": true,
  "rows": [
-  ["Sep 1929 – Jun 1932", -81.8, "33 months down; new high after 184 months (Jan 1945)"],
-  ["Oct 2007 – Mar 2009", -49.0, "17 months down; new high after 58 months (Aug 2012)"],
-  ["Aug 2000 – Feb 2003", -41.6, "30 months down; new high after 74 months (Oct 2006)"],
-  ["Jan 1973 – Dec 1974", -39.2, "23 months down; new high after 42 months (Jul 1976)"],
-  ["Aug 1987 – Dec 1987", -26.0, "4 months down; new high after 21 months (May 1989)"]
+  ["Cheapest fifth, all cases", 51, "829 cases since 1927"],
+  ["…and out of that fifth five years later", 64, "43% of them"],
+  ["…and still there five years later", 41, "57% of them"],
+  ["All other industries", 47, "for comparison"]
  ],
- "note": "Calculated here from Shiller's monthly data, which uses the average price of each month, so the falls are shallower than day-to-day figures (the 2020 fall of 33.9% on daily closes shows as 19%). Not adjusted for inflation. Without dividends the 1929 peak was not regained until September 1954.",
- "source": "Robert Shiller's monthly S&P data, via the datasets/s-and-p-500 mirror",
- "sourceUrl": "https://shillerdata.com/"
+ "highlight": ["Cheapest fifth, all cases"],
+ "note": "Which cheap industry will leave the group is known only afterwards, and a rising price is one of the ways out. So the two middle bars describe; they cannot be traded. The five-year spans overlap.",
+ "source": "Computed from the Kenneth French data library, 49 industries",
+ "sourceUrl": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/data_library.html"
 }
 ```
 
-Four of the five took between 21 and 74 months to recover. Purchases made on a schedule during those months were made at lower prices.
+After one year 76% of the cheap industries were in the cheapest fifth again, after five years 57%, after ten years half. If places were handed out by lot, it would be about 20% each time. Steel and textiles each spent 52 of the 64 summers since 1963 there. Bought blindly, a cheap industry was close to a coin toss against the market. In the summers since 2007 it won 37% of the time, and the other industries 41%.
 
-> [!test] A hypothesis to check
-> Scheduled index purchases made in months when the Shiller P/E was above 30 earned lower returns over the following ten years than purchases made below 20, yet still earned more than cash. Shiller's monthly data is enough to check it.
+Single companies show the same shape. Joseph Piotroski studied the cheapest US shares by book value. As a group they beat the market by 5.9 points in the following year, yet more than half of them trailed it ([Chicago Booth Review](https://www.chicagobooth.edu/review/separating-winners-losers)). A few recoveries paid for many disappointments. His remedy was to read the accounts and keep the companies whose business was improving.
 
-### For a swing trader holding days to weeks
+> [!more] Kodak and Sears: two value traps from the inside
+> **Eastman Kodak.** Sales peaked near $16bn in 1996. A Kodak engineer had built the first hand-held digital camera in 1975, and digital pictures then removed the film business. Bankruptcy came on 19 January 2012 ([history](https://en.wikipedia.org/wiki/Kodak)).
+>
+> **Sears Holdings.** Formed in 2005 from Sears and Kmart and held by some investors for its property. Sales fell from about $53.0bn in 2007 to $16.7bn in 2018. Bankruptcy came on 15 October 2018 ([history](https://en.wikipedia.org/wiki/Sears_Holdings)).
+>
+> In both cases the buildings were real and the business inside them was leaving. A low multiple of a falling number protects nobody. A question that would have helped: is the profit in the P/E last year's or next year's?
 
-Fundamentals explain why a stock leads. The oldest evidence is the post-earnings-announcement drift: after a company reports a profit well above what was expected, its shares tend to keep rising for weeks. Ball and Brown documented it in 1968. Bernard and Thomas found in 1989 that stocks with the best earnings surprises beat those with the worst in 41 of 48 quarters from 1974 to 1985 ([summary](https://en.wikipedia.org/wiki/Post%E2%80%93earnings-announcement_drift)). Studies report 10% to 25% a year for buying the best and selling short the worst, though a 2018 paper found the pattern far weaker stock by stock than in the averages ([Katz, McCubbins and McMullin](https://jkatz.caltech.edu/documents/28622/peads.pdf)).
+## Over twenty years, nine in ten professional pickers lost to the index
 
-Valuation is a poor timing tool. The Shiller P/E began 2023 at 28.3, 2024 at 32.0 and 2025 at 37.1, far above its average each time ([multpl](https://www.multpl.com/shiller-pe/table/by-year)). The S&P 500 then returned 26.1%, 24.9% and 17.8% ([Damodaran](https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/histretSP.html)). A high multiple says little about the next few weeks.
+If prices already hold most of what is known, choosing shares should be hard even for people who do it all day. It is.
 
-> [!test] Two hypotheses to check
-> - In a trade history, breakouts and gap entries in stocks whose latest quarterly earnings grew more than 25% gave a higher average result than the same setups in stocks with flat or falling earnings.
-> - Earnings gaps that came with a raised company forecast held their gains over the next 20 sessions more often than gaps without one.
+```figure
+{
+ "kind": "bar",
+ "title": "At every distance most professionals finish behind the index",
+ "sub": "Share of actively managed funds of large US companies that returned less than the S&P 500, periods to 31 December 2025",
+ "unit": "%",
+ "x": ["1 year", "3 years", "5 years", "10 years", "15 years", "20 years"],
+ "xName": "Period",
+ "series": [ {"name": "Behind the index", "values": [78.78, 66.84, 88.96, 85.59, 89.93, 92.89]} ],
+ "labels": "all",
+ "note": "After fees. Funds that closed or merged count as behind. Of the 760 funds at the start of the twenty years, 34.6% still existed at the end. Scorecard of 3 March 2026, read in November 2026.",
+ "source": "S&P Dow Jones Indices, SPIVA U.S. Year-End 2025",
+ "sourceUrl": "https://www.spglobal.com/spdji/en/spiva/article/spiva-us-year-end-2025/"
+}
+```
 
-### For a day trader
+Funds that specialise in value did no better against a value index: 87% were behind after the same twenty years to December 2025.
 
-Almost nothing transfers. A holding period of minutes is too short for earnings, margins or moats to matter. Two things remain. One is the earnings calendar: results arrive on known dates, mostly outside trading hours, and the session after is not a normal one. The other is the discipline of knowing what is held and why, so that a trade meant to last an hour is not kept for a month on the strength of a story found afterwards.
+One reason is arithmetic. Hendrik Bessembinder followed every US share since 1926. Most of them returned less over their life than Treasury bills. The best 4% of companies account for the whole gain of the stock market above bills up to 2016 ([Bessembinder, 2018](https://ideas.repec.org/a/eee/jfinec/v129y2018i3p440-457.html)). An index fund owns those few by construction. A picker has to find them.
 
-> [!test] A hypothesis to check
-> Opening range breakouts in a stock on the session after its earnings report have a different win rate and average result in R (the fixed amount risked per trade) than breakouts in the same stock on other days.
+Skill exists, and the profiles in this series describe some of it. The sensible starting guess for any stock picker, professional or not, is still a result below the index. More on fund fees and on investors who trail their own funds is in the [primer on funds](/research/funds-and-etfs-primer).
 
-### What does not transfer
+> [!more] Wrappers and float: why Lynch could be forced to sell and Buffett could not
+> - **Mutual fund.** Anyone can take money out on any business day, and people tend to do so after bad years. The manager may have to sell at the low. Gains are passed on and taxed each year.
+> - **Private partnership.** A few invited investors, withdrawals on set dates, usually a share of the profit for the manager.
+> - **Holding company.** A listed company that owns businesses. Nobody can withdraw; an owner who wants out sells the share to someone else. Nothing has to be sold in a panic.
+>
+> A private investor cannot copy this part. Someone who may need the money can be forced to sell, and cheap money of the float kind takes an insurance company.
+>
+> **Float** is the money an insurer holds between the day it is paid and the day it pays claims. Suppose it collects $1,000 in January and pays $970 a year later. Meanwhile the $1,000 earns 5%. That makes $30 from insurance and $50 from other people's money. Even with claims of $1,020 it would have borrowed at 2%. How Berkshire used $176bn of it is in the [Buffett profile](/research/warren-buffett).
 
-- **Permanent capital.** A holding company cannot be forced to sell. An individual who may need the money can be.
-- **Float.** Cheap, long-dated borrowed money requires owning an insurer.
-- **Access.** Large investors speak to managements and are offered private deals.
-- **Time.** Reading one 10-K properly takes hours, and a professional reads hundreds a year.
+## What carries over is one question: what had the price assumed?
 
-## Glossary
+**Day trading.** Profit, margins and moats do not matter within an hour. Expectations do. The morning after a report is a different market from an ordinary one, because the forecast in the price has just been replaced. The headline number is rarely the number to compare. For Costco it was $5.66 in the headline and $4.93 against the forecast.
 
-| Term | Meaning |
-|---|---|
-| 10-K | The annual report a US listed company files with the SEC |
-| Balance sheet | The list of what a company owns and owes on one date |
-| Book value (equity) | Assets minus liabilities: the owners' share |
-| Buyback | A company buying its own shares, leaving fewer shares to divide profit among |
-| CAPE (Shiller P/E) | Price divided by ten-year average earnings, adjusted for inflation |
-| Capital spending | Money spent on buildings and equipment |
-| Cost of capital | The return lenders and owners demand |
-| Depreciation | The cost of a long-lived asset spread over its life |
-| Discount rate | The yearly return used to turn future cash into today's value |
-| Discounted cash flow (DCF) | The sum of all future cash payments, each discounted to today |
-| Dividend / dividend yield | Cash paid to owners / the yearly dividend divided by the price |
-| Earnings (net income) | Profit after all costs and tax |
-| Earnings per share (EPS) | Profit divided by the number of shares |
-| Earnings yield | Earnings per share divided by the price |
-| EBITDA | Operating income with depreciation added back |
-| Float | Premiums an insurer holds before it pays claims |
-| Free cash flow | Cash from operations minus capital spending |
-| HML | The return of cheap stocks minus dear stocks, by book value |
-| Income statement | Revenue minus costs over a period, ending in profit |
-| Intrinsic value | An estimate of what a business is worth from the cash it will produce |
-| Margin of safety | The gap between the price paid and the estimated value |
-| Moat | A durable advantage that protects a company's profits |
-| Net-net | A share priced below current assets minus all liabilities |
-| P/E (multiple) | Price divided by earnings per share |
-| PEG ratio | P/E divided by the yearly earnings growth rate in percent |
-| Price-to-book | Price divided by book value per share |
-| Return on equity (ROE) | Profit divided by the owners' equity |
-| Return on invested capital (ROIC) | After-tax operating profit divided by equity plus debt |
-| Value trap | A share that looks cheap and keeps falling because the business is shrinking |
+**Swing trading.** Valuation is a poor clock: at one year it explained 4%. A surprise is a better one. Shares have tended to drift for weeks in the direction of an earnings surprise. The effect was found in 1968 and later work finds it much weaker in single shares than in averages. The setup does not need a view on value. It needs the forecast, the result without one-time gains, and the company's own outlook.
 
-## Reading list
+**Investing.** For the owner of an index fund a high CAPE is a reason to expect less, and a poor reason to leave. It has been "too high" for nearly all of the past 37 years. For the owner of single shares the useful habit is the backward sum: write down the growth the price needs, and for how long, on the day of purchase. When news arrives, compare it with that line and not with last year.
 
-Ranked for a reader new to the style.
+> [!test] Four things to check in a log or on price history
+> - **Earnings mornings.** Tag every trade taken on the session after a report. Compare its average result in R with the same setup on other days. For scale: over five years the average company that beat its forecast moved +0.9% in the days around the report, and one that missed −3.1%.
+> - **The clean surprise.** For gaps on earnings, note the forecast, the headline and the figure without one-time items. Do gaps where the clean figure also beat hold their gain over 20 sessions more often than gaps where only the headline did?
+> - **Growth behind the breakout.** Compare breakouts in companies whose latest quarterly profit rose more than 25% with the same setups where it was flat or falling.
+> - **The backward sum.** For ten holdings, write down the growth needed for a 9% return over 20 years. Then look up what each achieved in the past 20. Costco: 11.1% needed, 11.2% achieved over 27 years.
 
-1. **Benjamin Graham, *The Intelligent Investor*** (1949; revised 1973), chapters 8 and 20. Mr. Market and margin of safety in the original. [Overview](https://en.wikipedia.org/wiki/The_Intelligent_Investor)
-2. **Warren Buffett's shareholder letters** (free), starting with 1989 and 1992. [berkshirehathaway.com](https://www.berkshirehathaway.com/letters/letters.html)
-3. **Warren Buffett, "The Superinvestors of Graham-and-Doddsville"** (1984). The argument that the records of Graham's students were not luck. [Overview](https://en.wikipedia.org/wiki/The_Superinvestors_of_Graham-and-Doddsville)
-4. **Peter Lynch, *One Up on Wall Street*** (1989). How a fund manager finds and sorts companies, in plain language.
-5. **John Bogle, *The Little Book of Common Sense Investing*** (2007). The case for the index and the split of returns used above.
-6. **Philip Fisher, *Common Stocks and Uncommon Profits*** (1958). Judging the quality of a business.
-7. **Bruce Greenwald and others, *Value Investing: From Graham to Buffett and Beyond*** (2001). The methods as taught at Columbia. The most technical book here.
-8. **Eugene Fama and Kenneth French, "The Cross-Section of Expected Stock Returns"** (*Journal of Finance*, 1992). The academic paper behind the value factor. [Summary](https://en.wikipedia.org/wiki/Fama%E2%80%93French_three-factor_model)
+> [!evidence] The drift after earnings: what was found, and how much is left
+> Ball and Brown described it in 1968. Bernard and Thomas (1989) found the shares with the best surprises ahead of those with the worst in 41 of 48 quarters from 1974 to 1985 ([summary](https://en.wikipedia.org/wiki/Post%E2%80%93earnings-announcement_drift); the paper itself was not opened). Studies report 10% to 25% a year for buying the best and selling short the worst, before costs. Katz, McCubbins and McMullin (2018) found the pattern far weaker share by share than in the averages ([paper](https://jkatz.caltech.edu/documents/28622/peads.pdf)).
 
-Free primary sources:
+> [!more] Where the raw material is free, and eight books in a sensible order
+> - [SEC EDGAR](https://www.sec.gov/edgar/search/): every company report since the 1990s. Start with one 10-K of a company whose shop you know.
+> - [Shiller's data](https://shillerdata.com/) and [multpl](https://www.multpl.com/): market prices, profits, dividends and CAPE since 1871.
+> - [Kenneth French's library](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/data_library.html): cheap against dear, and other groups, since 1926.
+> - [Damodaran's pages](https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/histretSP.html): yearly returns since 1928, margins and returns on capital by industry.
+> - [FRED](https://fred.stlouisfed.org/series/DGS10): interest rates.
+> - [SPIVA](https://www.spglobal.com/spdji/en/research-insights/spiva/): funds against their index.
+>
+> Books: (1) Graham, *The Intelligent Investor*, chapters 8 and 20. (2) Buffett's [letters](https://www.berkshirehathaway.com/letters/letters.html), free, from 1989 and 1992. (3) Buffett, "The Superinvestors of Graham-and-Doddsville" (1984). (4) Lynch, *One Up on Wall Street* (1989). (5) Bogle, *The Little Book of Common Sense Investing* (2007). (6) Fisher, *Common Stocks and Uncommon Profits* (1958). (7) Greenwald and others, *Value Investing: From Graham to Buffett and Beyond* (2001), the most technical. (8) Fama and French, "The Cross-Section of Expected Stock Returns" (1992).
 
-- [SEC EDGAR full-text search](https://www.sec.gov/edgar/search/): every company filing.
-- [Kenneth French's data library](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/data_library.html): factor returns since 1926.
-- [Damodaran's data](https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/histretSP.html): returns, multiples and returns on capital.
-- [Shiller's data](https://shillerdata.com/) and [multpl](https://www.multpl.com/): prices, earnings and dividends since 1871.
-- [SPIVA scorecards](https://www.spglobal.com/spdji/en/research-insights/spiva/): funds against indexes.
-- [Bessembinder's wealth-creation data](https://wpcarey.asu.edu/department-finance/faculty-research/do-stocks-outperform-treasury-bills).
-
-## Sources and limits
-
-Sources are linked after each claim. The following were calculated for this primer from the cited data: the split of S&P 500 returns into three parts, every Costco ratio, the discounted cash flow and its nine variants, the compounding and fee tables, the decade averages of HML, the multi-year results of the two style funds, the float example and the five drawdowns.
-
-Limits and items not confirmed on a primary page:
-
-- The value and growth returns are those of two funds that track the Russell indexes, after a 0.18% fee, not the indexes themselves.
-- Bogle's 1900–2009 figures are as reported by a secondary source. Bessembinder's 1926–2022 update is from a summary of the paper. Morningstar's figures are from a press report of its study. The Russell sorting rule is from a summary of FTSE Russell's documents.
-- The Bernard and Thomas result is quoted from summaries, not from the 1989 paper.
-- The drawdowns use monthly average prices from a public copy of Shiller's file, so they understate falls measured day to day.
-- multpl's P/E readings for 23 November 2026 rest on an index level that differs slightly from FRED's last published close, so they are given as approximate.
-- The company examples for each kind of moat are illustrations, not findings. The descriptions of the three holding structures are general; the fee and withdrawal terms of specific funds are in the two profiles.
-- Costco is a worked example of reading accounts, not a view on its shares.
+> [!evidence] Sources, methods and limits
+> **Computed for this note:** the 756 values and the backward sums; the rate at which the index rose in years of rising and falling profits (December averages, twelve-month profits); the returns after each starting CAPE; all results from French's files (built from the October 2026 database); the industry test, with 49 industries weighted by size, a minimum of five companies and returns from July of each year; the Costco ratios; returns of Walmart, Costco and the S&P 500 from Yahoo Finance prices adjusted for dividends, 31 December 1999 to 24 December 2026.
+>
+> **Limits.** The value formula treats profit as cash to owners and lets every company grow 3% for ever, which no company does. Costco's profit for 1999 is $2.36 a share before the split, without a $118m accounting change and a $50m charge; with the charge the P/E is about 41 in place of 39. Interest on the $13.3bn paid out in December is still inside Costco's profit of the last four quarters, about 90 cents a share by estimate; without it the growth needed is 11.4% in place of 11.1%. With 2% or 4% for ever in place of 3%, it is 11.7% or 10.4%. Costco and Walmart were chosen because they teach well, and Costco because it survived and won.
+>
+> **Not opened again or not at the source.** The Costco 10-K and 8-K were read in November 2026; the totals were compared again with StockAnalysis in December. Costco's own press release refused access, so its figures come from StockAnalysis. S&P's scorecard was read in November 2026 and its site refuses automated access, so the ten-, fifteen- and twenty-year figures were not checked again; S&P's own [video](https://www.spglobal.com/spdji/en/index-tv/article/spiva-by-the-numbers-a-global-perspective/) gives the same 79%, 67% and 89% for one, three and five years. The paper by Boudoukh and others was read in the publisher's summary only. Bogle's figures and the net-net study are second-hand.
+>
+> Costco and Walmart are worked examples, not views on their shares.
 
 This is a study of a style of investing. It is not advice to buy or sell anything.
