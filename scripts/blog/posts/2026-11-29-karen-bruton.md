@@ -1,593 +1,384 @@
 ---
-title: "Karen Bruton: selling far-off index options, and what one fast fall does to the seller"
+title: "Karen Bruton: closed gains, open losses and the SEC case she settled"
 date: 2026-11-29
+updated: 2026-12-26
+edition: 2
 tags: [research, profile, trader-styles, options]
-summary: Karen Bruton sold index options far from the market and became known for return figures stated in interviews that were never verified; the premium paid to sellers of index options is real and documented, but the SEC's complaint alleged about $100m of unrealised losses in her funds at the end of October 2014, and the case ended in a settlement without admitting or denying the allegations in 2018 and an industry bar in 2019.
 series: trader-styles
+summary: Karen Bruton became known as the Supertrader for selling far-off options on the S&P 500. This note rebuilds that trade in a model, month by month since 1990, and sets out what the SEC alleged about her funds, how the case was settled without admitting or denying it, and her own account.
+hook: Selling far-off options wins almost every time. What one fast fall costs such a seller, what the SEC alleged, and what she answers.
+accent: "#85560a"
+accentDark: "#e3b45c"
+cover: karen-bruton-cover
+coverAlt: A model, not her trades. A thin band across the top is what 442 monthly sales of a far-off S&P 500 put paid, 0.17% each. The lines hanging from it are the worst evening of each sale. Most are too short to see. Those of October 2008 and March 2020 hang far down, to 15% and 16%.
 vault: Studies/35 Trader Styles/20 Profiles/Karen Bruton
 ---
 
-Karen Bruton is a retired accountant and corporate controller from Tennessee who began trading options in 2007. From 2012 she was known to retail option traders as "Karen the Supertrader", after interviews on an options broadcast network. She ran two private funds that held about $200m in early 2016. Her method fits in one line: sell options on stock indexes far from the market price, about two months before they expire, keep the premium, and move a threatened position to a later month instead of closing it. The one thing worth taking is the arithmetic of that trade. The premium is real and well documented. What decides the result is how many contracts are sold against each dollar of capital, and what is done in the one fast fall.
+> [!short]
+> - Karen Bruton, a retired corporate controller, sold options far from the market price on the S&P 500. On a web show in August 2014 she said her funds were moving toward **$300m**. No public audit of that figure was found.
+> - Her recipe, run by itself every month since 1990 in a model, **won 439 times out of 442**, before costs and margin calls. The worst evening still cost as much as 95 average wins. These are not her results.
+> - The index does not have to reach the strike. In October 2014 it fell 7.4%, and in the model a put sold for $224 cost **$2,729** to buy back.
+> - The SEC alleged that her two funds ended that October with about **$100m of open losses** while reporting closed gains and paying fees. She settled in 2018 without admitting or denying the allegations, and was barred from the securities industry in 2019. She says that she acted for her investors and committed no fraud.
+> - What carries over is a question for every steady record: what do the open positions show on the same day?
 
-Her legal history has separate parts, and this note keeps them apart. In 2016 the US securities regulator, the SEC, **alleged** that after trading losses in late 2014 her firm used month-end trades to delay losses and keep collecting fees. In 2018 she and the firm **settled** that case without admitting or denying the allegations. In 2019 an SEC administrative law judge **barred** her from the securities industry on the basis of the court order entered in that settlement. Before all of this, in 2015, the futures regulator had fined the firm over registration and reporting, in an order the firm consented to without admitting or denying its findings. The web searches made for this note found no criminal charge.
+## In August 2014 she said the market was too calm
 
-The vocabulary of options (strike, expiry, premium, implied volatility, delta) is explained in the [options primer](/research/options-primer). The evidence on option selling in general is in the [trading styles primer](/research/trading-styles-primer). The opposite trade, buying far-off puts and losing a little in calm years, is the subject of the [Mark Spitznagel](/research/mark-spitznagel) profile. That post owns the numbers on tail hedging; this one owns the numbers on selling.
+On 21 August 2014 Karen Bruton stopped by an options show on the web for twenty minutes. The hosts called her the Supertrader. Her funds were moving toward $300m, she said, and were up 11% for the year after costs ([broadcast](https://web.archive.org/web/20150920224515/https://www.tastytrade.com/tt/shows/tasty-extras/episodes/4th-featured-interview-with-the-supertrader-08-21-2014?locale=en-US)). No public audit of those figures was found. What she said on air is given here as heard in automatic captions.
 
-## At a glance
+She was not celebrating. The VIX, the market's own price for the risk of a large move, stood below 12, and she said that calm was the hardest market she knew. Safe options paid so little that she had moved closer. She would have liked to sell puts 200 points under the index. She was selling at 150, on some days at 100. Even a sudden drop of 10% or 15% could be handled, she thought, and she wanted to make that safer. She had a meeting about it the same day ([recording, from 2:33:30](https://www.youtube.com/watch?v=MpvvHFHfENM&t=9210s)).
+
+Four weeks later the S&P 500 closed at a record. Four weeks after that it was 7.4% lower. By Halloween it had recovered everything.
+
+The US securities regulator, the SEC, later alleged that her two funds ended that October with about $100m of losses on open positions, most of it from that month ([complaint, paragraph 97](https://www.sec.gov/litigation/complaints/2016/comp-pr2016-98.pdf)). If the broadcast's figure was right, that was about a third of the money. She settled the case without admitting or denying the allegations.
+
+This note is about how a fall that is over in weeks can cost a seller of options so much, about the case, and about her answer to it.
+
+> [!more] Her life in dates: a controller, a charity, and an unplanned career
+> - **1979:** licensed as a public accountant in North Carolina, after a degree in mathematics. Later the first female vice president of the utility Duke Power.
+> - **1987 to 2007:** vice president and controller of Franklin Industries, a private company in Tennessee. Summaries of her interviews call her a finance chief. The documents say controller.
+> - **2002:** opens a small trading account, $10,000 by her account on air, after a paid course.
+> - **2007:** leaves the job and founds Just Hope International, a charity for farming, training and savings projects in poor countries.
+> - **2008:** begins to trade for former colleagues in a small vehicle, HDB Investments.
+> - **2011:** forms Hope Advisors and a second fund, Hope Investments, for wealthy investors, with a minimum of $250,000 each. Half of its fee goes to a foundation that pays the charity's running costs.
+> - **2012 to 2014:** four appearances on the tastytrade network.
+> - **2016 to 2019:** the SEC case, described below.
+> - **November 2021:** publishes a memoir, *The Lamb of Wall Street*.
+>
+> Sources: [SEC initial decision, 2019](https://www.sec.gov/files/alj/aljdec/2019/id1386cff.pdf); [her sworn declaration of June 2019, exhibit A](https://www.sec.gov/files/litigation/apdocuments/3-18789-event-11.pdf); [the four broadcasts](https://www.youtube.com/watch?v=MpvvHFHfENM); [publisher](https://www.simonandschuster.com/books/The-Lamb-of-Wall-Street/Karen-Bruton/9781637630099).
+
+## She sold a promise that pays a little now and can cost a lot later
+
+A [put](def:put) works like insurance on the market. The buyer pays a [premium](def:premium). The seller promises to make good any fall below a fixed level, the strike, until a fixed day. If the index stays above the strike, the promise expires and the seller keeps the premium.
+
+On air she gave the recipe in numbers. Go out 56 days. Choose a strike that the option prices give about a 5% chance of being reached at the end. Sell puts below the market after a fall, and [calls](def:call) above it after a rise. Close the trade early, once part of the premium has been earned. She used no automatic stops, because she wanted to manage each position herself ([recording, 54:46](https://www.youtube.com/watch?v=MpvvHFHfENM&t=3286s)). When the chance of ending beyond the strike had grown to about 30%, it was time to act, unless the option was about to expire.
+
+One such put can be followed through that autumn. It is a model, priced from the closing values of the index and the VIX. Her real positions are not public. The put is sold at the record close of 18 September 2014, with a strike 10.5% below the market. It brings in $224. In return the seller owes, in the worst case, $180,000.
 
 ```figure
-{
- "kind": "tiles",
- "title": "Karen Bruton and Hope Advisors in five numbers",
- "note": "The first four come from regulators' and court documents. No audited return figure exists to put beside them.",
- "tiles": [
-  ["about $200m", "in two funds in early 2016", "$136m in one on 29 Feb 2016, $65m in the other when it was liquidated"],
-  ["20%", "of net realised gains each month", "no fee on assets; half of one fund's fee went to a charitable foundation"],
-  ["about $100m", "unrealised losses, end of October 2014", "alleged in the SEC complaint"],
-  ["$1,487,235", "disgorgement and penalty, 2018", "consent judgment, without admitting or denying"],
-  ["D / M3", "record grade / grade of her version of the method", "the premium itself is graded M1 in the primer"]
- ],
- "source": "SEC initial decision of 16 September 2019; SEC complaint of 31 May 2016; final judgment of 13 September 2018",
- "sourceUrl": "https://www.sec.gov/files/alj/aljdec/2019/id1386cff.pdf"
-}
+{"kind":"custom","module":"karen-bruton-october","title":"One put, eight weeks, one decision","sub":"A model put on the S&P 500 sold on 18 September 2014, on an account of $1m. Pick a size, walk through the days, and answer on 15 October.","height":740,"alt":"The S&P 500 falls from 2,011 to 1,862 between 18 September and 15 October 2014 and stays above the strike of 1,800. The cost of buying one put back rises from $224 to $2,729, then returns to zero by 13 November.","data":{"strike":1800,"rows":[["18 Sep",2011,2003,12,2.24,5],["19 Sep",2010,2007,12.1,2.25,5],["22 Sep",1994,1991,13.7,4.51,8],["23 Sep",1983,1983,14.9,6,10],["24 Sep",1998,1979,13.3,3.42,7],["25 Sep",1966,1966,15.6,7.3,12],["26 Sep",1983,1966,14.8,5.46,10],["29 Sep",1978,1964,16,6.27,11],["30 Sep",1972,1969,16.3,6.7,11],["1 Oct",1946,1942,16.7,8.55,14],["2 Oct",1946,1926,16.2,7.7,13],["3 Oct",1968,1948,14.6,4.77,9],["6 Oct",1965,1958,15.5,5.17,10],["7 Oct",1935,1935,17.2,8.41,14],["8 Oct",1969,1925,15.1,4.37,9],["9 Oct",1928,1928,18.8,10.15,16],["10 Oct",1906,1906,21.2,15.31,22],["13 Oct",1875,1874,24.6,23.66,30],["14 Oct",1878,1872,22.8,19.73,28],["15 Oct",1862,1821,26.3,27.29,34],["16 Oct",1863,1835,25.2,24.9,32],["17 Oct",1887,1865,22,15.51,24],["20 Oct",1904,1882,18.6,8.24,16],["21 Oct",1941,1909,16.1,3.7,9],["22 Oct",1927,1927,17.9,5.3,11],["23 Oct",1951,1931,16.5,3.1,7],["24 Oct",1965,1946,16.1,1.79,5],["27 Oct",1962,1951,16,1.21,4],["28 Oct",1985,1964,14.4,0.22,1],["29 Oct",1982,1969,15.2,0.29,1],["30 Oct",1995,1975,14.5,0.09,0],["31 Oct",2018,2001,14,0.01,0],["3 Nov",2018,2014,14.7,0,0],["4 Nov",2012,2001,14.9,0,0],["5 Nov",2024,2014,14.2,0,0],["6 Nov",2031,2016,13.7,0,0],["7 Nov",2032,2025,13.1,0,0],["10 Nov",2038,2030,12.7,0,0],["11 Nov",2040,2035,12.9,0,0],["12 Nov",2038,2032,13,0,0],["13 Nov",2039,2030,13.8,0,0]],"long":["Thursday, 18 September","Friday, 19 September","Monday, 22 September","Tuesday, 23 September","Wednesday, 24 September","Thursday, 25 September","Friday, 26 September","Monday, 29 September","Tuesday, 30 September","Wednesday, 1 October","Thursday, 2 October","Friday, 3 October","Monday, 6 October","Tuesday, 7 October","Wednesday, 8 October","Thursday, 9 October","Friday, 10 October","Monday, 13 October","Tuesday, 14 October","Wednesday, 15 October","Thursday, 16 October","Friday, 17 October","Monday, 20 October","Tuesday, 21 October","Wednesday, 22 October","Thursday, 23 October","Friday, 24 October","Monday, 27 October","Tuesday, 28 October","Wednesday, 29 October","Thursday, 30 October","Friday, 31 October","Monday, 3 November","Tuesday, 4 November","Wednesday, 5 November","Thursday, 6 November","Friday, 7 November","Monday, 10 November","Tuesday, 11 November","Wednesday, 12 November","Thursday, 13 November"],"roll":[29,26.46,17.79,10.71,5.71,8.41,5.53,4.1,3.78,1.47,2,1.24,0.65,0.8,0.9,0.49,0.3,0.19,0.09,0.1,0.11,0.17],"sizes":[[5,"owes 0.9 × the account"],[16,"owes 2.9 × the account"],[33,"owes 5.9 × the account"]],"say":{"start":"A record close. Each contract brings in $224. The option prices give it about a 5% chance of ending below 1,800.","way":"It would cost {x} times the premium to get out. The VIX is at {v}, and the chance of ending below the strike is {c}%.","alarm":"The chance has reached 30%, the level at which she said she would act. Getting out now costs almost eleven times the premium.","ask":"The index has been as low as 1,821 today. The VIX closed at 26. The open loss is {pc} of the account. Four weeks remain. What now?","at_hold":"The put stays open. The loss of {pc} is on paper, and it grows if tomorrow is like today.","at_buy":"The loss is final: {pc} of the account. Nothing more can happen to it.","at_roll":"The old put is closed at a loss. A new one, strike 1,650, ends in January and brings in $2,900. The closed trades show the loss, and the open promise is as large as before.","on_hold":"The market recovers, and fear leaves faster than it came. Result so far: {tot}.","on_buy":"Out of the trade. The result stays at {tot}.","on_roll":"The January put is losing value, which is good for the seller. Closed trades still show a large loss. Together: {tot}.","end_hold":"Expired without value. The whole premium is yours, and holding looks like wisdom. The model put sold in September 2008 also reached the alarm. Held to the end, it lost 8.2% of the index, 48 average wins.","end_buy":"The index is close to a record again, and the put you bought back would have expired without value. Caution cost {pc} of the account. The next time it will be harder to be cautious.","end_roll":"It worked: {tot} for the account. Until January you still owe the new promise. On the closed trades alone, October was a disaster."}},"table":{"head":["Day in 2014","S&P 500","VIX","Cost to buy one put back"],"rows":[["18 Sep","2,011","12","$224"],["25 Sep","1,966","15.6","$730"],["1 Oct","1,946","16.7","$855"],["8 Oct","1,969","15.1","$437"],["10 Oct","1,906","21.2","$1,531"],["13 Oct","1,875","24.6","$2,366"],["15 Oct","1,862","26.3","$2,729"],["17 Oct","1,887","22","$1,551"],["21 Oct","1,941","16.1","$370"],["31 Oct","2,018","14","$1"],["13 Nov","2,039","13.8","$0"]]},"note":"Values at the close; one contract covers 100 times the index. A model, not her position or her result. Real option prices differ. Moving to January means a put with a strike of 1,650 that ends on 16 January 2015.","source":"Model values from closing prices of the S&P 500 (Yahoo Finance) and the VIX (Cboe)"}
 ```
 
-| What | Detail |
-|---|---|
-| Style | Seller of index options far out of the money (far from the market price), on both sides: a short strangle |
-| Markets | Options on the S&P 500, the Nasdaq 100 and the Russell 2000; by 2014 heavily in options on S&P 500 futures |
-| Time frame | Options sold 50 to 60 days before expiry, per the fund's offering documents |
-| Holding time | Weeks; a threatened position was moved to a later month |
-| Typical risk per trade | Not defined. She used no stop, by her own words as a viewer of the interviews quoted them, and the loss on a sold option has no fixed limit |
-| Whose money | Her own from 2007; a small vehicle with former colleagues from 2008; a fund for wealthy investors from 2011 |
-| Record grade | D: return figures stated in interviews, never verified |
-| Method grade | M1 that index option sellers are paid a premium; M2 for the return of a cash-backed put-selling index; M3 for her version, with far strikes on both sides, margin and rolling |
-| Status, November 2026 | Barred from the securities industry since 2019. She stated in 2019 that she had retired in 2018. Aged about 77. Nothing newer was found |
+The low of that month was 1,821, still above the strike. The put was never in the money, and on the worst evening it cost about twelve times its premium to get out of it. Other assumptions about the price give 9 to 17 times.
 
-Sources for the table: the complaint ([SEC complaint, 31 May 2016](https://www.sec.gov/litigation/complaints/2016/comp-pr2016-98.pdf)) and the judge's decision ([SEC initial decision, 16 Sep 2019](https://www.sec.gov/files/alj/aljdec/2019/id1386cff.pdf)). The grades are explained under "The record" and "The evidence for the method itself".
+Two things had moved. The index was closer to the strike, which explains about a fifth of the increase. The rest was fear. The VIX had gone from 12 to 26, and every option in the market was repriced with it. A seller of options owes tonight's price, whatever the price at the end will be.
 
-## How she got started
+> [!evidence] How the model put is priced, and how the prices were checked
+> **Formula.** Black-Scholes, with the Treasury-bill rate of the day and dividends of 1.8% a year. Closing values of the S&P 500 from Yahoo Finance, of the VIX from [Cboe](https://www.cboe.com/tradable_products/vix/vix_historical_data/).
+>
+> **The volatility of a far-off put is higher than the VIX.** How much higher was measured on real prices. Cboe publishes an index that owns the S&P 500 and buys a one-month put 5% below it at every monthly expiry ([method](https://cdn.cboe.com/api/global/us_indices/governance/PPUT_Methodology.pdf)). The growth of that index against the S&P 500 reveals what each put cost. The 361 usable months since 1990 lie close to a line: volatility of the put = VIX × (0.84 + 0.26 × distance), with the distance in standard deviations.
+>
+> **What is a guess.** The puts of the recipe lie about two standard deviations away and run 56 days, further than most of the real ones. With a flatter or a steeper line the count of losing sales (two or three) and the worst evenings (15% to 17%) change little. The put of September 2014 moves more, because the VIX was so low: a premium of $173 to $303, a bill on 15 October of $2,600 to $2,990, so 9 to 17 premiums. Priced at the VIX alone, without the extra, the recipe would put the strike closer, lose 11 times in 442 and earn a third as much.
+>
+> **The day and the length matter too.** The note sells on the first trading day of each month. On six other days tried, 3 to 5 of 442 puts lost, the worst ending was 8% to 18% of the index, and the worst evening 18% to 22%. With 45 days instead of 56, 3 of 443 lost and the worst ending was 12%. With 30 days, none lost.
+>
+> **Costs** are left out. The gap between buying and selling prices is large on cheap options.
 
-The record of the SEC proceeding gives her background, mostly from her own sworn declaration. She studied mathematics at the University of North Carolina and later took an MBA. She was licensed as a certified public accountant in North Carolina from 1979 until the licence went inactive in 2008. She worked for several years in public accounting, then at the utility Duke Power, where she became the company's first female vice president, and from 1987 to 2007 at Franklin Industries, a private company in Tennessee, where she was vice president and controller (SEC initial decision, above; [respondents' brief, June 2019](https://www.sec.gov/files/litigation/apdocuments/3-18789-event-11.pdf)). Blog summaries of her interviews call her a chief financial officer. The documents say controller.
+> [!more] What moving a position to a later month does, in dollars
+> Traders call it rolling: buy the old option back, sell a new one that expires later, usually further away. In the model, on 15 October, a put with a strike of 1,650 and expiry in January sold for $2,900. That paid for the $2,729 needed to close the old one.
+>
+> The seller is not poorer that evening, and has more time and more distance. The loss on the first put, $2,505, is still real. It has been closed, and an open promise of the same size has taken its place. If the market recovers, the new put decays and the money comes back. If it keeps falling, the next move is larger.
+>
+> On air she described this as normal practice: what a rescue costs is made up by selling more options elsewhere. After the flash crash of May 2010 she moved positions out to October and November and waited for months ([recording, 1:13](https://www.youtube.com/watch?v=MpvvHFHfENM&t=4406s)).
 
-In early 2007 she left that job and founded a charity, Just Hope International, which runs farming, training and savings projects in poor communities abroad. By her own sworn account she planned to volunteer there, to live on her retirement savings and to invest part of them for extra income (respondents' brief, above). The complaint calls her a self-taught options trader and also says that she had begun online and other training courses in options before she left her job. A viewer's summary of her first interview says she spent about five years on seminars and practice accounts before trading full time ([blog summary, 25 Jan 2013](https://mainstreetusa1.blogspot.com/2013/02/ordinary-trader-turned-100k-to-41.html)).
+## Since 1990 the far-off strike has hardly ever mattered at the end
 
-By her declaration, friends and former colleagues then asked her to trade for them. In 2008 she began trading for HDB Investments. Her declaration calls it a small entity formed by several former colleagues; the complaint says she organised it to trade options for herself and about five other investors, and that from about 2013 it had a single investor. In 2011 she formed Hope Advisors and a second fund, Hope Investments, open to accredited investors (people who meet a legal wealth test) with a minimum of $250,000 (SEC complaint and respondents' brief, above).
-
-**Where the edge came from.** She claimed no private information and no speed. The edge is a risk premium: buyers of index options have, on average, paid more than the moves that followed, and the seller keeps the difference in return for carrying the risk of a crash. That premium is open to anyone with an options account. A second ingredient was structural: margin rules let a seller hold far more contracts than cash would cover. A third was the era. From 2009 to mid-2014 the US market rose with few sharp falls.
-
-**The interviews.** She appeared on the tastytrade network at least four times: twice by December 2012, again on 11 February 2014, and on 21 August 2014 ([forum thread, 10 Dec 2012](https://elitetrader.com/et/threads/karen-the-supertrader.254837/); [archived page for 11 Feb 2014](https://web.archive.org/web/20160429064925/https://www.tastytrade.com/tt/shows/must-see-tt/episodes/karen-the-supertrader-2014-interview-02-11-2014); [archived episode page, 21 Aug 2014](https://web.archive.org/web/20150920224515/https://www.tastytrade.com/tt/shows/tasty-extras/episodes/4th-featured-interview-with-the-supertrader-08-21-2014?locale=en-US)). The figures stated there are claims, and they do not agree with each other. The network's page for the fourth interview says she started with $10,000 and managed over $300m. A viewer's notes on the two 2012 videos give $100,000 in 2007 and a gain of about 50% in 2008, then $41m of profit as stated in the first video and $105m of profit on $190m managed as stated in the second (forum thread, above). Other summaries give a start of $110,000 or $700,000. A critic pointed out in 2015 that the profit figure seemed to include money that new investors had put in ([SteadyOptions, 17 Mar 2015](https://steadyoptions.com/articles/karen-supertrader-myth-or-reality-r110)). The videos were not opened for this note, and none of the figures was ever audited in public.
-
-## The method on a chart
-
-The setup has three parts.
-
-1. **Context.** A broad stock index, not single stocks. An index cannot go to zero overnight on one company's news, its options are the most heavily traded, and index options receive the most generous margin treatment.
-2. **Pattern.** Sell a put (the right to sell at a set price, the strike) far below the market and a call (the right to buy) far above it. Selling both is called a short strangle. The fund's offering documents, as the complaint quotes them, said it "trades 50-60 days out and within two standard deviations of the market". A standard deviation is the market's own estimate of a typical move over the period; two of them mark a distance that option prices imply the index will stay inside about 19 times in 20. Viewers of the interviews report strikes roughly 10% to 12% from the market and a chart tool, Bollinger bands, used to see that distance ([Options Trading IQ, 26 Aug 2013](https://optionstradingiq.com/karen-the-supertrader/)).
-3. **Trigger.** By the same summaries she sold puts after falls and calls after rises, when option prices were richer.
-
-If the index stays between the two strikes until expiry, both options expire worthless and the seller keeps the premium. That is the usual outcome, and the chart below shows what it looks like.
+Before looking at the record, make a guess.
 
 ```figure
 {
- "kind": "price",
- "title": "The calm side: five months in which a far-off put simply expires",
- "sub": "S&P 500, April to August 2014. An example of the rule chosen for this note, inside the period in which the funds traded; not a documented trade.",
- "note": "A model put sold on 1 May about 10% under the market never came close: the strike would sit far below the bottom of this chart. The shaded dip, the deepest of these five months, came after the model expiry. The put is a model, not a trade of hers.",
- "symbol": "^GSPC", "name": "S&P 500", "from": "2014-04-01", "to": "2014-08-29", "interval": "1d",
- "marks": [
-  ["2014-05-01", "note", "Model put sold with the index at {c}.", "c"],
-  ["2014-06-26", "note", "Model expiry, index at {c}. The put is worthless and the premium is kept."],
-  ["2014-07-31", "sell", "{chg} in one session."],
-  ["2014-08-07", "note", "Low close of the dip, {c}.", "c"],
-  ["2014-08-29", "note", "Close {c}, above the July high."]
- ],
- "spans": [["2014-07-24", "2014-08-07", "{move:2014-07-24,2014-08-07} in {bars:2014-07-24,2014-08-07} sessions"]]
-}
-```
-
-The picture at expiry is simple. The next figure prices one strangle with the Black-Scholes model used in the options primer: the index at 2,000, a put with a strike of 1,800 and a call with a strike of 2,120, both 56 days from expiry.
-
-```figure
-{
- "kind": "line",
- "title": "One short strangle: a small flat gain in the middle, a growing loss at both ends",
- "sub": "Model: index at 2,000; sold one 1,800 put for $5.16 and one 2,120 call for $6.50. Result per strangle in dollars (one contract covers 100 times the index).",
- "unit": "$",
- "x": ["1,600", "1,650", "1,700", "1,750", "1,800", "1,850", "1,900", "1,950", "2,000", "2,050", "2,100", "2,150", "2,200", "2,250", "2,300"],
- "series": [
-  {"name": "At expiry", "values": [-18834, -13834, -8834, -3834, 1166, 1166, 1166, 1166, 1166, 1166, 1166, -1834, -6834, -11834, -16834]},
-  {"name": "15 days in, after a fall, with the put's implied volatility at 35%", "values": [-19791, -15889, -12405, -9382, -6837, -4767, -3158, -2036, null, null, null, null, null, null, null], "dash": true}
- ],
- "marks": [["2,000", "Index when sold; most to be made: $1,166"]],
- "note": "The dashed line is the position's value before expiry after a fall. It is below the solid line at every index level shown: the seller shows a loss long before the index reaches the strike. The implied volatilities are assumptions, real option prices differ, and this is not her position or her result.",
- "source": "Model values (Black-Scholes, 4% interest rate, no dividends; at the sale the put is priced at 20% implied volatility and the call at 12%; on the dashed line, with 41 days left, the put at 35% and the call at 14%)"
-}
-```
-
-Two things stand out. The gain is capped at the premium, $1,166. The loss is not capped on either side. And the dashed line shows that the seller's account is marked down well before expiry, at prices where the options would still expire worthless.
-
-## Entry, stop and size
-
-**Entry.** The order is a sale of an option at a limit price. Far-off options are cheap, so the gap between the buying and the selling price is large relative to the premium.
-
-**Stop.** There was none. A viewer of the first interviews quotes her: "I never use a stop loss" (forum thread, above). The defence was time: move the position to a later month. That is described in the next section.
-
-**Size.** Her sizing rule is not in any document opened for this note. Commenters on the interviews say she kept half the account unused; that is not verified. What can be done here is the arithmetic that any seller faces. One worked example, with the put alone:
-
-- The index is at 2,000. The 1,800 put, 56 days from expiry, at an implied volatility (the size of move that the option's price assumes) of 20%, is worth $5.16. One contract brings in $516.
-- The model gives it a delta of 0.07 (it moves 7 cents for each $1 move in the index) and about a 92% chance of expiring worthless.
-- The contract is an obligation on 100 times the strike: $180,000. That figure is the notional.
-
-A fully cash-backed seller with $1m can sell five contracts ($900,000 of notional). That brings in $2,579 per 56 days, 0.26% of the account, or about 1.7% a year. It is not a living. To collect 1% of the account a month from this put takes about 36 contracts, a notional of 6.4 times the account. Adding the call cuts that to about 16 strangles and adds a second way to lose. Income of 1% of an account a month from premium of this kind belongs to the second kind of account, not the first. The return figures in viewers' notes on the interviews are of that size or larger: one note has her up 30% in a year (forum thread, above; not verified). That is arithmetic, not a description of her book, which is not public.
-
-```figure
-{
- "kind": "explorer",
- "title": "Model: one far-off put with three dials, the 1,800 put with the index at 2,000",
- "sub": "The pricer shows the option as its buyer sees it. The seller's result is the same number with the sign turned: the seller received $5.16 and loses whatever the option gains.",
- "type": "put", "strike": 1800, "contracts": 1, "cost": 5.16, "underlying": "Index",
- "price": {"min": 1600, "max": 2100, "value": 2000, "step": 1},
- "days": {"max": 56, "value": 56, "step": 0.5},
- "iv": {"min": 10, "max": 60, "value": 20},
- "presets": [["Sold: 2,000, 56 days, 20%", 2000, 56, 20], ["Calm: flat for 40 days", 2000, 16, 20], ["-3% in 5 days", 1940, 51, 25], ["-7% in 15 days", 1860, 41, 35], ["Same fall, calm options", 1860, 41, 20], ["-10% in 15 days", 1800, 41, 40], ["Expiry at 1,700", 1700, 0, 20]],
- "ymax": 120,
- "note": "A Black-Scholes model with a 4% interest rate and no dividends, as in the options primer. The implied volatility of 20% is an assumption. Real option prices differ; far-off puts usually trade at a higher implied volatility than options near the market. It is not her position or her result."
-}
-```
-
-The presets tell the story of the trade:
-
-| Moment | Put worth | Seller's result per contract | In premiums |
-|---|---|---|---|
-| Sold: index 2,000, 56 days, 20% | $5.16 | 0 | 0 |
-| Flat for 40 days | $0.13 | +$503 | +1.0 |
-| −3% in 5 days, implied volatility 25% | $18.75 | −$1,359 | −2.6 |
-| −7% in 15 days, implied volatility 35% | $55.64 | −$5,048 | −9.8 |
-| The same fall, implied volatility still 20% | $22.14 | −$1,698 | −3.3 |
-| −10% in 15 days, implied volatility 40% | $92.00 | −$8,684 | −16.8 |
-| Expiry with the index at 1,700 | $100.00 | −$9,484 | −18.4 |
-
-Source: model values, as in the figure.
-
-**Why the loss grows faster than the price move.** Two things happen at once. First, the option's sensitivity rises as the market approaches the strike: the delta of 0.07 becomes 0.35 after the 7% fall, so each further point down costs five times as much as the first one did. Second, implied volatility rises in a fall, which lifts the price of every option. The two rows for the 7% fall separate the effects: with implied volatility unchanged the loss would be $1,698; the other two thirds come from the jump in implied volatility. The seller of 36 contracts per $1m shows a loss of about $180,000, 18% of the account, on a 7% fall that has not reached the strike.
-
-## Adding, reducing and getting out
-
-**Getting out when it works.** The option decays. The seller lets it expire or buys it back for a small sum. Commenters say she closed winners early; no document confirms a rule.
-
-**When it does not work: rolling.** To roll a sold option is to buy it back and sell another one with a later expiry, usually at a strike further away. Her own letter to investors of 24 December 2014 describes it: after sharp moves the firm needed "time to manage through the events", and it got that time by moving positions into future months (letter attached to the respondents' brief, above).
-
-What rolling does:
-
-- It replaces a strike the market has reached with one further away, and adds time for a recovery.
-- If the market recovers, as it did within weeks in October 2014, the new option decays and part of the loss comes back.
-
-What rolling does not do:
-
-- **It does not remove the loss.** In the worked example the put sold for $5.16 costs $55.64 to buy back after the 7% fall. That is a loss of $5,048 a contract, and it has happened whether or not it is booked.
-- **It does not come free.** A new put with a strike of 1,700 and 70 days to run would bring in about $35.60 in the same model (implied volatility 32%), less than the $55.64 paid. To roll without paying in cash, the seller must sell about 1.6 new contracts for each old one, or go out more than three months, or choose a strike closer to the market. Each choice adds risk or time.
-- **It does not work in a market that keeps falling.** Each roll is then larger than the last.
-
-In ordinary accounting the buy-back realises the loss (realised means the position is closed and the result is final; unrealised means it is still open and marked at the current price). The distinction mattered more in her funds than in most, because investors' accounts and the manager's fee were both computed on realised results only. That is the subject of the SEC case below.
-
-**Adds.** The summaries say she sold more puts into falls. Selling more into a fall is averaging down with leverage; with no stop, the only limits are margin and nerve.
-
-## The market filter and what gets traded
-
-The universe was three indexes. Single stocks were dropped early, by the summaries. The filter was the price of options: she is reported to have watched charts of volatility products to judge whether premiums were rich or thin (Options Trading IQ, above). The network's page for the August 2014 interview says she found the market of that summer, at record highs with low volatility, hard to trade (archived episode page, above).
-
-That remark points at the weakness of the filter. When implied volatility is low, a strike two standard deviations away is close in points and pays little. The seller must then sell more contracts or move closer to keep the same income. The S&P 500 made a record close on 18 September 2014 with the VIX index near 12 (Yahoo Finance daily bars). Four weeks later came the fall in which, according to the SEC's complaint, the funds had the losses described below. No documented case was found of the filter keeping the funds out of a fall.
-
-## The numbers of the method
-
-No win rate, average loss or drawdown of her actual trading has been published. What follows is arithmetic and a model, labelled as such.
-
-**Break-even.** A trade that wins one premium 95 times in 100 breaks even only if the average loss stays under 19 premiums. At the 92% of the worked example the limit is 11 premiums. The table above shows a 7% fall costing almost 10 premiums before expiry, and an expiry 15% under the starting price costing 18.
-
-**A model through real markets.** The next figures use one mechanical rule: sell a put two standard deviations under the index by the VIX (the implied volatility of the S&P 500, see the options primer), about 56 days from expiry, and hold it to expiry. The put is valued each day with the Black-Scholes model from Yahoo Finance closing prices, with an interest rate of 1% and no dividends. The implied volatility of the put is taken as the VIX plus 0.5 points for each 1% that the strike sits under the index, the same allowance as in the [Mark Spitznagel](/research/mark-spitznagel) profile. That last step is an assumption of this note, because far-off puts trade at a higher implied volatility than the VIX, and the results are sensitive to it: with the VIX alone the premium of the October 2014 put below would be $50 instead of $333. The losses in dollars hardly move with the assumption. The premiums do, and with them every result counted in premiums and the net result over many months. Real option prices differ. It is a model of the trade, not her position or her result.
-
-```figure
-{
- "kind": "bar",
- "title": "Model: the worst day of one far-off put, as a share of the account, at three levels of leverage",
- "sub": "A put sold two standard deviations under the S&P 500, 56 days out, on 18 September 2014, 20 July 2015 and 3 February 2020. Loss on the worst day before expiry.",
- "unit": "%",
- "dp": 1,
- "x": ["October 2014", "August 2015", "March 2020"],
- "series": [
-  {"name": "Cash-backed (notional = account)", "values": [-1.8, -4.8, -19.5]},
-  {"name": "Notional 3 times the account", "values": [-5.3, -14.4, -58.6]},
-  {"name": "Notional 6 times the account", "values": [-10.6, -28.7, -117.2]}
- ],
- "note": "A model, not her funds or her result. The volatility input is an assumption (see the text) and real option prices differ. The first two puts expired worthless a few weeks later; the cash-backed seller only had to wait. A seller at six times could have been forced out by margin calls before that. The third put finished in the money.",
- "source": "Model values from Yahoo Finance daily closes of the S&P 500 and the VIX; put implied volatility = VIX plus 0.5 points per 1% out of the money (an assumption)"
-}
-```
-
-The same put is a nuisance to a cash-backed seller and a threat to a leveraged one. In October 2014 and August 2015 the index recovered and the model put expired worthless, so the only question was who was still holding it.
-
-```figure
-{
- "kind": "bar",
- "title": "Model: 23 small gains and one loss",
- "sub": "One far-off put sold on the first trading day of each month, January 2019 to December 2020, held to expiry. Result per contract in dollars. The period was chosen to include a crash.",
- "unit": "$",
- "sign": true,
- "x": ["Jan 19", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec", "Jan 20", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
- "series": [{"name": "Result at expiry", "values": [676, 578, 521, 525, 584, 653, 578, 673, 711, 697, 523, 624, 570, -15598, 932, 606, 862, 887, 899, 907, 993, 967, 1003, 912]}],
- "note": "The 23 gains add up to $16,881, an average of $734. The one loss, on the put sold on 3 February 2020, is $15,598: more than 21 average gains. Over the two years the seller nets $1,283 a contract, close to nothing. On the worst day, 23 March 2020, the same put showed a loss of $54,502. The volatility input is an assumption and it decides the sign of the total: with an allowance of 0.4 points the two years end at a loss of $3,133, with 0.6 points at a gain of $6,406. Real option prices differ. Not her position or her result.",
- "source": "Model values from Yahoo Finance daily closes of the S&P 500 and the VIX; put implied volatility = VIX plus 0.5 points per 1% out of the money (an assumption)"
-}
-```
-
-Two readings of this figure hold whatever the volatility input is: 23 of the 24 puts expired worthless, and the one loss was larger than many gains together. A third reading does not hold. Whether the two years end with a small gain or a loss depends on the allowance for far strikes: a gain of $1,283 a contract at 0.5 points, a loss of $3,133 at 0.4 points, and a loss of $13,891 with the VIX alone. So the model cannot say what the cash-backed trade earned. That takes real option quotes. As in the Mark Spitznagel profile, the allowance is set to zero once the index is at or under the strike.
-
-**Margin.** Margin is the money a broker demands against a position that can lose. For index options held under portfolio margin, US rules set it from a stress test: the position's worst loss if the index moves between 8% down and 6% up ([FINRA Rule 4210](https://www.finra.org/rules-guidance/rulebooks/finra-rules/4210)). In the worked example that test gives about $3,000 a contract, under 2% of the $180,000 notional. The rule therefore allows far more contracts than a cautious seller would hold, and the requirement itself rises during a fall, exactly when the account is shrinking. Futures options use a different margin system with the same character. The margin terms of her funds are not public.
-
-**Costs.** Commissions are small. The larger cost is the spread on cheap, far-off options, paid again on every roll. No figure for her funds is public.
-
-**After losses.** No rule for trading smaller after losses was found. The documented response to the losses of late 2014 was to carry them forward.
-
-## Trades and episodes
-
-Individual trades from the funds are not public, with one exception inside the complaint. The episodes below are therefore market periods, with the documents saying what happened to the funds in them.
-
-### October and December 2014: the documented losses
-
-The SEC's complaint of 2016 and its second amended complaint of 2017 both allege that the funds had significant trading losses in October and December 2014. The administrative law judge's summary of 2019 says October and November 2014. Her own letter to investors names October and December as two sharp V-bottoms, a steep fall followed by a steep recovery, and says the firm had spent three months moving unrealised positions into later months (letter of 24 December 2014, above). The letter gives no amounts.
-
-```figure
-{
- "kind": "price",
- "title": "Two V-bottoms in three months",
- "sub": "S&P 500, late August to December 2014. A documented episode: the SEC complaint alleges losses in the funds in October and December 2014, and her letter to investors names the same two months. The strike drawn on the chart belongs to a model put, not to a trade of hers.",
- "note": "From the record close to the low close the index lost {size:2014-09-18,2014-10-15}; twelve sessions later it closed above the old record. The December fall of {size:2014-12-05,2014-12-16} was almost fully recovered in three sessions.",
- "symbol": "^GSPC", "name": "S&P 500", "from": "2014-08-25", "to": "2014-12-31", "interval": "1d",
- "marks": [
-  ["2014-09-18", "note", "Record close, {c}. Model put sold.", "c"],
-  ["2014-10-15", "sell", "Intraday low {l}, close {c}.", "l"],
-  ["2014-10-31", "note", "Close {c}, above the record close of September."],
-  ["2014-12-16", "sell", "Low close of the second fall, {c}.", "c"],
-  ["2014-12-19", "note", "Close {c}: {move:2014-12-16,2014-12-19} in three sessions."]
- ],
- "levels": [["c@2014-09-18 * 0.9049", "Strike of the model put, {=c@2014-09-18 * 0.9049}", "2014-09-18", "2014-11-13"]],
- "spans": [["2014-09-19", "2014-10-15", "{move:2014-09-18,2014-10-15} in {bars:2014-09-18,2014-10-15} sessions"], ["2014-12-08", "2014-12-16", "{move:2014-12-05,2014-12-16}"]]
-}
-```
-
-```figure
-{
- "kind": "price",
- "title": "The price of options through the same three months",
- "sub": "VIX index, late August to December 2014. The same documented period. The VIX is the implied volatility of S&P 500 options.",
- "note": "The VIX roughly doubled between mid-September and mid-October while the S&P 500 fell by about 7%. A seller is hit by both moves at once.",
- "symbol": "^VIX", "name": "VIX", "from": "2014-08-25", "to": "2014-12-31", "interval": "1d", "volume": false,
- "marks": [
-  ["2014-09-18", "note", "VIX at {c} on the day of the record close in stocks.", "c"],
-  ["2014-10-15", "sell", "Intraday high {h}, close {c}.", "h"],
-  ["2014-10-31", "note", "Back at {c}."],
-  ["2014-12-16", "sell", "{c} at the December low in stocks.", "c"],
-  ["2014-12-19", "note", "{c} three sessions later."]
+ "kind": "check",
+ "title": "How often does the promise come due?",
+ "items": [
+  { "q": "On the first trading day of every month since January 1990, sell one S&P 500 put on the recipe above and hold it to the end. That makes 442 puts. How many end with a loss?", "min": 0, "max": 60, "step": 1, "unit": "", "answer": 3, "why": "Three: the puts sold in August 2001, September 2008 and February 2020. That is a win rate of 99.3%, in a model without costs. The option prices had implied about 22 finishes beyond the strike." }
  ]
 }
 ```
 
-According to the complaint, the two funds together ended October 2014 with about $100m of unrealised losses, most of it from that month, and the firm nevertheless reported realised gains for October and collected more than $600,000 in fees (SEC complaint, paragraph 97, above; an allegation that was settled without being admitted or denied). Her letter of December 2014 told investors that the unrealised positions had been moved into 2015.
+Read that count with its limits. The prices come from a model fitted to one-month puts, and these strikes lie further out than most of them. Neighbouring puts overlap, so one crash catches several. Sold on other days of the month, the recipe lost three to five times in 442, and the worst evening cost 95 to 132 average wins.
 
-The model put shows the mechanics from the seller's side.
+No pricing model is needed for the broader question. The VIX tells how large a normal move over the coming weeks should be, one standard deviation. The next figure counts how often the index travelled one, one and a half or two of those steps, in every month since 1990.
+
+```figure
+{"kind":"custom","module":"karen-bruton-calendar","title":"Every month since 1990: was the strike reached?","sub":"One square for each month in which an option on the S&P 500 could have been sold. Left to right: the year. Top to bottom: the month. A step is one standard deviation as the VIX priced it that day.","height":440,"alt":"A calendar of 442 months. For a put two steps away and 60 days out, 18 squares are marked, in clusters around 2001, 2008, 2015, 2018, 2020 and 2022. Three ended beyond the strike.","data":{"s":{"30|1":"60002006000002010300003200000300030000030000000016300301003001102010202031000060202320302220030000200006000000000000000030230001636006320036300000030630000030000000000000300030002000300020032000003330010006020030003030000600663066200010000000106003100000000003010000006000003000001316110002030000330000000006020333000300000002000000001026000000060620006200000103610002302000000000300033060320600620000203602212062213000000030000100000321300003","30|1.5":"60002003000000000000000200000000000000000000000003000000000000000000000000000030001000000000030000000003000000000000000000130000000006300000300000000330000000000000000000000000000000000000000000000000000003000000000030000600633000000000000000003000000000000003000000003000000000001000000000000000000000000006000030000000000001000000000023000000060600000200000003600000000000000000000033060300000000000000302000000000000000030000000000010000000","30|2":"30000003000000000000000000000000000000000000000000000000000000000000000000000030000000000000000000000003000000000000000000100000000000000000300000000030000000000000000000000000000000000000000000000000000000000000000000000000630000000000000000003000000000000003000000000000000000000000000000000000000000000003000000000000000000000000000013000000060600000000000003600000000000000000000030000000000000000000000000000000000000030000000000000000000","45|1":"60002066000022000000000200000000000000000000000003300000303012212200102020000330221020322210030002100263010000100230010000130000633006320006300000036630000030022000000100300060022000600010032000003300222006020060030636000600663003200010000030236000200000006063010000063001063000021013220031000000630000000006013630000300002002000000002243000000360320003200000206301001000000000000020063066320600313002203302121032230000003630000000003320000003","45|1.5":"30001003000000000000000000000000000000000000000000000000000000000000000010000330000000002100000000000003000000000000000000100000600006000003300000000630000000000000000000000000000000000000000000000000000003000030000030000300660000000000000000033000000000000063000000003000000000000000000000000000300000000003000600000000000000000000000043000000060300000100000006300000000000000000000030060000000000000000002000002130000000330000000000010000000","45|2":"00000000000000000000000000000000000000000000000000000000000000000000000000000030000000000000000000000000000000000000000000000000300006000000000000000030000000000000000000000000000000000000000000000000000000000000000000000000630000000000000000000000000000000030000000000000000000000000000000000000300000000003000600000000000000000000000003000000030300000000000006300000000000000000000030030000000000000000000000000000000000300000000000000000000","60|1":"3000206600002200000000210000000000000000000000000600002030001222220010101000033022101002220003000210006302100000003001000113000033300631006630000003663000003002100000010030000000200030000000100000300021100312063003033300660366306320002000000016600010000000306600000006300003020001100022000100000030000000003601063000000000102100000012124600002066632000310000216632002000000000000001006306031630001300220662222203213000000633210010000302000003","60|1.5":"3000006600000000000000000000000000000000000000000600000000000100000000000000003001000000110000000000003000000000000000000000000030000600000630000000363000000000000000000000000000000000000000000000000000000000003000000000030063006000000000000003600000000000003300000006000000000000000000000000000030000000003300030000000000000000000000014600000033330000000000003630000000000000000000003003000000000000000030202000100000000633000000000002000003","60|2":"0000003000000000000000000000000000000000000000000300000000000000000000000000000000000000000000000000000000000000000000000000000000000300000300000000030000000000000000000000000000000000000000000000000000000000000000000000000063000000000000000000000000000000003000000000000000000000000000000000000000000000000300030000000000000000000000000000000003030000000000003630000000000000000000003003000000000000000000000000000000000600000000000000000000"},"say":{"p":"At one step the strike is reached about one time in five.","c":"At one step and 60 days, calls are reached as often as puts. At two steps, hardly ever: the index falls faster than it rises.","none":"At this distance, not once in 37 years. The index falls faster than it rises."}},"table":{"head":["Option","Months","Put reached","Put ended beyond","Call reached","Call ended beyond"],"rows":[["30 days, one step","443","85","30","61","37"],["30 days, one and a half","443","34","9","10","5"],["30 days, two steps","443","18","4","2","0"],["45 days, one step","443","89","33","76","51"],["45 days, one and a half","443","36","10","11","3"],["45 days, two steps","443","18","4","0","0"],["60 days, one step","442","82","34","82","44"],["60 days, one and a half","442","43","13","10","3"],["60 days, two steps","442","18","3","0","0"]]},"note":"Sold on the first trading day of each month from January 1990. Reached means that a daily low (for calls, a daily high) touched the strike. No option prices are used, only the index and the VIX. Neighbouring months overlap, so one crash can mark several squares. The strikes here lie a little closer or further than those of the recipe, so the three squares are not the same three puts.","source":"Computed from daily prices of the S&P 500 (Yahoo Finance) and the VIX (Cboe)"}
+```
+
+Sixty days out and two steps away, the index reached the put strike in 18 of 442 months and ended below it in three. The call strike above was never reached. One step away, about one put in five was reached and one in thirteen ended beyond.
+
+The marks come in clusters. In 26 of the 37 years no month is marked for puts. Someone who began in 2003 could have sold for five years without seeing one. A record of that length says nothing about the sixth.
+
+## In the model, the alarm rings when the bill has already grown tenfold
+
+Her rule for trouble, as she gave it on air, was to act at a 30% chance. That can be tested. The figure shows every put of the model that reached the alarm, and what it cost to buy back on that evening.
+
+```figure
+{"kind":"bar","title":"The bill on the evening of the alarm","sub":"All 25 model puts, of 442, that reached a 30% chance of ending in the money. Cost to buy the put back that evening, as a multiple of the premium received.","unit":"x","dp":1,"x":["Aug 90","Aug 90","Oct 00","Mar 01","Sep 01","Sep 01","Jul 02","Jul 02","Sep 08","Oct 08","May 10","Aug 11","Aug 11","Aug 15","Jan 16","Feb 18","Oct 18","Dec 18","Feb 20","Mar 20","Jan 22","May 22","Aug 24","Apr 25","Apr 25"],"series":[{"name":"Cost, in premiums","values":[5,10.1,7.8,5,6.5,9.6,7.6,10.5,12,10.8,14.3,9.4,14.9,12.1,5.9,20.8,14.2,9.4,10.9,18.5,9.6,6.2,12.6,8.9,13.9]}],"note":"Only three of these puts ended with a loss: those that rang in September 2001 (the first of the two), September 2008 and February 2020. The two alarms of August 1990, and other pairs, are two puts caught by the same fall. A model; the size of the bill depends on its price line, and the middle value moves between 10 and 12 with it. Not her trades.","source":"Model values from closing prices of the S&P 500 (Yahoo Finance) and the VIX (Cboe)"}
+```
+
+The alarm rang 25 times in 442. The middle bill was ten premiums, and 10 to 14 for puts sold on other days of the month. By then the index had usually fallen about 13%, and fear had done the rest.
+
+Acting on the alarm was expensive, and ignoring it looked wise. Of the 25 puts, 22 still ended without a loss. Bought back on the evening of the alarm, they cost 1.7% of the index on average. Held to the end, they cost 0.3%. The exceptions carry the risk: held to the end, the put sold in September 2008 lost 8.2%, against 4.5% for the worst case that obeyed the alarm.
+
+So experience teaches such a seller to wait. Nearly every time, waiting is rewarded. This is the rule run by itself, on puts only. She also adjusted, hedged and sold calls, and none of that can be tested from public documents.
+
+> [!evidence] Her stress test, run on the model put
+> She sized positions with a stress test: pretend that the index has already fallen 100 points, take off another 12%, and keep the loss at that level below the value of the account ([recording, 1:50](https://www.youtube.com/watch?v=MpvvHFHfENM&t=6627s)). On 18 September 2014 that meant a fall of 16.4%, to 1,682.
+>
+> With volatility unchanged, the model put would lose 7.1% of the amount owed there. So the test, read literally, would allow promises of up to **14 times the account** in this one put. At that size the evening of 15 October cost 20% of the account, after a fall of 7.4%.
+>
+> She also said she aimed to use about half of the available capital and went to 60%, 70% or 80% at times, which would lower the figure. Her real sizes are not in any document opened here. As she described it, the test moved the price. In a real fall fear moves too.
+>
+> Brokers use a relative of this test. For large accounts US rules set the margin on a broad index position by its worst loss between 8% down and 6% up ([FINRA rule 4210](https://www.finra.org/rules-guidance/rulebooks/finra-rules/4210)). For a far-off put that is a small sum on a calm day and a large one in a crash, so the demand grows while the account shrinks. She used this kind of margin (on air).
+
+## The premium is real, and size decides who gets to keep it
+
+Sellers of index options are paid for a service. That can be shown with real prices, from a Cboe index that buys a one-month put 5% below the market at every expiry.
 
 ```figure
 {
- "kind": "line",
- "title": "Model: one far-off put through October 2014",
- "sub": "A put with a strike of 1,820, sold for $333 on 18 September 2014 with the S&P 500 at 2,011, expiring 13 November. Running result per contract in dollars. A model, not her position.",
- "unit": "$",
- "x": ["18 Sep", "22 Sep", "24 Sep", "26 Sep", "30 Sep", "2 Oct", "6 Oct", "8 Oct", "10 Oct", "13 Oct", "14 Oct", "15 Oct", "16 Oct", "17 Oct", "20 Oct", "21 Oct", "23 Oct", "27 Oct", "29 Oct", "31 Oct", "4 Nov", "7 Nov", "11 Nov", "13 Nov"],
+ "kind": "bar",
+ "title": "What buyers paid, and what they got back",
+ "sub": "One-month S&P 500 put, 5% below the market, bought at every monthly expiry. Average per month, percent of the index. Derived from actual Cboe index values.",
+ "unit": "%",
+ "dp": 2,
+ "x": ["1990s", "2000s", "2010s", "2020 to 2026"],
  "series": [
-  {"name": "Seller's running result", "values": [0, -183, -82, -305, -466, -629, -250, -134, -1714, -2898, -2381, -3214, -3104, -1789, -739, -36, 50, 212, 297, 329, 332, 333, 333, 333]},
-  {"name": "Premium collected", "values": [333, 333, 333, 333, 333, 333, 333, 333, 333, 333, 333, 333, 333, 333, 333, 333, 333, 333, 333, 333, 333, 333, 333, 333], "dash": true}
+  { "name": "Paid to the seller", "values": [0.51, 0.80, 0.53, 0.76] },
+  { "name": "Paid out by the seller", "values": [0.07, 0.67, 0.20, 0.47] }
  ],
- "marks": [["15 Oct", "Worst close: a loss of $3,214"]],
- "note": "The put never finished in the money and paid its full premium at expiry. On 15 October the model delta had risen from 0.06 to 0.36 and the VIX from 12 to 25. A seller with notional of six times the account showed a loss of about 11% that day. Values are at the close; during that session the index fell to within a point of the strike. The volatility input is an assumption, real option prices differ, and this is not her position or her result.",
- "source": "Model values from Yahoo Finance daily closes of the S&P 500 and the VIX; put implied volatility = VIX plus 0.5 points per 1% out of the money (an assumption)"
+ "note": "January 1990 to December 2026, 442 months, before trading costs; one more is left out for missing data. The seller kept 47% of all premiums and won 94% of the months. The worst month, from February to March 2020, cost 22% of the index, 37 average wins.",
+ "source": "Computed from Cboe's S&P 500 5% Put Protection Index and the S&P 500 with dividends",
+ "sourceUrl": "https://cdn.cboe.com/api/global/us_indices/governance/PPUT_Methodology.pdf"
 }
 ```
 
-The model also shows why a V-bottom is a problem of its own for a seller. A seller who holds through the low and has enough margin gets the money back. A seller who is forced to cut at the low, or who reacts to the fall by selling calls closer to the market, is then hurt by the rebound. Which of these, if any, happened in her funds is not known. The one trade the complaint describes in detail, of February 2015, used call options with a strike of 2,000 when the futures stood at 2,113.75; the complaint says such options were chosen far in the money on purpose, so that trade shows nothing about where the losses of 2014 came from. The documents do not give the funds' positions day by day, so the path of those losses is not public.
+The average seller earned 0.30% of the index a month, with a margin of error of about 0.17. In the 2000s little was left.
 
-### August 2015: an example of the fast fall
+A premium of that size does not make a living. The model put of September 2014 would have needed 82 contracts for each $1m to bring in 1% a month, and with them promises worth 15 times the account. Income comes from size. Size is also what decides the bad month.
 
-No document opened for this note says that her funds lost money in August 2015. What the complaint says about that year is different: that in the summer of 2015, with no closer date, the firm caused the HDB fund to realise its existing losses, which cut that fund's single investor's capital account by more than $30m, and that fee collection from that fund then stopped (SEC complaint, paragraph 34, above). The chart is an example chosen for this note of what the trade is exposed to, and nothing more.
+| Owed, as a multiple of the account | Return a year | Months with a gain | Deepest fall |
+|---|---|---|---|
+| 1 time | 3.6% | 94% | −11% |
+| 3 times | 5.3% | 93% | −32% |
+| 6 times | 7.9% | 91% | −63% |
+| 10 times | ruined | 90% | −100% |
+
+At ten times the account the end came on 23 March 2020. This is a simulation of the recipe with puts only, held to the end, with interest on the cash, no costs and no margin calls. Treasury bills made 2.8% a year over the same time, and the S&P 500 with dividends 10.7%. At six times the account the seller had more good months than the index, a lower return and a deeper fall.
+
+It matters when the photograph is taken. Here is the same account, six times its size in promises, in the spring of 2020.
+
+```figure
+{"kind":"line","title":"The same account, seen daily and seen at month ends","sub":"Simulation: promises of six times the account, on the recipe above. End of January 2020 = 100.","unit":"","min":0,"ticks":6,"x":["31 Jan","3 Feb","4 Feb","5 Feb","6 Feb","7 Feb","10 Feb","11 Feb","12 Feb","13 Feb","14 Feb","18 Feb","19 Feb","20 Feb","21 Feb","24 Feb","25 Feb","26 Feb","27 Feb","28 Feb","2 Mar","3 Mar","4 Mar","5 Mar","6 Mar","9 Mar","10 Mar","11 Mar","12 Mar","13 Mar","16 Mar","17 Mar","18 Mar","19 Mar","20 Mar","23 Mar","24 Mar","25 Mar","26 Mar","27 Mar","30 Mar","31 Mar","1 Apr","2 Apr","3 Apr","6 Apr","7 Apr","8 Apr","9 Apr","13 Apr","14 Apr","15 Apr","16 Apr","17 Apr","20 Apr","21 Apr","22 Apr","23 Apr","24 Apr","27 Apr","28 Apr","29 Apr","30 Apr","1 May","4 May","5 May","6 May","7 May","8 May","11 May","12 May","13 May","14 May","15 May","18 May","19 May","20 May","21 May","22 May","26 May","27 May","28 May","29 May"],"series":[{"name":"Every evening","values":[100,100.3,100.9,101.1,101.1,101.1,101.1,101.1,101.2,101.2,101.2,101.2,101.2,101.2,101.2,100.3,99.6,99.7,96.3,95.9,99,96.9,99.9,96.7,95.4,84.4,92.6,85.1,57.4,82.6,47.5,64.2,51.7,54.7,44.6,37.5,63.4,66.3,82.7,73.7,84.9,85.2,83.2,85.7,86.1,88.4,88.3,89.1,89.5,89.8,90.1,90,90.1,90.1,90.1,90.1,90.2,90.2,90.2,90.2,90.2,90.2,90.2,90.2,90.4,90.6,90.6,90.8,90.9,90.9,90.8,90.6,90.8,90.8,90.9,90.9,90.9,90.9,90.9,90.9,90.9,90.9,90.9]},{"name":"Month ends only","values":[100,99.8,99.6,99.3,99.1,98.9,98.7,98.5,98.3,98,97.8,97.6,97.4,97.2,97,96.7,96.5,96.3,96.1,95.9,95.4,94.9,94.4,93.9,93.4,92.9,92.5,92,91.5,91,90.5,90,89.5,89.1,88.6,88.1,87.6,87.1,86.6,86.1,85.7,85.2,85.4,85.6,85.9,86.1,86.4,86.6,86.8,87.1,87.3,87.5,87.8,88,88.3,88.5,88.7,89,89.2,89.4,89.7,89.9,90.2,90.2,90.2,90.3,90.3,90.3,90.4,90.4,90.5,90.5,90.5,90.6,90.6,90.6,90.7,90.7,90.8,90.8,90.8,90.9,90.9],"dash":true}],"marks":[["23 Mar","23 March: 37.5. At the month end: 85.2"]],"note":"The S&P 500 itself stood at 69 on 23 March and at 80 at the end of the month. The VIX closed at 61.6 that evening. No margin call is applied. In reality a broker could have closed the positions before the low.","source":"Model values from closing prices of the S&P 500 (Yahoo Finance) and the VIX (Cboe)"}
+```
+
+At month ends it looks like a bad quarter. In between, almost two thirds of the money was gone, and a broker would probably have closed the positions there.
+
+Two professors tested that last point on 16 years of real S&P 500 option prices. A portfolio built on selling a strangle, a put and a call together, each 5% from the market, earned 2.7% a month on paper. With the exchange's margin calls included it lost 1.0% a month ([Santa-Clara and Saretto, 2004, table 12](https://escholarship.org/uc/item/0499w44p)). The calls came at the worst time and forced the seller out.
+
+The dials below show why so many steady records exist. They are a simulation with invented numbers.
 
 ```figure
 {
- "kind": "price",
- "title": "August 2015: four sessions that reached a strike 10% away",
- "sub": "S&P 500, late June to October 2015. An example of the risk chosen for this note, not a documented loss period of her funds. The strike belongs to a model put sold on 20 July.",
- "note": "The index fell {size:2015-08-17,2015-08-25} in {bars:2015-08-17,2015-08-25} sessions and closed below the model strike. It was back above it by the model expiry on 14 September, and under it again two weeks later. The put is a model with an assumed volatility input, not a trade of hers.",
- "symbol": "^GSPC", "name": "S&P 500", "from": "2015-06-22", "to": "2015-10-30", "interval": "1d",
- "marks": [
-  ["2015-07-20", "note", "Close {c}. Model put sold.", "c"],
-  ["2015-08-20", "sell", "{chg}."],
-  ["2015-08-21", "sell", "{chg}."],
-  ["2015-08-24", "sell", "Intraday low {l}; {chg} on the day.", "l"],
-  ["2015-08-25", "sell", "Lowest close, {c}.", "c"],
-  ["2015-09-28", "note", "Retest: close {c}."]
+ "kind": "sim",
+ "model": "premium",
+ "title": "A thousand sellers, eight years",
+ "sub": "Simulation. Each seller earns a premium in a calm month and loses a share of the account in a crash month.",
+ "params": {
+  "premium": { "value": 1, "min": 0.25, "max": 4, "step": 0.25 },
+  "crash": { "value": 0.75, "min": 0, "max": 5, "step": 0.25 },
+  "loss": { "value": 50, "min": 5, "max": 100, "step": 5 },
+  "size": { "value": 1, "min": 0.5, "max": 3, "step": 0.5 }
+ },
+ "presets": [
+  ["1% a month", { "premium": 1, "crash": 0.75, "loss": 50, "size": 1 }],
+  ["Half the size", { "premium": 1, "crash": 0.75, "loss": 50, "size": 0.5 }],
+  ["Double the size", { "premium": 1, "crash": 0.75, "loss": 50, "size": 2 }]
  ],
- "levels": [["c@2015-07-20 * 0.9045", "Strike of the model put, {=c@2015-07-20 * 0.9045}", "2015-07-20", "2015-09-14"]]
+ "say": "Double the size. A perfect record stays just as likely, and the crash now takes everything."
 }
 ```
 
-In the model this put, sold for $370, showed a loss of $9,213 at the close of 25 August, almost 25 premiums and 4.8% of its notional, with the VIX at 36. It still expired worthless on 14 September. A model put sold two weeks later, on 3 August, with a strike of 1,890 finished slightly in the money. (Model values with the same assumptions as above; not her positions.) An independent back-test of a similar strangle found its worst drawdown, about 9.5% at twice notional, in this month ([Macro Ops, 1 Jun 2016](https://macro-ops.com/?p=2778); the author's own test).
+At the first setting about half of the sellers never meet a crash in eight years. They have a perfect record. Until the crash nothing on their statements tells them apart from the others.
 
-### February 2018: a general example
+> [!evidence] Other real-price records: a version with limited losses, and cash-backed puts
+> - **With insurance bought on both sides.** Cboe's iron condor index sells a put and a call each month with about a one-in-five chance and buys options further out, so the loss is capped ([Cboe](https://www.cboe.com/insights/posts/benchmark-indices-series-volatility-management-with-cboes-bfly-and-cndr-indices/)). From August 1991 to December 2026 it made 4.5% a year, against 2.6% for Treasury bills. Since January 2010 it has made 0.4% a year, less than bills.
+> - **Near the market, backed by cash.** Cboe's put-selling index made 9.2% a year from August 1991, against 10.8% for the S&P 500 with dividends, with a deepest fall of 37% against 55%.
+> - **As a stand-in for hedge funds.** Jurek and Stafford sold S&P 500 puts at two standard deviations with 3.6 times the capital, on real quotes from 1996 to 2010. The size was chosen to match the return of the average hedge fund before fees. The result had a deepest fall of 18.5% on monthly figures, close to the funds' own 18.8% ([paper, table III](https://www.nber.org/papers/w19643)).
+> - **From the other side.** What the buyers of such puts pay in calm years, and why some pay it, is the subject of [Mark Spitznagel](/research/mark-spitznagel).
 
-No document says anything about her funds in this month. The firm's registration as an investment adviser had ended on 1 September 2016, and by her declaration she traded options for the Hope Investments fund until she retired in 2018 (SEC initial decision and respondents' brief, above). The period is included as a general example, because it is the cleanest case of the second effect, the jump in implied volatility.
+> [!evidence] How the simulated account was built, and what would change it
+> On the first trading day of each month half of the position is renewed, so that two puts are open and the promises equal the chosen multiple of the account at the sale. The account is valued every evening. The result depends on the price line of the model. With a flatter line, six times gives 7.4% a year and a fall of 68%. With a steeper one, 8.4% and 57%. With a cost of 5% of each premium, 7.6%.
+>
+> Closing every position at the 30% alarm lowers the return at six times to 4.9% a year and the deepest fall to 20%, if the positions could really have been closed at those evening prices.
+>
+> On month-end values alone the deepest fall at six times would read 27%, and it would be dated October 2008.
 
-```figure
-{
- "kind": "price",
- "title": "February 2018: a 10% fall in nine sessions from a record high",
- "sub": "S&P 500, December 2017 to mid-March 2018. A general example chosen for this note; no document links this period to her funds. The strike belongs to a model put sold on 2 January.",
- "note": "The index never reached the model strike. The model put still showed a loss of about ten premiums at the low close, because the VIX rose from under 10 to over 33. The put is a model with an assumed volatility input, not a trade of hers.",
- "symbol": "^GSPC", "name": "S&P 500", "from": "2017-12-11", "to": "2018-03-16", "interval": "1d",
- "marks": [
-  ["2018-01-02", "note", "Close {c}. Model put sold."],
-  ["2018-01-26", "note", "Record close, {c}.", "c"],
-  ["2018-02-05", "sell", "{chg}. The VIX more than doubles in one session."],
-  ["2018-02-08", "sell", "Lowest close, {c}: {move:2018-01-26,2018-02-08} from the record.", "c"],
-  ["2018-02-09", "note", "Intraday low {l}.", "l"],
-  ["2018-02-27", "note", "Model expiry, index at {c}. The put is worthless."]
- ],
- "levels": [["c@2018-01-02 * 0.9237", "Strike of the model put, {=c@2018-01-02 * 0.9237}", "2018-01-02", "2018-02-27"]]
-}
-```
+## The SEC alleged that losses were pushed past each month's end
 
-The VIX closed at 17.31 on 2 February and 37.32 on 5 February (Yahoo Finance daily bars). In those days, according to a later SEC complaint, the funds of a US manager with a short-volatility strategy, LJM, lost more than $1bn, over 80% of their value, in two trading days; the SEC's civil action alleged that the manager had misled investors about a strategy whose risks were "remote but extreme" ([SEC press release, 27 May 2021](https://www.sec.gov/news/press-release/2021-89); allegations in a separate case with no link to her).
+Her larger fund had an unusual rule, and investors were told of it. Their accounts moved with closed trades only. The firm took 20% of each month's closed gains and no other fee. After a closed loss it earned nothing until the loss was made up. Losses on open positions counted for neither ([complaint, paragraphs 26 to 40](https://www.sec.gov/litigation/complaints/2016/comp-pr2016-98.pdf)).
 
-## The record
+A statement therefore had two parts. As the complaint describes it, the first page showed the closed gains and the fee. From 2013 a small box on the second page showed the full value of the account and the investor's share of the open losses (paragraph 42). Her lawyers also say that the monthly statements gave both figures ([brief, page 8](https://www.sec.gov/files/litigation/apdocuments/3-18789-event-11.pdf)).
 
-**Grade D.** There is no audited or independently reported return series for her own account or for either fund. The figures that made her known were stated on a broadcast and differ from one telling to the next.
-
-The documents add something more specific. According to the complaint, the Hope Investments fund had not reported a month with a net realised loss since August 2011, while it carried unrealised losses of between $3m and $62m at every month end for at least the two years before May 2016 (SEC complaint, above; an allegation). On 29 February 2016, again according to the complaint, that fund had a net asset value of about $136m and unrealised losses of about $57m. The capital accounts held realised results only: her own letter of December 2014 says so, and it was the fund's stated design. From August 2013 investors also received a second monthly report based on net asset value, which includes unrealised results (CFTC release, below). A record of steady monthly realised gains says little about what the trading earned.
-
-Her letter of 4 June 2015 told investors that the unrealised loss had been cut by about 46%, without giving the amount or the starting date (letter attached to the respondents' brief, above). No later figure from the firm was found. What the investors of the larger fund finally received is not in the documents opened for this note.
-
-## The regulators' cases, in order
+Under such a rule the date on which a loss is closed decides whether a fee is due. The SEC alleged that from November 2014 the firm chose that date with trades made for the purpose. The complaint describes one month in full.
 
 ```figure
 {
- "kind": "timeline",
- "title": "Karen Bruton and Hope Advisors, 2007 to 2021",
- "note": "Each entry uses the status the documents give it: an order, an allegation, a settlement or a decision.",
- "events": [
-  ["2007", "Leaves her job as a corporate controller", "Founds the charity Just Hope International and begins trading options for her own account."],
-  ["2008", "Begins trading for HDB Investments", "A small vehicle with former colleagues."],
-  ["2011", "Hope Advisors and the Hope Investments fund are formed", "Half of that fund's fee goes to the Just Hope Foundation."],
-  ["2012", "First broadcast interviews", "Two by December 2012; two more in February and August 2014."],
-  ["Late 2014", "Large trading losses in both funds, as the SEC alleged", "The complaints say October and December 2014; the judge's summary of 2019 says October and November. Her letter to investors names October and December."],
-  ["15 April 2015", "Order of the futures regulator (CFTC) against the firm", "A $100,000 penalty for late registration and for statements that showed only realised results. Entered by consent, without admitting or denying the findings. Both matters had been remedied in 2013."],
-  ["Summer 2015", "HDB realises more than $30m of losses, according to the complaint", "Fees from that fund stop."],
-  ["31 May 2016", "The SEC files its complaint", "It alleges month-end trades that delayed losses so that fees were paid. An interim order is entered by consent, without admitting or denying."],
-  ["13 September 2018", "Consent judgment", "Settled without admitting or denying the allegations: $1,237,235 of disgorgement, a $250,000 penalty and an injunction."],
-  ["16 September 2019", "Initial decision of an SEC administrative law judge", "A follow-on decision based on the injunction: she is barred from the securities industry; the firm is censured; a charge under the accountants' rule is dismissed."],
-  ["19 December 2019", "The decision becomes final", "No petition for review was filed."],
-  ["1 March 2021", "The court approves a plan to distribute the money paid to the fund's investors"]
+ "kind": "machine",
+ "title": "February 2015, as the SEC alleged it",
+ "sub": "One fund, one month. The amounts are those of the complaint. The case was settled without admitting or denying the allegations.",
+ "nodes": [
+  { "id": "mk", "x": 0, "y": 50, "title": "Options market" },
+  { "id": "one", "x": 52, "y": 0, "title": "Page one", "text": "closed trades" },
+  { "id": "two", "x": 52, "y": 100, "title": "Page two", "text": "open trades" },
+  { "id": "fee", "x": 100, "y": 0, "title": "Fee", "text": "20% of page one's gain" }
  ],
- "source": "SEC and CFTC documents cited in the text",
- "sourceUrl": "https://www.sec.gov/divisions/enforce/claims/hope-advisors.htm"
-}
-```
-
-### The fee design
-
-The firm charged no yearly fee on assets. It took an incentive fee of 20% of the net realised gains of each month. For the Hope Investments fund, half of that fee went to the firm and half to the Just Hope Foundation, a grant-making foundation she formed in 2011 to pay the administrative costs of her charity. There was a high-water mark: after a loss, no fee was due until the loss had been made up. The firm left unrealised gains and losses out of the fee calculation. The offering documents of the Hope Investments fund disclosed that fees could be paid while open positions showed losses, and that this gave the adviser an incentive to realise gains and defer losses. The HDB fund's operating agreement, by contrast, based the fee on net asset value, which includes unrealised results (SEC complaint and SEC initial decision, above).
-
-### The futures regulator's order, April 2015
-
-The regulator here was the Commodity Futures Trading Commission (CFTC), the US government agency for futures markets, not the industry's own body, the National Futures Association, whose audit of 2013 had raised the reporting point. On 15 April 2015 the CFTC entered an order that required Hope Advisors to pay a $100,000 civil penalty and to cease and desist from the two violations. The firm consented to the order by an offer of settlement, without admitting or denying its findings ([CFTC order, docket 15-19](https://www.cftc.gov/idc/groups/public/@lrenforcementactions/documents/legalpleading/enfhopeadvisororder041515.pdf)). The order found two things: that the firm had operated the Hope Investments fund from March 2011 to 23 January 2013 without registering as a commodity pool operator, and that its monthly statements had shown only realised gains and losses where the rules require unrealised ones too. The firm had registered in January 2013 and had sent a second monthly report based on net asset value since August 2013. According to the release, the order states that "no customers were injured by any of the previous omissions" ([CFTC release 7153-15, 15 Apr 2015](https://www.cftc.gov/PressRoom/PressReleases/7153-15)). The order was against the firm, not against her; it names her only as the firm's president and registered principal. It was not about the trading or the fees.
-
-### What the SEC alleged, May 2016
-
-The SEC filed a civil complaint in federal court in Atlanta on 31 May 2016 against Hope Advisors and Karen Bruton, and announced it the same day (press release 2016-98; the litigation release on the complaint is number 23551, of 1 June 2016). The complaint was amended on 11 January and 30 August 2017, and two employees of the firm were added as defendants. Everything in this subsection is an allegation by the SEC. None of it was tried, and it was settled without being admitted or denied.
-
-The complaint alleges that after the losses of late 2014 the firm entered trades near each month end whose purpose and effect was to avoid realising those losses. From February 2015 these were mostly large matching pairs of options that cancelled each other. The first leg produced a realised gain in the current month. The second produced a realised loss of about the same size early in the next month. The complaint says the size was chosen so that the funds reported a realised gain of about 1% a month, the fee was paid every month and the high-water mark never applied. It says the practice was not disclosed to investors, that the firm collected over $6m in fees from the Hope Investments fund between November 2014 and March 2016, and over $1m from HDB, and that without the trades almost no fee would have been due from October 2014 on ([SEC press release, 31 May 2016](https://www.sec.gov/news/pressrelease/2016-98.html); SEC complaint, above). The second amended complaint adds the allegation that the firm's controller objected to the trades in a memorandum in early spring 2015 and then resigned (second amended complaint, paragraphs 95 to 100, exhibit B to the respondents' brief, above).
-
-```figure
-{
- "kind": "flow",
- "title": "The trade of 24 February 2015, as the SEC complaint alleged it",
- "note": "An allegation from the complaint of 31 May 2016; the case was settled without admitting or denying it. The complaint says the pair had almost no exposure to the market and that its effect was to move a loss into the next month. The second leg cost $327,262.50 more than the first brought in.",
- "steps": [
-  ["Start of February 2015", "The Hope Investments fund carries a net unrealised loss of $44m. Much of it becomes realised early in the month."],
-  ["24 February: 7,000 calls sold", "Options on S&P 500 futures, strike 2,000, expiring 27 February, for $39,228,812.50. The futures closed at 2,113.75, so the calls were far in the money."],
-  ["24 February: 7,000 calls bought", "The same strike, expiring 6 March, for $39,556,075."],
-  ["27 February: the first calls expire", "Their sale price is booked as a realised gain. The fund is now short 7,000 futures, carried as an unrealised loss."],
-  ["End of February", "Statements show a net realised gain of $1,729,670 for the month. Fee charged: $345,934, half of it to the foundation."],
-  ["6 March: the second calls expire", "They cover the short futures. Their purchase price is booked as a realised loss in March."]
+ "links": [
+  { "from": "two", "to": "one", "label": "loss is closed", "size": 4, "tone": "risk" },
+  { "from": "mk", "to": "two", "label": "sale, $39.2m", "size": 4, "tone": "in" },
+  { "from": "two", "to": "mk", "label": "purchase, $39.6m", "size": 4, "tone": "out" },
+  { "from": "mk", "to": "one", "label": "gain is closed", "size": 4, "tone": "in" },
+  { "from": "one", "to": "fee", "label": "fee", "size": 2, "tone": "out" }
  ],
- "source": "SEC complaint, 31 May 2016, paragraphs 74 to 85",
+ "scenes": [
+  { "name": "Early February", "say": "The fund starts the month with $44m of open losses. Much of that is closed in the first days, so page one starts with a loss.", "on": [0], "values": { "two": "−$44m on 1 Feb", "one": "a loss so far" }, "hot": ["one"] },
+  { "name": "24 February", "say": "The fund sells 7,000 call options that end on 27 February and buys 7,000 that end on 6 March, at the same strike. The two cancel out, so the market can hardly move the result.", "on": [1, 2], "values": { "two": "two matching trades" }, "hot": ["two"] },
+  { "name": "27 February", "say": "The options sold run out. Their price, $39.2m, now counts as a closed gain. The matching loss is still open, on page two.", "on": [3], "values": { "one": "+$39.2m", "two": "the other half" }, "hot": ["one", "two"], "speed": 1.4 },
+  { "name": "Month end", "say": "Page one shows a gain of $1,729,670 for February. The fee is a fifth of that, $345,934. Half goes to the foundation.", "on": [4], "values": { "one": "+$1.7m", "fee": "$345,934" }, "hot": ["fee"] },
+  { "name": "6 March", "say": "The options bought run out, and their cost of $39.6m is closed as a loss. March begins as February did. The complaint says similar trades followed.", "on": [0], "values": { "one": "−$39.6m", "two": "the pair is gone" }, "hot": ["one"], "speed": 1.4 }
+ ],
+ "source": "SEC complaint, 31 May 2016, paragraphs 74 to 86",
  "sourceUrl": "https://www.sec.gov/litigation/complaints/2016/comp-pr2016-98.pdf"
 }
 ```
 
-The complaint also alleges that investors who left were paid out on realised capital, without their share of the unrealised losses, which left those losses with the investors who stayed. The fund's offering documents, as the complaint itself quotes them, said that withdrawals would be paid that way.
+According to the complaint, these trades were sized to show a closed gain of about 1% a month. It says that the larger fund had shown no month with a closed loss since August 2011, and that on 29 February 2016 it was worth about $136m and carried about $57m of open losses. It adds, in one sentence, that similar trades had been used in earlier months. The SEC alleged that the firm collected more than $6m in fees from that fund between November 2014 and March 2016, and that most would not have been paid without the trades.
 
-**The charity.** The Just Hope Foundation was named as a relief defendant, a party from whom money is sought back without being accused of wrongdoing. The complaint asked for the return of fees the foundation had received. The SEC's release says: "The complaint does not allege that the Just Hope Foundation participated in the wrongdoing" (SEC press release, above). The operating charity, Just Hope International, was never a party. What the foundation returned, if anything, is not in the documents opened for this note.
-
-On the day of filing the firm and Bruton consented to an interim order. It restricted their access to $7m of their own money in the funds, barred new investments, allowed fees only if the high-water mark was met and, without their admitting or denying the allegations, enjoined them for the time being from violating the anti-fraud laws (SEC press release, above).
-
-### What was settled, September 2018
-
-On 13 September 2018 the court entered a final judgment by consent. Its own words are that the defendants agreed to settle "without admitting or denying the allegations of the Amended Complaint" ([final judgment, 13 Sep 2018](https://www.sec.gov/files/Judg16-cv-01752Bruton.pdf)). The terms:
-
-- a permanent injunction (a court order not to break the law again) against violating the anti-fraud provisions of the Investment Advisers Act, sections 206(1), 206(2) and 206(4) and rule 206(4)-8;
-- disgorgement (repayment of gains) of $1,237,235, for which she and the firm are liable jointly and severally (each can be made to pay all of it);
-- a civil penalty of $250,000, on the same joint and several terms.
-
-Both sums were due within ten days. The judgment sets no prejudgment interest. The SEC reported the judgment in litigation release 24285 of 21 September 2018 ([litigation release 24285](https://www.sec.gov/enforcement-litigation/litigation-releases/lr-24285)).
-
-Three points of wording matter. None of them is a general admission of the allegations.
-
-- **The formula has two stated exceptions.** The judgment excepts jurisdiction, which the defendants admitted, and its own paragraph VII. That paragraph provides that, solely for the purposes of the exceptions to discharge in section 523 of the Bankruptcy Code, the allegations in the complaint are true and admitted by Ms Bruton, and that the sums due from her are a debt for a violation of the federal securities laws. Its effect is that the debt could not be wiped out in a bankruptcy. It applies to nothing else.
-- **A no-denial clause.** In the consent attached to the judgment, she and the firm agreed not to make or authorise any public statement that denies an allegation of the amended complaint or creates the impression that it has no factual basis, and not to say that they do not admit the allegations without adding that they do not deny them. This is a standard SEC term. Her lawyers later argued that it is an unconstitutional restraint on speech; the judge answered that such a claim belongs before the court (SEC initial decision, footnote 2, above).
-- **Later proceedings.** The consent records their understanding that, in an SEC disciplinary proceeding based on the injunction, they would not be permitted to contest the factual allegations of the complaint. That is what happened in 2019.
-
-The $1,487,235 was paid. In July 2019 the court set up a fund for the investors of Hope Investments, and on 1 March 2021 it approved the distribution plan, which counts 177 potentially eligible investors ([SEC distribution page, 7 Oct 2022](https://www.sec.gov/divisions/enforce/claims/hope-advisors.htm); [amended plan, 11 Feb 2021](https://www.sec.gov/divisions/enforce/claims/docs/hope-advisors-amended-plan-021121.pdf)). On 18 September 2018 the two employees were ordered to pay civil penalties of $100,000 and $75,000.
-
-### What the judge decided, September 2019
-
-On 19 September 2018, six days after the judgment, the SEC opened administrative proceedings against her and the firm. The decision calls them follow-on proceedings based on the court case, in which both had been enjoined; that is a usual second step after an injunction. They were decided on written briefs, without a hearing. On 16 September 2019 the administrative law judge barred Bruton from associating with any broker, dealer or investment adviser, and with the other kinds of regulated securities firm the order lists, and censured Hope Advisors, a formal reprimand. A third request, to bar her from practising before the SEC as an accountant, was dismissed, because she had not been a licensed accountant since 2008 and had not acted as one.
-
-The basis needs care. The legal ground for the bar was the injunction itself. The judge did not hold a trial of the facts. Under SEC practice a person enjoined by consent may not contest the complaint's allegations in the follow-on proceeding, so the judge took the facts as set out in the second amended complaint as established for that purpose. On that footing she described the conduct as "egregious and recurrent, over a period of two years" (SEC initial decision, above). The decision also records, from Bruton's declaration, facts the SEC's lawyers did not dispute: her career, the charity, and that she had retired in 2018. Neither side asked for review and the Commission did not take the case up itself, so the decision became the Commission's final decision on 19 December 2019 ([SEC notice, 19 Dec 2019](https://www.sec.gov/files/alj/aljdec/2019/ia-5419.pdf)).
-
-### Her replies
-
-- **In 2016.** The firm said it disagreed with the SEC's description and was cooperating. Its statement read: "We are confident our approach was ethical, legal and appropriate" (The Tennessean, 1 June 2016, reproduced as an exhibit to the respondents' brief, above).
-- **In 2019, through her lawyers.** Their brief makes these points, each of which is their account. The trades were a strategy to respond to the extreme volatility of late 2014. She and the firm believed it would benefit investors, because withdrawals were paid on realised results, and they intended to reduce the losses over time so that investors would never have to realise them. Investors had been told in letters of December 2014 and June 2015 and received monthly statements and audited yearly accounts showing unrealised results. The SEC's lawyers had never alleged that the strategy was adopted solely or mainly to enrich her or to earn fees. They had defended the case for more than two years and settled because they were "no longer able to finance their defense" (respondents' brief, above). In her declaration she adds that she always made trades she believed to be in investors' best interests, and that half of the fees she could have kept went to the foundation.
-- **On the charity.** The brief says that publicity about the case hurt the charity's fundraising although it was not a party and was not accused of anything.
-
-### What was not found
-
-Three web searches were made for this note on 29 November 2026: two general searches for an indictment or a criminal charge naming her or the firm, and one limited to the Justice Department's website, whose pages could not be opened directly. None returned a criminal charge against her or the firm. That is a statement about those searches and nothing more. A 2022 podcast interview, in which she is reported to have said that the SEC treated the firm unfairly, could not be found and is not verified (SteadyOptions, above).
-
-## The evidence for the method itself
-
-The general evidence is in the [trading styles primer](/research/trading-styles-primer). In short: from 1990 to 2018 the VIX averaged 19.3% while the volatility that followed averaged 15.1%, and an index that sells a one-month S&P 500 put each month with cash set aside for the full obligation returned about 9.5% a year from mid-1986 to the end of 2018 with lower volatility than the S&P 500. The primer grades the existence of the premium M1 and the index return M2, because the index and its study were published by the exchange and are before costs.
-
-Her version differs from that index in every respect that matters for risk.
+A later version of the complaint quotes a memorandum in which the firm's own controller warned that such trades could "show any amount of monthly realized gain". It alleges that he resigned when nothing changed ([second amended complaint, paragraphs 95 to 100](https://www.sec.gov/files/litigation/apdocuments/3-18789-event-11.pdf)). None of these allegations was tried in court.
 
 ```figure
 {
- "kind": "compare",
- "title": "The same premium, two different trades",
- "note": "The published evidence is for the left column. No independent test of the right column was found.",
- "cols": [
-  {"title": "Put-selling index", "tag": "cash-backed, tested", "items": [
-   "Sells one put near the market price each month",
-   "Holds cash for the full obligation: no leverage",
-   "No calls sold: no loss in a sharp rise",
-   "No rolling: every loss is realised at expiry",
-   "Volatility of 9.95% a year against 14.93% for the S&P 500, mid-1986 to 2018",
-   "Loses most of what the index loses in a crash, and no more"
-  ]},
-  {"title": "Far-off short strangle on margin", "tag": "her version, as the documents and viewers' summaries describe it", "items": [
-   "Sells puts and calls far from the market, 50 to 60 days out",
-   "Notional of several times the account is needed for the income claimed",
-   "Calls sold too: a sharp recovery can hurt as well",
-   "Losing positions moved to later months",
-   "No published return series; the reported one left out unrealised losses",
-   "Can lose more than the account in a crash (at six times notional in the model above)"
-  ]}
+ "kind": "timeline",
+ "title": "The cases and how each one ended",
+ "events": [
+  ["15 April 2015", "The futures regulator fines the firm $100,000", "Late registration, and monthly statements that until 2013 showed closed results only. By consent, without admitting or denying. The regulator's release says that no customers were injured."],
+  ["31 May 2016", "The SEC files a civil complaint", "Against the firm and Bruton, in federal court in Atlanta. Amended twice in 2017. They contest it for more than two years."],
+  ["13 September 2018", "Settlement", "Without admitting or denying the allegations. $1,237,235 to be paid back, a $250,000 penalty, and an order not to break the anti-fraud rules for investment advisers."],
+  ["11 October 2018", "The claim against the foundation is dismissed", "By the SEC itself, with prejudice, so it cannot be brought again. The foundation had been named only to return fees, and was not accused of wrongdoing."],
+  ["16 September 2019", "Barred from the securities industry", "An SEC administrative judge, on the basis of the 2018 court order and without a trial. The firm is censured. A request to bar her from practising before the SEC as an accountant is dismissed. Final on 19 December 2019."],
+  ["1 March 2021", "The court approves payments to investors", "The settlement money, about $1.7m with the penalties of two employees, for up to 177 investors."],
+  ["18 May 2026", "The SEC gives up its no-denial rule", "It will no longer enforce the promise, made in settlements such as this one, not to deny the allegations in public."]
  ],
- "source": "Cboe summary of Bondarenko (2019), as cited in the trading styles primer; SEC complaint",
- "sourceUrl": "https://www.cboe.com/insights/posts/white-paper-shows-volatility-risk-premium-facilitated-higher-risk-adjusted-returns-for-put-index"
+ "source": "CFTC and SEC documents, linked in the text and the folds"
 }
 ```
 
-Far-off options are a harder test than near ones. Their price is small, so costs take a larger share, and their value depends almost entirely on rare events that a 30-year sample contains only a few times. Her rule is stated precisely enough to test, and no independent test was found: **M3**. The buyer of the same far-off puts is on the other side of this trade; what that costs in calm years is in the [Mark Spitznagel](/research/mark-spitznagel) profile. A retail buyer's view of options is in the note on [a widely shared options screenshot](/research/nvda-options-500-to-1-million).
+> [!evidence] The exact words of the settlement, and what they do not say
+> The [final judgment of 13 September 2018](https://www.sec.gov/files/Judg16-cv-01752Bruton.pdf) says that Hope Advisors and Bruton agreed to settle "without admitting or denying the allegations of the Amended Complaint", with two exceptions: the court's jurisdiction, which they admitted, and paragraph VII.
+>
+> - **Paragraph VII** applies solely to section 523 of the Bankruptcy Code. For that purpose the allegations are deemed true and admitted by her, so that the debt could not be wiped out in a bankruptcy. It is no general admission.
+> - **The injunction** covers sections 206(1), 206(2) and 206(4) of the Investment Advisers Act and rule 206(4)-8. The counts under the two other securities laws are not in the judgment.
+> - **Before that,** on the day the complaint was filed, both had agreed to an interim order, also without admitting or denying the allegations. It closed the funds to new investors and restricted access to $7m of their own money ([SEC release, 2016](https://www.sec.gov/news/pressrelease/2016-98.html)). The final judgment ended it.
+> - **The money.** Both sums were owed jointly by her and the firm, and $1,487,235 was paid on 17 September 2018 ([SEC motion, 2021](https://www.sec.gov/divisions/enforce/claims/docs/hope-advisors-motion-021121.pdf)).
+> - **The promise not to deny.** They agreed not to deny the allegations in public. This was standard in SEC settlements from 1972. On 18 May 2026 the SEC [rescinded the rule](https://www.sec.gov/newsroom/press-releases/2026-45-sec-rescinds-policy-regarding-denials-settlements-enforcement-actions) and said it would not enforce existing promises.
+> - **Two employees** were ordered to pay penalties of $100,000 and $75,000 by consent judgments of 18 September 2018.
 
-## Criticism, mistakes and common misreadings
+> [!evidence] What the judge decided in 2019, and on what basis
+> An injunction usually leads to a second proceeding inside the SEC. This one was opened on 19 September 2018 and decided on written briefs. A person enjoined by consent may not dispute the complaint there, so the judge took the second amended complaint as established for that purpose. No trial of the facts took place.
+>
+> On that footing the judge called the conduct "egregious and recurrent, over a period of two years", barred Bruton from associating with any broker, dealer, investment adviser, municipal securities dealer, municipal advisor, transfer agent or national rating organisation, and censured Hope Advisors. The order gives the bar no end date. A further request, to bar her from practising before the SEC as an accountant, was dismissed ([initial decision](https://www.sec.gov/files/alj/aljdec/2019/id1386cff.pdf); [notice that it became final](https://www.sec.gov/files/alj/aljdec/2019/ia-5419.pdf)).
 
-- **Leverage.** The SteadyOptions critique of March 2015, written before the SEC case, estimated that the trade as described would earn about 11% a year on the whole account without heavy margin, and concluded that the returns claimed needed much more leverage (SteadyOptions, above). The arithmetic in this note agrees.
-- **The profit figure.** The same author argued that the broadcast's profit figure counted investors' deposits.
-- **"95% winners" is not an edge.** A high win rate is what the structure produces. The model above won 23 times in 24 and one loss took back 21 wins.
-- **Rolling is not a repair.** It changes the strike and the date. The loss stays.
-- **"The index always came back."** It did in October 2014, August 2015 and February 2018, within weeks. It did not within the life of the option in March 2020. A method that needs the recovery needs the capital to wait for it.
-- **The fee design.** A fee on monthly realised gains with no fee on assets looks cheap. Its weak point is that the manager chooses when a loss is realised. The offering documents named that incentive (SEC complaint, above).
-- **The scale in the complaint's example.** The example the SEC alleged has 7,000 contracts on each side of one pair, in a fund whose net asset value a year later was about $136m: 7,000 futures at 2,113.75, at $50 a point, are about $740m of index exposure on each leg. The pair cancelled out, so this is not a measure of risk. It shows only the scale of the trades the complaint describes.
+> [!evidence] The futures regulator's order of 2015
+> The Commodity Futures Trading Commission found that Hope Advisors had run its larger fund from March 2011 to 23 January 2013 without the required registration, and that monthly statements had shown only closed gains and losses where the rules require open ones too. The firm had fixed both in 2013. It consented without admitting or denying the findings. It also records that yearly tax statements had shown the open results, and that the monthly ones followed what investors had agreed to. The order named her as the firm's president, and she was not a party to it ([release](https://www.cftc.gov/PressRoom/PressReleases/7153-15); [order](https://www.cftc.gov/idc/groups/public/@lrenforcementactions/documents/legalpleading/enfhopeadvisororder041515.pdf)).
 
-## Routine, review and mind
+> [!more] The smaller fund, the investors who left, and the foundation's tax returns
+> **The smaller fund.** HDB Investments had one investor from about 2013. Its agreement based the fee on the full value of the fund, open losses included. The complaint alleges that the firm charged on closed gains there too and took over $1m. In summer 2015 the fund closed its losses, which cut that investor's account by more than $30m. In spring 2016 the investor put about $65m into the larger fund.
+>
+> **Investors who left** were paid on closed results, as the fund's documents said. The complaint alleges that the open losses then weighed on those who stayed, and that this risk was not clearly disclosed. What the investors of the larger fund received in the end is not in the documents opened for this note.
+>
+> **The foundation.** Its [tax returns](https://projects.propublica.org/nonprofits/organizations/900678282) show $13.5m of assets at the end of 2015 and $6.3m at the end of 2019; the returns for the years between were not opened. From 2020 to 2024 it gave away $6.1m in grants, nearly all that it still held.
 
-Little is documented. According to the complaint, the firm had four traders including her, and she approved all trades (SEC complaint, above). The episode page for the fourth interview credits her results to waiting for pull-backs, to portfolio allocation and to being proactive, and quotes her saying she is "wrong a lot and I still make money" (archived episode page, above). The second half of that sentence is the dangerous half for a seller of options: being wrong often and still making money is true of the trade until the one month in which it is not.
+## She says that waiting protected her investors
 
-No journal, review routine or rule for trading smaller after losses was found in any source. Her letters to investors are measured in tone and describe the losses as events to be managed through with time.
+When the case was filed, the firm called its approach "ethical, legal and appropriate" (The Tennessean, 1 June 2016, in the [2019 brief](https://www.sec.gov/files/litigation/apdocuments/3-18789-event-11.pdf)). The points that follow are hers or her lawyers'.
 
-## The playbook card
+Withdrawals were paid on closed results. Closing the losses of late 2014 would therefore have forced them on investors, and she believed they could be reduced and in time removed, as had happened before in volatile markets. She swore in 2019 that she had always made trades she believed to be in the investors' interest, and that half of the larger fund's fee, which she could have kept, went to the foundation ([declaration, paragraphs 7 to 9](https://www.sec.gov/files/litigation/apdocuments/3-18789-event-11.pdf)).
 
-```figure
-{
- "kind": "compare",
- "title": "The method as rules",
- "note": "Rules marked (viewers' summaries) come from third-party notes on the interviews and are not verified.",
- "cols": [
-  {"title": "Setup and entry", "items": [
-   "**Setup:** a broad stock index; options 50 to 60 days from expiry (stated in the fund's offering documents)",
-   "**Strikes:** about two standard deviations from the market on each side (offering documents; viewers' summaries say 10% to 12% away)",
-   "**Trigger:** sell puts after a fall, calls after a rise, when premiums are rich (viewers' summaries)",
-   "**Filter:** the level of implied volatility (viewers' summaries)"
-  ]},
-  {"title": "Stop, size and adds", "items": [
-   "**Stop:** none (stated by the trader, per a viewer's quotation)",
-   "**Size:** not documented; the income claimed implies notional of several times the account (inferred)",
-   "**Add:** more options sold into moves (viewers' summaries)"
-  ]},
-  {"title": "Exit and review", "items": [
-   "**Exit:** expiry, or an early buy-back of a decayed option (inferred)",
-   "**Defence:** move the threatened position to a later month (stated by the trader in her letter of December 2014)",
-   "**Review habit:** none documented"
-  ]}
- ]
-}
-```
+Investors were told, her lawyers wrote. Letters of December 2014 and June 2015 explained the strategy, and the first said that open positions had been moved into 2015. Monthly statements and audited yearly accounts showed the open losses. The SEC, they added, had never alleged that the strategy was adopted mainly to earn fees. She swore that the defence ended because her money for it had run out, and that she would otherwise have gone to trial.
 
-## What carries over
+In February 2022 she went further in a [podcast interview](https://www.youtube.com/watch?v=A7pq0SkMH0o&t=2063s), read here in automatic captions. She said that she had not committed fraud and that none of her original investors had lost money before the SEC's investigation. She was still trading index options, now with a limit on the loss, and the crash of 2020 had taught her to trade more safely.
 
-**Day trading.** A day trader who risks a fixed unit (1R) per trade and stops after a set number of losses has, in effect, the two rules this method lacked: a defined loss per trade and a defined loss per period. The comparison also clarifies win rate. A 5-minute opening range breakout system may win less than half the time and survive; a method that wins 95% of the time can fail. What matters is the size of the losing trade in units of the winning one, and whether that size is fixed in advance.
+The two accounts agree that open losses were on the statements and that losses were carried into later months. They differ on how, on why, and on what investors were told. The SEC alleged that the month-end trades had nothing to do with the positions that had lost the money, and that investors were never told of them, or that the closed gain could be chosen. No court decided between the two accounts at a trial.
 
-**Swing trading.** The standing problem of giving back gains when the market turns is this trade in milder form: many small gains, then one stretch that takes them back. The seller's lesson is to measure open risk across all positions under one market-wide shock, not position by position. Ten long stocks that all fall together are one position, as 36 puts on one index are.
+> [!more] What was claimed on air, and what can be checked
+> All of this was said on the broadcasts by her or by the hosts. None of it has been audited in public.
+>
+> | Year | Claimed result after costs | Money managed |
+> |---|---|---|
+> | 2007, own money | +50%, on $100,000 | |
+> | 2011, full year | +53%, with one losing month, August, −4.5% | |
+> | 2012, to autumn | about +30% | $190m, of which $105m was said to be profit |
+> | 2013, full year | +27.5% and +24% in the two funds, no losing month | about $196m |
+> | 2014, to August | +11% | moving toward $300m |
+>
+> - In August 2011 the broker raised its margin requirements without warning, she said, and positions had to be closed at a loss.
+> - A critic wrote in 2015 that the network's figure of $105m of profit included money paid in by new investors ([SteadyOptions](https://steadyoptions.com/articles/karen-supertrader-myth-or-reality-r110)), and estimated that the trade without heavy borrowing would earn about 11% a year.
+> - The complaint gives values from the books for early 2016 only: $136m and about $65m.
+>
+> Source: [the four broadcasts in one recording](https://www.youtube.com/watch?v=MpvvHFHfENM), automatic captions, checked against the network's archived pages.
 
-**Investing.** A long-term index investor already owns the risk that the put seller is paid for. Selling puts on the index with cash behind them is close to owning the index with a smoother path and a capped gain; doing it with borrowed room is something else. Unrealised losses are losses. A statement that shows only closed positions flatters any strategy that closes winners and carries losers.
+## What carries over is one question: what is still open?
 
-**Process against outcome.** For years the reported outcome was good and the process, as described, had no exit. The grades separate here more clearly than in any other profile of the series.
+A high win rate is what this trade is built to produce. It describes the shape of the bet and says little about skill. Four questions tell more about any record of steady option income:
 
-> [!test] Hypothesis for a trade log
-> In a log that records the planned risk of every trade, the largest loss should not exceed about 1.5 times the planned unit. If the five largest losses of a year average several units, the log is showing a short-option profile, whatever is being traded.
+1. **How much is promised?** Strike times 100 times the number of contracts, divided by the account.
+2. **What do the open positions show on the same day?** A list of closed trades leaves out the ones that are waiting.
+3. **What was the worst evening?** The worst month-end can hide it.
+4. **How many wins does the worst loss cost?** In the model it was 48 for the worst ending and 95 for the worst evening, and mostly more for puts sold on other days of the month.
 
-> [!test] Hypothesis for price history
-> Selling a 56-day S&P 500 put two standard deviations under the market each month, cash-backed, earns less than a Treasury bill plus about 2% a year after realistic spreads. The test needs historical option quotes, not a model.
+**Day trading.** A day trader closes everything by the evening, so page two is empty. The same shape returns when a stop is moved. Many small wins and one large loss belong to the family of the sold put, whatever is being traded.
 
-> [!test] Hypothesis for a swing book
-> For a book of leading stocks, the loss in a model shock (every position down by its move in the worst week of August 2015) predicts the next give-back better than the sum of the individual stops does.
+**Swing trading.** Ten leading shares that fall together are one position, as 33 puts on one index are. Add up what the whole book would lose on one bad morning for the market, gaps included. An account value with open losses in it is the only one that counts.
 
-## What cannot be copied
+**Investing.** The owner of an index fund already carries the risk that the put seller is paid for, without a date on it and without a lender. That owner could wait out October 2014 in peace.
 
-- **The margin.** Portfolio margin and futures margin on this scale are not available to small accounts, which is a protection.
-- **The era.** The years 2009 to mid-2014 had few fast falls. A seller who started in 2007, as she did, also had to get through 2008; nothing about her results in that year is documented beyond a claimed gain.
-- **The fee and accounting design.** A fund in which investors' accounts move only with realised results is unusual, and it was at the centre of the case.
-- **The reported record.** It cannot be copied because it cannot be checked.
+> [!test] Three checks for a log
+> - **Two curves.** Draw the account once with closed trades only and once with open positions at each day's close. In a healthy log they stay together. The widest gap between them, divided by the average win, is the number to watch.
+> - **The tail.** Divide the largest loss by the average win. The larger the number, the less the win rate says. In the model put it was 48.
+> - **The alarm.** For every trade with a rule such as "act at this level", note the loss on the day the level was reached. The claim to test is that it is already several times the planned one when prices gap or volatility jumps.
 
-## Where to study this style further
+> [!more] The method as rules, with the source of each
+> - **Market:** options on the S&P 500, earlier the Nasdaq 100 and Russell 2000 too (on air; complaint).
+> - **Time:** 56 days for puts, about two weeks for calls in 2013 (on air). The fund's documents said 50 to 60 days and within two standard deviations.
+> - **Strike:** about a 5% chance of ending in the money. In 2013 she moved closer, to one or one and a half standard deviations (on air).
+> - **Mix:** two puts for each call in 2013 (on air).
+> - **Entry:** puts on falling days, calls on rising days (on air).
+> - **Size:** about half of the available capital, at times 70% or 80%; the stress test described above (on air).
+> - **Exit:** close early with 20% to 50% of the premium earned (on air).
+> - **Trouble:** no stop order. Act at about a 30% chance: move the position, and sell more elsewhere to cover the cost (on air).
+> - **Hedge:** futures, for roughly 20% to 25% (on air, August 2014).
 
-- The [options primer](/research/options-primer) for delta, gamma, implied volatility and the VIX, and its pricer for experiments with the worked example above.
-- Coval and Shumway, "Expected Option Returns", *Journal of Finance*, 2001: the basic evidence that option buyers overpay ([abstract](https://ideas.repec.org/a/bla/jfinan/v56y2001i3p983-1009.html)).
-- The Cboe put-selling index and Bondarenko's study of it, for the unleveraged version of the trade (link under the comparison figure).
-- The SEC complaint in this case, paragraphs 54 to 88, as a rare description, in the form of allegations and not of findings, of a short-option book under stress and of how realised and unrealised results can part (SEC complaint, above).
-- For bet size and ruin, the [Ed Thorp](/research/ed-thorp) profile, and for luck in a short record, [Making room for luck](/research/making-room-for-luck).
-- A data set: daily closes of the S&P 500 and the VIX are enough to rebuild the model in this note; real option quotes are needed to test it properly.
+> [!more] Seven questions asked of every name in this series
+> | Question | What the record shows |
+> |---|---|
+> | Sizing | A stress test on price; the real size is not public |
+> | After losses | Move the position to a later month; no rule for trading smaller was found |
+> | Keeping gains | Winners were closed early |
+> | Market filter | The level of the VIX; low levels made her sell closer |
+> | Separate books | No; one method in both funds |
+> | Records | No audited series is public. Record grade D |
+> | Can it be tested? | The recipe, yes: see above. Her adjustments, no |
+>
+> The selling premium itself is well documented (grade M1), the cash-backed index of it less so (M2). For her version, with borrowed size and rolling, no independent test was found (M3). The grades are explained in the [trading styles primer](/research/trading-styles-primer).
 
-## Sources
+> [!more] The same trade elsewhere: February 2018
+> On 5 February 2018 the VIX rose from 17 to 37 in one day. The S&P 500 fell 4.1%. According to a later SEC complaint, the funds of another manager that sold index options, LJM, lost more than $1bn within two trading days, over 80% of their value ([SEC, 2021](https://www.sec.gov/news/press-release/2021-89)). That case has no link to Bruton. In the model above, the put sold four days earlier cost 21 times its premium that evening, the highest multiple of all, and it expired without a loss.
 
-Primary documents:
-
-- [SEC complaint, SEC v. Hope Advisors, LLC and Karen Bruton, 31 May 2016](https://www.sec.gov/litigation/complaints/2016/comp-pr2016-98.pdf)
-- [SEC press release 2016-98, 31 May 2016](https://www.sec.gov/news/pressrelease/2016-98.html) and [litigation release 23551, 1 June 2016](https://www.sec.gov/litigation/litreleases/2016/lr23551.htm)
-- [Final judgment as to Karen Bruton and Hope Advisors, 13 September 2018](https://www.sec.gov/files/Judg16-cv-01752Bruton.pdf) and [litigation release 24285, 21 September 2018](https://www.sec.gov/enforcement-litigation/litigation-releases/lr-24285)
-- [SEC initial decision 1386, 16 September 2019](https://www.sec.gov/files/alj/aljdec/2019/id1386cff.pdf) and [notice that it became final, 19 December 2019](https://www.sec.gov/files/alj/aljdec/2019/ia-5419.pdf)
-- [Respondents' brief of June 2019, with her declaration, the second amended complaint, her letters of 24 December 2014 and 4 June 2015 and the Tennessean report of 1 June 2016](https://www.sec.gov/files/litigation/apdocuments/3-18789-event-11.pdf)
-- [SEC page on the distribution to investors, 7 October 2022](https://www.sec.gov/divisions/enforce/claims/hope-advisors.htm)
-- [SEC amended distribution plan, 11 February 2021](https://www.sec.gov/divisions/enforce/claims/docs/hope-advisors-amended-plan-021121.pdf)
-- [CFTC release 7153-15, 15 April 2015](https://www.cftc.gov/PressRoom/PressReleases/7153-15) and [the order itself, CFTC docket 15-19](https://www.cftc.gov/idc/groups/public/@lrenforcementactions/documents/legalpleading/enfhopeadvisororder041515.pdf)
-- [FINRA Rule 4210 (margin requirements)](https://www.finra.org/rules-guidance/rulebooks/finra-rules/4210)
-- [SEC press release 2021-89 on LJM, 27 May 2021](https://www.sec.gov/news/press-release/2021-89)
-
-The interviews and their reception:
-
-- [tastytrade episode page, 21 August 2014 (archived)](https://web.archive.org/web/20150920224515/https://www.tastytrade.com/tt/shows/tasty-extras/episodes/4th-featured-interview-with-the-supertrader-08-21-2014?locale=en-US) and [the page for 11 February 2014 (archived)](https://web.archive.org/web/20160429064925/https://www.tastytrade.com/tt/shows/must-see-tt/episodes/karen-the-supertrader-2014-interview-02-11-2014)
-- [Elite Trader thread, from 10 December 2012](https://elitetrader.com/et/threads/karen-the-supertrader.254837/); [Options Trading IQ, 26 August 2013](https://optionstradingiq.com/karen-the-supertrader/); [SteadyOptions, 17 March 2015](https://steadyoptions.com/articles/karen-supertrader-myth-or-reality-r110); [Macro Ops, 1 June 2016](https://macro-ops.com/?p=2778); [blog summary, 25 January 2013](https://mainstreetusa1.blogspot.com/2013/02/ordinary-trader-turned-100k-to-41.html)
-
-Evidence and data:
-
-- The [trading styles primer](/research/trading-styles-primer) for Coval and Shumway (2001) and the Cboe put-selling study
-- Yahoo Finance daily bars for the S&P 500 and the VIX; all model values were computed for this note with the Black-Scholes formula and are not market quotes
+> [!more] Sources, and what was not opened
+> **Court and regulators:** [SEC complaint](https://www.sec.gov/litigation/complaints/2016/comp-pr2016-98.pdf); [respondents' brief of June 2019 with her declaration, the second amended complaint and the firm's statement to The Tennessean](https://www.sec.gov/files/litigation/apdocuments/3-18789-event-11.pdf); [final judgment](https://www.sec.gov/files/Judg16-cv-01752Bruton.pdf); [SEC release on the judgment](https://www.sec.gov/enforcement-litigation/litigation-releases/lr-24285); [initial decision](https://www.sec.gov/files/alj/aljdec/2019/id1386cff.pdf); [motion of February 2021 with the dismissal of the foundation](https://www.sec.gov/divisions/enforce/claims/docs/hope-advisors-motion-021121.pdf) and the [distribution plan](https://www.sec.gov/divisions/enforce/claims/docs/hope-advisors-amended-plan-021121.pdf).
+>
+> **Her own words:** [four broadcasts, 2012 to 2014](https://www.youtube.com/watch?v=MpvvHFHfENM); [podcast, 23 February 2022](https://www.youtube.com/watch?v=A7pq0SkMH0o). Both were read in automatic captions and are paraphrased, not quoted. Her memoir was not read.
+>
+> **Data:** S&P 500 from Yahoo Finance; VIX, put-protection, put-selling and iron condor indices from Cboe; Treasury bills from the Federal Reserve (FRED).
+>
+> **Not opened:** the firm's formal answer to the complaint, which the public sources do not carry; the fund's private documents, known only as the complaint quotes them; real option quotes for 2014.
+>
+> **To read further:** the [options primer](/research/options-primer) for the vocabulary, [Ed Thorp](/research/ed-thorp) for bet size and ruin, [Making room for luck](/research/making-room-for-luck) for short records.

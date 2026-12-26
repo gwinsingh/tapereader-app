@@ -35,6 +35,8 @@ for f in "$WT"/scripts/blog/research/trader-styles/*.facts.md "$WT"/scripts/blog
   slug="$(basename "$f" | sed 's/.facts.md$//; s/.review.md$//')"
   ls "$WT"/scripts/blog/posts/*-"$slug".md >/dev/null 2>&1 || rm -f "$f"
 done
+# working notes (fact sheets, review logs, briefs, templates) stay on this laptop: they hold unverified leads and blunt judgements about living people
+find "$WT/scripts/blog/research" -type f -name '*.md' -delete
 # notes that are being rewritten right now (research/edition2/in-progress.txt, one slug a line) stay as they are published
 if [ -f "$SRC/scripts/blog/research/edition2/in-progress.txt" ]; then
   while read -r slug; do

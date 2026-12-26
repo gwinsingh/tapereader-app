@@ -673,6 +673,7 @@ label.find { max-width: 560px; margin: 0 0 16px; }
 /* a word with its meaning one tap away */
 .def { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: help; text-decoration: underline dotted 1.5px; text-decoration-color: var(--note, var(--accent)); text-underline-offset: 4px; }
 .def:hover, .def[aria-expanded="true"] { background: color-mix(in srgb, var(--note, var(--accent)) 14%, transparent); border-radius: 3px; }
+.nb { white-space: nowrap; }
 /* interactive figures: shared parts */
 .cust { position: relative; }
 .ibtn { font: 600 15px/1 var(--sans); min-height: 44px; padding: 0 18px; border-radius: 22px; border: 1px solid var(--axis); background: var(--raise); color: var(--ink); cursor: pointer; }

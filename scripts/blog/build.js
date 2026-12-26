@@ -122,6 +122,8 @@ function renderBody(p) {
   const src = SHOW_PLANNED ? p.body : p.body.replace(/<!--\s*planned\s*-->[\s\S]*?<!--\s*\/planned\s*-->\s*/g, "");
   let html = marked.parse(src, { gfm: true, smartypants: true, headerIds: false, mangle: false });
   if (/<!--\s*FIGURE/.test(html)) problems.push(`${p.file}: a FIGURE placeholder is left in the text (turn it into a \`\`\`figure block)`);
+  // a comma or full stop after a glossary word stays on its line
+  html = html.replace(/(<button type="button" class="def"[^>]*>[^<]*<\/button>)([,.;:)]+)/g, '<span class="nb">$1$2</span>');
   // numeric table cells right-aligned: a cell holding only a number, percent or money amount
   html = html.replace(/<td>(\s*[+−-]?[$£€]?\d[\d,.]*\s?(?:%|x|bn|m|k|pp)?\s*)<\/td>/g, '<td class="num">$1</td>');
   const out = { html, toc: ctx.toc, figs: ctx.figs, links: ctx.links, kinds: Object.keys(ctx.kinds).filter((k) => k !== "custom"), customs: Object.keys(ctx.customs) };

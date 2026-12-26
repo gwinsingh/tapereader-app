@@ -1,0 +1,4 @@
+// Reviewer's check: the same recipe sold on another trading day of the month (0 = the first, as in the note). How much do 439 of 442, 95 wins, and the ten premiums at the alarm depend on the day chosen?
+const L = require("./lib"), M = require("./model");
+for (let k = 0; k <= 18; k += 3) { const t = M.starts.map((i) => i + k).filter((i) => i < M.px.length).map((i) => M.sell(i, M.LINES.base)).filter(Boolean), g = t.filter((x) => x.res >= 0), aw = L.mean(g.map((x) => x.res)), w = Math.min(...t.map((x) => x.res)), m = Math.min(...t.map((x) => x.w)), A = t.filter((x) => x.al);
+  console.log("day", k + 1, "sold", t.length, "lost", t.length - g.length, "| worst end", w.toFixed(1), "=", (-w / aw).toFixed(0), "wins | worst evening", m.toFixed(1), "=", (-m / aw).toFixed(0), "wins | alarms", A.length, "median bill", L.q(A.map((x) => x.al.x), 0.5).toFixed(1), "still won", A.filter((x) => x.res > 0).length); }

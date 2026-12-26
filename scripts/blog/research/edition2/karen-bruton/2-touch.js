@@ -1,0 +1,12 @@
+// How often did the S&P 500 reach a strike one, one and a half or two standard deviations away, as the VIX priced them, 30, 45 and 60 days out?
+// One sale on the first trading day of every month since January 1990. Touched = a daily low (high) at or beyond the strike before or on expiry. Ended = the close on expiry day beyond it.
+const L = require("./lib"), VX = L.asof(L.csv("VIX.csv", 4)), px = L.yahoo("y%5EGSPC.json"), fs = require("fs"), end = px[px.length - 1].d, out = {};
+const starts = px.map((b, i) => i).filter((i) => i && px[i].d >= "1990-01-01" && px[i].d.slice(0, 7) !== px[i - 1].d.slice(0, 7));
+const pc = (n, d) => (n / d * 100).toFixed(1) + "%"; console.log("first", px[starts[0]].d, "last bar", end);
+for (const H of [30, 45, 60]) for (const k of [1, 1.5, 2]) {
+  const row = starts.map((i) => { const S = px[i].c, sd = VX(px[i].d) / 100 * Math.sqrt(H / 365), Kp = S * (1 - k * sd), Kc = S * (1 + k * sd), e = L.add(px[i].d, H); if (e > end) return null; let j = i, tp = 0, tc = 0; while (px[j + 1] && px[j + 1].d <= e) { j++; if (px[j].l <= Kp) tp = 1; if (px[j].h >= Kc) tc = 1; } return { d: px[i].d, p: px[j].c < Kp ? 2 : tp, c: px[j].c > Kc ? 2 : tc }; }).filter(Boolean);
+  const n = row.length, put1 = row.filter((r) => r.p).length, put2 = row.filter((r) => r.p === 2).length, c1 = row.filter((r) => r.c).length, c2 = row.filter((r) => r.c === 2).length, any = row.filter((r) => r.p || r.c).length, any2 = row.filter((r) => r.p === 2 || r.c === 2).length, bl = 2 * L.N(-k);
+  console.log(`H${H} k${k} n${n} | put touched ${put1} ${pc(put1, n)} ended ${put2} ${pc(put2, n)} | call touched ${c1} ${pc(c1, n)} ended ${c2} ${pc(c2, n)} | either touched ${any} ${pc(any, n)} ended ${any2} ${pc(any2, n)} | normal curve: touched ${(bl * 100).toFixed(1)}% ended ${(bl * 50).toFixed(1)}% a side`);
+  out[H + "|" + k] = { from: row[0].d, n, s: row.map((r) => r.p * 3 + r.c).join("") }; if (k === 2 && H === 60) { const y = {}; row.forEach((r) => { const Y = r.d.slice(0, 4); y[Y] = y[Y] || [0, 0]; if (r.p) y[Y][0]++; if (r.p === 2) y[Y][1]++; }); console.log(Object.keys(y).filter((q) => y[q][0]).map((q) => q + ":" + y[q].join("/")).join(" "), "| years without", Object.keys(y).filter((q) => !y[q][0]).length, "of", Object.keys(y).length); console.log(row.filter((r) => r.p).map((r) => r.d.slice(0, 7) + (r.p === 2 ? "*" : "")).join(" ")); }
+}
+fs.writeFileSync(__dirname + "/data/touch.json", JSON.stringify(out));

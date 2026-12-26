@@ -30,5 +30,6 @@
   "atr": "Average true range: how far a price typically travels in one day, gaps included.",
   "follow-through": "A strong up day on rising volume, a few days after a market low, read as a sign that the low may hold.",
   "base": "A stretch of weeks in which a share rests and moves sideways after a rise.",
-  "distribution-day": "A day on which an index falls on more volume than the day before, read as selling by large holders."
+  "distribution-day": "A day on which an index falls on more volume than the day before, read as selling by large holders.",
+  "warrant": "A long-dated option issued by the company itself: the right to buy its shares at a fixed price."
 }

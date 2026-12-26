@@ -188,6 +188,8 @@ Styles`, `Studies/35 Trader Styles`, `Studies/40 Options`, `Studies/50 Reading N
 
 ## Rules for anything published here
 
+- **The code repository is public.** `publish.sh` leaves every `.md` under `research/` on the laptop (since 26 Dec 2026): fact sheets, review logs, briefs.
+
 - **Public site.** No personal details, accounts, positions or trades. Write in the third person and in general terms
   ("this fits 5-minute opening range breakout strategies"), never "you" or "your".
 - **Research, not advice.** Describe what happened and how often. Word ideas as observations or as tests.
