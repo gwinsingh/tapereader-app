@@ -1,0 +1,14 @@
+// Turns the trades of halving.js into the numbers used on the page. node export.js <trades.json> <out.json>
+const fs = require("fs"), T = JSON.parse(fs.readFileSync(process.argv[2])), N = T.length, out = { n: N, plans: {} }, mean = a => a.reduce((x, y) => x + y, 0) / a.length;
+for (const [k, name] of [["f", "full"], ["h", "half"], ["t", "tight"], ["n", "none"]]) { const v = T.map(t => t[k]).sort((a, b) => a - b), bins = new Array(38).fill(0); // under -3, then 0.25 wide to +6, then above
+  for (const x of v) bins[x < -3 ? 0 : x >= 6 ? 37 : 1 + Math.floor((x + 3) / 0.25)]++;
+  const cut = []; for (let q = 0; q <= 10; q++) { const m = N - Math.round(N * q / 100); cut.push(+mean(v.slice(0, m)).toFixed(3)); }
+  const w = v.filter(x => x > 0), l = v.filter(x => x <= 0), g = w.reduce((a, b) => a + b, 0);
+  out.plans[name] = { bins: bins.map(b => +(1000 * b / N).toFixed(1)), cut, win: +(100 * w.length / N).toFixed(1), sd: +Math.sqrt(mean(v.map(x => (x - mean(v)) ** 2))).toFixed(3), p1: +v[Math.round(N * 0.01)].toFixed(2), over: +(100 * v.filter(x => x < -1.05).length / N).toFixed(1), top5ofWins: +(100 * v.slice(-Math.round(N * 0.05)).reduce((a, b) => a + b, 0) / g).toFixed(1), avgW: +mean(w).toFixed(3), avgL: +mean(l).toFixed(3) }; }
+// What does "5% of the trades make all the profit" imply for a trader who wins 55% of the time, with winners and losers shaped like these (half-off plan)?
+const v = T.map(t => t.h), W = v.filter(x => x > 0).sort((a, b) => b - a), Lm = mean(v.filter(x => x <= 0)), Wm = mean(W);
+for (const win of [0.32, 0.4, 0.45, 0.5, 0.55, 0.6]) for (const s of win === 0.55 ? [1, 0.9, 0.8, 0.7, 0.6] : [1]) { const e = win * Wm * s + (1 - win) * Lm; let acc = 0, i = 0; while (i < W.length && acc < e) { acc += W[i] * s * win / W.length; i++; } console.log("win", win, "winners scaled", s, "average", e.toFixed(3) + "R", "best", (100 * i * win / W.length).toFixed(1) + "% of trades equal the whole net profit"); }
+// Cover: 220 trades drawn at random (fixed seed), the best 5% marked
+let sd = 1992; const r = () => (sd = (sd * 16807) % 2147483647) / 2147483647, pick = [], used = new Set(); while (pick.length < 220) { const i = Math.floor(r() * N); if (!used.has(i)) { used.add(i); pick.push(T[i]); } }
+pick.sort((a, b) => a.h - b.h); const pw = pick.filter(t => t.h > 0).reduce((a, t) => a + t.h, 0); out.cover = pick.map(t => t.p.map(x => Math.round(x * 20))); console.log("cover: sum", pick.reduce((a, t) => a + t.h, 0).toFixed(1), "winnings", pw.toFixed(1), "best 11:", pick.slice(-11).reduce((a, t) => a + t.h, 0).toFixed(1), "share", (100 * pick.slice(-11).reduce((a, t) => a + t.h, 0) / pw).toFixed(0) + "%", "losers", pick.filter(t => t.h <= 0).length, "last", pick.slice(-11).map(t => t.s + " " + t.y + " " + t.h).join("; "));
+fs.writeFileSync(process.argv[3], JSON.stringify(out)); console.log(JSON.stringify(out.plans, null, 0)); console.log("yearly sd check", N);
