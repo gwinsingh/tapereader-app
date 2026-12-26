@@ -1,6 +1,6 @@
 // every put line in every Form 13F of Scion Asset Management; node f13.js <cache folder>
 const fs=require('fs'),path=require('path'),{execSync}=require('child_process');const dir=process.argv[2];fs.mkdirSync(dir,{recursive:true});
-const get=(u,f)=>{f=path.join(dir,f);if(!fs.existsSync(f)||!fs.statSync(f).size){execSync(`curl -sL --max-time 40 -A "Research desk admin@example.com" "${u}" -o "${f}"`);execSync('sleep 0.3',{shell:'bash'})}return fs.readFileSync(f,'utf8')};
+const get=(u,f)=>{f=path.join(dir,f);if(!fs.existsSync(f)||!fs.statSync(f).size){execSync(`curl -sL --max-time 40 "${u}" -o "${f}"`);execSync('sleep 0.3',{shell:'bash'})}return fs.readFileSync(f,'utf8')};
 const J=JSON.parse(get('https://data.sec.gov/submissions/CIK0001649339.json','sub.json')).filings.recent,out=[];
 J.form.forEach((fm,i)=>{if(!/^13F-HR/.test(fm))return;const a=J.accessionNumber[i],n=a.replace(/-/g,'');const t=get(`https://www.sec.gov/Archives/edgar/data/1649339/${n}/${a}.txt`,a+'.txt');const k=J.reportDate[i]<'2022-12-31'?1000:1;
  const rows=[...t.matchAll(/<(?:\w+:)?infoTable>([\s\S]*?)<\/(?:\w+:)?infoTable>/g)].map(m=>{const g=(x)=>{const r=new RegExp('<(?:\\w+:)?'+x+'>([^<]*)').exec(m[1]);return r?r[1].trim():''};return{n:g('nameOfIssuer'),c:g('titleOfClass'),v:+g('value')*k,s:+g('sshPrnamt'),p:g('putCall')}});out.push({q:J.reportDate[i],filed:J.filingDate[i],form:fm,rows})});

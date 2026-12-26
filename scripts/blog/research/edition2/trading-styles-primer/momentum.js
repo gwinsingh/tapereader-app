@@ -1,0 +1,14 @@
+// node momentum.js  -> momentum before and after it was published (Kenneth French data library, CRSP database of October 2026, before costs)
+const fs = require("fs"), rd = f => fs.readFileSync(__dirname + "/data/" + f, "utf8").split(/\r?\n/);
+const M = {}; rd("F-F_Momentum_Factor.csv").forEach(l => { const c = l.split(","); if (/^\d{6}$/.test(c[0].trim())) M[c[0].trim()] = +c[1]; });
+const F = {}; rd("F-F_Research_Data_Factors.csv").forEach(l => { const c = l.split(","); if (/^\d{6}$/.test(c[0].trim())) F[c[0].trim()] = [+c[1], +c[4]]; });
+const T = {}; let on = false; for (const l of rd("10_Portfolios_Prior_12_2.csv")) { if (/Value Weight.*Monthly/i.test(l)) on = true; else if (/Average|Equal/i.test(l)) on = false; const c = l.split(","); if (on && /^\d{6}$/.test(c[0].trim())) T[c[0].trim()] = [+c[1], +c[10]]; }
+const ks = Object.keys(M); console.log("months", ks[0], ks[ks.length - 1], Object.keys(T).length);
+function st(a, b, get) { const v = ks.filter(k => k >= a && k <= b).map(get), n = v.length, m = v.reduce((s, x) => s + x, 0) / n, sd = Math.sqrt(v.reduce((s, x) => s + (x - m) ** 2, 0) / (n - 1)); let g = 1; v.forEach(x => g *= 1 + x / 100); return `n ${n}  mean x12 ${(m * 12).toFixed(1)}%  compound ${((g ** (12 / n) - 1) * 100).toFixed(1)}%  t ${(m / sd * Math.sqrt(n)).toFixed(1)}  +-95% ${(1.96 * sd / Math.sqrt(n) * 12).toFixed(1)}`; }
+for (const [a, b] of [["192701", "196412"], ["196501", "198912"], ["199001", "199912"], ["200001", "200912"], ["201001", "201912"], ["202001", "202610"], ["200001", "202610"], ["192701", "199912"]]) { console.log(a, b, "winners-losers", st(a, b, k => M[k])); console.log("               top tenth minus market", st(a, b, k => T[k][1] - F[k][0] - F[k][1]), "| top tenth", st(a, b, k => T[k][1]).split("t ")[0], "| market", st(a, b, k => F[k][0] + F[k][1]).split("t ")[0]); }
+const worst = ks.map(k => [k, M[k]]).sort((x, y) => x[1] - y[1]).slice(0, 6); console.log(worst);
+for (const y of [2009, 2023, 2024, 2025, 2026]) { let g = 1; ks.filter(k => k.startsWith(y)).forEach(k => g *= 1 + M[k] / 100); console.log(y, ((g - 1) * 100).toFixed(1)); }
+// growth of $1 in the top tenth against the market, by year end
+const Y = {}; let a = 1, b = 1; ks.forEach(k => { a *= 1 + T[k][1] / 100; b *= 1 + (F[k][0] + F[k][1]) / 100; Y[k.slice(0, 4)] = a / b; }); console.log(JSON.stringify(Object.entries(Y).filter(([y]) => y % 5 == 0 || y > 2020).map(([y, v]) => [y, +v.toFixed(1)])));
+// yearly path of $1 in winners minus losers (the factor compounded), for the figure
+{ let w = 1; const y = {}; ks.forEach(k => { w *= 1 + M[k] / 100; y[k.slice(0, 4)] = +w.toPrecision(3); }); const yy = Object.keys(y); fs.writeFileSync(__dirname + "/data/mom-path.json", JSON.stringify({ x: ["1926"].concat(yy), v: [1].concat(yy.map(k => y[k])) })); console.log("path", y["1949"], y["1974"], y["1992"], y["1999"], y["2002"], y["2008"], y["2009"], y["2026"], "peak", Object.entries(y).sort((a, b) => b[1] - a[1])[0]); }

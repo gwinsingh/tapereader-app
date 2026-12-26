@@ -1,0 +1,24 @@
+1 min, sold at the close                         n 1929 median risk 1.64% 0%: 0.094 ±0.142 | 0.05%: 0.012 ±0.142 | 0.1%: -0.071 ±0.141 won 25%
+1 min, sold at the close, entry minute against   n 1929 median risk 1.64% 0%: -0.031 ±0.128 | 0.05%: -0.113 ±0.127 | 0.1%: -0.196 ±0.127 won 24%
+1 min, sold at 2R                                n 1929 median risk 1.65% 0%: 0.123 ±0.076 | 0.05%: 0.041 ±0.076 | 0.1%: -0.042 ±0.076 won 39%
+1 min, sold at 2R, entry minute against          n 1929 median risk 1.65% 0%: 0.017 ±0.073 | 0.05%: -0.066 ±0.072 | 0.1%: -0.148 ±0.072 won 36%
+5 min, sold at the close                         n 1566 median risk 2.98% 0%: -0.042 ±0.099 | 0.05%: -0.090 ±0.098 | 0.1%: -0.137 ±0.097 won 35%
+5 min, sold at the close, entry minute against   n 1566 median risk 2.98% 0%: -0.044 ±0.099 | 0.05%: -0.092 ±0.098 | 0.1%: -0.139 ±0.097 won 35%
+5 min, sold at 2R                                n 1566 median risk 2.98% 0%: -0.032 ±0.079 | 0.05%: -0.079 ±0.079 | 0.1%: -0.127 ±0.078 won 38%
+5 min, sold at 2R, entry minute against          n 1566 median risk 2.98% 0%: -0.033 ±0.080 | 0.05%: -0.081 ±0.079 | 0.1%: -0.129 ±0.078 won 38%
+15 min, sold at the close                        n 1176 median risk 3.96% 0%: 0.014 ±0.092 | 0.05%: -0.022 ±0.091 | 0.1%: -0.058 ±0.090 won 43%
+15 min, sold at the close, entry minute against  n 1176 median risk 3.96% 0%: 0.011 ±0.092 | 0.05%: -0.025 ±0.091 | 0.1%: -0.061 ±0.090 won 43%
+15 min, sold at 2R                               n 1176 median risk 3.96% 0%: 0.016 ±0.083 | 0.05%: -0.020 ±0.082 | 0.1%: -0.056 ±0.081 won 43%
+15 min, sold at 2R, entry minute against         n 1176 median risk 3.96% 0%: 0.013 ±0.083 | 0.05%: -0.022 ±0.082 | 0.1%: -0.058 ±0.081 won 43%
+skip1 stop too close 43
+skip5 stop too close 2
+skip15 stop too close 1
+win 0.4 payoff 2 average 0.20 R; fall of 5 R from the top within 250 trades: 100%
+win 0.4 payoff 2 average 0.20 R; fall of 10 R from the top within 250 trades: 86%
+win 0.4 payoff 2 average 0.20 R; fall of 20 R from the top within 250 trades: 15%
+win 0.4 payoff 1.5 average 0.00 R; fall of 5 R from the top within 250 trades: 100%
+win 0.4 payoff 1.5 average 0.00 R; fall of 10 R from the top within 250 trades: 98%
+win 0.4 payoff 1.5 average 0.00 R; fall of 20 R from the top within 250 trades: 56%
+win 0.4 payoff 1.7 average 0.08 R; fall of 5 R from the top within 250 trades: 100%
+win 0.4 payoff 1.7 average 0.08 R; fall of 10 R from the top within 250 trades: 93%
+win 0.4 payoff 1.7 average 0.08 R; fall of 20 R from the top within 250 trades: 32%

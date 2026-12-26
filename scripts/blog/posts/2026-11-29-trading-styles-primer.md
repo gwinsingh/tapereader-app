@@ -1,608 +1,411 @@
 ---
-title: "Trading styles primer: setups, stops, size and what the evidence says"
+title: "Trading styles primer: one idea, 150 ways to trade it"
 date: 2026-11-29
+updated: 2026-12-26
+edition: 2
 tags: [research, primer, trader-styles, momentum, technical]
-summary: A trading method is a short list of rules for entry, stop, size and exit, its result is set by how often it wins and how large the wins are against the losses, and the published evidence supports a few broad families (momentum, trend, collecting option premium) far better than any single chart pattern or the average day trader.
+summary: What a trader does all day, shown on one real trade in Microsoft with eight decisions and 150 possible endings, then measured over ten years of similar mornings. With the arithmetic of size, stops and win rates, and the published evidence on how few people make it pay.
+hook: On the morning after the midterm elections a textbook trade came up in Microsoft. The best plan made 9.8 times the money at risk. More than half of them lost.
 series: trader-styles
 short: Trading styles primer
+accent: "#8a5a00"
+accentDark: "#e3b352"
+cover: trading-styles-primer-cover
+coverAlt: Lines that start from one purchase of Microsoft shares on 4 November 2026 and spread out, one for each way to trade it. Some climb to almost ten times the money at risk; those kept overnight fall back below the start the next morning. The scale is compressed upward.
 vault: Studies/35 Trader Styles/10 Primers/Trading Styles — Primer
 ---
 
-A trading method is a short list of rules: what to look for on a chart, where to buy, where to sell if wrong, how much to buy, and when to take the gain. This primer explains those rules from zero, with real charts and worked numbers. It is the background for ten trading reviews: [Jesse Livermore](/research/jesse-livermore), [William O'Neil](/research/william-oneil), [Mark Minervini](/research/mark-minervini), [Paul Tudor Jones](/research/paul-tudor-jones), [Linda Raschke](/research/linda-raschke), [Steve Cohen](/research/steve-cohen), [George Soros](/research/george-soros), [Ed Thorp](/research/ed-thorp), [Mark Spitznagel](/research/mark-spitznagel) and [Karen Bruton](/research/karen-bruton). The one thing worth taking: the entry matters less than three numbers, which are how often a method wins, how large the average win is against the average loss, and how much is risked each time.
+> [!short]
+> - On 4 November 2026 Microsoft offered a textbook trade. Here it is traded in 150 ways, which differ only in the entry, the stop, the exit and one night. **The results run from +9.8 to −2.25 times the money at risk, and 82 of the 150 lost.**
+> - The same 150 plans, run on 408 random days of the past eleven years, had no winner. **After small costs three averages were above zero, none by more than chance.** The best plans of 4 November were not among them.
+> - The stop decides the size. Money at risk, divided by the distance to the stop, gives the number of shares.
+> - Win rate alone says nothing. Of the ten traders in this series, only one is on record with both her win rate and her average win and loss per trade, and she later wrote that she keeps no such figures.
+> - Of 1,551 Brazilians who day-traded futures on more than 300 days, **3% were ahead after fees**. Seventeen people earned more than the minimum wage.
+> - What carries over: decide the loss first, let it set the size, write everything down, and be suspicious of any result that leaves out costs.
 
-Every chart below is an example chosen for this primer. None is a recommendation, and none is a trade by any trader in the series. The examples were picked after the fact to show a term clearly, and three of them were picked because the rule failed. This is a study, not advice.
+## On the morning after the election, Microsoft came within reach of its high
 
-## Part 1: The vocabulary
+On Tuesday, 3 November 2026, Americans voted in the midterm elections. The next morning the market opened higher, though some large chip shares fell. Microsoft opened at $543.70, up 4.4% from the evening before, with [no news from the company itself](https://www.heygotrade.com/en/news/microsoft-msft-stock-news-november-5-2026/). In October the share had turned back at $551.15. Now it was seven dollars away.
 
-### Bars, trend and the four averages
-
-A **bar** (or candle) shows one period of trading: the first price (open), the highest, the lowest and the last (close). On the charts here a white bar closed above its open and a black bar closed below it. The columns underneath are **volume**, the number of shares traded.
-
-A **trend** is the direction of a series of bars. In an **uptrend** each rally tops above the last one and each dip ends above the last one. A **downtrend** is the reverse.
-
-A **moving average** is the mean of the last N closes, redrawn every day. It smooths the bars into a line. A **simple** average (SMA) weights all N closes equally. An **exponential** average (EMA) gives the most recent closes more weight, so it turns sooner. Every daily chart in this series draws the same four lines. Their uses below are trading convention, not test results.
-
-| Line | What traders use it for |
-|---|---|
-| 9-day EMA | The pace of the current swing. A strong move rides above it. |
-| 20-day EMA | About one month of trading. Dips in a strong trend often end near it. |
-| 50-day SMA | The trend of the last ten weeks. A close under it is a common warning. |
-| 200-day SMA | The long-term trend, about ten months. The usual line for a market filter. |
-
-In a healthy uptrend the price is above all four lines and the lines are stacked in order: 9 above 20 above 50 above 200. The order breaks from the fastest line down, which is how a chart shows a trend ageing.
+This is the sort of thing a trader waits for. What follows is what the job consists of: eight decisions, most of them made before anything has happened. Take them one at a time, on the real prices. The words of the trade are explained where they are needed.
 
 ```figure
-{ "kind": "price", "title": "An uptrend, and the order in which it broke", "sub": "Microsoft, October 2021 to April 2022, daily bars. An example chosen for this primer, not a recommendation.",
-  "symbol": "MSFT", "name": "Microsoft", "from": "2021-10-01", "to": "2022-04-29",
-  "marks": [
-    ["2021-11-16", "note", "Close {c}: above all four averages, and the averages are stacked in order."],
-    ["2021-11-26", "note", "The first close under the 20-day average after that: {chg}."],
-    ["2022-01-04", "sell", "{chg}: the close falls under the 50-day average for the second time (the first was three closes in the middle of December) and stays under it until the middle of March.", "c"],
-    ["2022-01-25", "sell", "First close under the 200-day average, {c}."],
-    ["2022-03-15", "note", "The 50-day average crosses under the 200-day average."]
-  ],
-  "note": "From the close of 16 November 2021 to the close of 15 March 2022 the share lost {size:2021-11-16,2022-03-15}. The 20-day line gave the first warning, the 200-day line the last." }
+{ "kind": "custom", "module": "trading-styles-primer-trade", "title": "One trade, eight decisions",
+  "sub": "Microsoft, 4 November 2026, five-minute bars. A white bar closed higher than it opened, a black bar lower.",
+  "height": 760, "alt": "The reader takes eight decisions on Microsoft shares: whether to trade, when to buy, where the stop goes, how much to risk, whether to sell part at a gain of 1R, what to do with the stop, whether to add, and whether to keep the shares overnight. Buying above the opening range at $548.01 with the stop at $542.30 and selling at the close made 1.4R. With the stop halfway, the trade was stopped at 09:36 for a loss of 1R. Kept overnight, it was stopped the next morning.",
+  "table": { "head": ["Bought", "Stop", "Sold at the close", "Kept one more day"], "rows": [["Above the range, $548.01", "$542.30", "+1.40R", "−1R"], ["Above the range, $548.01", "$545.15", "−1R at 09:36", "−1R at 09:36"], ["At once, $546.82", "$542.30", "+2.03R", "−1R"], ["At once, $546.82", "$544.56", "−1R at 09:36", "−1R at 09:36"], ["First dip to VWAP, $545.32", "$542.30", "+3.53R", "−1R"], ["First dip to VWAP, $545.32", "$543.81", "+7.06R", "−1R"]] },
+  "data": {},
+  "note": "Results before costs. The trade was picked afterwards because it teaches well; it is no recommendation and no trade by anyone in this series. One-minute data settle what came first inside a bar.",
+  "source": "Yahoo Finance prices; results computed for this note", "sourceUrl": "https://finance.yahoo.com/quote/MSFT/history" }
 ```
 
-The faster lines warn early and often wrongly. The slow lines warn late and are wrong less often. Every method in the profiles picks a point on that trade-off.
+[R](def:r) is the unit of this whole series. It is the amount lost if the [stop](def:stop) is hit. A trade that risked $1,000 and made $2,000 is +2R, and one that hit its stop is −1R. Counted this way, a trade in a $20 share and one in a $500 share can be compared ([the idea is Van Tharp's](https://vantharp.com/tharp-think-trading-concepts/)).
 
-### Time frames
+> [!more] The dictionary: every trading word this series leans on, in a sentence or two
+> **Before the trade**
+> - **Setup:** the conditions that make a share worth a plan. It is a reason to look.
+> - **Base:** some weeks in which a share that has risen moves sideways. Those who wanted to sell do so, and the price stops making new lows.
+> - **Pivot:** the price at the top of the base, usually its last high. Crossing it is the **breakout**.
+> - **Gap:** an open far from the last close, with no trading in between. Company results cause many of them, because they are published while the market is closed.
+> - **Relative volume:** today's trading measured against the usual amount for that time of day. A share with far more than usual is called *in play*.
+> - **Relative strength:** the share's price divided by the index. A rising line means it is beating the market, which it can do while falling.
+> - **Market filter:** a rule that shrinks a method or switches it off when the index is weak. The best known asks whether the index is above its average of the last 200 days.
+>
+> **Getting in**
+> - **Trigger:** the event that turns the plan into an order, such as a trade above a certain price.
+> - **Opening range:** the high and low of the first minutes, often the first five. An *opening range breakout* buys above it, or sells short below it.
+> - **VWAP:** the average price of the day so far, weighted by the number of shares traded at each price.
+> - **Pullback:** a short fall inside a rise. Buying one gives a better price and a closer stop, on the days when it comes.
+> - **Stop:** an order to sell if the price falls to a set level. It becomes an order at any price, so it can be filled lower.
+> - **Position size:** the number of shares. In this series it follows from the stop.
+> - **Slippage:** the difference between the price expected and the price received. The **spread**, the gap between the best buying and selling price, is part of it.
+>
+> **While it is on**
+> - **Partial:** selling some of the position at a first target and keeping the rest.
+> - **Trailing stop:** a stop that follows the price up. It never sells the high.
+> - **Time stop:** selling because nothing has happened within a set time.
+> - **Adding, or pyramiding:** buying more of a position that is ahead. **Averaging down** is buying more of one that is behind, which looks similar and is the opposite: it removes the limit on the loss.
+>
+> **How long, and how it is judged**
+> - **Day trade:** closed before the market closes. **Swing trade:** held for days to weeks. **Position trade:** held for months.
+> - **Expectancy:** the average result per trade, in R. Win rate times average win, minus loss rate times average loss.
+> - **R:** the amount lost if the stop is hit. Every result in this series is counted in it.
+> - **Drawdown:** the fall from an account's highest value.
+> - **Funded account:** a trading firm's money, or a simulation of it. The trader keeps a share of the gains and loses the account at a fixed limit of loss.
+> - **Long** means owning a share. **Short** means having sold a borrowed one, to buy it back lower. A long position can lose what was paid. A short one has no such limit.
 
-The same share has a different trend on each chart. Most methods read two or three charts in a fixed order: a slow one for context, a faster one for the setup, the fastest for the order itself.
+## The plan decided more than the idea did
+
+Everybody in that figure had the same idea, on the same share, on the same morning, and was right: Microsoft closed near its high of the day. Yet the 150 plans ended in 52 different ways. The best made 9.8R. Two decisions explain most of the losses.
+
+The first is the tight stop. One minute after the breakout the price dipped to $544.55 and turned. A stop halfway up the opening range was hit. Twenty-four minutes later the same trade would have been ahead by 2R.
+
+The second is the night. On Thursday the S&P 500 fell 4.4%, its [worst day since April 2025](https://www.kptv.com/2026/11/05/brutal-sell-off-ai-stocks-sends-wall-street-reeling-sp-500-sees-worst-day-since-2025-liberation-day-tariffs/?outputType=apps). Forty-eight of the plans still held shares when the market closed on Wednesday. Four of them ended with a gain, because half had been sold and the stop on the rest stood at the entry price.
+
+Wednesday’s $559.15 is the highest price of the year up to 24 December. By 16 December the share had traded at $418.67. The breakout that paid by the minute was, by the month, a purchase at the top.
+
+## On 408 random days no plan stood out, and the winners of 4 November lost
+
+One morning can show what the words mean. It cannot say which plan is good, because when 150 plans meet one morning, one of them has to come first. So the same 150 plans were run on 408 trading days drawn at random from 2016 to 2026, on the shares that had jumped at least 3% on heavy trading by nine o'clock, half an hour before the open. That gave 2,400 cases, and 1,566 of them broke out of their opening range. Each purchase and each sale paid 0.05%.
 
 ```figure
-{ "kind": "flow", "title": "Three charts, three jobs", "dir": "h",
+{"kind":"scatter","title":"What a plan did on 4 November says nothing about what it does on average","sub":"Each dot is one of the 150 plans, in R. Across: its result in Microsoft on that day, before costs. Upward: its average on 408 random days, after costs of 0.05% each way","points":[[1.4,-0.09,0],[-1,-0.058,0],[1.35,-0.107,0],[-2.25,-0.071,0],[1.4,-0.079,0],[0,-0.039,0],[1.35,-0.093,0],[-0.75,-0.044,0],[1.4,-0.072,0],[-1,-0.02,0],[1.35,-0.084,0],[-2.25,-0.019,0],[1.2,-0.081,0],[0,-0.05,0],[1.15,-0.099,0],[-1.25,-0.064,0],[1.2,-0.076,0],[0.5,-0.041,0],[1.15,-0.09,0],[-0.25,-0.046,0],[1.2,-0.073,0],[0,-0.031,0],[1.15,-0.084,0],[-1.25,-0.03,0],[1,-0.073,0],[-1,-0.049,1],[-1,-0.024,1],[-1,-0.076,1],[-1,-0.038,1],[-1,-0.034,1],[-1,-0.047,1],[-1,-0.045,1],[-1,-0.064,1],[-1,-0.018,1],[-1,0,1],[-1,-0.027,1],[-1,0,1],[-1,-0.057,1],[-1,-0.045,1],[-1,-0.083,1],[-1,-0.059,1],[-1,-0.049,1],[-1,-0.057,1],[-1,-0.06,1],[-1,-0.074,1],[-1,-0.041,1],[-1,-0.033,1],[-1,-0.05,1],[-1,-0.033,1],[-1,-0.064,1],[2.03,-0.249,0],[-1,-0.251,0],[2.29,-0.319,0],[-2.25,-0.329,0],[2.03,-0.182,0],[0,-0.174,0],[2.29,-0.218,0],[-0.75,-0.211,0],[2.03,-0.17,0],[-1,-0.15,0],[2.29,-0.199,0],[-2.25,-0.171,0],[1.51,-0.208,0],[0,-0.206,0],[1.78,-0.278,0],[-1.25,-0.284,0],[1.51,-0.174,0],[0.5,-0.167,0],[1.78,-0.211,0],[-0.25,-0.204,0],[1.51,-0.168,0],[0,-0.155,0],[1.78,-0.197,0],[-1.25,-0.176,0],[1,-0.166,0],[-1,-0.283,1],[-1,-0.302,1],[-1,-0.359,1],[-1,-0.386,1],[-1,-0.217,1],[-1,-0.162,1],[-1,-0.266,1],[-1,-0.184,1],[-1,-0.157,1],[-1,-0.14,1],[-1,-0.172,1],[-1,-0.146,1],[-1,-0.242,1],[-1,-0.252,1],[-1,-0.317,1],[-1,-0.336,1],[-1,-0.209,1],[-1,-0.182,1],[-1,-0.257,1],[-1,-0.204,1],[-1,-0.178,1],[-1,-0.171,1],[-1,-0.194,1],[-1,-0.177,1],[-1,-0.2,1],[3.53,-0.159,0],[-1,-0.089,0],[4.54,-0.171,0],[-2.25,-0.075,0],[3.53,-0.144,0],[0,-0.067,0],[4.54,-0.149,0],[-0.75,-0.05,0],[3.53,-0.128,0],[-1,-0.061,0],[4.54,-0.13,0],[-2.25,-0.043,0],[2.27,-0.151,0],[0,-0.101,0],[3.28,-0.163,0],[-1.25,-0.088,0],[2.27,-0.143,0],[0.5,-0.09,0],[3.28,-0.149,0],[-0.25,-0.073,0],[2.27,-0.136,0],[0,-0.087,0],[3.28,-0.137,0],[-1.25,-0.069,0],[1,-0.143,0],[7.06,-0.137,1],[-1,-0.01,1],[9.84,-0.17,1],[-2.25,0.015,1],[7.06,-0.105,1],[0,-0.056,1],[9.84,-0.116,1],[-0.75,-0.048,1],[7.06,-0.088,1],[-1,-0.032,1],[9.84,-0.089,1],[-2.25,-0.011,1],[4.03,-0.134,1],[0,-0.069,1],[6.81,-0.167,1],[-1.25,-0.043,1],[4.03,-0.118,1],[0.5,-0.092,1],[6.81,-0.129,1],[-0.25,-0.083,1],[4.03,-0.11,1],[0,-0.08,1],[6.81,-0.111,1],[-1.25,-0.058,1],[1,-0.131,1]],"groups":["Stop under the opening range","Stop halfway"],"xName":"Result on 4 November 2026","yName":"Average result, 2016 to 2026","xUnit":"R","yUnit":"R","notes":[[9.84,-0.13,"first that day","l"],[-2.25,0.015,"last that day"]],"note":"Each average is known only to within 0.05 to 0.48R. The rules ran by themselves, on every gap morning drawn, without a trader who might have skipped some.","source":"Computed for this note from one-minute bars (Alpaca) and Yahoo Finance prices"}
+```
+
+Three plans shared first place on 4 November with 9.8R. On average they lose 0.09, 0.12 and 0.17R a trade. The highest average of all belongs to a plan that came last that day. It is +0.015R, which is nothing. Two others are above zero by less than a thousandth of an R. None of the 150 beats zero by more than chance allows. With so many tries that says something: if all of them were worth nothing, about four would still be expected to look clearly good by luck. (The plans resemble each other, so that number is rough.) A small real edge could still hide here, because even the plain breakout is known only to within a tenth of an R.
+
+The choices that traders argue about most hardly moved the average. Selling half at 1R changed it by 0.01R, raising the stop to the entry by 0.01R, adding by −0.02R, each give or take 0.03. They changed how trading *feels*. With nothing sold early, 35% of the trades won. With everything sold at 1R it was 48%. With the stop raised to the entry it was 28%.
+
+Waiting for the dip gave a better price and missed the 215 breakouts that never looked back. Those made 1.0R on average. The dip buyer finds out only afterwards which ones they were.
+
+**What was not tested is the trader.** The rules bought every breakout on the list. They did not read the news, watch the flow of orders, look at the longer chart or pass on a weak one. They never sold short. Opening ranges of one and of fifteen minutes were checked only for the plain breakout. After costs neither was clearly above zero, and for the one-minute range the data are too coarse to settle it. The result says that the bare pattern paid nothing reliable. What a person adds by choosing is a separate question, and that person's own log can answer it. The tests at the end of this page say how.
+
+> [!more] Two sums behind the exit and the add
+> **Holding on from 1R to 2R** with the stop left in place risks 2R, the open gain and the first stake, to make 1R more. It pays only if more than two in three of those trades get there. With the stop raised to the entry, one in two is enough, and more trades are thrown out by an ordinary dip. Selling half always lands midway between the two plans.
+>
+> **Adding to a winner:** 100 shares at $50 with a stop at $48 risk $200. At $54, 50 more are bought and the stop for all goes to $51. Stopped there, the trade loses $50. Sold at $60 it makes $1,300 in place of $1,000.
+>
+> **Adding to a loser:** the same 100 shares, and 100 more at $48 where the stop should have worked. Back at $50 that makes $200. At $46 it has lost $600, three times the plan, and there is no stop left.
+>
+> **The same rule sixteen days later.** On 20 November 2026 Microsoft broke out of its opening range again, was ahead by 2.7R within half an hour, and fell back through the stop before noon. A plan that sold at 2R made 2R. A plan that waited for more lost 1R.
+
+> [!evidence] How the 150 plans were built and tested, with the table
+> **The menu.** Three triggers, two stops, three choices at +1R, three rules for the stop afterwards, adding or not, and sold at the close or a day later. Selling everything at 1R ends the later choices, which leaves 150. Size does not matter when results are counted in R. The menu is this note's own, so "82 of 150 lost" describes the menu as well as the day.
+>
+> **The cases.** Every morning's list, as it stood at 09:00, of the 25 rising or falling shares with the most money traded before the open, shares that were later delisted included. Nothing from after 09:00 enters the choice. A share was kept when the gap was +3% to +60%, the price at least $5 and that money at least $5m. Microsoft on 4 November had passed the same filter. The days were shuffled once, before any result was seen, and worked through for a fixed time. That covered 448 of 2,761 days, and 408 of them had a case. The rules were written down before the first run.
+>
+> | Plan | Average after costs | Won | Change against the plain breakout, same trades |
+> |---|---|---|---|
+> | Plain breakout: stop under the range, all kept, sold at the close | −0.09R ± 0.10 | 35% | |
+> | Half sold at 1R | −0.08R ± 0.07 | 39% | +0.01R ± 0.03 |
+> | All sold at 1R | −0.07R ± 0.06 | 48% | +0.02R ± 0.06 |
+> | Stop raised to the entry at 1R | −0.08R ± 0.09 | 28% | +0.01R ± 0.03 |
+> | Out under VWAP after 1R | −0.07R ± 0.08 | 41% | +0.02R ± 0.04 |
+> | Half as much again at 1.5R | −0.11R ± 0.12 | 34% | −0.02R ± 0.03 |
+> | Kept one more day | −0.06R ± 0.18 | 29% | +0.03R ± 0.12 |
+> | Stop halfway | −0.05R ± 0.14 | 25% | +0.04R ± 0.07 |
+> | First dip to VWAP | −0.16R ± 0.12 | 31% | other trades |
+> | Bought at once, breakout or not | −0.25R ± 0.12 | 22% | other trades |
+>
+> The margins cover 95% and treat each day as one observation. Without costs the plain breakout averages −0.04R, and at 0.1% each way −0.14R. A larger run of the same breakout for the [Jesse Livermore](/research/jesse-livermore) note, on 9,920 cases with costs of 0.1%, gave −0.08R ± 0.03. With the index above its 200-day average the plain breakout made −0.08R, below it −0.12R, no clear difference.
+>
+> **What could be wrong.** The cost is a flat rate, not measured fills. It is small here because the opening range of these shares is wide: the typical stop was 3% away, so 0.05% each way took about 0.03R. With a stop 0.5% away the same rate takes 0.2R. One-minute bars do not show the order of prices inside a minute. In the entry minute the stop counted only if the minute closed below it. Counted against the trade, the tight stop averages −0.14R instead of −0.05R, and the plain breakout does not change. Purchases that needed a stop closer than 0.25% of the price were skipped. Short sales were not tested.
+>
+> **One assumption changed.** A second program, written separately, repeated the plain breakout on the same cases and gave the same averages. It then changed the length of the opening range. Results after costs of 0.05% each way:
+>
+> | Opening range | Trades | Sold at the close | Sold at 2R or the close |
+> |---|---|---|---|
+> | 1 minute | 1,929 | +0.01R ± 0.14 | +0.04R ± 0.08 |
+> | 1 minute, doubtful entry minutes counted as losses | 1,929 | −0.11R ± 0.13 | −0.07R ± 0.07 |
+> | 5 minutes | 1,566 | −0.09R ± 0.10 | −0.08R ± 0.08 |
+> | 15 minutes | 1,176 | −0.02R ± 0.09 | −0.02R ± 0.08 |
+>
+> For the one-minute range, one-minute bars are too coarse: often the same bar touches the entry and the stop. Without costs the kind reading of the 2R exit is +0.12R ± 0.08, the strict one +0.02R ± 0.07.
+
+## The stop sets the size, and a jump ignores both
+
+Beginners ask how much to buy. Traders ask how much to lose, and let the stop answer. With $1,000 at risk and a stop $5.71 away, that is 175 shares of Microsoft. The breakout in Nvidia further down has its stop $27.74 away, so the same $1,000 buys 36 shares.
+
+Of the traders in this series who give a figure, most stay between about 1% and 2.5% of the account per trade. Mark Minervini names 1.25% to 2.5%, and William O'Neil's rules work out at about 0.8% to 1.6%. That is the part *lost if the stop is hit*. The position itself may be a fifth of the account, or all of it.
+
+```figure
+{ "kind": "custom", "module": "trading-styles-primer-ticket", "title": "Fill in the order ticket",
+  "sub": "The box is the planned loss: as wide as the position, as deep as the stop is far. Its area is the money at risk.",
+  "height": 610, "alt": "With an account of $100,000 and 1% at risk, a day trade in Microsoft with a stop $5.71 away is 175 shares, 96% of the account. A swing trade in Nvidia with a stop $27.74 away is 36 shares, 19% of the account. If the price jumps 5% past the stop, the first loses 5.7 times the planned amount and the second 1.9 times.",
+  "table": { "head": ["Trade", "Shares", "Share of the account", "Loss at the stop", "Loss after a jump of 5% past the stop"], "rows": [["Microsoft, stop $5.71 away", "175", "96%", "$999", "$5,744, 5.7R"], ["Nvidia, stop $27.74 away", "36", "19%", "$999", "$1,889, 1.9R"], ["A $20 share, stop 10 cents away", "10,000", "200%", "$1,000", "$10,950, 11R"]] },
+  "data": { "cost": 4.6, "presets": [["Microsoft, day trade", 100000, 1, 548.01, 542.3, 0], ["Nvidia, swing trade", 100000, 1, 522.53, 494.79, 0], ["A $20 share, tight stop", 100000, 1, 20, 19.9, 0]] },
+  "note": "The jump starts at 5%. Try the three tickets, then move it. Costs of 4.6 cents are the typical entry and stop slippage that a December 2026 study measured on busy US shares; the section on costs has the source.",
+  "source": "Arithmetic for this note" }
+```
+
+A tight stop makes a wide box. It is safe as long as prices move in small steps, which they do for most of a trading day. Overnight they do not. In the ticket, a jump of 5% past the stop costs the Microsoft day trade 5.7R and the Nvidia swing trade 1.9R. That is the practical reason why day traders go home with nothing.
+
+> [!evidence] Losing runs, drawdowns and why 1% is a common answer
+> **Runs.** If each trade is independent, a method that wins 40% of the time has an 82% chance of meeting eight losses in a row somewhere in 250 trades, and a 45% chance of ten. At a 50% win rate the figures are 38% and 11%. Nothing has to be wrong for this to happen (exact recursion, computed for this note).
+>
+> **What a run costs.** Ten straight losses take 4.9% of an account at 0.5% risk, 9.6% at 1% and 18.3% at 2%. Twenty take 9.5%, 18.2% and 33.2%.
+>
+> **An account with a loss limit,** such as a funded one, can be closed by an ordinary bad run of a good method. Take 40% winners at 2 to 1, an average of 0.20R a trade. Within 250 trades the account falls 10R from its highest value in 86% of simulated cases, and 20R in 15%. If the limit is 10% below the highest value, risking 1% a trade makes that roughly the 10R case, and risking half a percent roughly the 20R case (simulation for this note, trades independent).
+>
+> **The way back** is longer than the way down. A fall of 10% needs a gain of 11.1%, one of 20% needs 25%, one of 50% needs 100%.
+>
+> **The ceiling.** In 1956 John Kelly showed which fraction of capital makes money grow fastest when the odds are known ([paper](https://www.princeton.edu/~wbialek/rome/refs/kelly_56.pdf)). For a method that wins 40% of the time at 2.5 to 1 it is 16% per trade. Traders stay far below because their odds are estimates. For a thin edge the two meet: at 34% winners and 2 to 1 the Kelly fraction is 1%. The [Ed Thorp](/research/ed-thorp) note has the detail.
+
+## On a slower clock the same decisions take five months
+
+A swing trader makes the same eight decisions on daily bars, with more time to doubt each of them. Nvidia, before its share split of 2024, shows the vocabulary of the slower game: a base, a pivot, a breakout, and the long question of when to leave.
+
+```figure
+{ "kind": "replay", "title": "Nvidia, from the base to the exit",
+  "sub": "Daily bars, August 2023 to June 2024, prices as traded at the time. An example picked afterwards. The blue line is the 20-day average, the grey one the 50-day.",
+  "symbol": "NVDA", "name": "Nvidia", "from": "2023-08-01", "to": "2024-06-07", "start": "2023-08-23", "ma": ["ema20", "sma50"],
+  "trade": { "side": "long", "entry": "c@2024-01-08", "stop": "l@2024-01-08" },
+  "levels": [["h@2023-11-20", "Pivot, {h@2023-11-20}", "2023-11-20", "2024-01-08"]],
   "steps": [
-    ["Weekly", "One bar a week. Is the long trend up, down or flat? Where are the old highs?"],
-    ["Daily", "One bar a day. Is there a setup: a base, a pullback, a gap? Where are the averages?"],
-    ["Intraday", "5-minute bars. The entry, the stop and the exit of a day trade, or the fine timing of a swing entry."]
+    { "at": "2023-08-24", "act": "note", "ring": "h", "say": "The day after strong results the share touches {h} and closes near its low. A pause begins. Nobody can know yet that it will last 19 weeks." },
+    { "at": "2023-10-31", "act": "note", "ring": "l", "say": "The low of the pause, {l}: 22% under the top. The sideways stretch is called a **base**." },
+    { "at": "2023-11-20", "act": "note", "ring": "h", "say": "Back at the old high and a little over it: {h}. From here on this price is the **pivot**.",
+      "ask": { "q": "The share has gained 28% in three weeks and stands at the top of its base. Buy now?", "options": ["Buy, before the breakout", "Wait for a close above the pivot"], "best": null, "after": "The share slipped back into the base and stayed there for seven weeks. The early buyer had a better price and a long wait. The patient one had no position and no risk." } },
+    { "at": "2024-01-08", "act": "buy", "ring": "c", "say": "The **breakout**: {chg}, close {c}, on {vx} the usual volume. The stop goes under the low of the day, {l}. One R is {=c@2024-01-08 - l@2024-01-08}." },
+    { "at": "2024-03-08", "act": "note", "ring": "h", "say": "A high of {h}, then a reversal: {chg} by the close, on {vx} the volume. The trade has been ahead by more than 16R.",
+      "ask": { "q": "What now?", "options": ["Sell everything", "Wait for a close under the 20-day average", "Wait for a close under the 50-day average"], "best": null, "after": "The two averages gave two answers. The 20-day line ended the trade on 4 April with 12.1R." } },
+    { "at": "2024-04-19", "act": "sell", "ring": "c", "say": "{chg} in one day, and the first close under the 50-day average: {c}. The slower exit keeps 8.6R. It gave back 22% from the high." },
+    { "at": "2024-05-23", "act": "note", "ring": "c", "say": "The day after new results: a record close at {c}. Both exits were out of the share. A **trailing** exit never sells the high, and it is often gone before the next leg." }
   ],
-  "note": "A day trader holds for minutes to hours and is flat at the close. A swing trader holds for days to weeks. A position trader or investor holds for months to years. Each reads the slower charts for context and acts on a faster one." }
+  "note": "The read-out in R belongs to the exit under the 50-day average." }
 ```
 
-### A base, the pivot and a breakout
+Nvidia is the kind of picture that fills trading books. The other kind is printed less often. In July 2021 Amazon left a base of nine weeks on almost twice its usual volume, went nowhere for five days, and was back at the stop in nine.
 
-A **base** is a stretch of weeks in which a share that has risen moves sideways. Sellers who wanted out are served, and the price stops making new lows. The **pivot** is the price that marks the top of the base, usually its last high. A **breakout** is the day the price trades and closes above the pivot.
+> [!more] The textbook breakout that failed: Amazon, July 2021
+> ```figure
+> { "kind": "price", "title": "Everything was right except the result", "sub": "Amazon, April to September 2021, daily bars, prices as traded before the 2022 split. An example of the pattern failing.",
+>   "symbol": "AMZN", "name": "Amazon", "from": "2021-04-01", "to": "2021-09-10",
+>   "marks": [
+>     ["2021-04-30", "note", "High {h} the day after results: the top of the base.", "h"],
+>     ["2021-07-06", "buy", "Breakout: {chg} on {vx} the average volume, close {c}.", "c"],
+>     ["2021-07-13", "note", "The high, {h}. The close is where the breakout day closed: no progress in five sessions."],
+>     ["2021-07-19", "sell", "Low {l}: the stop under the breakout day's low is hit.", "l"],
+>     ["2021-07-30", "sell", "The day after results: {chg} on {vx} the average volume, close {c}, back inside the base."]
+>   ],
+>   "levels": [
+>     ["h@2021-04-30", "Pivot, {h@2021-04-30}", "2021-04-30", "2021-07-30"],
+>     ["l@2021-07-06", "Stop: low of the breakout day, {l@2021-07-06}", "2021-07-06", "2021-07-30"]
+>   ],
+>   "spans": [["2021-04-30", "2021-07-02", "the base"]],
+>   "note": "The trade lost 1R. Without the stop, the open of 30 July at $3,347.95 would have made it 2.2R." }
+> ```
+> A time stop, selling after five days without progress, would have ended this one near break-even.
 
-Two more things are read on a breakout day:
+> [!more] Reading a chart: four averages, three clocks, two more setups
+> **The averages.** A moving average is the mean of the last closes, redrawn each day. Many traders use the 9-day line for the pace of the current swing, the 20-day for about a month of trading, the 50-day for the last ten weeks and the 200-day for the long trend. In a healthy rise the price is above all four and they lie in that order. These uses are custom, not test results. Fast lines warn early and are often wrong. Slow lines warn late and are wrong less often.
+>
+> **The clocks.** A weekly chart shows the long trend, a daily chart the setup, a five-minute chart the order. A day trader reads all three and acts on the fastest.
+>
+> **The pullback on a daily chart.** On 3 December 2019 Apple dipped to $256.29, under its rising 20-day average, and opened the next day above that day's high. A buyer there, with the stop under the dip, was still in when the share first closed under the average on 31 January 2020, 18.3% higher (from close to close).
+>
+> **The results gap.** Shares have tended to drift for weeks in the direction of an earnings surprise: about 2% up for the best tenth and 2% down for the worst over 60 trading days in the classic study of 1989, as reported in [a later review](https://static.uni-graz.at/fileadmin/sowi/Working_Paper/2020-04_Fink.pdf). Drift does not protect a stop. Meta jumped 23.3% on 2 February 2023, and a buyer at that close with a stop under the day's low was out five sessions later. By late April the share stood 11% above the entry.
 
-- **Volume above average.** The volume panel carries a line: the average of the last 50 days. A breakout on 1.5 times that average or more is read as a sign that large buyers took part, and one on thin volume is distrusted. The threshold is convention.
-- **Relative strength.** The share's price divided by the index. If that line rises, the share is beating the market. It says nothing about direction: a share that falls less than the index also has a rising line.
+## Being right often says little about making money
+
+A trader who wins 40% of the time, with wins of 2.5R and losses of 1R, makes 0.40R a trade. One who wins 70% of the time with wins of 0.5R, and now and then lets a loss run to an average of 1.3R, loses 0.04R a trade. The second is right most days, and pays for it.
+
+The average result per trade is called [expectancy](def:expectancy). It needs two numbers. Most famous traders give one of them at best. Tap a name.
 
 ```figure
-{ "kind": "price", "title": "A base, the pivot and a breakout on volume", "sub": "Nvidia, August 2023 to February 2024, daily bars, prices as traded before the 2024 split. An example of the pattern, not a recommendation.",
-  "symbol": "NVDA", "name": "Nvidia", "from": "2023-08-01", "to": "2024-02-09", "compare": "^GSPC", "compareName": "the S&P 500",
-  "marks": [
-    ["2023-08-24", "note", "High {h} the day after earnings, then a close near the low. The base starts here.", "h"],
-    ["2023-10-31", "note", "The low of the base, {l}.", "l"],
-    ["2023-11-20", "note", "High {h}, at the level of the August high. This becomes the pivot.", "h"],
-    ["2024-01-08", "buy", "Breakout: {chg} on {vx} the average volume, close {c}.", "c"],
-    ["2024-01-19", "note", "{bars:2024-01-08,2024-01-19} sessions later: {move:2024-01-08,2024-01-19} from the breakout close."]
-  ],
-  "levels": [
-    ["h@2023-11-20", "Pivot, {h@2023-11-20}", "2023-08-24", "2024-01-08"],
-    ["l@2024-01-08", "First stop: low of the breakout day, {l@2024-01-08}", "2024-01-08", "2024-02-09"]
-  ],
-  "spans": [["2023-08-24", "2024-01-05", "the base, 19 weeks"]],
-  "note": "The lower panel is relative strength: the share divided by the index. It fell and recovered inside the base, and made a new high the day after the breakout." }
+{ "kind": "custom", "module": "trading-styles-primer-map", "title": "Ten traders on the map of win rate and payoff",
+  "sub": "Above the curve a method makes money, below it loses. Drag the blue mark, or use the dials.",
+  "height": 860, "alt": "A map with the share of trades won across and the size of the average win against the average loss upward. The break-even curve falls from 5.7 to 1 at 15% winners through 1 to 1 at 50% to 0.05 to 1 at 95%. Only Linda Raschke, a fund of Paul Tudor Jones and George Soros's fund can be placed with two numbers, and the last two count months and years, not trades.",
+  "table": { "head": ["Trader", "Won", "Average win against average loss", "How it is known"], "rows": [["Raschke","70%","2.25","Her own statement, 1992"],["Jones","62% of months","1.64","Fund prospectuses, 1990 to 2004"],["Soros","94% of years","1.87","His book, 1969 to 1986"],["Minervini","About 50%","Aims at 2 or more","His own statement"],["Cohen","55%; his best trader 63%","Not given","Interview with Jack Schwager"],["O’Neil","Not given","2.5 to 3.6 by rule","The rules in his book"],["Thorp","99% of months","Not given","Interview, 2022"],["Spitznagel","One year in 5 to 7","Not given","An adviser, reported in 2023"],["Bruton","96% in a model","0.05 in a model","Model in her note"],["Livermore","Unknown","Unknown","No record"]] },
+  "data": { "sel": 0, "start": [40, 2.5], "who": [["Raschke","both",70,2.25,0,0,"70% winners, $450 on average against $200. She said so herself in 1992. In 2004 she wrote that she keeps no such figures. Nobody has checked them."],["Jones","both",62,1.64,0,0,"One of his funds had to file its monthly results: 62% of 167 months gained, 4.1% on average against losses of 2.5%. These are months, not trades. For single trades he teaches a target of five to one."],["Soros","both",94.4,1.87,0,0,"17 of 18 calendar years gained, 43% on average, against one loss of 22.9%. The figures are printed in his book, 1969 to 1986. No trade log is public."],["Minervini","up",50,2,0,9,"Wins about half the time, by his own account. He sets the stop at no more than half of his average gain, so his aim is 2 to 1 or better. He has not published the average itself."],["Cohen","win",55,0,63,0,"He put his own rate near 55%, and that of his best trader at 63%. That is the shaded band. The payoff was never given, so there is no dot."],["O’Neil","pay",0,2.5,0,3.6,"Sell at a loss of 7 or 8%, sell most winners at 20 to 25%: a payoff of 2.5 to 3.6. The rule needs 22 to 29% winners before costs. He never published how often he won."],["Thorp","win",98.7,0,0,0,"3 losing months in 230, each under 1%, by his own statement in 2022. His hedged bets are far from a chart trade, and the average gain against the average loss is not given."],["Spitznagel","win",14,0,20,0,"An adviser to his clients tells them to expect a payoff worth celebrating every five to seven years. If a year counts as a trade, that is 14 to 20% winners, and the wins must be very large."],["Bruton","both",95.8,0.047,0,0,"She published no such figures. This dot is a model of her method for 2019 and 2020: 23 gains in 24 months, and one loss as large as 21 of them."],["Livermore","none",0,0,0,0,"No trade record survives, only stories, some of them told by himself through a novelist. He belongs on this map and cannot be placed."]] },
+  "note": "Two of the marks count months or years, which hide the trades inside them. With a cost of 0.5R, common for very tight stops, the curve moves far to the right.",
+  "source": "The trader's note in this series, and the documents named there" }
 ```
 
-The base was 22.0% deep from its top at $502.66 to its low at $392.30, and the breakout day closed at $522.53 on 1.6 times average volume (Yahoo Finance daily bars). Bases and the pivot are the core of the [William O'Neil](/research/william-oneil) and [Mark Minervini](/research/mark-minervini) profiles.
+Not one of the ten has a win rate and a payoff for single trades that somebody else has checked. The best-documented point belongs to a fund of Paul Tudor Jones, and it counts months.
 
-### A pullback
+The habit worth copying is to have the two numbers at all. After 100 trades with 40 winners the true win rate can still plausibly lie anywhere between 30% and 50%, so the numbers come slowly.
 
-A **pullback** is a short fall inside an uptrend. A pullback buyer waits for the price to come back to a rising average, then buys when it turns up again. The risk is small because the stop sits just under the low of the dip.
+## The tighter the stop, the more of the trade goes to the market
+
+The opening range breakout is the best-studied day trade. Two working papers made it famous. One traded the Nasdaq fund QQQ and [reported 675%](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4416622) from 2016 to early 2023. The other traded, each morning, the 20 US shares with the most unusual volume and [reported 1,637%](https://www.alexandria.unisg.ch/server/api/core/bitstreams/3c2989c4-688d-4d78-8a71-f02690990d51/content) in eight years. Both charged a commission. Neither charged slippage.
+
+On 18 December 2026 an independent researcher, Aykhan Huseynov, [published a repeat](https://doi.org/10.5281/zenodo.25404512) of both. He then sent the orders, on paper, into the recorded quotes of the day, a tenth of a second late.
 
 ```figure
-{ "kind": "price", "title": "A pullback to the 20-day average", "sub": "Apple, October 2019 to February 2020, daily bars, prices as traded before the 2020 split. An example of the pattern, not a recommendation.",
-  "symbol": "AAPL", "name": "Apple", "from": "2019-10-01", "to": "2020-02-14",
-  "marks": [
-    ["2019-12-03", "note", "A gap down and a low of {l}, under the 20-day average, which had been rising for weeks. Close {c}, also under it.", "l"],
-    ["2019-12-04", "buy", "The open, {o}, is above the high of the day before: the trigger.", "o"],
-    ["2020-01-27", "note", "A second dip under the 20-day average, low {l}. The close is back above it."],
-    ["2020-01-31", "sell", "First close under the 20-day average since the entry: {chg}, close {c}.", "c"]
-  ],
-  "levels": [["l@2019-12-03", "Stop under the low of the dip, {l@2019-12-03}", "2019-12-03", "2020-01-31"]],
-  "note": "From the close of the entry day to the close of the exit day: {move:2019-12-04,2020-01-31}. Charts like this one are easy to find afterwards. On the next two the stop is hit." }
+{ "kind": "bar", "title": "One rule stayed above zero at the real quotes, the other did not", "sub": "Average result per trade in R, in the backtest and when each order is filled at the quote in force 0.1 seconds later",
+  "unit": "R", "dp": 2,
+  "x": ["QQQ, 2016 to Feb 2023", "QQQ, since", "Busy shares, 2016 to 2023", "Busy shares, since 2024"],
+  "series": [ { "name": "In the backtest", "values": [0.18, 0.10, 0.13, 0.26] }, { "name": "At the recorded quotes", "values": [0.13, 0.07, -0.38, -0.71] } ],
+  "note": "Before commissions. All 2,730 QQQ orders were replayed, and a random sample of 5,000 orders in the busy shares. A working paper by one researcher, not yet reviewed.",
+  "source": "Huseynov, December 2026", "sourceUrl": "https://doi.org/10.5281/zenodo.25404512" }
 ```
 
-### A failed breakout
+The difference lies in the stop. In the first period the QQQ rule risked a median of 42 cents a share, and slippage took about one cent on the way in and one at the stop: 5% of the risk. The rule for busy shares risked 13 cents. There the entry cost 2 cents and the stop 2.6, which is 36% of the risk, and the average was worse than the typical case (medians from the same paper; the shares are computed here).
 
-Many breakouts fail. The price clears the pivot, attracts buyers, and falls back into the base. This is the ordinary losing trade of every breakout method, and the reason the stop exists.
+QQQ passed that test narrowly and met another problem. Its 0.13R of the first period could be anything from 0.01 to 0.25. The 0.07R since then could be anything from −0.08 to 0.21, so it cannot be told from zero. From February 2023 to December 2026 an account that followed the rule grew 4.2% a year at the recorded quotes. Holding the fund made 22.0%. The later period is short, and the paper says plainly that the drop could be chance.
+
+Costs are counted in cents and risk is chosen by the trader. A closer stop buys more shares for the same risk, and each of them pays.
+
+> [!evidence] The opening range papers: who wrote them, who repeated them, what they found
+> **The original on busy shares** covers more than 7,000 US shares from 2016 to 2023. Entry at the high of the first five minutes after a rising first bar, or at the low after a falling one; stop at a tenth of the average daily range; exit at the close. On all shares it made 29% in eight years against 198% for the S&P 500. The 1,637% belongs to the 20 most active shares each day. The average trade lost 0.02R when opening volume was below normal and made 0.08R above it ([Zarattini, Barbon and Aziz, 2024](https://www.alexandria.unisg.ch/server/api/core/bitstreams/3c2989c4-688d-4d78-8a71-f02690990d51/content)).
+>
+> **Interests.** Carlo Zarattini works at [Concretum](https://concretumgroup.com/), which publishes trading research, sells software and trades its own accounts. Andrew Aziz is named as managing partner of [Peak Capital Trading](https://www.peakcapitaltrading.com/) and founder of [Bear Bull Traders](https://bearbulltraders.com/about), a day-trading school. Andrea Barbon is at the University of St. Gallen. This does not make the results wrong. It means that repeats by others matter.
+>
+> **The repeat of December 2026.** With the minute-by-minute data settled by single trades, the busy-share rule made 905% in the original period, against 3,116% under a common shortcut. The stop is so close that in about half of the trades one minute touches both the entry and the stop. At the recorded quotes every one of 100 simulated accounts lost more than nine-tenths. Even with no delay at all the average was −0.08R in the first period, which cannot be told from zero.
+>
+> **Two other repeats, both by private researchers.** One rebuilt the QQQ rule and put its break-even at [2.2 cents of slippage a share](https://github.com/giovannibrusco/zarattini-2023-orb-qqq); the December paper says 2.6. The other tested the busy shares with tick data and found [+0.16R before costs to 2023 and zero from 2024](https://github.com/OMV0601/ORB/blob/main/RESULTS.md).
+>
+> **Older work.** The rule is usually traced to a 1990 book by Toby Crabel (not opened). On crude oil futures it had returns above zero ([Holmberg, Lönnbark and Lundström, 2013](https://ideas.repec.org/a/eee/finlet/v10y2013i1p27-33.html)), concentrated in volatile periods ([Lundström, 2013](https://ideas.repec.org/p/hhs/umnees/0861.html)).
+>
+> **Speed and cost in general.** Of the published share strategies, most that replace less than half the portfolio a month stay profitable after costs; few faster ones do ([Novy-Marx and Velikov, 2016](https://ideas.repec.org/a/oup/rfinst/v29y2016i1p104-147..html)). One large manager's own trades cost far less than academic estimates ([Frazzini, Israel and Moskowitz, 2012](https://www.aqr.com/Insights/Research/Working-Paper/Trading-Costs-of-Asset-Pricing-Anomalies)).
+
+## The longer they stayed, the fewer were ahead
+
+Books and interviews show the traders who lasted. A few countries have records of everybody who tried. Guess first.
 
 ```figure
-{ "kind": "price", "title": "A breakout that failed", "sub": "Amazon, April to September 2021, daily bars, prices as traded before the 2022 split. An example of the pattern failing.",
-  "symbol": "AMZN", "name": "Amazon", "from": "2021-04-01", "to": "2021-09-10",
-  "marks": [
-    ["2021-04-30", "note", "High {h} the day after earnings: the top of the base.", "h"],
-    ["2021-07-06", "buy", "Breakout: {chg} on {vx} the average volume, close {c}.", "c"],
-    ["2021-07-13", "note", "The high, {h}. The close is where the breakout day closed: no progress in five sessions."],
-    ["2021-07-19", "sell", "Low {l}: the stop under the breakout day's low is hit.", "l"],
-    ["2021-07-30", "sell", "The day after earnings: {chg} on {vx} the average volume, close {c}, back inside the base."]
-  ],
-  "levels": [
-    ["h@2021-04-30", "Pivot, {h@2021-04-30}", "2021-04-30", "2021-07-30"],
-    ["l@2021-07-06", "Stop: low of the breakout day, {l@2021-07-06}", "2021-07-06", "2021-07-30"]
-  ],
-  "spans": [["2021-04-30", "2021-07-02", "the base"]],
-  "note": "The breakout had every textbook feature: a nine-week base, a close above the pivot, volume near twice the average. It lost the planned amount in nine sessions." }
+{ "kind": "check", "title": "Three guesses about people who trade", "items": [
+  { "q": "In Brazil 1,551 people day-traded index futures on more than 300 days. Of every 100, how many had made money at the end?", "min": 0, "max": 60, "step": 1, "unit": "%", "answer": 3, "why": "Three in a hundred. One in a hundred earned more than the minimum wage, then about $16 a day. These are results after fees and before tax. The records are the regulator's own and cover everyone who began between 2013 and 2015." },
+  { "q": "Which group did best?", "options": ["Those who stopped after one day", "Those who traded for 51 to 100 days", "Those who kept going for more than 300 days"], "answer": 0, "why": "Of those who traded on a single day, 29.8% ended ahead. After that the share falls at every step. Practice did not show up in the money." },
+  { "q": "In India in the year to March 2023, 71% of people who day-traded shares lost money. Among those who made more than 500 trades?", "min": 40, "max": 100, "step": 1, "unit": "%", "answer": 80, "why": "Four in five. Those who lost also paid costs equal to 57% of their trading losses, on top of them." }
+ ], "source": "Chague, De-Losso and Giovannetti, 2019; Securities and Exchange Board of India, July 2024", "sourceUrl": "https://web.archive.org/web/20260728081436/https://repec.eae.fea.usp.br//documentos/Chague_Losso_Giovannetti_47WP.pdf" }
 ```
 
-### An earnings gap
-
-A **gap** is an open far from the previous close, with no trading in between. Companies report results after the close or before the open, so the reaction arrives as a gap. A large **earnings gap** up on heavy volume is a setup of its own, because shares have tended to keep moving in the direction of an earnings surprise for weeks afterwards (see the evidence in Part 3).
+The Brazilian researchers followed all 19,646 people who took up day trading in the country's main index future in those three years ([working paper, archived copy](https://web.archive.org/web/20260728081436/https://repec.eae.fea.usp.br//documentos/Chague_Losso_Giovannetti_47WP.pdf)). Fees made it worse and were not the whole story. In the most persistent group 11.5% were ahead before any fee, and 3% after fees.
 
 ```figure
-{ "kind": "price", "title": "An earnings gap, a shake-out and the drift", "sub": "Meta Platforms, December 2022 to May 2023, daily bars. An example of the pattern, not a recommendation.",
-  "symbol": "META", "name": "Meta Platforms", "from": "2022-12-15", "to": "2023-05-31",
-  "marks": [
-    ["2023-02-01", "note", "The close before the report, {c}."],
-    ["2023-02-02", "buy", "The gap: open {o}, close {c}, {chg} on {vx} the average volume.", "c"],
-    ["2023-02-09", "sell", "Low {l}: under the low of the gap day. A stop placed there is hit.", "l"],
-    ["2023-02-24", "note", "The low of the dip, {l}."],
-    ["2023-04-26", "note", "The last close before the next report: {c}, {move:2023-02-02,2023-04-26} from the gap day's close."]
-  ],
-  "levels": [["l@2023-02-02", "Low of the gap day, {l@2023-02-02}", "2023-02-02", "2023-03-31"]],
-  "note": "The drift was real, and a buyer at the gap day's close with the usual stop under that day's low was still stopped out five sessions later. Direction and stop placement are separate problems." }
+{ "kind": "bar", "title": "Persistence did not help", "sub": "Share of day traders with a net profit, by the number of days on which they traded. Brazil, index futures, everyone who began in 2013 to 2015",
+  "unit": "%", "dp": 1, "labels": "all", "x": ["1 day", "2 to 50", "51 to 100", "101 to 200", "201 to 300", "Over 300"],
+  "series": [ { "name": "Ended with a net profit", "values": [29.8, 15.5, 8.9, 6.8, 5.4, 3.0] } ],
+  "note": "The groups hold 1,111, 9,978, 3,100, 2,738, 1,168 and 1,551 people. Results after exchange and brokerage fees, before tax. The authors compare the pattern with roulette, where a small expected loss catches up with more players the longer they play.",
+  "source": "Chague, De-Losso and Giovannetti, 2019", "sourceUrl": "https://web.archive.org/web/20260728081436/https://repec.eae.fea.usp.br//documentos/Chague_Losso_Giovannetti_47WP.pdf" }
 ```
 
-### The stop and R
+India's regulator counts too. In the year to March 2026, [87.7% of individuals](https://www.sebi.gov.in/sebi_data/attachdocs/aug-2026/1787233506209.pdf) who traded share futures and options lost money after costs. The year before it was 90.9%.
 
-A **stop** (stop-loss order) is an order to sell if the price falls to a set level. It is placed where the reason for the trade would be wrong: under the low of the breakout day, under the dip, under the opening range. Some traders use a fixed percent under the entry instead; the [William O'Neil](/research/william-oneil) profile covers the best-known one.
+One count is kinder to experience. Among Indians who had day-traded shares in three separate years between 2018 and 2023, 54% lost in the last of them, against 71% of everybody ([a reprint of the regulator's release](https://taxguru.in/sebi/sebi-study-finds-7-10-individual-intraday-traders-equity-cash-segment-losses.html)). Some of that may be learning, and some of it that many who lost had stopped. The count cannot tell the two apart.
 
-> [!define] R, the unit of the whole series
-> - **R** is the amount lost if the stop is hit: entry price minus stop price, times the number of shares. It is fixed before the trade.
-> - Every result is then written as a multiple of R. A trade that risked $500 and made $1,000 is **+2R**. One that hit its stop is **−1R**.
-> - R makes trades of different size and price comparable. The idea and the name come from Van Tharp ([Van Tharp Institute](https://vantharp.com/tharp-think-trading-concepts/)).
+Skill exists, and it is rare. In Taiwan the 500 best day traders of one year went on to earn 0.38% a day after fees in the next. Fewer than 1% of all day traders could do that reliably ([Barber, Lee, Liu and Odean, 2014](https://ideas.repec.org/a/eee/finmar/v18y2014icp1-24.html)).
 
-A stop is not a guarantee. It becomes an order to sell at the market, so a gap fills it at the open, wherever that is. In the Amazon example the stop was $3,529.00. Had the trade survived to the earnings gap of 30 July 2021, which opened at $3,347.95, the loss would have been 2.2R, not 1R (Yahoo Finance daily bars; calculated here).
+In the United States the door has just been opened wider. New margin rules took effect on 4 June 2026. They [drop the label "pattern day trader" and its minimum of $25,000](https://www.finra.org/rules-guidance/notices/26-10). Brokers have until 20 October 2027 to switch, so a small account may still be under the old rule.
 
-### Position size comes from the stop
+What do the few who lasted have in common? In the ten notes of this series three habits recur, though not in every one: the loss is fixed before the purchase, size shrinks when things go badly, and the trades are written down and reviewed. [Jesse Livermore](/research/jesse-livermore) had good rules and went broke. Nobody has counted the people who had the same habits and failed.
 
-The trader fixes the risk per trade as a share of the account, often 0.5% to 1%. The number of shares then follows from the distance to the stop:
+> [!evidence] Other counts of day traders, and how far they can be compared
+> | Who was counted | Result | Source |
+> |---|---|---|
+> | Brazil, shares: all 98,378 who began in 2013 to 2016 | 127 averaged a gross profit above R$100 a day over more than 300 days | [Chague and Giovannetti, 2020](https://periodicos.fgv.br/ojs/index.php/rbfin/article/view/81949) |
+> | India, day trades in shares, year to March 2023 | 71% lost; 80% of those with more than 500 trades; 76% of those under 30 | SEBI, July 2024, read in [a reprint of its release](https://taxguru.in/sebi/sebi-study-finds-7-10-individual-intraday-traders-equity-cash-segment-losses.html) |
+> | India, share futures and options, year to March 2026 | 87.7% lost after costs, 82.1% before; 8.75m people; ₹917 billion in all | [SEBI, August 2026](https://www.sebi.gov.in/sebi_data/attachdocs/aug-2026/1787233506209.pdf) |
+> | Taiwan, all individuals, 1995 to 1999 | Trading cost them 3.8 points of return a year | [Barber and others, 2009](https://ideas.repec.org/a/oup/rfinst/v22y2009i2p609-632.html) |
+> | United States, 324 day traders at one firm, 1998 to 1999 | 64.2% lost after commissions | [Jordan and Diltz, 2003](https://ideas.repec.org/a/taf/ufajxx/v59y2003i6p85-94.html) |
+> | United States, 26 accounts at one firm | 70% lost | [NASAA, 1999](https://www.nasaa.org/wp-content/uploads/2011/08/NASAA_Day_Trading_Report.pdf) |
+> | United States, 66,465 households, 1991 to 1996 | The most active earned 11.4% a year, the market 17.9% | [Barber and Odean, 2000](https://ideas.repec.org/a/bla/jfinan/v55y2000i2p773-806.html) |
+>
+> Markets, years and definitions differ, so the percentages are not a ranking. The Brazilian and Indian futures figures concern borrowed-money products, where losses come faster than in shares. The authors of the Brazilian study found no sign of learning: the average daily result was −$47 in the first 250 days and −$52 after them. [A critic](https://arxiv.org/abs/1912.04274) answers that an earlier version of the study does not prove improvement impossible. Two versions differ slightly: one abstract says 0.4% earned more than a bank teller, the text eight people, 0.5%.
 
-**shares = money at risk ÷ (entry price − stop price)**
+## Momentum paid for most of a century, and has hardly paid since 2000
+
+If the bare patterns pay so little, what gives the swing trader hope? Mostly one finding. Shares that have risen most over the past year have tended to go on beating those that fell. Jegadeesh and Titman [published it in 1993](https://ideas.repec.org/a/bla/jfinan/v48y1993i1p65-91.html), and [found it again](https://ideas.repec.org/a/bla/jfinan/v56y2001i2p699-720.html) in the data of the 1990s.
 
 ```figure
-{ "kind": "compare", "title": "The same $1,000 at risk, two very different positions",
-  "sub": "Account of $100,000, risk of 1% per trade, using the entries and stops of two charts in this primer",
-  "cols": [
-    { "title": "Swing trade, wide stop", "tag": "Nvidia breakout, 8 January 2024",
-      "items": ["Entry $522.53, stop $494.79", "Risk per share $27.74, which is 5.3% of the price", "$1,000 ÷ $27.74 = 36 shares", "Position $18,811, or 19% of the account", "If the stop is hit: −$999, which is −1R"] },
-    { "title": "Day trade, tight stop", "tag": "Microsoft opening range, 4 November 2026",
-      "items": ["Entry $548.00, stop $542.34", "Risk per share $5.66, which is 1.0% of the price", "$1,000 ÷ $5.66 = 176 shares", "Position $96,448, or 96% of the account", "If the stop is hit: −$996, which is −1R"] }
-  ],
-  "note": "Calculated here. A tight stop means a large position. The planned loss is the same, but a gap through the stop costs five times as much in the second position as in the first, per percent of gap. This is one reason day traders close everything before the end of the session." }
+{"kind":"line","title":"Sixty years up, then a quarter of a century sideways","sub":"What $1 became in the US shares that rose most over the past year, minus those that rose least. Year ends, log scale, before costs","unit":"$","log":true,"x":["1926","1927","1928","1929","1930","1931","1932","1933","1934","1935","1936","1937","1938","1939","1940","1941","1942","1943","1944","1945","1946","1947","1948","1949","1950","1951","1952","1953","1954","1955","1956","1957","1958","1959","1960","1961","1962","1963","1964","1965","1966","1967","1968","1969","1970","1971","1972","1973","1974","1975","1976","1977","1978","1979","1980","1981","1982","1983","1984","1985","1986","1987","1988","1989","1990","1991","1992","1993","1994","1995","1996","1997","1998","1999","2000","2001","2002","2003","2004","2005","2006","2007","2008","2009","2010","2011","2012","2013","2014","2015","2016","2017","2018","2019","2020","2021","2022","2023","2024","2025","2026"],"series":[{"name":"Winners minus losers","values":[1,1.21,1.47,1.95,2.62,3.17,1.13,1.16,1.32,1.42,1.51,1.43,1.1,0.951,0.995,1.1,0.951,1.06,1.14,1.29,1.38,1.57,1.77,1.77,1.99,2.19,2.39,2.81,2.99,3.36,4.03,4.51,4.18,4.96,5.9,6.41,7.16,7.88,8.18,9.62,10.7,12.2,12.5,14.1,13.1,13.4,15.2,21.6,23.5,19.9,21.2,25.1,28.4,34.5,45.4,41.6,54.3,50.2,54.8,60.7,66.9,66.5,62.8,78.9,96.9,106,108,133,137,158,166,181,222,286,332,299,383,315,314,361,338,416,495,234,248,268,265,279,281,341,279,289,320,303,300,291,349,276,323,315,327]}],"marks":[["1993","The study appears"],["2009","2009: −53%"]],"note":"Dollars in the winners and an equal amount sold short in the losers, compounded monthly; the last point is October 2026.","source":"Computed from the Kenneth French data library","sourceUrl":"https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/data_library.html"}
 ```
 
-Sizing from the stop is the practice the profiles keep returning to. It is also what "risk 1%" means: not 1% of the account invested, but 1% of the account lost if the stop is hit.
+Before costs, the winners beat the losers by 9.2 points a year from 1927 to 1999, give or take 3.6. From 2000 to October 2026 the gap was 2.2, give or take 6.7, which cannot be told from zero. The weakening itself is at the edge of what chance could do. In 2009, when the market turned up, one year took away more than half of the money.
 
-### The opening range breakout
+Those are portfolios of hundreds of shares, half of them sold short. They say that strong shares were a good pond to fish in. They say nothing about a base, a pivot or any other shape on a chart.
 
-The **opening range** is the high and low of the first minutes of the session, here the first 5-minute bar. An **opening range breakout** buys when the price trades above that high (or sells short below that low) and puts the stop at the other end of the range. The range is R. Targets are set at multiples of it.
+The second support is the market filter. The oldest version owns the index while it is above its 200-day average and steps aside when it closes below.
 
 ```figure
-{ "kind": "price", "title": "An opening range breakout on a 5-minute chart", "sub": "Microsoft, 4 November 2026, 5-minute bars with the 9- and 20-bar averages and VWAP. An example chosen for this primer.",
-  "symbol": "MSFT", "name": "Microsoft", "from": "2026-11-04", "to": "2026-11-04", "interval": "5m",
-  "marks": [
-    ["2026-11-04 09:30", "note", "The opening range: high {h}, low {l}. The bar closes above its open."],
-    ["2026-11-04 09:35", "buy", "Price trades through the range high: the entry. High of this bar {h}."],
-    ["2026-11-04 09:55", "note", "1R is reached: high {h}."],
-    ["2026-11-04 15:20", "note", "The high of the day, {h}: just under the 2R level."],
-    ["2026-11-04 15:55", "sell", "The last bar closes at {c}."]
-  ],
-  "levels": [
-    ["h@2026-11-04 09:30", "Entry: range high, {h@2026-11-04 09:30}", "2026-11-04 09:30", "2026-11-04 15:55"],
-    ["l@2026-11-04 09:30", "Stop: range low, {l@2026-11-04 09:30}", "2026-11-04 09:30", "2026-11-04 15:55"],
-    ["h@2026-11-04 09:30 + 1 * (h@2026-11-04 09:30 - l@2026-11-04 09:30)", "Target at 1R, {=h@2026-11-04 09:30 + 1 * (h@2026-11-04 09:30 - l@2026-11-04 09:30)}", "2026-11-04 09:35", "2026-11-04 15:55"],
-    ["h@2026-11-04 09:30 + 2 * (h@2026-11-04 09:30 - l@2026-11-04 09:30)", "Target at 2R, {=h@2026-11-04 09:30 + 2 * (h@2026-11-04 09:30 - l@2026-11-04 09:30)}", "2026-11-04 09:35", "2026-11-04 15:55"]
-  ],
-  "note": "R is the height of the range, {=h@2026-11-04 09:30 - l@2026-11-04 09:30}. The 1R target was reached inside the first half hour. The 2R target was missed by {=h@2026-11-04 09:30 + 2 * (h@2026-11-04 09:30 - l@2026-11-04 09:30) - h@2026-11-04 15:20}, and the trade ended the day at +1.4R (the last close less the entry, divided by R). VWAP is the average price of the day weighted by volume." }
+{ "kind": "tiles", "title": "The 200-day rule on the S&P 500, 1950 to 24 December 2026",
+  "tiles": [ ["228", "exits and returns", "one about every four months"], ["205", "bought back higher", "nine times in ten the exit cost money"], ["−28%", "worst fall with the rule", "−57% for holding the index"], ["7.5%", "a year with the rule", "8.2% for holding, prices only"] ],
+  "note": "Out at the first close under the average, in at the first close above it. No dividends, no interest on cash, no costs, no tax.",
+  "source": "Computed from Yahoo Finance daily closes", "sourceUrl": "https://finance.yahoo.com/quote/%5EGSPC/history" }
 ```
 
-The daily chart of the same share shows what the 5-minute chart cannot.
-
-```figure
-{ "kind": "price", "title": "The same day on the daily chart", "sub": "Microsoft, August to November 2026, daily bars. An example chosen for this primer.",
-  "symbol": "MSFT", "name": "Microsoft", "from": "2026-08-17", "to": "2026-11-27",
-  "marks": [
-    ["2026-10-13", "note", "The earlier high, {h}.", "h"],
-    ["2026-11-04", "buy", "The day of the 5-minute chart: open {o}, close {c}, {chg} on {vx} the average volume. A new high."],
-    ["2026-11-05", "sell", "The next day: {chg}."],
-    ["2026-11-20", "sell", "Close {c}: {move:2026-11-04,2026-11-20} from the close of 4 November, and under the 50-day average."]
-  ],
-  "levels": [["h@2026-10-13", "Earlier high, {h@2026-10-13}", "2026-10-13", "2026-11-27"]],
-  "note": "A gap to a new high on twice the usual volume is the kind of day on which opening range trades are taken. As a daily breakout it was back under the earlier high the next day. The day trade and the swing trade on the same bar had opposite results." }
-```
-
-Sixteen days later the same rule on the same share gave the opposite lesson.
-
-```figure
-{ "kind": "price", "title": "The same rule: up 2.7R, then back through the stop", "sub": "Microsoft, 20 November 2026, 5-minute bars. An example of a winning trade turning into a losing one.",
-  "symbol": "MSFT", "name": "Microsoft", "from": "2026-11-20", "to": "2026-11-20", "interval": "5m",
-  "marks": [
-    ["2026-11-20 09:30", "note", "The opening range: high {h}, low {l}."],
-    ["2026-11-20 09:35", "buy", "Entry through the range high. The same bar reaches 1R: high {h}."],
-    ["2026-11-20 09:50", "note", "2R is reached: high {h}."],
-    ["2026-11-20 10:00", "note", "The high of the day, {h}. The 3R level is not reached."],
-    ["2026-11-20 11:30", "sell", "Low {l}: back through the range low. A stop left there is hit."],
-    ["2026-11-20 15:55", "note", "The last bar closes at {c}."]
-  ],
-  "levels": [
-    ["h@2026-11-20 09:30", "Entry: range high, {h@2026-11-20 09:30}", "2026-11-20 09:30", "2026-11-20 15:55"],
-    ["l@2026-11-20 09:30", "Stop: range low, {l@2026-11-20 09:30}", "2026-11-20 09:30", "2026-11-20 15:55"],
-    ["h@2026-11-20 09:30 + 1 * (h@2026-11-20 09:30 - l@2026-11-20 09:30)", "1R, {=h@2026-11-20 09:30 + 1 * (h@2026-11-20 09:30 - l@2026-11-20 09:30)}", "2026-11-20 09:35", "2026-11-20 15:55"],
-    ["h@2026-11-20 09:30 + 2 * (h@2026-11-20 09:30 - l@2026-11-20 09:30)", "2R, {=h@2026-11-20 09:30 + 2 * (h@2026-11-20 09:30 - l@2026-11-20 09:30)}", "2026-11-20 09:35", "2026-11-20 15:55"],
-    ["h@2026-11-20 09:30 + 3 * (h@2026-11-20 09:30 - l@2026-11-20 09:30)", "3R, {=h@2026-11-20 09:30 + 3 * (h@2026-11-20 09:30 - l@2026-11-20 09:30)}", "2026-11-20 09:35", "2026-11-20 15:55"]
-  ],
-  "note": "R was {=h@2026-11-20 09:30 - l@2026-11-20 09:30}. The high of the day was 2.7R above the entry. A plan that sold at 2R made 2R. A plan that held for 3R, or for the close, lost 1R. On the daily chart the share had closed under its 9-, 20- and 50-day averages the day before." }
-```
-
-Two days prove nothing about the method. They show what the exit rule decides, which is the subject of the next two sections. Day traders look for such trades in **stocks in play**: shares that open on far heavier volume than usual, mostly after news. Volume measured against the share's own normal volume for that time of day is called **relative volume**. The published tests are in Part 3.
-
-### Adding: pyramiding against averaging down
-
-**Pyramiding** is adding to a position that is already in profit, in smaller pieces, and moving the stop up. **Averaging down** is adding to a position that is losing, to lower the average cost. They look alike and are opposites.
-
-```figure
-{ "kind": "compare", "title": "Adding to a winner against adding to a loser",
-  "sub": "Both start with 100 shares at $50 and a stop at $48, so R is $200",
-  "cols": [
-    { "title": "Pyramiding", "tag": "Add on strength",
-      "items": ["The price reaches $54. Buy 50 more. Move the stop for all 150 shares to $51", "Average cost is now $51.33", "Stopped at $51: −$50, which is −0.25R", "Sold at $60: +$1,300, which is +6.5R (5.0R without the add)", "The worst case got smaller as the position got larger"] },
-    { "title": "Averaging down", "tag": "Add on weakness",
-      "items": ["The price reaches $48, the stop. Buy 100 more instead of selling", "Average cost is now $49", "Back to $50: +$200, which is +1R", "Down to $46: −$600, which is −3R. Down to $44: −5R", "The plan said −1R. There is no longer a stop"] }
-  ],
-  "note": "Calculated here. Averaging down wins small and often, and loses large and seldom. A rule against it is among the best-known sayings of several traders in the series; the profiles give the wording and the sources." }
-```
-
-### Getting out: targets, partial exits and trailing stops
-
-There are four ways to end a winning trade.
-
-- **A target.** Sell everything at a set multiple of R.
-- **A partial exit.** Sell part at a first target and hold the rest for more.
-- **A trailing stop.** No target. Move the stop up behind the price, for example under a moving average, and let the market end the trade.
-- **A time stop.** Sell if the trade has not worked after a set time: the same day for a day trade, a week or two for a breakout. The Amazon breakout made no progress in five sessions. A time stop would have ended it near break-even before the price stop was hit.
-
-**The arithmetic of partial exits.** The example has 100 trades. Forty go straight to the stop. Sixty reach +1R. Of those sixty, a share *q* goes on to +2R and the rest fall back to the stop. Three plans:
-
-```figure
-{ "kind": "bar", "title": "One target, two targets or a split: profit per trade", "sub": "Average result per trade in R over 100 trades, by how many of the trades that reach +1R go on to +2R",
-  "unit": "R", "dp": 2, "labels": "all",
-  "x": ["1 in 2", "2 in 3", "4 in 5"],
-  "series": [
-    { "name": "Sell all at 1R", "values": [0.20, 0.20, 0.20] },
-    { "name": "Half at 1R, half at 2R", "values": [0.05, 0.20, 0.32] },
-    { "name": "Sell all at 2R", "values": [-0.10, 0.20, 0.44] }
-  ],
-  "note": "Calculated here. The stop stays at −1R throughout. Selling half at each target always lands midway between the two single-target plans. It can never beat the better one. What it buys is a smoother run of results." }
-```
-
-Holding from +1R for +2R with the stop unchanged puts 2R at risk (the open gain and the original risk) to make 1R more. It pays only if more than two in three of those trades get there. If the stop is moved to the entry price after +1R, the break-even falls to one in two, but more trades are then stopped at zero on a normal dip.
-
-The split also changes the two numbers a trader watches. Selling all at 2R gives an average win of 2R on fewer wins. Selling half at each gives an average win of 1.5R, plus a group of trades that made 0.5R on the first half, lost 0.5R on the second and ended at zero. The choice is an empirical one: it depends on *q*, which only a trade log can supply.
-
-On the two Microsoft days above, a plan to sell all at 2R made 1.4R (at the close, since 2R was never reached) and 2R. Holding to the close with the stop at the range low made 1.4R and −1R (calculated here from the 5-minute bars).
-
-**A trailing stop** on the Nvidia breakout shows the price of patience.
-
-```figure
-{ "kind": "price", "title": "Two trailing exits on one trade", "sub": "Nvidia, December 2023 to June 2024, daily bars, prices as traded before the split. An example chosen for this primer.",
-  "symbol": "NVDA", "name": "Nvidia", "from": "2023-12-15", "to": "2024-06-07",
-  "marks": [
-    ["2024-01-08", "buy", "Entry at the close of the breakout day, {c}.", "c"],
-    ["2024-03-08", "note", "The high, {h}, and a reversal: {chg} on {vx} the average volume.", "h"],
-    ["2024-04-04", "sell", "First close under the 20-day average since the entry: {c}.", "c"],
-    ["2024-04-19", "sell", "First close under the 50-day average: {chg}, close {c}.", "c"],
-    ["2024-05-23", "note", "A new closing high after earnings, {c}."]
-  ],
-  "levels": [["l@2024-01-08", "First stop, {l@2024-01-08}", "2024-01-08", "2024-02-09"]],
-  "note": "With R at {=c@2024-01-08 - l@2024-01-08} (the entry close less the low of that day), the trade stood at +16.3R at its high. The exit under the 20-day average kept 12.1R. The exit under the 50-day average kept 8.6R and gave back 22% from the high. Both were out before the next leg up." }
-```
-
-A trailing stop never sells the high. The slower the line, the more is given back at the end, and the fewer times the trade is ended by a dip that did not matter.
-
-### The market filter
-
-Most shares move with the market. A **market filter** is a rule that switches a method to smaller size, or off, when the index itself is weak. The best known is the 200-day average: hold when the S&P 500 closes above it, step aside when it closes below. The rule is older than any trader in this series and has no single author. Among them it is tied most often to [Paul Tudor Jones](/research/paul-tudor-jones), and his profile takes up the source.
-
-Where it helped: the bear market of 2007 to 2009.
-
-```figure
-{ "kind": "price", "title": "The filter that worked: 2007 to 2009", "sub": "S&P 500, weekly bars with the 40-week average, the weekly chart's version of the 200-day average",
-  "symbol": "^GSPC", "name": "S&P 500", "from": "2007-06-01", "to": "2009-12-31", "interval": "1wk", "ma": ["sma40"],
-  "marks": [
-    ["2007-10-09", "note", "The week of the record close. The week ends at {c}."],
-    ["2007-12-27", "sell", "The daily close falls under the 200-day average and stays there. The week ends at {c}.", "c"],
-    ["2008-10-10", "sell", "{chg} in one week."],
-    ["2009-03-06", "note", "The low of the bear market, {l}, is set this week.", "l"],
-    ["2009-06-01", "buy", "The daily close is back above the 200-day average. The week ends at {c}.", "c"]
-  ],
-  "note": "Between the two weekly closes marked as exit and return the index lost {size:2007-12-27,2009-06-01}. On daily closes the exit was at 1,476.27 on 27 December 2007 and the return at 942.87 on 1 June 2009, which is 36.1% lower. The lowest close in between was 54.2% under the exit." }
-```
-
-Where it cost money: 2015 and 2016.
-
-```figure
-{ "kind": "price", "title": "The filter that whipsawed: 2015 to 2016", "sub": "S&P 500, June 2015 to April 2016, daily bars. The lightest line is the 200-day average.",
-  "symbol": "^GSPC", "name": "S&P 500", "from": "2015-06-01", "to": "2016-04-29",
-  "marks": [
-    ["2015-08-20", "sell", "Close {c}, under the 200-day average: out."],
-    ["2015-08-25", "note", "Three sessions later the close is {c}. The exit avoided this."],
-    ["2015-10-23", "buy", "Back above at {c}: bought back higher than the exit."],
-    ["2015-12-31", "sell", "The eighth exit since July, at {c}."],
-    ["2016-02-11", "note", "The low close of the fall, {c}."],
-    ["2016-03-11", "buy", "Back above at {c}: the only one of the eight bought back lower."]
-  ],
-  "note": "A whipsaw is an exit that is reversed at a worse price. Over 2015 and 2016 the rule gave ten exits, and nine were bought back higher. From the last close of 2014 to the last close of 2016 the index rose 8.7% on price alone; the rule lost 2.5% (calculated for this primer from daily closes, without dividends, interest or costs)." }
-```
-
-The long count gives the base rate. It covers the daily closes of the S&P 500 from 3 January 1950 to 27 November 2026. An exit is the first close under the 200-day simple average after a close above it. A return is the first close back above it. There were 226 completed exits and returns, and a 227th exit, on 17 November 2026, was still open at the end. In 203 of the 226 the close on the day of return was higher than the close on the day of exit; in the other 23 it was lower (calculated for this primer from Yahoo Finance daily closes; both trades at the closing price of the signal day; price index without dividends, no interest on cash, no costs).
-
-```figure
-{ "kind": "tiles", "title": "The 200-day rule on the S&P 500, 1950 to November 2026",
-  "tiles": [
-    ["226", "completed exits and returns", "one about every four months"],
-    ["203", "bought back higher", "the exit cost money nine times in ten"],
-    ["−28%", "worst fall for the rule", "against −57% for holding the index, on closes"],
-    ["7.5%", "a year for the rule", "against 8.2% for holding, price only"]
-  ],
-  "note": "Calculated for this primer from 19,349 daily closes, 3 January 1950 to 27 November 2026: sell at the first close under the 200-day simple average, buy at the first close above it, both at that day's close. No dividends, no interest on cash (which would favour the rule), no costs or taxes (which would count against it). Out of the market 28% of days. The exit of 17 November 2026 is not among the 226 because it had no return yet.",
-  "source": "Yahoo Finance daily closes for the S&P 500; arithmetic for this primer", "sourceUrl": "https://finance.yahoo.com/quote/%5EGSPC/history" }
-```
-
-So the filter is insurance, not a source of return. It loses a little, often. It pays in the rare long decline, and those declines are when a swing trader of leading shares gives back the most. On 17 November 2026 the index closed under the line again; that exit was still open on the last bar used here.
-
-### Long, short and options
-
-To be **long** is to own a share and gain when it rises. To **sell short** is to borrow a share, sell it, and buy it back later, gaining when it falls. The loss on a long is capped at the price paid. The loss on a short has no cap, borrowed shares carry a fee, and the long-run drift of the market is up. Short setups are often the long setups turned upside down. The [hedge fund primer](/research/hedge-fund-equity-primer) covers the mechanics.
-
-An **option** is a contract that gives the right to buy (a call) or sell (a put) at a fixed price until a fixed date. The buyer pays a price called the premium and can lose no more than that. The seller collects the premium and carries the risk. The [options primer](/research/options-primer) explains pricing, and one [worked case](/research/nvda-options-500-to-1-million) shows the leverage.
-
-Two profiles are about options from opposite sides. [Karen Bruton](/research/karen-bruton) sold them and collected premium month after month. [Mark Spitznagel](/research/mark-spitznagel) buys far-out puts as crash insurance and pays premium month after month. Part 3 has the evidence on both.
-
-## Part 2: The arithmetic every profile uses
-
-### Expectancy
-
-**Expectancy** is the average result per trade, in R:
-
-**expectancy = win rate × average win − loss rate × average loss**
-
-With losses held to 1R, the table gives the expectancy for each pair of win rate and **payoff ratio** (average win divided by average loss).
-
-| Win rate | Payoff 0.5 | 1 | 1.5 | 2 | 3 |
-|---|---|---|---|---|---|
-| 30% | −0.55R | −0.40R | −0.25R | −0.10R | +0.20R |
-| 40% | −0.40R | −0.20R | 0.00R | +0.20R | +0.60R |
-| 50% | −0.25R | 0.00R | +0.25R | +0.50R | +1.00R |
-| 60% | −0.10R | +0.20R | +0.50R | +0.80R | +1.40R |
-| 70% | +0.05R | +0.40R | +0.75R | +1.10R | +1.80R |
-
-Calculated here. The break-even win rate is 1 ÷ (1 + payoff): 67% at a payoff of 0.5, 50% at 1, 33% at 2, 25% at 3.
-
-**Why 40% can pay and 70% can lose.** A breakout trader wins 40% of the time, with an average win of 2.5R and losses of 1R: 0.40 × 2.5 − 0.60 × 1 = +0.40R per trade, or +40R per hundred trades. A trader who takes quick profits wins 70% of the time, with an average win of 0.5R, but lets some losers run so that the average loss is 1.3R: 0.70 × 0.5 − 0.30 × 1.3 = −0.04R per trade. The second trader is right most days and loses money. Win rate alone says nothing.
-
-### Losing streaks
-
-A method that wins 40% of the time loses 60% of the time, and losses cluster by chance alone. The chance that the next N trades all lose is the loss rate to the power N. At a 40% win rate that is 7.8% for five in a row and 0.6% for ten. The more useful number is the chance of meeting such a run somewhere in a year of trading.
-
-```figure
-{ "kind": "bar", "title": "The chance of a long losing run somewhere in 250 trades", "sub": "Percent, by win rate, if each trade is independent of the last",
-  "unit": "%", "dp": 1, "labels": "all",
-  "x": ["30%", "40%", "50%", "60%", "70%"],
-  "series": [
-    { "name": "8 or more losses in a row", "values": [99.4, 82.5, 38.4, 9.2, 1.1] },
-    { "name": "10 or more in a row", "values": [89.7, 45.2, 11.2, 1.5, 0.1] }
-  ],
-  "note": "Calculated here by exact recursion. The x axis is the win rate. A 40% method with one trade a day has about a four-in-five chance of meeting eight straight losses within a year, and nothing has to be wrong with the method for that to happen." }
-```
-
-This is why the profiles ask what each trader does after losses. A rule such as "trade half size after four losses" does not change the expectancy. It limits the damage if the run means the market has changed, and it limits what a frustrated trader can do.
-
-### Drawdown and the way back
-
-A **drawdown** is the fall from an account's high. If each trade risks a fixed share of what is left, N straight losses cost 1 − (1 − risk)^N.
-
-```figure
-{ "kind": "bar", "title": "What a losing run costs, by risk per trade", "sub": "Fall in the account, percent, after 10 and after 20 straight losses",
-  "unit": "%", "dp": 1, "labels": "all",
-  "x": ["0.5% risk", "1% risk", "2% risk"],
-  "series": [
-    { "name": "After 10 losses", "values": [4.9, 9.6, 18.3] },
-    { "name": "After 20 losses", "values": [9.5, 18.2, 33.2] }
-  ],
-  "note": "Calculated here. The gain needed to get back is larger than the loss: 5.1%, 10.6% and 22.4% after ten losses; 10.5%, 22.3% and 49.8% after twenty. In general a 10% fall needs +11.1%, a 20% fall +25%, a 30% fall +42.9% and a 50% fall +100%." }
-```
-
-Risk per trade is the one number in a method that the trader fully controls. Halving it roughly halves every drawdown and leaves the win rate, the payoff and the expectancy in R unchanged.
-
-### Costs, stated in R
-
-Every trade pays a **commission**, half the **spread** (the gap between the best buying and selling prices) on the way in and on the way out, and **slippage** (the difference between the stop price and the price actually received). These costs are a few cents a share whatever the stop distance. R is not. So the cost in R is the cost per share divided by the risk per share, and it explodes as the stop tightens.
-
-```figure
-{ "kind": "hbar", "title": "The same 4.7 cents a share, as a share of R", "sub": "Round-trip cost as a percent of the amount at risk, by distance from entry to stop",
-  "unit": "%", "dp": 1,
-  "rows": [
-    ["Stop $5.00 away", 0.9, "a $100 share, stop 5% under: a swing trade"],
-    ["Stop $1.00 away", 4.7, "a $100 share, stop 1% under"],
-    ["Stop $0.50 away", 9.4, "a $100 share, stop 0.5% under"],
-    ["Stop $0.20 away", 23.5, "a tight 5-minute stop"],
-    ["Stop $0.10 away", 47.0, "a $20 share with a 10-cent stop"]
-  ],
-  "highlight": ["Stop $0.20 away", "Stop $0.10 away"],
-  "note": "Calculated here on one assumption: 2 cents a share each way for spread and slippage, plus $0.0035 a share commission each way. The assumption is an illustration, not a measured cost. A method with a 2-to-1 payoff breaks even at a 33.3% win rate before costs. With the stop $0.20 away it needs 41.2%; at $0.10, 49.0%." }
-```
-
-A method that wins 45% of the time at 2R earns 0.35R per trade before costs. With a $5 stop it keeps 0.34R. With a 20-cent stop it keeps 0.12R, and with a 10-cent stop it loses 0.12R (calculated here). The swing trader's cost is a rounding error. The 5-minute trader's cost can be the whole edge, which is why back-tests of day trading must be read for their slippage assumption first.
-
-### How much to risk: the Kelly fraction
-
-John Kelly showed in 1956 that a bettor with a known edge makes capital grow fastest by staking a fixed fraction of it each time ([Kelly, 1956](https://www.princeton.edu/~wbialek/rome/refs/kelly_56.pdf)). For a trade with win rate *w* and payoff *b* the fraction is *w* − (1 − *w*) ÷ *b*. At a 50% win rate and a 2-to-1 payoff that is 25% of capital at risk per trade. Ten straight losses at that size would cost 94% of the account (calculated here). The formula assumes the edge is known exactly; a trader only has an estimate, and betting more than the true Kelly fraction lowers growth and raises the chance of ruin. Practitioners therefore risk a small part of it. The 0.5% to 1% of the earlier sections is far below the Kelly fraction of the examples here, which is 16% for the breakout trader who wins 40% of the time at 2.5-to-1. Only for a very thin edge do the two come close: at a 34% win rate and a 2-to-1 payoff the Kelly fraction is 1% (calculated here). The [Ed Thorp](/research/ed-thorp) profile owns the detail.
-
-> [!take] What to take from the arithmetic
-> - A method is three numbers: win rate, payoff ratio and risk per trade. The first two set the expectancy in R. The third sets the size of every drawdown.
-> - A low win rate is not a fault and a high one is not a virtue. Each must be read with the payoff.
-> - Long losing runs are normal. The rule for what to do in one is written before it starts.
-> - Costs are fixed in cents and R is not, so the tighter the stop, the more of the edge the costs take.
-
-## Part 3: What the evidence says
-
-Grades follow the series: **M1** = tested out of sample (on data the rule was not fitted to) by independent researchers with costs considered; **M2** = tested only by the author or an interested party; **M3** = untested but precise enough to test; **M4** = too vague to test.
-
-### Momentum in stocks and the 52-week high
-
-Buying the US shares that rose most over the past six months, selling short those that fell most, and holding for six months earned 12.01% a year from 1965 to 1989. Part of the gain faded in the following two years ([Jegadeesh and Titman, 1993](https://ideas.repec.org/a/bla/jfinan/v48y1993i1p65-91.html)). The same authors found the profits had continued through the 1990s ([2001](https://ideas.repec.org/a/bla/jfinan/v56y2001i2p699-720.html)). A later paper found that nearness to the 52-week high explains a large part of those profits and forecasts better than past returns do, and that this part does not reverse ([George and Hwang, 2004](https://doi.org/10.1111/j.1540-6261.2004.00695.x)).
-
-The limit: these are portfolios of hundreds of shares, long and short, rebalanced monthly, before costs. They support the pond that breakout traders fish in, which is strong shares near new highs. They do not test a base, a pivot or a volume rule.
-
-### Trend following and momentum crashes
-
-Across 58 futures (contracts to buy or sell at a set later date) and currency markets, each market's own return over the past 1 to 12 months predicted its next month, and a diversified portfolio of such bets did best in extreme markets ([Moskowitz, Ooi and Pedersen, 2012](https://ideas.repec.org/a/eee/jfinec/v104y2012i2p228-250.html)). A simulation over 67 markets from 1880 to 2016 found the approach profitable in every decade, with results shown before and after simulated costs and fees ([Hurst, Ooi and Pedersen, 2017](https://www.aqr.com/Insights/Research/Journal-Article/A-Century-of-Evidence-on-Trend-Following-Investing)). Both papers have authors at AQR, a firm that sells the strategy: two of the three authors of the first and all three of the second. The second notes that the approach can fail in very fast falls such as October 1987. A test by three university researchers on 28 commodity futures markets over 48 years found that simple trend rules earned positive returns after trading costs in at least 22 of the 28 markets ([Szakmary, Shen and Sharma, 2010](https://ideas.repec.org/a/eee/jbfina/v34y2010i2p409-426.html)).
-
-Momentum has its own disaster. Its crashes come in panics: after a market fall, with volatility (the size of the daily price swings) high, as the market rebounds and the beaten-down shares that momentum is short rise fastest ([Daniel and Moskowitz, 2016](https://ideas.repec.org/a/eee/jfinec/v122y2016i2p221-247.html)). The regime that hurts a trend method is the sharp reversal.
-
-### Simple moving-average rules
-
-On the Dow Jones index from 1897 to 1986, days after a moving-average buy signal had higher and calmer returns than days after a sell signal, and returns after sell signals were negative ([Brock, Lakonishok and LeBaron, 1992](https://ideas.repec.org/a/bla/jfinan/v47y1992i5p1731-64.html)). The test was before costs. A later study re-tested the same family of rules with a correction for data snooping (trying many rules and reporting the best) on 100 years of the Dow ([Sullivan, Timmermann and White, 1999](https://ideas.repec.org/a/bla/jfinan/v54y1999i5p1647-1691.html)). It found two things. Inside the original sample the earlier result survived the correction. In the ten years after it, 1987 to 1996, the rule that had been best up to 1986 had a mean return of 2.8%, which was not statistically different from zero, and no rule did better than the benchmark on S&P 500 futures either (read in the [1998 working-paper version](https://researchonline.lse.ac.uk/id/eprint/119144/1/dp303.pdf); the journal text was not opened).
-
-The count in Part 1 agrees with the cautious reading: the 200-day rule halved the worst fall and gave up a little return. That count is this primer's own arithmetic, not an independent test.
-
-### Stop-loss rules
-
-The academic work is thin and is about portfolios, not setups. One paper builds a framework for measuring what a stop rule adds to or takes from the return and volatility of a strategy. Applied to index futures, some stop policies raised return and cut volatility at longer sampling intervals ([Kaminski and Lo, 2014](https://ideas.repec.org/a/eee/finmar/v18y2014icp234-254.html)). A working paper reports that a 10% stop cut the worst month of an equal-weighted stock momentum strategy from −49.79% to −11.36% over January 1926 to December 2013, and more than doubled its Sharpe ratio (return per unit of volatility) ([Han, Zhou and Zhu, 2014](https://doi.org/10.2139/ssrn.2407199); figures from the abstract as registered with Crossref, the paper itself was not opened; an earlier version of the abstract gave −11.34% for 1926 to 2011). It is a working paper, and its figures are before trading costs as far as the abstract shows.
-
-A stop does not create an edge. It cuts off the left side of the results and makes R a known number, which is what allows position sizing at all.
-
-### CAN SLIM screens
-
-The American Association of Individual Investors has run a screen built on O'Neil's criteria since 1998. Its price gain to mid-2023 was 19.2% a year against 5.7% for the S&P 500, and two variants made 12.2% and 15.4% ([AAII Journal, July 2023](https://www.aaii.com/journal/article/68036-a-tribute-to-william-o-neil-revisiting-the-can-slim-strategy)). A live paper test of five shares at a time from July 2014 to February 2017 beat the S&P 500 by 20% over the period ([Lutey and Rayome, 2022](https://articlegateway.com/index.php/JAF/article/view/5134)).
-
-The limits are large. The AAII figure is the price gain of a hypothetical list of shares that pass a screen. The article states no trading costs, a screen has no chart entry, market timing or sell rule, and on 12 June 2023, the date of the article's list, no share passed the original screen. The live test is 32 months. The chart patterns of the method (the cup with handle, the follow-through day) have no journal test that this series could find.
-
-### Opening range breakouts
-
-The term is usually traced to a 1990 book by the futures trader Toby Crabel (not opened for this primer). A study by Swedish researchers found returns above zero and a success rate above chance ([Holmberg, Lönnbark and Lundström, 2013](https://ideas.repec.org/a/eee/finlet/v10y2013i1p27-33.html)). A companion paper found the result concentrated in volatile periods: the gap in daily returns between the most and least volatile states was about 1.5 percentage points for S&P 500 futures ([Lundström, 2013](https://ideas.repec.org/p/hhs/umnees/0861.html)).
-
-A 2024 paper on stocks in play is the closest test of the rule as day traders use it on shares. It tested a 5-minute rule on more than 7,000 US shares from 2016 to 2023: entry at the range high after a rising first bar or at the low after a falling one, a stop at 10% of the 14-day **average true range** (the average daily range, overnight gaps included) from the entry, exit at the close, 1% of capital at risk per trade ([Zarattini, Barbon and Aziz, 2024](https://www.alexandria.unisg.ch/server/api/core/bitstreams/3c2989c4-688d-4d78-8a71-f02690990d51/content)).
-
-- On all eligible shares the rule made 29% in eight years, 3.2% a year, against 198% for the S&P 500.
-- On the 20 shares with the highest relative volume in the first five minutes it made 1,637%, or 41.6% a year, with a worst drawdown of 12%.
-- The average trade lost 0.02R when opening volume was below normal and made 0.08R when it was above.
-
-Who wrote it matters. The title page gives Carlo Zarattini's affiliation as Concretum Research in Lugano. Its site describes a firm that publishes trading research, sells software for traders and trades its own accounts ([Concretum Group](https://concretumgroup.com/)). Andrew Aziz is listed at Peak Capital Trading and Bear Bull Traders. The first describes itself as a proprietary trading firm in Vancouver and names him as managing partner ([Peak Capital Trading](https://www.peakcapitaltrading.com/)). The second describes itself as a day-trading education business and names him as its founder ([Bear Bull Traders](https://bearbulltraders.com/about)). Andrea Barbon is at the University of St. Gallen. None of this says the results are wrong. It says the authors are not disinterested, which is what grade M2 records.
-
-The paper covers one eight-year period that includes the 2020 and 2021 retail trading boom. It charges a commission of $0.0035 a share, and no slippage term was found in it, although its stop is a small fraction of a day's range, exactly where the cost chart in Part 2 bites. No replication in a journal was found. The same group's paper on a different rule, intraday momentum in the S&P 500 fund SPY, reports 19.6% a year from 2007 to early 2024 after the same commission and $0.001 a share of slippage ([Zarattini, Aziz and Barbon, 2024, revised 2025](https://alexandria.unisg.ch/server/api/core/bitstreams/a99aba00-f967-49b3-aceb-f544dc386e0b/content)).
-
-The fair reading: the base rule on all shares made 3.2% a year, and the whole result rests on the volume filter. That is a hypothesis worth testing, not a finding to rely on.
-
-### Day-trader base rates
-
-Studies that follow every day trader in a market, not the ones who volunteer, find the same thing.
-
-```figure
-{ "kind": "hbar", "title": "Share of day traders who lost money", "sub": "Three samples, percent of traders or accounts with a net loss",
-  "unit": "%", "dp": 1,
-  "rows": [
-    ["Brazil, index futures", 97.0, "everyone who began in 2013 to 2015 and traded 300 days or more"],
-    ["United States, 26 accounts", 70.0, "one firm, reviewed for state regulators, 1999"],
-    ["United States, 324 traders", 64.2, "seven branches of one firm, 1998 to 1999, after commissions"]
-  ],
-  "note": "Different markets, periods and definitions, so the bars are not strictly comparable. The two US samples come from the dot-com bull market.",
-  "source": "Chague, De-Losso and Giovannetti (2019); NASAA (1999); Jordan and Diltz (2003)", "sourceUrl": "https://ideas.repec.org/p/fgv/eesptd/525.html" }
-```
-
-- **Taiwan, 1992 to 2006, all day traders.** The 500 best of one year earned 37.9 basis points a day after fees in the next year (a basis point is 0.01%). The worst lost 28.9. Under 1% were reliably profitable after fees ([Barber, Lee, Liu and Odean, 2014](https://ideas.repec.org/a/eee/finmar/v18y2014icp1-24.html)). Individuals as a group gave up 3.8 percentage points a year ([same authors, 2009](https://ideas.repec.org/a/oup/rfinst/v22y2009i2p609-632.html)).
-- **Brazil.** Of those who persisted 300 days, 97% lost money and 0.4% earned more than a bank teller. The authors found no sign of learning ([Chague, De-Losso and Giovannetti, 2019](https://ideas.repec.org/p/fgv/eesptd/525.html)).
-- **United States.** At one firm, 64.2% of 324 traders lost after commissions. The average gross profit was above $8,000 and the average net result about −$750: costs took more than all of it ([Jordan and Diltz, 2003](https://ideas.repec.org/a/taf/ufajxx/v59y2003i6p85-94.html)). A review for state regulators found 70% of 26 accounts losing ([NASAA, 1999](https://www.nasaa.org/wp-content/uploads/2011/08/NASAA_Day_Trading_Report.pdf)). The federal regulator's page for the public says day traders "typically suffer severe financial losses in their first months" ([SEC, 2005](https://www.sec.gov/investor/pubs/daytips.htm)). Among 66,465 households with accounts at one discount broker from 1991 to 1996, the most active earned 11.4% a year while the market returned 17.9% ([Barber and Odean, 2000](https://ideas.repec.org/a/bla/jfinan/v55y2000i2p773-806.html)).
-
-The other half of the finding is that skill exists and persists: the top Taiwanese traders stayed profitable the next year. The base rate is that a small minority does.
-
-### Selling options: the volatility risk premium
-
-Options have cost more than the moves that followed. From 1990 to 2018 the VIX index, the market's forecast of S&P 500 volatility built from option prices, averaged 19.3% while the volatility that then occurred averaged 15.1% ([Bondarenko for Cboe, 2019](https://www.cboe.com/insights/posts/white-paper-shows-volatility-risk-premium-facilitated-higher-risk-adjusted-returns-for-put-index)). Sellers are paid that gap for carrying crash risk. A market-neutral straddle (a call and a put bought together) on the S&P 500 lost its buyers about 3% a week on average ([Coval and Shumway, 2001](https://ideas.repec.org/a/bla/jfinan/v56y2001i3p983-1009.html)).
-
-An index that sells a one-month put on the S&P 500 every month, with cash set aside for the full obligation, rose 1,835% from mid-1986 to the end of 2018, about 9.5% a year, with volatility of 9.95% against 14.93% for the S&P 500 (same Cboe summary; yearly rate calculated here). The limit: that index uses no borrowed money, the study was published by the exchange, and the returns are lopsided, with rare large losses. A seller who uses leverage owns a different and more dangerous thing, which is the subject of the [Karen Bruton](/research/karen-bruton) profile.
-
-### Tail hedging
-
-The mirror image costs money. Buying a one-month put 5% below the market every month from 1985 to March 2020 lost persistently. It gained in sharp falls and then spent the gains on the next, dearer puts. An index of specialist tail-hedge funds lost about 2% a year from 2008 and about 8% a year in the 2010s, and the authors note that its early years may be flattered because the index was created in 2015 ([Ilmanen, Thapar, Tummala and Villalon, 2021](https://www.aqr.com/-/media/AQR/Documents/Journal-Articles/Journal-of-Systematic-Investing-Vol-1-Issue-1--Tail-Risk-Hedging-AQR.pdf?sc_lang=en)). The authors work for AQR, which sells trend following as the alternative, and a mechanical monthly put is not how a specialist hedges. The [Mark Spitznagel](/research/mark-spitznagel) profile takes up his reply.
-
-### Earnings drift and trading costs
-
-Shares have tended to keep drifting in the direction of an earnings surprise for about 60 trading days ([Bernard and Thomas, 1989](https://doi.org/10.2307/2491062)). A later review gives the size found there as about 2% up for the tenth of shares with the best surprises and about 2% down for the tenth with the worst, so about 4% between them in a quarter ([Fink, 2020](https://static.uni-graz.at/fileadmin/sowi/Working_Paper/2020-04_Fink.pdf); the 1989 paper itself was not opened, so the figure rests on the review). The studies sort on the surprise in the earnings number, not on the size of a price gap.
-
-On costs, one large manager's own records of nearly $1 trillion of trades from 1998 to 2011 showed costs many times smaller than academic estimates, small enough for momentum to survive at very large size, though not short-term reversal ([Frazzini, Israel and Moskowitz, 2012](https://www.aqr.com/Insights/Research/Working-Paper/Trading-Costs-of-Asset-Pricing-Anomalies)). Across published strategies, most that turn over less than half the portfolio a month keep a significant net return, and few faster ones do ([Novy-Marx and Velikov, 2016](https://ideas.repec.org/a/oup/rfinst/v29y2016i1p104-147..html)). Speed is where costs win.
-
-### The evidence in one table
-
-| Method family | Best evidence | Grade |
-|---|---|---|
-| Stock momentum, strength near the 52-week high | Journal studies by two academic groups, repeated on later data; trading costs studied separately by other researchers. Portfolios, not chart setups | M1 |
-| Trend following across many markets | An independent journal test after costs on commodity futures; a journal study and a 137-year simulation with authors at a firm that sells it | M1 |
-| An index against its moving average | Independent journal tests on the Dow: the signals worked inside the 1897 to 1986 sample and the best rule did not in the ten years after. The 200-day count in this primer is the author's own | M1 that there is no reliable extra return; M2 for smaller falls |
-| Stop-loss rules | One framework paper on index futures; one working paper before costs. Neither tests a stop on a chart setup | M2 |
-| CAN SLIM screens | A membership body's screen without costs; one 32-month paper test | M2 |
-| Chart patterns as drawn: bases, pivots, the follow-through day | No journal test found | M3 |
-| Opening range breakout in stocks in play | One eight-year study by interested authors, with commission and no slippage | M2 |
-| Day trading by individuals, as a group | Whole-market studies in Taiwan and Brazil, after fees | M1 that most lose |
-| Selling index options, fully cash-backed | An independent journal study of option returns; an index and a paper published by the exchange, before costs | M1 that the premium exists; M2 for the index return |
-| Buying index puts as a standing hedge | The same independent journal study; a journal study by a firm that sells an alternative; a fund index | M1 that the mechanical version costs money |
-
-The stop-loss row fits the scale badly. The two studies are neither an interested party's own statistics nor an out-of-sample test with costs, so M2 is used as the nearest grade.
-
-## Part 4: What carries over
-
-### Day trading (minutes to hours)
-
-The evidence is harshest here, and the arithmetic says why: the tighter the stop, the larger the share of R that costs take. The parts that carry over are the ones under the trader's control. Risk is one fixed unit. Size follows from the stop. A daily limit on trades and on loss caps the damage of a bad day. Size comes down after a losing run. The one recent study in favour of 5-minute opening range trades in shares restricts them to shares with abnormal volume, and it is a single study.
-
-### Swing trading (days to weeks)
-
-Momentum and the 52-week high give breakouts and pullbacks in leading shares a tested background. The setup itself is untested. The standing problem of the style, giving back gains when the market turns, has two partial answers in this primer: a trailing exit, which gives back a known part of each gain, and a market filter, which costs a little most of the time and saves a lot in a long decline. Neither is free.
-
-### Investing (years)
-
-For a long-term index investor almost everything here is context. The 200-day count shows what a timing rule has bought and cost since 1950. The base rates show what active trading has cost households. The option studies show that insurance has a price and that selling it has a tail.
-
-### Review: the journal, the model book and the process grade
-
-Three habits appear in several of the profiles, though not in all of them, and each answers a problem from Part 2.
-
-- **The journal** is a record of every trade: the setup, the entry, the stop, the size, the exit, the result in R, a chart, and whether the plan was followed. Without it the win rate, the payoff and the cost per trade are guesses.
-- **The model book** is a collection of past charts of one setup, failures included, marked up by hand. It is how a trader learns what the setup looks like before the outcome is known. The hindsight warning on the charts above applies to every model book.
-- **The process grade** scores a trade on whether the rules were followed, apart from whether it made money. A trade that followed the plan and lost 1R is a good trade. One that broke the plan and won is a bad one. Over thirty trades the money result is mostly chance, as the streak figures show, so the process is the only thing that can be judged early.
-
-> [!test] Three hypotheses for a trade log
-> - In a log of 5-minute opening range trades, the average result in R is higher on days when the share's first-bar volume is above its own 14-day average for that bar than on days when it is below, and the gap is larger than chance would give at the sample size.
-> - Of the trades that reached +1R, fewer than two in three went on to +2R before falling back to the original stop. If so, selling all at 1R beat holding all for 2R with the stop left in place.
-> - Average cost per trade (commission plus the gap between stop price and fill), stated in R, is more than a quarter of the log's expectancy before costs.
-
-> [!test] Two hypotheses for price history
-> - Breakouts from bases in leading shares, taken only when the S&P 500 is above its 200-day average, have a higher win rate and a smaller average loss than those taken when it is below.
-> - A time stop of five sessions on breakouts that have made no progress raises expectancy in R compared with waiting for the price stop.
-
-## What to check before trusting a trading claim
-
-1. **Verified or self-reported.** An audited fund record, a regulatory filing or a contest result checked by the organiser is evidence. A screenshot, a book's own statistics or an interview is a claim. The profiles grade every record from A to D.
-2. **Survivorship.** The traders who are interviewed are the ones who lasted. The Brazilian and Taiwanese studies count everyone who started.
-3. **Who sells what.** Courses, software, newsletters, funds and exchanges all publish research. The work may be sound; the selection of what gets published is not neutral.
-4. **Costs.** A result without commission, spread and slippage is not a result for anything faster than a swing trade. The cost is best restated in R.
-5. **Sample size.** At a 40% win rate, eight straight losses are normal. So are eight straight wins at 60%. Thirty trades show almost nothing; the [quant primer](/research/quant-primer) has the arithmetic.
-6. **In sample against out of sample.** A rule fitted to the past always looks good on that past. The test is a period, a market or a trade log that the rule's author never saw.
-7. **The exit, not the entry.** Two traders with the same entries can have opposite results. The stop, the size and the exit rule say more about a method than the setup does.
-
-## Sources
-
-Sources are linked after each claim.
-
-- **Papers and reports re-opened for this primer (abstract or full text):** Jegadeesh and Titman (1993, 2001); George and Hwang (2004); Moskowitz, Ooi and Pedersen (2012); Hurst, Ooi and Pedersen (2017); Daniel and Moskowitz (2016); Szakmary, Shen and Sharma (2010); Brock, Lakonishok and LeBaron (1992); Sullivan, Timmermann and White (the 1998 working paper); Kaminski and Lo (2014); Han, Zhou and Zhu (2014, abstract); Fink (2020); Holmberg, Lönnbark and Lundström (2013); Lundström (2013); Zarattini, Barbon and Aziz (2024, two papers); Barber, Lee, Liu and Odean (2009, 2014); Chague, De-Losso and Giovannetti (2019); Jordan and Diltz (2003); the NASAA report (1999); Barber and Odean (2000); Coval and Shumway (2001); the Cboe summary of Bondarenko (2019); Ilmanen and others (2021); Kelly (1956); Frazzini, Israel and Moskowitz (2012); Novy-Marx and Velikov (2016); the AAII article (2023); Lutey and Rayome (2022); the SEC's page on day trading (2005); the Van Tharp Institute's concept page.
-- **Prices:** Yahoo Finance daily and 5-minute bars, stored with the post. Share prices are shown as traded at the time.
-- **Calculated for this primer:** position sizes; the pyramiding and partial-exit examples; the expectancy table; streak, drawdown and recovery figures; costs in R; the Kelly examples; every R-multiple on a chart; the 200-day count on the S&P 500 and the 2015 to 2016 figures; the yearly rate of the put-selling index.
-- **The firms named in the opening range section:** their own sites, opened on 29 November 2026.
-- **Limits of this research.** The chart examples were chosen after the fact and are not a sample. The uses given for the four moving averages are convention. The cost assumption is an illustration. Read in another version than the published one: Sullivan, Timmermann and White (the 1998 working paper); Han, Zhou and Zhu (the abstract as registered with Crossref). The size of the earnings drift in Bernard and Thomas rests on a later review, not on the 1989 paper. Crabel's book was not opened. The 200-day count ignores dividends, interest and costs. The 5-minute bars of 4 and 20 November 2026 are stored with the post, because the data source keeps bars of that size for about 60 days only.
-- **Report dates behind the chart marks.** Where a mark says "the day after earnings" or "before the report", the date is that of the company's results filing (form 8-K, item 2.02) with the SEC, each filed after the market close: Nvidia on [23 August 2023](https://www.sec.gov/Archives/edgar/data/1045810/000104581023000171/nvda-20230823.htm) and [22 May 2024](https://www.sec.gov/Archives/edgar/data/1045810/000104581024000113/nvda-20240522.htm); Amazon on [29 April 2021](https://www.sec.gov/Archives/edgar/data/1018724/000101872421000008/amzn-20210429.htm) and [29 July 2021](https://www.sec.gov/Archives/edgar/data/1018724/000101872421000018/amzn-20210729.htm); Meta on [1 February 2023](https://www.sec.gov/Archives/edgar/data/1326801/000132680123000008/meta-20230201.htm) and [26 April 2023](https://www.sec.gov/Archives/edgar/data/1326801/000132680123000063/meta-20230426.htm).
+It behaves like insurance. It costs a little, often, and pays in the rare long fall. In 2015 and 2016 it gave ten exits and lost 2.5% while the index rose 8.7%. In 2007 it left in December and came back in June 2009, 36% lower.
+
+> [!evidence] The evidence for each family of methods, graded
+> Grades of this series: **M1** tested by independent researchers on fresh data with costs considered; **M2** tested only by the author, an interested party, or in one small study; **M3** untested but precise enough to test; **M4** too vague to test. The notes also grade a trader's *record*: **A** audited or filed, **B** reported alike by several reliable outlets from investor documents, **C** self-reported or from one outlet, **D** claimed, unverifiable or contradicted.
+>
+> | Method | Best evidence | Grade |
+> |---|---|---|
+> | Momentum in shares, strength near the 52-week high | Journal studies by several groups ([1993](https://ideas.repec.org/a/bla/jfinan/v48y1993i1p65-91.html), [2001](https://ideas.repec.org/a/bla/jfinan/v56y2001i2p699-720.html), [2004](https://doi.org/10.1111/j.1540-6261.2004.00695.x)); weak in the US since 2000 (computed here) | M1, fading |
+> | Trend following across many futures markets | [28 commodity markets over 48 years, after costs](https://ideas.repec.org/a/eee/jbfina/v34y2010i2p409-426.html); [58 markets](https://ideas.repec.org/a/eee/jfinec/v104y2012i2p228-250.html) and [a simulation from 1880](https://www.aqr.com/Insights/Research/Journal-Article/A-Century-of-Evidence-on-Trend-Following-Investing), both with authors at a firm that sells it | M1 |
+> | An index against its moving average | Worked on the Dow [from 1897 to 1986](https://ideas.repec.org/a/bla/jfinan/v47y1992i5p1731-64.html); the best rule [failed in the next ten years](https://researchonline.lse.ac.uk/id/eprint/119144/1/dp303.pdf) | M1 that there is no reliable extra return; M2 for smaller falls |
+> | Stops | [A framework for index futures](https://ideas.repec.org/a/eee/finmar/v18y2014icp234-254.html); a 10% stop cut the worst month of a momentum portfolio [from −49.8% to −11.4%](https://doi.org/10.2139/ssrn.2407199) before costs. Neither tests a stop on a chart setup | M2 |
+> | CAN SLIM screens | [A list without costs](https://www.aaii.com/journal/article/68036-a-tribute-to-william-o-neil-revisiting-the-can-slim-strategy), 19.2% a year to mid-2023 against 5.7%; [a 32-month paper test](https://articlegateway.com/index.php/JAF/article/view/5134) | M2 |
+> | Chart shapes: bases, pivots, cups | No journal test found. The tests in this series, on [cups](/research/william-oneil) and [contractions](/research/mark-minervini), found no advantage over ordinary days or breakouts | M2 against |
+> | Opening range breakout | QQQ: repeated, thin after costs. Busy shares with a very tight stop: negative at recorded quotes | M2 |
+> | Day trading by individuals | Whole-market counts in Taiwan, Brazil and India | M1 that most lose |
+> | Selling index options, fully backed by cash | Option prices ran above later movement: [19.3% against 15.1%](https://www.cboe.com/insights/posts/white-paper-shows-volatility-risk-premium-facilitated-higher-risk-adjusted-returns-for-put-index), 1990 to 2018 | M1 that the premium exists |
+> | Buying index puts as a standing hedge | A monthly put 5% under the market [lost steadily](https://www.aqr.com/-/media/AQR/Documents/Journal-Articles/Journal-of-Systematic-Investing-Vol-1-Issue-1--Tail-Risk-Hedging-AQR.pdf?sc_lang=en) from 1985 to 2020 | M1 that the mechanical version costs money |
+>
+> **Momentum by era,** winners minus losers in points a year: 7.7 from 1927 to 1964, 9.9 from 1965 to 1989 (the years of the famous study), 13.5 in the 1990s, 1.0 in the 2000s, 3.2 in the 2010s and 2.4 from 2020 to October 2026.
+>
+> **How it was computed.** The *Mom* factor of the Kenneth French library (CRSP database of October 2026): average of small and large US shares in the top three tenths by return over the past year, skipping the last month, minus the bottom three tenths. The range is 1.96 standard errors of the monthly mean, times twelve. The top tenth alone beat the market by 8.0 points a year to 1999 and by 3.0 since, give or take 5.4. The change between the periods has a t-value of 1.8. Momentum's worst falls come when a beaten market turns up ([Daniel and Moskowitz, 2016](https://ideas.repec.org/a/eee/jfinec/v122y2016i2p221-247.html)).
+
+> [!more] Selling and buying options: the two traders in this series who live from the calendar
+> An [option](def:option) gives the right to buy (a call) or sell (a put) at a fixed price for a limited time. The buyer pays a premium and can lose no more. The seller collects it and carries the risk.
+>
+> [Karen Bruton](/research/karen-bruton) sold far-off index options and collected small sums most months. [Mark Spitznagel](/research/mark-spitznagel) buys such puts and loses small sums most months. Sellers have been paid on average: an index that sells a one-month put on the S&P 500 every month, with cash for the full obligation, rose 1,835% from mid-1986 to 2018, about 9.5% a year (Cboe summary, linked in the table above). It uses no borrowed money. A seller who does owns something far more dangerous.
+>
+> Buyers of a market-neutral pair of options lost [about 3% a week](https://ideas.repec.org/a/bla/jfinan/v56y2001i3p983-1009.html). A fund index of crash insurers lost about 2% a year from 2008 (the AQR paper in the table, by a firm that sells an alternative). The [options primer](/research/options-primer) explains the pricing.
+
+## What carries over is the order of the questions
+
+**Day trading.** Taken blindly, an opening pattern paid nothing reliable in these tests. If a trader earns more, it comes from choosing and handling, and both can be measured. Ask for the loss first, then the size, then the entry. Know the cost of a round trip in R before the first trade: at 0.05R it is a nuisance, at 0.35R it decides the result. Where an account has a fixed loss limit, the size has to survive a common bad run, and the fold on losing runs shows how long those are. Closing everything before the bell is the one decision of the eight that limits a loss no stop can limit.
+
+**Swing trading.** Strong shares are the better pond, though the advantage has been thin for 25 years. The untested part is the shape on the chart. Leaving is harder than entering: in Nvidia the faster exit kept 12.1R and the slower 8.6R, and no rule could tell in advance which would be better next time.
+
+**Investing.** For the owner of an index fund, almost everything here is a reason to feel at peace. The most active households earned less than the market, and the best-known timing rule gave up a little return for a much smaller worst fall.
+
+> [!test] Seven things to measure in a log or on price history
+> - **Choosing.** Log every setup that met the written rule, the ones passed on as well, and work out what those would have made. Compare the trades taken with all of them. The number to beat is the average of everything; for the blind rule above it was −0.09R, give or take 0.10.
+> - **How long to wait.** Single results of the plain breakout scatter by 1.4R around their average. An edge of 0.2R a trade needs about 190 trades to show clearly, one of 0.1R about 750. Before that, judge the choosing and the costs.
+> - **The first minute.** For breakouts of a one-minute range, note whether the stop was touched within a minute of the purchase. In the test above that detail alone moved the average by 0.1R, and only real fills can settle it.
+> - **Exits.** For each trade, write down what it would have made with half sold at 1R and with nothing sold. The number to beat is the mechanical one: a difference of 0.01R, give or take 0.03.
+> - **Cost in R.** For each trade: commission, plus fill against trigger, plus fill against stop, divided by the planned risk. If the average is above a quarter of the expectancy before costs, a wider stop deserves a trial.
+> - **The filter.** On price history: do breakouts taken while the S&P 500 is above its 200-day average win more often than those taken below it?
+> - **Following the plan.** Grade each trade on whether the plan was followed, before looking at the money. After 30 trades the money is still mostly chance; the grade is not.
+
+> [!more] Seven questions for anyone who claims a trading result
+> 1. **Who checked it?** An audited record, a filing or an organiser's count is evidence. A screenshot, a book or an interview is a claim.
+> 2. **Who is missing?** Interviews reach those who lasted. The Brazilian and Indian counts include everyone who started.
+> 3. **Who sells what?** Courses, software, funds and exchanges all publish research. It can be sound, and still be chosen.
+> 4. **Are costs in it?** For anything faster than a swing trade, ask for slippage in R.
+> 5. **How many trades?** At a 40% win rate, eight losses in a row are normal. So are eight wins in a row at 60%.
+> 6. **Was the rule fitted to the same past?** Only a market or a period its author never saw is a test.
+> 7. **What is the exit?** Two people with the same entries can have opposite results. The first figure on this page has 150 of them.
+
+> [!evidence] Sources, methods and limits
+> - **Checked again for this edition:** the opening range papers and three repeats; FINRA's notice 26-10; India's studies of 2024 and 2026; the Brazilian working paper of 2019, in an archived copy; the French data; every number in the interactive figures.
+> - **Read only as an abstract or in another version:** India's study of 2024 (a reprint of the press release; the regulator's own page shows only the title to automatic readers); Sullivan, Timmermann and White (the working paper of 1998); Han, Zhou and Zhu; Bernard and Thomas (through a later review).
+> - **Prices:** Yahoo Finance, daily and five-minute bars, share prices as traded at the time. One-minute bars from Alpaca were used for the tests and are not shown. They include shares that were later delisted.
+> - **Results days on the charts** come from company filings: Nvidia on [23 August 2023](https://www.sec.gov/Archives/edgar/data/1045810/000104581023000171/nvda-20230823.htm) and [22 May 2024](https://www.sec.gov/Archives/edgar/data/1045810/000104581024000113/nvda-20240522.htm), Amazon on [29 April](https://www.sec.gov/Archives/edgar/data/1018724/000101872421000008/amzn-20210429.htm) and [29 July 2021](https://www.sec.gov/Archives/edgar/data/1018724/000101872421000018/amzn-20210729.htm).
+> - **The examples** were picked after the fact. They show what a word means and prove nothing about a method.
 
 This is a study of trading methods. It is not advice to buy or sell anything.

@@ -54,7 +54,7 @@ module.exports = {
     const grip = (k, label, v) => `<div class="gr-h" data-h="${k}" role="slider" tabindex="0" aria-label="${label}" aria-valuemin="${x.y0}" aria-valuemax="${x.y1}" aria-valuenow="${v}"><b></b><span>${v}</span></div>`;
     return `<div class="gr" data-kind="growth" data-spec="${H.esc(JSON.stringify(spec))}">
 <noscript><style>.gr-pic,.gr-pre,.gr-gap{display:none!important}</style></noscript>
-<div class="gr-nums">${cells}<div class="gr-n gr-gap" data-gap><span class="gr-k">The gap</span><b></b><span class="gr-r"></span></div></div>
+<div class="gr-nums">${cells}<div class="gr-n gr-gap" data-gap><span class="gr-k">${s.series.length > 2 ? H.esc(`${s.series[0].name} against ${s.series[1].name}`) : "The gap"}</span><b></b><span class="gr-r"></span></div></div>
 <p class="gr-miss" data-miss hidden></p>
 <div class="gr-pic" role="img" aria-label="${H.esc(t.rows[0].map((c, i) => (i ? t.head[i] + ": " : "") + c).join(", "))}"><canvas aria-hidden="true"></canvas></div>
 <div class="gr-rail">${grip("from", "First year: money goes in at its start", x.from)}${grip("to", "Last year: money is counted at its end", x.to)}<i class="gr-bar"></i></div>

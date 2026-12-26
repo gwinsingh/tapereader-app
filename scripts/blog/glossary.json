@@ -44,5 +44,10 @@
   "market-filter": "A rule that makes a method smaller, or switches it off, when the whole market is weak.",
   "position-size": "The number of shares bought. In this series it follows from the money at risk and the distance to the stop.",
   "swing-trade": "A position held for days to weeks.",
-  "day-trade": "A position closed before the market closes."
+  "day-trade": "A position closed before the market closes.",
+  "correlation": "How closely two things move together: 1 is in step, 0 is unrelated, −1 is opposite.",
+  "risk-parity": "Holding several kinds of assets so that each adds the same amount of risk, not the same amount of money.",
+  "permanent-capital": "Money in a fund that its investors cannot ask back. They can only sell their shares to someone else.",
+  "nav": "Net asset value: what a fund's holdings are worth today, minus its debts, per share.",
+  "reflexivity": "Soros's word for a loop: prices change the facts they are supposed to measure, and the changed facts move prices again."
 }

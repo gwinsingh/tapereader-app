@@ -241,7 +241,7 @@
       { v: r.floor ? num(r.floor, 1) + "%" : "No floor", t: r.floor ? "is the floor: more bets cannot take risk below it" : "while the bets have nothing in common", h: "Floor under the risk" },
       { v: pct(r.lose), t: "is the chance of a losing year, against " + pct(r.lose1) + " with one bet", h: "Chance of a losing year" },
       { v: num(r.same, 1), t: "truly separate bets would do the same work", h: "Worth this many separate bets" }]; },
-    note: function () { return "Exact arithmetic for equal bets with the same return, risk and correlation, and results on a bell curve. In a panic correlations rise together, so the floor comes up when it matters most."; },
+    note: function () { return "Exact arithmetic for equal bets with the same return, risk and correlation, and results on a bell curve. Real correlations move: in some bad years, such as 2022, they rose and the floor came up with them."; },
   };
 
   // ---------- dca: the same sum every month into the real index
