@@ -1,654 +1,452 @@
 ---
-title: "Ken Griffin: the firm is the edge"
+title: "Ken Griffin: the fund that nearly died and the firm that fills the orders"
 date: 2026-11-23
+updated: 2026-12-26
+edition: 2
 order: 10
+short: Ken Griffin
 tags: [research, profile, investor-styles, quant]
 series: investor-styles
-summary: Griffin's record comes from an organisation, not from one trader's calls: hundreds of hedged books under central risk control, financed with heavy leverage and locked-up capital, with costs charged to investors; the one year the financing failed, 2008, the funds lost 55%.
+summary: Ken Griffin runs Citadel, a hedge fund that lost 55% in 2008 when its lenders stepped back, and founded Citadel Securities, a separate firm that fills small investors' orders. This note follows both, and uses the first reports under a new disclosure rule to show what one market order and one stop order really cost.
+hook: Lenders nearly ended his hedge fund in 2008. His other firm fills about one in four US share trades. New public data shows what a single order costs.
+accent: "#00617f"
+accentDark: "#67c3e8"
+cover: ken-griffin-cover
+coverAlt: Five hundred and three grey lines, one for each company in the S&P 500, fan out from left to right as the gap between bid and offer grows. Two rows of dots inside the fan show where market orders were filled on average in October 2026, well inside the quoted gap. Heights are on a square-root scale.
 vault: Studies/30 Investor Styles/20 Profiles/Ken Griffin
 ---
 
-Ken Griffin founded Citadel in 1990 and still runs it. Citadel is a multi-strategy hedge fund (a private fund that splits its money among many specialist teams, bets on falls as well as rises, and uses borrowed money). He also founded and mostly owns Citadel Securities, a separate company that is the largest market maker in US stocks (a firm that buys from sellers and sells to buyers all day and earns the small gap between the two prices). His flagship fund, Wellington, is reported to have returned about 19% a year after costs for 35 years, with one very bad year: it lost about 55% in 2008. The one thing worth taking from him is that he does not rely on being right about markets. He built a system that takes many small hedged bets, cuts the losing ones by rule, and treats financing as the risk that can end everything. Almost none of the edge is available to an individual. The habits are.
+> [!short]
+> - Griffin has two firms. **Citadel** is a hedge fund that invests other people's money. **Citadel Securities** is a market maker: it fills orders, many of them from small investors, with its own capital.
+> - In 2008 the hedge fund's main funds lost about **55%**. The positions were hedged. The borrowed money behind them was not secure. Investors were locked in for months.
+> - The funds passed their old peak in January 2012. By reported figures, $100 left in from the end of 2007 had become about **$960** by the end of 2025. The S&P 500 with dividends made $650.
+> - A small investor's market order in a large US company cost on average about **9 cents per $1,000** at Robinhood in October 2026 and about 1 cent at Schwab, measured from the middle of the quoted prices.
+> - A stop order in the same companies cost **30 to 50 cents per $1,000** on average, measured from the middle price at the moment it was set off. In companies outside the main indices it cost more than a dollar.
+> - What carries over: borrow nothing that can be called back at a bad moment, and measure every fill against the middle price. The stop is usually the dear one.
 
-The vocabulary used here is explained in the [quant primer](/research/quant-primer). The profile of [Jim Simons](/research/jim-simons) covers the other great firm in this group.
+## On a Friday in October, more than a thousand people phoned in to hear whether Citadel was alive
 
-## Two businesses, one owner
+On 24 October 2008 the head of capital markets at Citigroup rang Ken Griffin with advice. Wall Street was saying that Citadel was finished. Griffin should speak in public, that day ([Fortune, December 2008](https://web.archive.org/web/20100314111249/http://money.cnn.com/2008/12/08/news/companies/citadel_vickers.boyd.fortune/index.htm)).
 
-Most confusion about Griffin comes from mixing up his two companies. They share a name, an owner and some support staff. They do different things with different money.
+Citadel called a conference for half past three. More than 1,000 people dialled in and the lines failed. After 25 minutes of waiting music, Griffin and his chief operating officer spoke for 12 minutes. The funds were down about 35%. The firm had 30% of its capital in cash and an unused credit line of $8bn.
 
-```figure
-{
- "kind": "compare",
- "title": "Citadel and Citadel Securities are different businesses",
- "cols": [
-  {
-   "title": "Citadel",
-   "tag": "the hedge fund",
-   "items": [
-    "Founded 1990. Manages **outside investors' money**: pension funds, endowments, sovereign funds, family offices, and its own staff.",
-    "Flagship fund: **Wellington**. Five strategies: equities, fixed income and macro, commodities, credit, quantitative.",
-    "Net assets **$65.0bn** at 31 December 2025.",
-    "Earns a share of trading profits. Investors also pay the firm's costs.",
-    "Tries to find mispriced securities and holds positions for days to months.",
-    "Regulated as an investment adviser. Files Form ADV with the SEC."
-   ]
-  },
-  {
-   "title": "Citadel Securities",
-   "tag": "the market maker",
-   "items": [
-    "Founded 2002. Trades with **its own capital**. It has no fund investors.",
-    "Quotes prices in stocks, options, government bonds and swaps. Fills a large share of US retail orders sent by brokers.",
-    "Net trading revenue **$12.2bn** in 2025.",
-    "Earns the gap between buying and selling prices, millions of times a day.",
-    "Holds positions for seconds to hours and tries to end flat.",
-    "Regulated as a broker-dealer. Overseen by the SEC and FINRA."
-   ]
-  }
- ],
- "note": "Griffin is chief executive of the hedge fund and the main owner of the market maker. The hedge fund's own filing says the two keep information barriers and do not coordinate trading.",
- "source": "Form ADV brochure, 31 March 2026; Bloomberg, 24 March 2026; Griffin's House testimony, 18 February 2021"
-}
-```
-
-Sources: the adviser's brochure ([SEC Form ADV Part 2A, 31 Mar 2026](https://files.adviserinfo.sec.gov/IAPD/Content/Common/crd_iapd_Brochure.aspx?BRCHR_VRSN_ID=1038247)), the market maker's 2025 revenue ([Bloomberg, 24 Mar 2026](https://news.bgov.com/international-trade/citadel-securities-nets-record-12-billion-trading-haul-1)) and his own description of both firms ([House testimony, 18 Feb 2021](https://democrats-financialservices.house.gov/uploadedfiles/hhrg-117-ba00-wstate-griffink-20210218.pdf)).
-
-## At a glance
-
-| What | Detail |
-|---|---|
-| Style | Multi-strategy hedge fund: many hedged books under central risk control, with leverage (borrowed exposure) |
-| Markets | Stocks, government bonds, interest-rate contracts, currencies, corporate debt, commodities including physical natural gas |
-| Holding period | From within a day to months, depending on the book |
-| Net assets | $65.0bn at 31 December 2025; about $71bn reported in August 2026 |
-| Headline record | About 19.5% a year after costs, 1990 to 2024 (press reports and a bond document, not audited in public) |
-| Worst year | 2008: about −55%, withdrawals suspended |
-| Status, November 2026 | Age 58. Founder, chief executive and co-chief investment officer of Citadel. Forbes puts his wealth at $54.9bn |
-
-Sources: the brochure above; [Reuters, 5 Aug 2026](https://kfgo.com/?p=1337262); the bond prospectus as reported by Bloomberg ([Hedgeweek, 7 Feb 2025](https://www.hedgeweek.com/citadel-prospectus-reveals-57bn-in-gains-from-largest-funds/)); [Forbes, 23 Nov 2026](https://www.forbes.com/profile/ken-griffin/).
+Until that autumn the fund was known for one losing year, 1994, when it fell 4.3%. It was built to survive a crash like 1987 or 1998. Here is what it met instead.
 
 ```figure
-{
- "kind": "tiles",
- "title": "The hedge fund in six numbers",
- "tiles": [
-  ["$65.0bn", "Investors' capital, 31 December 2025", "Form ADV brochure"],
-  ["$570.6bn", "Gross assets on the regulatory measure", "Form ADV, June 2026: about 8.8 times the capital"],
-  ["3,284", "Employees", "1,314 in investment roles"],
-  ["19.5%", "A year after costs, 1990 to 2024", "Bond prospectus, as reported"],
-  ["−55%", "The 2008 loss", "Recovered by 17 January 2012"],
-  ["$90.4bn", "Estimated net gains for investors since 1990", "LCH Investments: the most of any hedge fund"]
- ],
- "note": "The first three numbers come from regulatory filings. The last three come from press reports of documents that are not public.",
- "source": "SEC Form ADV, Citadel Advisors LLC, 2026; Hedgeweek, 7 Feb 2025; Institutional Investor, 19 Jan 2026"
-}
+{ "kind": "story", "title": "Fifteen weeks that nearly ended Citadel", "sub": "Value of $100 in the hedge fund's two main funds during 2008, at the dates for which a figure was reported",
+  "graphic": { "kind": "line", "x": ["1 Jan", "30 Sep", "24 Oct", "18 Nov", "5 Dec", "31 Dec"], "xName": "2008", "unit": "$", "points": true, "series": [ { "name": "Main funds", "values": [100, 80, 65, 60, 50.5, 45] } ] },
+  "steps": [
+    { "say": "On 15 September Lehman Brothers fails. Griffin later said that the day itself felt manageable. About a week later, banks almost stop lending against bonds. They also ask for more cash on loans already made.", "focus": { "from": "1 Jan", "to": "30 Sep" } },
+    { "say": "On 19 September the SEC bans short sales in about 800 financial shares. Citadel's convertible bonds were hedged with short sales. By the end of the month the funds are down **20%**.", "focus": { "from": "1 Jan", "to": "30 Sep" } },
+    { "say": "In the week of 20 October a rumour says the Federal Reserve is arranging a rescue. Insurance against a Citadel default costs more than Lehman's did on its last Friday. The funds are down about **35%**.", "focus": { "from": "30 Sep", "to": "24 Oct" } },
+    { "say": "On 18 November the rating agency S&P cuts the credit ratings of both funds. A weaker rating makes the next loan harder to get. The loss is around **40%**.", "focus": { "from": "24 Oct", "to": "18 Nov" } },
+    { "say": "By 5 December the loss is **49.5%**. Investors have asked for $1.2bn back, about 12% of the money. On 12 December Citadel suspends withdrawals from both funds.", "focus": { "from": "18 Nov", "to": "5 Dec" } },
+    { "say": "The year ends at about **−55%**. The firm survives, and the investors are still in it.", "focus": { "from": "5 Dec", "to": "31 Dec" } }
+  ],
+  "note": "The dates are not evenly spaced. The figure for November is an approximate one; the others are reported from investors or letters.",
+  "source": "Fortune, 9 Dec 2008; Bloomberg via Business Standard, 14 Dec 2008; D. Manuel citing S&P and Reuters, 18 Nov 2008; Institutional Investor, 26 Aug 2009",
+  "sourceUrl": "https://www.business-standard.com/amp/article/markets/citadel-stops-withdrawals-from-two-hedge-funds-108121401044_1.html" }
 ```
+
+The hedges failed for the same reason as the loans. A corporate bond and the insurance on it should move together. When nobody could borrow, bonds had to be sold for cash, the insurance did not, and the gap between them widened. Convertible bonds, which can be swapped for shares and which Citadel had bought all summer, made up only about a quarter of the losses.
+
+Three weeks after the call Griffin sat before Congress. In his opening statement he named the firm's steady attention to risk as one reason why it was getting through the crisis. A month later the two main funds stopped withdrawals.
+
+Under questioning he was plainer. The usual measures of risk, he said, had not shown such weeks as a realistic possibility. The firms that did well had come in with solid loans. He was asked, for the record and under oath, whether his own money was in his funds. Several billion dollars of it were in the two main ones, he said. And how had the fund with most of his money done? "Regretfully, it has done the worst" ([House hearing, 13 November 2008](https://www.govinfo.gov/content/pkg/CHRG-110hhrg56582/html/CHRG-110hhrg56582.htm)).
+
+> [!evidence] What the lenders could do, how large the debt was, and what the closed gate meant
+> **The lenders' power.** A hedge fund borrows against its positions from banks. When the value falls, the bank asks for more cash (a margin call). It can also raise the deposit it demands, or decline to renew a loan. Fortune reports that banks asked Citadel for more collateral and that the calls were met. Griffin said the Federal Reserve did ask Citadel's trading partners about their exposure, as it did for all large hedge funds.
+>
+> **How much was borrowed.** Three figures circulate: 13 times capital (a rumour on a blog in October 2008), 4 times (the firm, in Fortune) and 7 times (a later magazine profile, cited by [Wikipedia](https://en.wikipedia.org/wiki/Citadel_LLC) and not opened here). They may count different things.
+>
+> **The gate.** Withdrawals were suspended on 12 December 2008 and could resume from 31 March 2009 at the earliest, according to the letter to clients. Later accounts put the closure at about ten months. Investors already had long lock-ups and paid 5% to 9% to leave in a busy quarter, or up to 16% by Fortune's account. The firm said it would absorb "a substantial portion" of the funds' costs for the year.
+>
+> **His own summary, in 2026.** He called it "a near-death experience". Before 2008, he said, trading firms borrowed in the same markets as banks and assumed that in a crisis credit would become dearer. It stopped. Banks could go to the central bank. Others could not ([Stanford Leadership Forum, 5 May 2026](https://singjupost.com/?p=61476)).
+>
+> **What changed.** Citadel closed a $1bn business that invested in other funds and left reinsurance (Fortune 2008).
+>
+> **Not confirmed.** The often-repeated detail that television vans waited outside the office could not be traced to a source.
+
+## The hedge fund turns many small advantages into one large result, with borrowed money
+
+Griffin says that his best stock pickers are right about 54% of the time ([Stanford, July 2025](https://www.gsb.stanford.edu/insights/ken-griffin-investing-winning-why-hes-focused-future)). That is close to a coin toss. It pays when it is repeated across thousands of positions, when the market's own movement is taken out, and when the sum is multiplied with loans.
+
+So the interesting object is the firm. The figure runs it through five situations.
 
 ```figure
-{
- "kind": "timeline",
- "title": "Griffin's career, 1986–2026",
- "note": "The hedge fund came first. The market maker was added twelve years later and is now the larger earner.",
- "events": [
-  ["1986", "Enters Harvard", "First trade: put options on Home Shopping Network, about $5,000 profit."],
-  ["1987", "Trades convertible bonds from his dorm room", "Short before the crash of 19 October."],
-  ["1989", "Graduates and moves to Chicago", "Frank Meyer of Glenwood gives him $1m to trade."],
-  ["1990", "Starts the firm on 1 November", "$4.6m. First called Wellington Financial Group."],
-  ["1994", "First losing year", "Wellington −4.3%. A third of the capital leaves."],
-  ["1998", "Long lock-ups from 1 August", "Buys when Long-Term Capital Management's troubles force others to sell."],
-  ["2001–02", "Hires Enron's energy traders; founds Citadel Securities"],
-  ["2006", "Takes half of Amaranth's natural gas book", "First hedge fund to sell bonds."],
-  ["2007", "Buys Sowood's portfolio; finances E*Trade"],
-  ["2008", "Funds lose about 55%", "Conference call on 24 October. Withdrawals suspended in December."],
-  ["2011", "Gives up building an investment bank"],
-  ["2012", "Funds pass their old peak on 17 January"],
-  ["2021", "GameStop", "Puts $2bn into Melvin Capital. Testifies to Congress on 18 February."],
-  ["2022", "Best year in dollars", "About +38%. Headquarters move from Chicago to Miami."],
-  ["2026", "Buys a forced seller's book again", "Situational Awareness, 30 July."]
- ]
-}
+{ "kind": "machine", "title": "Citadel, the hedge fund, in five situations", "sub": "How capital, loans and losses move through the firm",
+  "nodes": [
+    { "id": "inv", "x": 8, "y": 24, "title": "Investors", "text": "locked in" },
+    { "id": "bank", "x": 8, "y": 76, "title": "Lenders", "text": "can step back" },
+    { "id": "mid", "x": 42, "y": 50, "title": "The centre", "text": "limits, loans, cuts" },
+    { "id": "t1", "x": 78, "y": 14, "title": "Stock teams", "text": "long and short" },
+    { "id": "t2", "x": 78, "y": 50, "title": "Bonds and currencies" },
+    { "id": "t3", "x": 78, "y": 86, "title": "Commodities, credit, computers" }
+  ],
+  "links": [
+    { "from": "inv", "to": "mid", "label": "capital", "size": 2, "tone": "in" },
+    { "from": "bank", "to": "mid", "label": "loans", "size": 4, "tone": "in" },
+    { "from": "mid", "to": "t1", "size": 3, "tone": "in" },
+    { "from": "mid", "to": "t2", "size": 4, "tone": "in" },
+    { "from": "mid", "to": "t3", "size": 3, "tone": "in" },
+    { "from": "mid", "to": "inv", "label": "gains, after costs", "size": 2, "tone": "out" },
+    { "from": "mid", "to": "bank", "label": "cash demanded", "size": 4, "tone": "risk" },
+    { "from": "t1", "to": "mid", "label": "sales", "size": 3, "tone": "risk" },
+    { "from": "t2", "to": "mid", "label": "sales", "size": 3, "tone": "risk" },
+    { "from": "t3", "to": "mid", "label": "sales", "size": 3, "tone": "risk" }
+  ],
+  "scenes": [
+    { "name": "A normal year", "say": "At the end of 2025 investors had **$65bn** in the funds. The gross balance sheet, positions bought with loans included, was reported at **$570.6bn**. Each team hedges its own book, and the centre caps what the teams have in common.", "on": [0, 1, 2, 3, 4, 5], "values": { "inv": "$65bn", "mid": "$570.6bn gross" } },
+    { "name": "One team loses", "say": "In February 2016, after early losses, more than a dozen people were cut from one stock unit and its head was replaced. The other teams went on. The loss limit exists; its size is not public.", "on": [0, 1, 3, 4, [7, 2]], "values": { "t1": "cut" }, "hot": ["t1"] },
+    { "name": "Autumn 2008", "say": "The teams were separate. The loans behind them were not. When the banks wanted cash, every team had to sell in the same weeks, into the same falling market.", "on": [[6, 5], 7, 8, 9], "values": { "bank": "want cash", "mid": "the worst month so far" }, "hot": ["bank", "mid"], "speed": 1.6 },
+    { "name": "The closed gate", "say": "On 12 December 2008 the other exit was shut. Investors had asked for **$1.2bn**. Money that cannot leave does not have to be raised by selling at the low.", "on": [[6, 2], [0, 1]], "values": { "inv": "may not leave" }, "hot": ["inv"] },
+    { "name": "Someone else's 2008", "say": "On the night of 29 July 2026 a fund with large loans on AI shares had to sell. Citadel bought most of its book at more than 10% below market. By the end of September the risk was closed out, at a profit.", "on": [0, [1, 5], [2, 5], [5, 3]], "values": { "t1": "most of a $16bn book", "mid": "+5.9% in July" }, "hot": ["t1"] }
+  ],
+  "note": "A simplified drawing. The five strategies are stocks, fixed income and macro, commodities, credit and quantitative.",
+  "source": "SEC Form ADV of 11 June 2026 and brochure of 31 March 2026; Fortune, 18 Feb 2016 and 9 Dec 2008; Risk.net, 24 Nov 2026; The Daily Upside, 6 Aug 2026", "sourceUrl": "https://www.risk.net/awards/7964526/hedge-fund-of-the-year-citadel" }
 ```
 
-## How he got started
+The gross figure measures the size of the balance sheet. It does not measure the risk: more than half sits in one fund that trades bonds, where large offsetting positions are normal. It does show how much depends on the lenders.
 
-Griffin grew up in Boca Raton, Florida, and sold educational software by mail while at high school ([Fortune, 16 Apr 2007](https://web.archive.org/web/20100929065538/http://money.cnn.com/magazines/fortune/fortune_archive/2007/04/16/8404298/index.htm)). He entered Harvard in 1986 and finished an economics degree in three years.
+The last scene is the oldest pattern in his career. In 1998, 2006, 2007 and 2026 somebody else had to sell in a hurry and Citadel had the cash and the staff to price the book in hours. In 2008 it was Citadel that was short of time.
 
-He started trading as a student. The instrument was the convertible bond (a company bond that can be swapped for the company's shares). He priced these bonds against the shares with a computer program, bought the bonds that looked cheap and sold the shares short against them. Selling short means selling borrowed shares in order to buy them back later. The trade earns the mispricing between two linked securities and depends little on where the stock market goes. This is called convertible arbitrage.
+Investors pay for all this. The funds repay the firm's actual costs, pay of all staff included, and then share the profit. From 2021 to September 2024 the three largest funds earned $56.8bn from trading and passed about **$30bn** to investors ([Hedgeweek, on a bond prospectus](https://www.hedgeweek.com/citadel-prospectus-reveals-57bn-in-gains-from-largest-funds/)). Costs and fees took 43%.
 
-His first partnership held $265,000, with his grandmother among the investors. He was short going into the crash of 19 October 1987 and made money. A second partnership then raised $750,000 ([Institutional Investor, Sept 2001](https://www.institutionalinvestor.com/article/2btfmc4i914x7pya9zwg0/home/boy-wonder)).
+> [!evidence] The rules of the centre: what each team may do, and what is not public
+> A central risk group of more than 50 people sets the limits. A committee gives each portfolio manager a yearly budget for how much the book may swing ([Risk.net, January 2023](https://www.risk.net/awards/7955800/hedge-fund-of-the-year-citadel)).
+>
+> - Stock books must be neutral to the market, so that a general rise or fall has little effect.
+> - A minimum share of each book's risk must come from single companies, not from broad themes.
+> - Limits apply to concentration, funding, and how fast a book could be sold. Managers are steered away from the shares that other hedge funds own most ([Risk.net, November 2024](https://www.risk.net/awards/7960368/hedge-fund-of-the-year-citadel)).
+> - Stress tests ask what a book would lose if a past crisis came back tomorrow.
+>
+> **Not public.** How far a book may fall before its money is cut. Risk.net confirms that such limits exist and gives no numbers. The figures that circulate online describe a rival firm, in a post without a source.
+>
+> **Size.** 3,284 employees, 1,314 of them in investment roles ([Form ADV, June 2026](https://reports.adviserinfo.sec.gov/reports/ADV/148826/PDF/148826.pdf)). The brochure says that the funds "generally invest on a highly leveraged basis" and states no ceiling ([SEC brochure, March 2026](https://files.adviserinfo.sec.gov/IAPD/Content/Common/crd_iapd_Brochure.aspx?BRCHR_VRSN_ID=1038247)).
 
-> [!warn] Where the satellite dish story comes from
-> The best-known story about Griffin is that he fixed a satellite dish to his Harvard dormitory to receive live stock prices. The earliest account found is the Institutional Investor profile of September 2001. It quotes a former tutor at Cabot House, Julian Chang, who remembered the dish outside a third-floor window in autumn 1987, and Griffin himself: "I can't believe they let me put it up." The story has a named witness, which most trading legends lack. It was first printed 14 years after the event.
+> [!more] The bill: where $56.8bn of trading gains went
+> ```figure
+> { "kind": "hbar", "title": "From trading gains to investors, January 2021 to September 2024", "sub": "Citadel's three largest funds, billions of US dollars", "unit": "$bn",
+>   "rows": [["Gross trading gains", 56.8, "on $23.6bn at the start of 2021"], ["Pass-through costs", 17.0, "mostly pay"], ["Management and performance fees", 7.5], ["Left for investors", 30.0, "as reported"]],
+>   "highlight": ["Left for investors"], "note": "The parts do not add exactly to the total; the figures are as reported.", "source": "Bond prospectus of February 2025 as reported by Hedgeweek, 7 Feb 2025", "sourceUrl": "https://www.hedgeweek.com/citadel-prospectus-reveals-57bn-in-gains-from-largest-funds/" }
+> ```
+>
+> **In Congress in 2008** he was asked whether costs came to more than 1% a year, and he agreed that they did. Press figures: above 3% of assets in 2001, 8.75% in 2005.
+>
+> **Payouts.** Citadel returns profits it cannot use: about $33bn from 2017 to 2025, and about $3.5bn more is planned for 2026 ([Hedgeweek, November 2026](https://hedgeweek.com/news/citadel-to-return-3-5bn-to-investors-after-flagship-gains-15-3)). When the payout for 2024 was optional, investors took only about $300m and left the rest in ([Hedgeweek, January 2025](https://www.hedgeweek.com/majority-of-citadel-investors-decline-offer-to-redeem-profits/)).
+>
+> **Staff.** Non-compete terms run from 12 months for analysts to two years for the better paid ([Hedgeweek, August 2026](https://www.hedgeweek.com/citadel-tightens-staff-restrictions-with-non-competes-of-up-to-two-years/)). For the 2026 summer programme the two firms had more than 115,900 applications and took about 350 interns ([Fortune, June 2026](https://fortune.com/2026/06/11/115k-young-people-applied-citadel-internships-350-made-cut-acceptance-rate-0-36/)).
 
-After graduation Frank Meyer, who ran Glenwood, a Chicago fund that placed money with outside managers, gave him $1m to trade (Fortune 2007, above). The firm that became Citadel began on 1 November 1990 with $4.6m ([Bloomberg Markets, 29 Apr 2005](https://jaginvest.blogspot.com/2005/05/americas-first-listed-hedgefund.html)). The 2001 profile says he raised $18m for a fund called Wellington Partners in 1991. The likely reading is $4.6m at the start and $18m a few months later.
+> [!more] How he started: a dish on a dormitory, $4.6m, and the first lock-up
+> Griffin entered Harvard in 1986 and traded convertible bonds from his room. He bought bonds that a computer program called cheap and sold the companies' shares short against them. His first partnership held $265,000, his grandmother's money included. He was short going into the crash of 19 October 1987 and made money ([Institutional Investor, September 2001](https://www.institutionalinvestor.com/article/2btfmc4i914x7pya9zwg0/home/boy-wonder)).
+>
+> **The satellite dish.** The best-known story, a dish fixed to his dormitory for live prices, was first printed 14 years later in that same profile. It has a named witness, a former tutor of the house.
+>
+> **The firm** began on 1 November 1990 with $4.6m ([Bloomberg Markets, April 2005](https://jaginvest.blogspot.com/2005/05/americas-first-listed-hedgefund.html)), after the Chicago investor Frank Meyer had given him $1m to trade.
+>
+> **1994** was the first losing year, −4.3%, and a third of the capital left. From 1 August 1998 investors had to accept long lock-ups or leave. Weeks later Russia defaulted, other funds were forced to sell, and Citadel could buy. It made 30.5% that year.
 
-The first lesson came in 1994. Bond markets fell, Wellington lost 4.3%, and investors pulled about a third of the capital. From 1 August 1998 investors had to accept long lock-ups (a period during which money cannot be withdrawn) or leave. Weeks later Russia defaulted and the hedge fund Long-Term Capital Management nearly failed. Other funds had to sell. Citadel, with its capital locked in, was a buyer. Wellington returned 30.5% that year (Institutional Investor 2001, above).
+> [!more] Six times he bought from a seller in a hurry, and three deals that went less well
+> ```figure
+> { "kind": "timeline", "title": "Buying when others must sell, 1998–2026", "events": [
+>   ["1998", "Long-Term Capital Management", "Buys bonds that other funds are dumping. The main fund makes 30.5%."],
+>   ["December 2001", "Enron", "Hires the failed company's energy traders. An energy team of 70 by 2005, with four meteorologists."],
+>   ["September 2006", "Amaranth", "Takes half of a natural gas book that had lost $4.6bn in a week. JPMorgan takes the rest."],
+>   ["July 2007", "Sowood", "Buys the credit portfolio of a $3bn fund that had fallen by half."],
+>   ["November 2007", "E*Trade", "Puts $2.55bn into an online broker hit by mortgage losses."],
+>   ["July 2026", "Situational Awareness", "Buys most of an AI fund's shares at a discount of more than 10%."] ],
+>   "source": "Fortune, April 2007 and December 2008; Institutional Investor, September 2001; Risk.net, 24 Nov 2026" }
+> ```
+>
+> **E*Trade** is the mixed one. Citadel bought the broker's mortgage securities for about $800m, took notes paying 12.5% and just under 20% of the shares. The shares then fell for years. The last were sold in March 2013 ([Fox Business](https://www.foxbusiness.com/markets/etrades-shares-fall-as-citadel-sells-all-27-4m-of-its-shares)). Press reports say the whole investment made money; that could not be confirmed.
+>
+> **An investment bank**, begun in 2008, was given up in August 2011, when about 25 bankers moved to Wells Fargo.
+>
+> **Melvin Capital.** On 25 January 2021 the hedge fund and its partners put $2bn into a fund that had sold GameStop short ([press release](https://prnewswire.com/news-releases/melvin-announces-2-75-billion-investment-from-citadel-and-point72--301214477.html)). Melvin closed in 2022. What Citadel finally got back is not public.
+>
+> **2022** was the best year in dollars. Commodities earned about $8bn, roughly half the profit, during the energy crisis in Europe ([Hedgeweek, December 2025](https://www.hedgeweek.com/citadel-set-for-lowest-annual-return-since-2018-amid-fall-in-gas-profits/)).
 
-## Where the edge came from
+## Investors who were locked in got everything back, and then much more
 
-Nearly all of the edge is structural. Griffin has said that even his best stock pickers are right about 54% of the time, and that the market maker wins on about 52% of its trades ([Stanford GSB, 16 July 2025](https://www.gsb.stanford.edu/insights/ken-griffin-investing-winning-why-hes-focused-future)). An advantage that small becomes a large return only when it is repeated across thousands of positions, hedged, and multiplied with borrowed money.
-
-| Edge | Evidence | Open to an individual? |
-|---|---|---|
-| Structure: many hedged books on one balance sheet, with leverage | Gross assets about 8.8 times capital in 2026 | No |
-| Structure: capital that cannot leave quickly | Lock-ups since 1998; charges of up to 16% for early withdrawal in 2008 | No |
-| Structure: costs paid by investors | The funds repay all of the firm's costs, including all pay | No |
-| Information: specialist research at scale | An energy team of 70 with four meteorologists by 2005; gas storage and transport today | No |
-| Speed and technology | The market maker handles about one in four US stock trades | No |
-| Behaviour: central control that cuts losers | A yearly risk budget for each manager; a unit cut in 2016, another closed in 2019 | Partly |
-| Behaviour: spare capacity to buy from forced sellers | 1998, 2006, 2007, 2026 | Partly |
-| Era | Convertible bonds in the 1990s, when few priced them by model | No |
-
-Sources: Form ADV and brochure, linked above; Institutional Investor 2001; Bloomberg Markets 2005; [Risk.net, 26 Jan 2023](https://www.risk.net/awards/7955800/hedge-fund-of-the-year-citadel); [Fortune, 8 Dec 2008](https://web.archive.org/web/20100314111249/http://money.cnn.com/2008/12/08/news/companies/citadel_vickers.boyd.fortune/index.htm); [Fortune, 31 Mar 2026](https://fortune.com/2026/03/31/ken-griffin-citadel-securities-hedge-fund-miami-wall-street-trump-republican-politics/).
-
-The contrast with [Stan Druckenmiller](/research/stan-druckenmiller) is the sharpest in this series. Druckenmiller put most of his risk into a few large directional bets and trusted his own judgement. Griffin removed market direction from most of his books and spread the risk over hundreds of people. [Ray Dalio](/research/ray-dalio) also built a system, but one run from a single set of written rules.
-
-## The process
-
-Griffin is a builder of a firm more than a trader of a book. The process worth studying is how the firm is organised.
+A loss of 55% needs a gain of 122% to repair. Draw what came next.
 
 ```figure
-{
- "kind": "flow",
- "title": "How a dollar moves through Citadel",
- "note": "Ideas come from the bottom. Risk limits, financing and the decision to cut come from the centre.",
- "steps": [
-  ["Investors' capital comes in", "Locked up for long periods. Charges apply for leaving early."],
-  ["It is split among five strategies", "Equities, fixed income and macro, commodities, credit, quantitative."],
-  ["Teams run separate books", "A portfolio manager with a few analysts. Stock books hold longs and shorts in balance."],
-  ["A committee gives each manager a risk budget", "Set once a year as a permitted amount of price swing, down to single risk factors."],
-  ["The central risk group watches every book live", "Stress tests, liquidity limits, limits on crowded positions."],
-  ["Losing books are cut or closed", "Capital and people move to what is working."],
-  ["Costs are charged to the funds", "Then the firm takes its share of what is left above the old peak."],
-  ["Profits beyond what can be used are paid out", "About $32bn returned to investors from 2017 to January 2026."]
- ]
-}
+{ "kind": "draw", "title": "$100 in Citadel's main fund from the end of 2007", "sub": "Value at each year end, after costs and fees, from reported yearly returns. Log scale.",
+  "x": ["2007", "2008", "2009", "2010", "2011", "2012", "2013", "2014", "2015", "2016", "2017", "2018", "2019", "2020", "2021", "2022", "2023", "2024", "2025"],
+  "values": [100, 45, 72.9, 81, 97.5, 121.9, 145.4, 171.5, 196, 206, 232.8, 254, 303.3, 377.5, 476.7, 658.3, 759, 873.6, 962.7],
+  "known": 2, "unit": "$", "log": true, "min": 20, "max": 2000,
+  "prompt": "At the end of 2008 the $100 is worth $45 and may not be withdrawn. Draw the next seventeen years.",
+  "reveal": "You drew {guess}. The reported returns give **{truth}** at the end of 2025. The S&P 500 with dividends made $650 from the same start.",
+  "marks": [["2011", "Old peak passed in January 2012"], ["2022", "Best year in dollars"]],
+  "note": "A private fund publishes no audited returns. Each figure was reported by journalists from investors or their letters; the fold below names them.",
+  "source": "Institutional Investor, City AM, CNBC, Bloomberg, Risk.net; NYU Stern for the index" }
 ```
 
-### Teams
+Main-fund investors made 62% in 2009, 11% in 2010 and 20% in 2011. By the first days of 2012 most had their money back ([Institutional Investor, January 2012](https://inv.institutionalinvestor.com/article/2bsvor8h66t2whd1jskxs/portfolio/citadel-way-ahead-of-the-2011-pack)).
 
-The hedge fund has 3,284 employees, of whom 1,314 work in investment roles ([SEC Form ADV, 11 June 2026](https://reports.adviserinfo.sec.gov/reports/ADV/148826/PDF/148826.pdf)). They work in small teams, usually called pods (a portfolio manager plus a few analysts, running a separate book with its own profit and loss). A 2026 profile describes hundreds of teams of six to ten people across his two firms (Fortune 2026, above). A reliable count of the hedge fund's teams, or of the capital each manager runs, was not found.
+Since then there has been no losing year. The fund beat the index in only 8 of the 18 years from 2008 to 2025. It came out ahead because it hardly moves with the market: it made 38% in 2022, when the index lost 18%. From 2009 on, the yearly results of the two are practically unrelated.
 
-In stocks, each team covers one industry in depth. It owns the companies it expects to do better and sells short the ones it expects to do worse, in roughly equal amounts. The book is then market neutral (built so that a general rise or fall in the market has little effect on it). What remains is the difference between the good and the bad companies.
+This year follows the pattern. To the end of November 2026 the fund had gained 15.3%. In November itself, when crowded AI trades fell apart, it made 0.1% ([Hedgeweek, December 2026](https://hedgeweek.com/news/point72-millennium-and-citadel-post-gains-amid-november-market-selloff)).
 
-### Central risk control
+Two warnings belong beside this record. It is what survivors report about a survivor. And the recovery went to those who stayed, some of them because the gate gave them no choice.
 
-Risk is not left to the teams. A central unit, the Portfolio Construction and Risk Group, had more than 50 staff in 2023 and is led by the chief risk officer, Joanna Welsh. A committee she chairs gives every portfolio manager a yearly volatility allocation (a budget for how much the book's value may swing), down to single risk factors.
+> [!evidence] Every year since 2008, who reported it, and how far to trust it
+> ```figure
+> { "kind": "bar", "title": "Citadel's main fund against the S&P 500, 2008–2025", "sub": "Return per calendar year in percent. Fund after costs; index with dividends.", "unit": "%", "xName": "Year",
+>   "x": ["08", "09", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "20", "21", "22", "23", "24", "25"],
+>   "series": [{ "name": "Wellington", "values": [-55, 62, 11.1, 20.4, 25, 19.3, 18, 14.3, 5.1, 13, 9.1, 19.4, 24.5, 26.3, 38.1, 15.3, 15.1, 10.2] }, { "name": "S&P 500", "values": [-36.6, 25.9, 14.8, 2.1, 15.9, 32.2, 13.5, 1.4, 11.8, 21.6, -4.2, 31.2, 18.0, 28.5, -18.0, 26.1, 24.9, 17.8] }],
+>   "source": "As listed below; NYU Stern for the index" }
+> ```
+>
+> | Years | Fund | Reported by |
+> |---|---|---|
+> | 2008 | −55% (sister fund Kensington −54.95%) | [Institutional Investor, Aug 2009](https://www.institutionalinvestor.com/article/2btg43xi8sjmcrtft7uo0/premium/citadels-kensington-is-still-below-mark-despite-rebound) |
+> | 2009, 2012 | 62%, 25% | [City AM, Jan 2013](https://www.cityam.com/?p=622347); Kensington 61.84% in [2009](https://www.davemanuel.com/2010/01/14/citadel-sac-capital-help-lead-resurgent-hedge-fund-industry-higher-in-2009/) |
+> | 2010, 2011 | 11.11%, 20.4% | Institutional Investor, Jan 2012 (above) |
+> | 2013 | 19.25% | [Institutional Investor, Jan 2014](https://www.institutionalinvestor.com/article/2bsujaev5dmeh6j2ayr5s/portfolio/the-morning-brief-citadels-flagship-funds-add-19-percent-in-2013) |
+> | 2014–2016 | almost 18%, 14.3%, 5.1% | [CNBC, Jan 2015](https://www.cnbc.com/2015/01/12/citadel-beats-markets-with-big-year.html); [Institutional Investor, Jan 2017](https://www.institutionalinvestor.com/article/b18bk2145hpk69/citadel-posts-smallest-gain-in-years-in-tough-year-for-multistrats) (2015 and 2016 seen in extracts) |
+> | 2017–2019 | about 13%, 9.1%, 19.4% | [Bloomberg, Jan 2019](https://www.bloomberg.com/news/articles/2019-01-08/citadel-hedge-fund-said-to-gain-9-in-strong-multi-strategy-year) and [Jan 2020](https://www.bloomberg.com/news/articles/2020-01-08/griffin-s-citadel-beats-cohen-s-point72-with-19-gain-in-2019) (extracts) |
+> | 2020, 2021 | 24.47%, 26.26% | [Institutional Investor, Jan 2022](https://www.institutionalinvestor.com/article/2bstnox9764n3iw2d9w5c/premium/citadel-led-the-multistrategy-crowd-in-2021) |
+> | 2022, 2023 | about 38%, 15.3% | Risk.net 2023; [Bloomberg, Jan 2024](https://www.bloomberg.com/news/articles/2024-01-03/hedge-funds-millennium-eisler-close-out-2023-with-10-gains) |
+> | 2024, 2025 | 15.1%, 10.2% | [CNBC, Jan 2025](https://nbcchicago.com/news/business/money-report/ken-griffins-flagship-hedge-fund-at-citadel-climbs-15-1-in-2024/3636500); [Bloomberg, Jan 2026](https://www.bloomberg.com/news/articles/2026-01-02/citadel-s-flagship-hedge-fund-wellington-climbed-10-2-last-year) |
+>
+> **Yearly rates, computed.** From the end of 2007: 13.4% against 11.0% for the index. From the end of 2008: 19.7% against 14.7%. For 2017 and 2014 the inputs are rounded.
+>
+> **Earlier years.** 43% in 1991, 40% in 1992, −4.3% in 1994, 30.5% in 1998, 45.2% in 1999, 52.6% in 2000. Single figures for 1993, 1995 to 1997 and 2001 to 2003 were not found. The money was small: about $200m in 1994.
+>
+> **The headline number.** 19.5% a year after costs from 1990 to 2024, from the bond prospectus as reported. LCH Investments, a firm that invests in funds, estimates $90.4bn of gains for investors since the start, the most of any hedge fund ([Institutional Investor, January 2026](https://www.institutionalinvestor.com/article/chris-hohns-tci-tops-hedge-fund-gains-2025)). It is an estimate, and favours large and old firms.
+>
+> **Grade.** B for 1998 to 2000 and from 2008 on: several reliable outlets, investor documents, two cross-checks. C for the single years before. Nothing is A, because nothing is audited in public.
 
-On top of the budget sit firm-wide rules (Risk.net 2023, above):
+## His other firm asks one question of an order: is it safe to fill?
 
-- Stock books must be beta neutral. Beta is the part of a stock's movement that comes from the market as a whole.
-- A minimum share of each book's risk must come from the specific companies, not from broad themes.
-- Limits apply to concentration, to funding, and to how fast a book could be sold. Stocks must trade above a minimum daily volume.
-- In several businesses, the loss in a stress test may not exceed a set multiple of the book's normal swing.
-
-The magazine that reported these rules called the firm's attachment to stress tests "near obsessional". A stress test asks what a book would lose if a past crisis, or an invented one, happened tomorrow. The results for every book are shown live on a wall of screens ([Risk.net, 27 Nov 2018](https://www.risk.net/awards/6161776/buy-side-risk-manager-of-the-year-citadel)). Managers are also steered away from the stocks most widely held by other hedge funds ([Risk.net, 26 Nov 2024](https://www.risk.net/awards/7960368/hedge-fund-of-the-year-citadel)).
-
-> [!warn] What is not public about the loss limits
-> Multi-strategy funds are known for automatic rules: a book that falls by a set percentage has its capital cut, and a book that falls further is closed. Risk.net confirms that Citadel has drawdown limits (a drawdown is a fall from a peak in value) but gives no numbers. Figures that circulate online, such as capital halved after a 5% fall, describe a rival firm in an unsourced post. No reliable source for Citadel's thresholds was found.
-
-The effect is visible without the numbers. In February 2016, after early losses, more than a dozen people were cut from one stock unit and its head was replaced ([Fortune, 18 Feb 2016](https://fortune.com/2016/02/18/citadel-is-cutting-jobs/)). Another stock unit, Aptigon, was closed in 2019 according to Bloomberg reports (not verified in full).
-
-### Capital and payouts
-
-Citadel does not let the funds grow without limit. When profits exceed what the teams can put to work, the money goes back to investors: about $7bn after 2022, about $7bn after 2023 ([Fortune, 12 Dec 2023](https://fortune.com/2023/12/12/ken-griffins-citadel-return-7-billion-to-clients/)) and about $5bn after 2025 ([Tekedia citing CNBC, 23 Dec 2025](https://www.tekedia.com/citadel-to-return-5bn-in-2025-profits-to-investors-trimming-assets-to-67bn-amid-subdued-performance/)). The total since 2017 passed $32bn in January 2026 ([Institutional Investor, 19 Jan 2026](https://www.institutionalinvestor.com/article/chris-hohns-tci-tops-hedge-fund-gains-2025)). At the end of 2024 the payout was optional, and investors took out only about $300m ([Hedgeweek citing Bloomberg, 3 Jan 2025](https://www.hedgeweek.com/majority-of-citadel-investors-decline-offer-to-redeem-profits/)).
-
-### Fees
-
-Most hedge funds charge a yearly management fee and a share of profits. Citadel uses pass-through fees (the fund repays the manager's actual costs instead of a fixed percentage). The brochure states that the funds fully reimburse the firm's service companies, including the pay of all employees. The firm then takes a share of gains above the high-water mark (the previous peak value of an investor's holding) each 31 December (brochure, above).
-
-The costs are large. They ran above 3% of assets a year in 2001 and reached 8.75% in 2005 (Institutional Investor 2001 and Fortune 2007, above). A bond document from February 2025 gave a fuller picture for recent years.
+Citadel Securities was founded in 2002. It has no fund investors and needs no view on a company's future. It quotes a price to buy and a price to sell, and lives on what remains between them.
 
 ```figure
-{
- "kind": "hbar",
- "title": "Where the trading gains went, January 2021 to September 2024",
- "sub": "Citadel's three largest funds, billions of US dollars",
- "unit": "$bn",
- "rows": [
-  ["Gross trading gains", 56.8, "on $23.6bn at the start of 2021"],
-  ["Pass-through expenses", 17.0, "mostly employee pay"],
-  ["Management and performance fees", 7.5],
-  ["Left for investors", 30.0, "as reported"]
- ],
- "highlight": ["Left for investors"],
- "note": "About 43% of the gross gain went to costs and fees. Investors still roughly doubled their money in under four years. The parts do not add exactly to the total; the figures are as reported.",
- "source": "Bond prospectus of February 2025 as reported by Bloomberg, via Hedgeweek, 7 Feb 2025",
- "sourceUrl": "https://www.hedgeweek.com/citadel-prospectus-reveals-57bn-in-gains-from-largest-funds/"
-}
+{ "kind": "compare", "title": "Two firms that share a name and an owner", "cols": [
+  { "title": "Citadel", "tag": "the hedge fund", "items": ["Invests **other people's money**: pension funds, endowments, family offices, its own staff.", "$65bn of capital at the end of 2025; about $78bn in November 2026.", "Paid from trading profits, after costs.", "Holds positions for days to months, or less in some strategies.", "Griffin is chief executive and co-chief investment officer."] },
+  { "title": "Citadel Securities", "tag": "the market maker", "items": ["Trades with **its own capital**. No outside investors in a fund.", "Net trading revenue of $12.2bn in 2025, as reported from private accounts.", "Paid from the gap between buying and selling prices.", "Aims to hold a position for seconds to hours.", "Griffin founded it and owns most of it. Peng Zhao runs it."] } ],
+  "note": "The hedge fund's own filing lists the common ownership as a conflict of interest. It says the two keep information barriers and do not coordinate trading.",
+  "source": "Form ADV brochure, 31 March 2026; Bloomberg, 24 March 2026; Hedgeweek, November 2026; House testimony, 18 Feb 2021", "sourceUrl": "https://news.bgov.com/international-trade/citadel-securities-nets-record-12-billion-trading-haul-1" }
 ```
 
-### Leverage
+Small orders are the ones a market maker wants. A large fund that buys may go on buying, and the price moves away from whoever sold to it. A person buying twenty shares seldom knows something the market will learn in the next minute.
 
-The brochure says the underlying funds "generally invest on a highly leveraged basis" and sets no ceiling. The Form ADV gives a rough measure: $570.6bn of regulatory assets, which count everything the funds hold including positions bought with borrowed money, against $65.0bn of investors' capital.
+That is why wholesalers, as these firms are called, pay brokers to send them orders. The payment is called payment for order flow. Three questions on it are often answered wrongly.
 
 ```figure
-{
- "kind": "hbar",
- "title": "Investors' capital against the gross balance sheet",
- "sub": "Citadel Advisors LLC, billions of US dollars",
- "unit": "$bn",
- "rows": [
-  ["Investors' capital, 31 December 2025", 65.0, "brochure of 31 March 2026"],
-  ["Gross regulatory assets", 570.6, "Form ADV filed 11 June 2026"],
-  ["Of which one fixed income fund", 331.3, "Citadel Global Fixed Income Master Fund Ltd"]
- ],
- "highlight": ["Investors' capital, 31 December 2025"],
- "note": "The gross figure is about 8.8 times the capital. It measures the size of the balance sheet, not the risk: more than half sits in one fund that trades bonds and interest rates, where large offsetting positions are normal. It does show how much the firm depends on lenders.",
- "source": "SEC Form ADV Parts 1 and 2A, Citadel Advisors LLC, 2026",
- "sourceUrl": "https://adviserinfo.sec.gov/firm/summary/148826"
-}
+{ "kind": "check", "title": "Who fills it, what is improved, where the money is", "items": [
+  { "q": "A small investor buys 100 shares of a large US company at the market price, through a retail broker. Where is the order usually filled?", "options": ["On an exchange such as the NYSE or Nasdaq", "Inside a wholesaler such as Citadel Securities", "Against another customer of the same broker"], "answer": 1, "why": "Wholesalers filled more than 90% of the dollar value of such orders themselves in early 2022, in the SEC's own analysis of the orders brokers sent them." },
+  { "q": "The best quoted prices are $100.00 to sell and $100.06 to buy. The buyer gets $100.05. What happened?", "options": ["The order gained one cent and cost nothing", "It was one cent better than the quote and two cents worse than the middle", "The buyer was cheated of five cents"], "answer": 1, "why": "Price improvement is measured from the quoted price, here $100.06. The cost is measured from the middle, $100.03. Both numbers are true, and brokers prefer to print the first." },
+  { "q": "Citadel Securities paid Robinhood about $235m in the third quarter of 2026. How much of it was for options orders?", "min": 0, "max": 100, "step": 5, "unit": "%", "answer": 80, "why": "About $188m came from options and $47m from shares. The payment most people argue about is the smaller one." }
+ ], "source": "SEC release 34-96495, December 2022; Robinhood Rule 606 report, third quarter 2026", "sourceUrl": "https://cdn.robinhood.com/assets/robinhood/legal/RHS%20SEC%20Rule%20606%20and%20607%20Disclosure.pdf" }
 ```
 
-### People
+Citadel Securities is one of six or so firms that receive these orders. In the third quarter of 2026 it got between a quarter and a third of the share orders that Robinhood and Schwab passed on, and about 40% of Robinhood's options orders. Over the quarter it paid the two brokers about $409m ([Robinhood](https://cdn.robinhood.com/assets/robinhood/legal/RHS%20SEC%20Rule%20606%20and%20607%20Disclosure.pdf) and [Schwab](https://content.schwab.com/drupal_dependencies/psr/606/2026-Q3-Schwab-Quarterly-Report.pdf) routing reports).
 
-Griffin's stated method is to hire very able graduates, pay more than banks do, and give responsibility early (Stanford GSB 2025, above). For the 2026 summer programme the two firms received more than 115,900 applications and took about 350 interns, an acceptance rate the firm put at 0.36% ([Fortune, 11 June 2026](https://fortune.com/2026/06/11/115k-young-people-applied-citadel-internships-350-made-cut-acceptance-rate-0-36/)).
+## On $1,000 of a large US share, a Robinhood customer paid nine cents, and the broker got seven
 
-Analysts must wait at least 12 months before joining a rival, and better-paid staff up to two years ([Hedgeweek citing Bloomberg, 14 Aug 2026](https://www.hedgeweek.com/citadel-tightens-staff-restrictions-with-non-competes-of-up-to-two-years/)). Staff and partners held 18% of the main funds at the start of 2025 (prospectus report, above).
+Since August 2026 US brokers with more than 100,000 customers have had to publish, every month and share by share, how well orders were filled. Before that only market makers and exchanges did. The next figure was computed from those files for October: 38 million market orders at Robinhood and 47 million at Schwab.
 
-### The other business: Citadel Securities
-
-Griffin and his partners founded the market maker in 2002.
-
-> [!define] Payment for order flow
-> When a customer of a retail broker sends an order to buy 100 shares "at market", the broker usually does not send it to a stock exchange. It sends it to a wholesaler such as Citadel Securities, which fills the order itself at or slightly better than the best quoted price. The wholesaler pays the broker a small fee for the order. That fee is payment for order flow. Retail orders are worth paying for because they are small and, on average, carry no information about the next few seconds, so the wholesaler can earn the bid-ask spread (the gap between the best buying and selling prices) at low risk.
-
-Forbes and Fortune both describe the firm as handling about one in four US stock trades. In 2021 its own website said it executed nearly half of US retail volume, as the chair of the SEC noted ([SEC, 9 June 2021](https://www.sec.gov/news/speech/gensler-global-exchange-fintech-2021-06-09)). It has since moved into government bonds, interest-rate swaps and corporate bonds.
+The orders went to several wholesalers, so the figure shows the trade as a whole and not Citadel Securities alone.
 
 ```figure
-{
- "kind": "bar",
- "title": "Citadel Securities: net trading revenue by year",
- "sub": "Billions of US dollars, as reported by the press from private results",
- "unit": "$bn",
- "x": ["2020", "2021", "2022", "2023", "2024", "2025"],
- "xName": "Year",
- "series": [
-  {"name": "Net trading revenue", "values": [6.7, 7.0, 7.5, 6.3, 9.7, 12.2]}
- ],
- "note": "The market maker is a private company and publishes no accounts. The 2021 figure could not be confirmed in an opened source. The 2023 figure is derived from the report that 2024 was 55% higher. In 2024 profit after tax was reported at $4.2bn.",
- "source": "Bloomberg, 22 Jan 2021, 10 Mar 2025 (via Hedgeweek) and 24 Mar 2026; Wikipedia for 2022"
-}
+{ "kind": "custom", "module": "ken-griffin-order", "title": "Follow one market order", "sub": "Average costs in October 2026. Choose the kind of share, the broker and the size of the order.", "height": 600,
+  "alt": "An order for $1,000 of an S&P 500 share at Robinhood. Half the quoted gap is 29.1 cents. The customer gets 20.3 cents back and pays 8.8 cents. Of that, 7.2 cents go to the broker, 1.2 cents are lost as the price moves, and 0.4 cents are left for the wholesaler.",
+  "data": { "groups": ["S&P 500", "Mid-size", "Small", "Outside the indices", "ETFs"], "b": [
+    { "name": "Robinhood", "d": [[29.1, 8.8, 1.2, 7.2], [80.7, 28.0, 9.6, 19.9], [121.6, 45.7, 12.3, 30.0], [87.8, 50.2, 22.7, 21.7], [45.0, 20.0, 4.4, 11.1]] },
+    { "name": "Schwab", "d": [[32.0, 1.3, 1.7, 0.6], [57.2, 13.6, 13.4, 5.8], [111.3, 27.5, 19.6, 7.4], [76.2, 29.6, 26.6, 9.7], [22.9, 10.7, 7.3, 3.2]] } ] },
+  "table": { "head": ["Cents per $1,000", "Half the gap", "Customer paid", "Price moved", "To the broker", "Left"], "rows": [
+    ["Robinhood, S&P 500", 29.1, 8.8, 1.2, 7.2, 0.4], ["Robinhood, mid-size", 80.7, 28.0, 9.6, 19.9, -1.5], ["Robinhood, small", 121.6, 45.7, 12.3, 30.0, 3.4], ["Robinhood, outside the indices", 87.8, 50.2, 22.7, 21.7, 5.8], ["Robinhood, ETFs", 45.0, 20.0, 4.4, 11.1, 4.5],
+    ["Schwab, S&P 500", 32.0, 1.3, 1.7, 0.6, -1.0], ["Schwab, mid-size", 57.2, 13.6, 13.4, 5.8, -5.6], ["Schwab, small", 111.3, 27.5, 19.6, 7.4, 0.5], ["Schwab, outside the indices", 76.2, 29.6, 26.6, 9.7, -6.7], ["Schwab, ETFs", 22.9, 10.7, 7.3, 3.2, 0.2]] },
+  "note": "The payment to the broker is computed from the rate each broker states for the third quarter of 2026. Mid-size and small are the S&P 400 and S&P 600. Orders of $200,000 and more are left out.",
+  "source": "Rule 605 reports of Robinhood Securities and Charles Schwab, October 2026; Rule 606 reports, third quarter 2026", "sourceUrl": "https://public.s3.com/rule605/hood/" }
 ```
 
-Sources: [Bloomberg, 22 Jan 2021](https://www.bloomberg.com/news/articles/2021-01-22/citadel-securities-reaps-record-6-7-billion-year-on-volatility); [Hedgeweek citing Bloomberg, 10 Mar 2025](https://hedgeweek.com/news/griffins-citadel-securities-reports-record-9-7bn-trading-revenue); Bloomberg, 24 Mar 2026, above. Secondary reports put the second quarter of 2026 alone at $7.3bn (not verified). In January 2022 Sequoia and Paradigm bought a $1.15bn stake that valued the company at about $22bn ([Wikipedia](https://en.wikipedia.org/wiki/Citadel_Securities)). In November 2024 Griffin ruled out a stock market listing for the foreseeable future ([Bloomberg, 21 Nov 2024](https://www.bloomberg.com/news/articles/2024-11-21/griffin-rules-out-citadel-securities-ipo-in-foreseeable-future)).
+In large companies at Robinhood, the customer pays 8.8 cents per $1,000 and the broker receives about 7.2 of them. After one minute almost nothing is left for the wholesalers. This is one month's average over all of them. It leaves out their running costs, and whatever they earn by holding on for longer.
 
-## Risk and drawdowns
+So the popular picture of a market maker taking a fat slice from each small order does not fit large US shares. The average Robinhood order in them was $4,434 and cost 39 cents. At Robinhood more is left for the wholesalers in small companies, in companies outside the indices and in ETFs. At Schwab, by this measure, the wholesalers end the minute close to zero or behind.
 
-The stated rules are to size positions before the trade, to avoid concentration of any kind, and to plan for extreme events (Risk.net 2024, above). The record has two losing calendar years: a small one in 1994, and 2008, which nearly ended the firm.
+> [!evidence] How the cents were computed, and what the method cannot see
+> **The files.** Since the change to Rule 605 took effect on 1 August 2026, each large broker and market maker reports every share, order size and order type ([FINRA notice](https://www.finra.org/rules-guidance/notices/information-notice-20260617)). Used here: Robinhood Securities, Schwab, Virtu, G1 and Jane Street for October 2026. Shares were sorted with the holdings of three index funds (S&P 500, 400, 600) and Nasdaq's symbol list. "Outside the indices" means other listed companies, without foreign depositary shares, warrants, units and preferred shares.
+>
+> **The measure.** The effective spread is twice the distance between the fill and the middle of the best bid and offer when the order arrived. One order pays half of it. Averages are weighted by dollars. The price after one minute comes from the same reports. The rule covers ordinary orders. Orders with special instructions are left out, and so are "not held" orders, where the broker may choose the time and the price. A trader who chooses the exchange or works with limit orders may pay something else.
+>
+> **The payment.** Robinhood states 12.35% of the quoted spread in regular hours, the same for every wholesaler. Schwab received about 0.13 cents a share for market orders in S&P 500 shares and 0.11 cents in others. The rates are for the third quarter; the fills are from October. Robinhood also reports what it received per share in that quarter. That rate would make the payment about 8.5 cents per $1,000 instead of 7.2, and leave the wholesalers about one cent behind after a minute. Either way they are close to zero.
+>
+> **Citadel Securities' own file is missing.** Its site refuses automated reading, so its report was not opened. Anyone can download it by hand from the [link FINRA lists](https://www.finra.org/filing-reporting/regulation-nms/sec-rule-605-reports/cdrg-citadel-securities-llc). Three rivals that publish theirs openly paid out, in S&P 500 shares, fills costing the customer 4.1 (G1), 5.4 (Virtu) and 7.3 cents (Jane Street) per $1,000.
+>
+> **Not visible.** The time of day, whether the share was already running, and the identity of the wholesaler behind each fill at a broker.
 
-### 2008
+> [!more] How large the market maker has become
+> Fortune describes the firm as handling one in four share trades in the US, and as the leader in small investors' orders ([March 2026](https://fortune.com/2026/03/31/ken-griffin-citadel-securities-hedge-fund-miami-wall-street-trump-republican-politics/)). In 2008 Griffin told Congress that Citadel accounted for nearly 10% of the daily volume in US shares and about 30% of the trades in share options.
+>
+> **Revenue.** Net trading revenue was reported at $6.7bn for 2020, $9.7bn for 2024 and $12.2bn for 2025. The company is private and publishes no accounts ([Bloomberg, January 2021](https://www.bloomberg.com/news/articles/2021-01-22/citadel-securities-reaps-record-6-7-billion-year-on-volatility); [Hedgeweek, March 2025](https://hedgeweek.com/news/griffins-citadel-securities-reports-record-9-7bn-trading-revenue)). In January 2022 two outside investors, Sequoia and Paradigm, bought a stake for $1.15bn ([Wikipedia](https://en.wikipedia.org/wiki/Citadel_Securities)).
 
-The account below follows Fortune's reporting from December 2008, which had Griffin's cooperation.
+> [!evidence] Would small investors do better without the wholesalers? Two estimates that disagree
+> **The SEC, December 2022.** Order-by-order auctions would have saved small investors about 1.08 cents per $100, or $1.5bn a year, on data from early 2022. About half the shares that wholesalers filled themselves were filled at a price worse than the middle. The [proposal](https://www.sec.gov/files/rules/proposed/2022/34-96495.pdf) was withdrawn with 13 others on 12 June 2025 ([LexBlog](https://www.lexblog.com/2025/06/16/sec-formally-withdraws-various-proposed-rules/)).
+>
+> **Three academics, the same year.** Compared with exchanges, wholesalers save small investors close to $1bn a month, because the improvement on the quote outweighs the exchanges' lower charge for immediacy ([Dyhrberg, Shkilko and Werner](https://ideas.repec.org/p/ecl/ohidic/2022-14.html)).
+>
+> The two answer different questions: the first compares wholesalers with an auction that did not exist, the second with exchanges as they are.
+>
+> **The critic with the best title.** Gary Gensler, then chair of the SEC, said in June 2021 that concentration "can deter healthy competition and limit innovation" ([speech](https://www.sec.gov/news/speech/gensler-global-exchange-fintech-2021-06-09)). Griffin's answer is that the practice is old, disclosed and regulated, and a main reason why small investors trade without commission ([testimony, February 2021](https://democrats-financialservices.house.gov/uploadedfiles/hhrg-117-ba00-wstate-griffink-20210218.pdf)).
+
+## In October the same kind of order cost six times as much at one broker as at another
+
+Because brokers now report too, they can be compared for the first time from their own monthly files.
 
 ```figure
-{
- "kind": "timeline",
- "title": "Citadel in 2008",
- "note": "The positions were hedged. The financing was not secure. Once lenders pulled back, hedged positions had to be sold at a loss.",
- "events": [
-  ["March", "Bear Stearns is rescued", "Citadel buys bank and finance assets it thinks are cheap."],
-  ["Summer", "Builds a large convertible bond position", "Prices look very low."],
-  ["15 September", "Lehman Brothers fails", "Griffin later says the day itself felt manageable."],
-  ["17 September", "News of a ban on short selling financial stocks", "Convertible arbitrage needs short sales. Griffin phones the head of the SEC."],
-  ["Late September", "Lenders stop financing positions", "Bonds and their hedges move apart. The funds end the month down 20%."],
-  ["Mid-October", "Rumours that Citadel will fail", "Insurance against default on its bonds costs more than Lehman's did. The Fed asks banks about their exposure."],
-  ["24 October", "A public conference call", "More than 1,000 people dial in. It starts 25 minutes late and lasts 12 minutes. Funds are down about 35%."],
-  ["13 November", "Griffin testifies to Congress"],
-  ["12 December", "Withdrawals are suspended", "Investors had asked for about $1.2bn, by press reports of the letter (not verified)."],
-  ["31 December", "The two main funds end the year down about 55%"]
- ],
- "source": "Fortune, 8 Dec 2008; Institutional Investor, 26 Aug 2009",
- "sourceUrl": "https://web.archive.org/web/20100314111249/http://money.cnn.com/2008/12/08/news/companies/citadel_vickers.boyd.fortune/index.htm"
-}
+{ "kind": "hbar", "title": "What a market order in an S&P 500 share cost, by broker", "sub": "Average distance from the middle price, cents per $1,000, October 2026. Below zero means better than the middle.", "unit": "¢", "dp": 1,
+  "rows": [["SoFi", 16.2], ["Webull", 11.6], ["Robinhood", 8.7], ["Morgan Stanley", 6.3], ["Schwab", 1.3], ["Vanguard", 0.5], ["Fidelity", -0.8]],
+  "highlight": ["Robinhood", "Schwab"], "note": "From each broker's own summary, orders under $200,000. Customers, order sizes and hours differ, so this is not a clean ranking. In September Robinhood stood at 8.3 and Schwab at 0.8.", "source": "Rule 605 summary reports, October 2026", "sourceUrl": "https://public.s3.com/rule605/" }
 ```
 
-**The ideas were not the main problem.** Convertible bonds accounted for about a quarter of the losses. Corporate bonds hedged with credit default swaps (contracts that pay out if a borrower defaults) lost money because the bonds and their hedges stopped moving together. The positions were financed with borrowed money, and after Lehman the lenders withdrew.
+The choice of shares and the size of the orders explain almost none of the gap between the two in bold. For the same company, the same order size and the same kind of lot, Robinhood's customers paid **8.8 cents** and Schwab's **1.5 cents**. Schwab's fills were cheaper in 498 of 503 companies. In ETFs the two were nearly level. This is one month of averages. The files do not show the time of day, and they say nothing about a broker's other costs.
 
-**Leverage figures differ by source.** A rumour in October 2008 put borrowing at 13 times capital. The firm said four times (Fortune 2008, above). A later profile said seven times (Chicago Magazine, 2011, as cited by [Wikipedia](https://en.wikipedia.org/wiki/Citadel_LLC); not verified). The numbers may count different things.
+Robinhood's answer is that such numbers cannot be compared directly, because each broker's orders carry a different risk for whoever fills them ([policy brief, September 2026](https://robinhood.com/us/en/policy/blog/rule-605-and-the-limits-of-efficacy/)). The files show no sign of riskier orders in the first five minutes: by then prices had moved against the wholesalers by 1.5 cents at Robinhood and 1.8 at Schwab. A longer horizon might show something else.
 
-**Cash and lock-ups kept the firm alive.** On the 24 October call Griffin and his chief operating officer said 30% of capital was in cash and an $8bn credit line was unused. Margin calls (demands from lenders for more cash against positions) were met. Investors were tied in by two-year lock-ups and by charges of up to 16% for leaving early. In December the firm suspended withdrawals from both main funds for about ten months (Chicago Tribune, 13 Dec 2008, as cited by Wikipedia, above).
+Payment is the tempting explanation. Robinhood takes a share of the spread, about 7 cents per $1,000 here, and Schwab a small fixed sum per share, under 1 cent. The best study warns against a simple verdict. Five academics sent 85,000 identical orders through several brokers at once. Prices differed widely, and payment for order flow did not explain why ([Journal of Finance, 2025](https://ideas.repec.org/a/bla/jfinan/v80y2025i5p2507-2541.html)).
 
-The often-repeated detail that television vans waited outside the office could not be traced to a source and is not used here. What Griffin has said on the record is enough. In May 2026 he called it "a near-death experience" and described a morning when he was not sure the firm would still exist that evening ([Stanford Leadership Forum, 5 May 2026](https://singjupost.com/?p=61476)).
+Keep the size in view. On a $10,000 purchase the gap between the two brokers is about 70 cents.
+
+> [!evidence] Three more checks: smaller companies, sampling error, and a broker that changed its mind
+> **Smaller companies, matched in the same way.** Paid per $1,000 at Robinhood and at Schwab: mid-size 30 against 13 cents, small 46 against 26, outside the indices 43 against 29, ETFs 15.8 against 14.8.
+>
+> **Chance.** With the companies resampled 1,000 times, the gap in S&P 500 shares is 7.3 cents with a range of 5.8 to 9.3. For ETFs it is 1.0 with a range from zero to 2.0: no clear difference. One month, two brokers.
+>
+> **Fidelity** refused payment for share orders for years. Its [report for the second quarter of 2026](https://cdn.finra.org/606/2026/7784_606_NMS_2026_Q2_V1.pdf) shows that it now takes up to 0.08 cents a share. Its average fill in October was still slightly better than the middle price. [Vanguard](https://cdn.finra.org/606/2026/7452_606_NMS_2026_Q3_VGRD_V1.pdf) says that it takes none.
+
+## A stop order is the dear one, because it trades while the price is running
+
+A [stop](def:stop) order waits until the price reaches a chosen level and then becomes a market order. It trades at a bad moment by design: the price is already moving, and others are reacting too. The new reports are the first of their kind to count such orders separately.
+
+At Robinhood a stop order in an S&P 500 share cost 50 cents per $1,000, against 9 for an ordinary market order. At Schwab it was 30 cents against 1. In companies outside the indices it was $1.32 and $1.08. About half of the shares were sold or bought beyond the best quote that stood when the stop was set off.
+
+These averages lean on a few very busy shares such as NVIDIA, Micron, Intel and Tesla. In the middle company of the index a stop cost about **65 cents** at both brokers. All of this is one month, and the reports do not separate stops that sell from stops that buy.
+
+Little of the cost stays with the firm that fills the order. Five minutes later the middle price of the large companies had moved, on average, to within 3 cents per $1,000 of the fill. Most of the cost is the move that set off the stop, still running.
+
+**How to read the number.** It starts from the middle price at the moment the stop is set off. If the price has jumped past the stop level by then, overnight or on news, that loss comes on top. Stop-limit orders, which can stay unfilled, are not included.
+
+The number also applies to the way in. A breakout trader who enters with a buy stop pays it twice when the trade fails.
+
+For a day trader the useful unit is [R](def:r), the amount risked. A tight stop makes the same cents weigh more.
 
 ```figure
-{
- "kind": "line",
- "title": "$100 in Citadel's main funds from the end of 2007",
- "sub": "Value at each year end, and on 17 January 2012 when the old peak was passed",
- "unit": "$",
- "x": ["2007", "2008", "2009", "2010", "2011", "Jan 12"],
- "xName": "End of",
- "series": [
-  {"name": "Citadel main funds", "values": [100, 45, 72.9, 81.0, 97.2, 100]},
-  {"name": "S&P 500 with dividends", "values": [100, 63.4, 79.9, 91.7, 93.7, null], "dash": true}
- ],
- "marks": [["2008", "Withdrawals suspended"]],
- "note": "A 55% loss needs a 122% gain to recover. It took four years and seventeen days. Built from reported yearly returns of −55%, +62%, +11.1% and about +20%. The last point is set at 100 because the funds were reported to have passed their old peak on that day; the rounded yearly figures alone give 97. The 2009 and 2010 figures come from secondary citations.",
- "source": "Institutional Investor, 26 Aug 2009; Reuters, Jan 2012; Wikipedia citing Chicago Magazine; NYU Stern for the index"
-}
+{ "kind": "custom", "module": "ken-griffin-stop", "title": "What the fills take from a trade", "sub": "Choose the way in. A stop order takes the trade out if it fails, a limit order at the target if it works. Average costs in October 2026.", "height": 460,
+  "alt": "With a stop 1% away and a target of 2R in S&P 500 shares at Robinhood, a losing trade costs 1.06R and a winning trade brings 1.99R. The trader needs 34.7% winners to break even instead of 33.3%.",
+  "data": { "groups": ["S&P 500", "Mid-size", "Small", "Outside the indices", "ETFs"], "b": [
+    { "name": "Robinhood", "d": [[0.0088, 0.0497], [0.0280, 0.1131], [0.0457, 0.1504], [0.0502, 0.1317], [0.0200, 0.0387]] },
+    { "name": "Schwab", "d": [[0.0013, 0.0299], [0.0136, 0.1222], [0.0275, 0.1850], [0.0296, 0.1084], [0.0107, 0.0293]] } ] },
+  "table": { "head": ["Cost in percent of the order", "Market order in", "Stop order out"], "rows": [["Robinhood, S&P 500", "0.009", "0.050"], ["Robinhood, mid-size", "0.028", "0.113"], ["Robinhood, small", "0.046", "0.150"], ["Robinhood, outside the indices", "0.050", "0.132"], ["Robinhood, ETFs", "0.020", "0.039"], ["Schwab, S&P 500", "0.001", "0.030"], ["Schwab, mid-size", "0.014", "0.122"], ["Schwab, small", "0.028", "0.185"], ["Schwab, outside the indices", "0.030", "0.108"], ["Schwab, ETFs", "0.011", "0.029"]] },
+  "note": "A calculator on average costs, not a record of trades. It assumes that the middle price stands at the stop level when the stop is set off. The averages cover the whole day; fills in the first minutes after the open are likely to be worse. The winning trade is assumed to be filled at its target without cost.",
+  "source": "Rule 605 reports of Robinhood Securities and Charles Schwab, October 2026", "sourceUrl": "https://public.s3.com/rule605/chas/" }
 ```
 
-Sources: [Institutional Investor, 26 Aug 2009](https://www.institutionalinvestor.com/article/2btg43xi8sjmcrtft7uo0/premium/citadels-kensington-is-still-below-mark-despite-rebound); [Reuters, Jan 2012](https://in.marketscreener.com/news/latest/Citadel-s-main-hedge-funds-clear-high-water-mark-13979477); [NYU Stern](https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/histretSP.html).
-
-### What changed afterwards
-
-Griffin's own summary, given in 2026, is about funding. Before 2008 large trading firms borrowed in the same markets as banks and assumed that in a crisis credit would become dearer. It stopped. Banks could turn to the central bank and other firms could not. His conclusion was that a firm that is not a bank must not fund itself as if it were one (Stanford Leadership Forum, above).
-
-In practice the firm closed side businesses, among them a $1bn fund that invested in other managers (Fortune 2008, above), and later built the central risk group described earlier. In the interview closest to the event he said: "With hindsight, of course, I would have been all in cash!"
-
-Drawdowns since then have been small. The main fund was down 6.5% by mid-February 2016 and ended that year up about 5% (Fortune 2016, above; [Institutional Investor, 13 Jan 2017](https://www.institutionalinvestor.com/article/b18bk2145hpk69/citadel-posts-smallest-gain-in-years-in-tough-year-for-multistrats), figure not verified). It fell 1.7% in February 2025, its largest monthly fall since May 2021, when several multi-strategy funds cut the same positions at once ([Hedgeweek citing Bloomberg, 13 Mar 2025](https://www.hedgeweek.com/multi-strats-troubled-by-trump-trade-war/)).
-
-## The record
-
-### The headline number
-
-Wellington is reported to have returned 19.5% a year, after all costs, from 1990 to the end of 2024. The figure comes from a bond prospectus that Citadel gave to lenders in February 2025 and that Bloomberg reported (Hedgeweek, 7 Feb 2025, above). The early years were far higher and on little capital: about 31% a year from 1991 to 2000 (Bloomberg Markets 2005, above).
-
-```figure
-{
- "kind": "bar",
- "title": "Wellington against the S&P 500: the years that can be sourced, 1991–2000",
- "sub": "Return per calendar year, percent. Index returns include dividends.",
- "unit": "%",
- "x": ["1991", "1992", "1994", "1998", "1999", "2000"],
- "xName": "Year",
- "series": [
-  {"name": "Wellington", "values": [43, 40, -4.3, 30.5, 45.2, 52.6]},
-  {"name": "S&P 500", "values": [30.2, 7.5, 1.3, 28.3, 20.9, -9.0]}
- ],
- "note": "Single-year figures for 1993 and 1995 to 1997 were not found. The fund was small: about $200m in 1994 and $2bn in 1998.",
- "source": "Institutional Investor, Sept 2001; Bloomberg Markets, 29 Apr 2005; NYU Stern (index)"
-}
-```
-
-### Year by year since 2008
-
-No public body audits these numbers. Each January, reporters at Reuters, Bloomberg, CNBC and Institutional Investor obtain the year's figure from investors or from people who have seen the fund's letters.
-
-```figure
-{
- "kind": "bar",
- "title": "Wellington against the S&P 500, 2008–2016",
- "sub": "Return per calendar year, percent, after costs",
- "unit": "%",
- "x": ["08", "09", "10", "11", "12", "13", "14", "15", "16"],
- "xName": "Year",
- "series": [
-  {"name": "Wellington", "values": [-55, 62, 11.1, 20, 25, 19.4, 18, 14.3, 5.1]},
-  {"name": "S&P 500", "values": [-36.6, 25.9, 14.8, 2.1, 15.9, 32.2, 13.5, 1.4, 11.8]}
- ],
- "note": "The fund lost more than the index in 2008 and then beat it in five of the next eight years. The figures for 2009 to 2013 rest on one outlet or on secondary citations and are less certain than the rest.",
- "source": "Institutional Investor, CNBC, Reuters and Insider Monkey, as listed in the table below; NYU Stern (index)"
-}
-```
-
-```figure
-{
- "kind": "bar",
- "title": "Wellington against the S&P 500, 2017–2025",
- "sub": "Return per calendar year, percent, after costs",
- "unit": "%",
- "x": ["17", "18", "19", "20", "21", "22", "23", "24", "25"],
- "xName": "Year",
- "series": [
-  {"name": "Wellington", "values": [13, 9.1, 19.4, 24.5, 26.3, 38.1, 15.3, 15.1, 10.2]},
-  {"name": "S&P 500", "values": [21.6, -4.2, 31.2, 18.0, 28.5, -18.0, 26.1, 24.9, 17.8]}
- ],
- "note": "The fund lagged the index in six of the nine years and still ended ahead, because it made money in the two years the index fell, 2018 and 2022. From 2020 to 2025 it compounded at about 21% a year against 15% for the index (computed from these figures).",
- "source": "Bloomberg, Institutional Investor, CNBC and Risk.net, as listed in the table below; NYU Stern (index)"
-}
-```
-
-| Years | Wellington | Source |
-|---|---|---|
-| 2008 | about −55% | Institutional Investor, Aug 2009 (sister fund Kensington −54.95%) |
-| 2009–2013 | +62%, +11.1%, about +20%, almost +25%, +19.4% | Wikipedia citing Chicago Magazine; Reuters; [Insider Monkey](https://www.insidermonkey.com/hedge-fund/citadel-investment-group/44) (not verified) |
-| 2014–2016 | almost +18%, +14.3%, +5.1% | [CNBC, 12 Jan 2015](https://www.cnbc.com/2015/01/12/citadel-beats-markets-with-big-year.html); Fortune 2016; Institutional Investor 2017 |
-| 2017–2019 | about +13%, +9.1%, +19.4% | [Bloomberg, 8 Jan 2019](https://www.bloomberg.com/news/articles/2019-01-08/citadel-hedge-fund-said-to-gain-9-in-strong-multi-strategy-year); [Bloomberg, 8 Jan 2020](https://www.bloomberg.com/news/articles/2020-01-08/griffin-s-citadel-beats-cohen-s-point72-with-19-gain-in-2019) |
-| 2020–2021 | +24.47%, +26.26% | [Institutional Investor, 6 Jan 2022](https://www.institutionalinvestor.com/article/2bstnox9764n3iw2d9w5c/premium/citadel-led-the-multistrategy-crowd-in-2021) |
-| 2022–2023 | about +38%, +15.3% | Risk.net 2023; [Bloomberg, 3 Jan 2024](https://www.bloomberg.com/news/articles/2024-01-03/hedge-funds-millennium-eisler-close-out-2023-with-10-gains) |
-| 2024–2025 | +15.1%, +10.2% | [CNBC, 2 Jan 2025](https://nbcchicago.com/news/business/money-report/ken-griffins-flagship-hedge-fund-at-citadel-climbs-15-1-in-2024/3636500); [Bloomberg, 2 Jan 2026](https://www.bloomberg.com/news/articles/2026-01-02/citadel-s-flagship-hedge-fund-wellington-climbed-10-2-last-year) |
-| 2026 to 31 October | +15.3% | [HedgeCo, 4 Nov 2026](https://hedgeco.net/news/?p=92490) |
-
-Two things stand out. The fund has had 17 positive years in a row since 2008. And it does not track the stock market: it made 9.1% in 2018 and about 38% in 2022, when the index lost 4.2% and 18.0%. Measured from the end of 2007, so that the 2008 loss is included, the fund compounded at about 13% a year to the end of 2025 (computed from the figures above).
-
-The firm runs smaller funds beside Wellington. In 2024 the Tactical Trading fund, which mixes stock picking with quantitative models, returned 22.3%, and the Global Fixed Income fund 9.7% (CNBC, 2 Jan 2025, above).
-
-### In dollars
-
-LCH Investments, a firm that invests in hedge funds, estimates each year how many dollars the largest managers have earned for investors after fees. Citadel has led that list since January 2023. Its 2022 gain, $16bn, was then the largest one-year figure LCH had recorded ([Fortune, 23 Jan 2023](https://fortune.com/2023/01/23/how-ken-griffins-citadel-beat-the-rest-of-the-hedge-fund-industry-and-soared-to-a-16-billion-return-in-2022/)).
-
-```figure
-{
- "kind": "hbar",
- "title": "Estimated net gains for investors since each firm began",
- "sub": "Billions of US dollars, to the end of 2025",
- "unit": "$bn",
- "rows": [
-  ["Citadel", 90.4, "since 1990; $7.4bn of it in 2025"],
-  ["D.E. Shaw", 79.9, "$12.7bn in 2025"],
-  ["Bridgewater", 79.1, "$15.6bn in 2025"],
-  ["TCI", 68.4, "$18.9bn in 2025, the largest one-year gain on the list"],
-  ["Elliott", 59.5, "$5.7bn in 2025"],
-  ["Soros Fund Management", 43.9, "closed to outside money in 2011"]
- ],
- "highlight": ["Citadel"],
- "note": "These are one investor's estimates, not audited figures. Dollar gains favour large and old firms. The list names only some of the top twenty.",
- "source": "LCH Investments survey as reported by Institutional Investor, 19 Jan 2026",
- "sourceUrl": "https://www.institutionalinvestor.com/article/chris-hohns-tci-tops-hedge-fund-gains-2025"
-}
-```
-
-> [!warn] Record confidence
-> - **Grade B** for 1998 to 2000 and for 2014 to 2025. Several reliable outlets report each year from investor documents, and two independent checks agree with them: the 19.5% in the bond prospectus and LCH's dollar estimates.
-> - **Grade C** for 2009 to 2013 and for single years before 1998, which rest on one outlet or on a later citation.
-> - **Nothing is grade A.** A private fund publishes no audited returns. The filings confirm the assets, the gross balance sheet, the staff and the fee structure. They do not show returns, positions, leverage by strategy or the loss limits.
-
-## Signature episodes
-
-### Buying from forced sellers
-
-The pattern that repeats most often in Griffin's career is buying a portfolio from someone who must sell.
-
-```figure
-{
- "kind": "timeline",
- "title": "Buying when others must sell, 1998–2026",
- "note": "Each purchase needed three things at once: spare capital, staff who could price the book within hours, and a seller with no time.",
- "events": [
-  ["1998", "Long-Term Capital Management", "With capital locked in from 1 August, Citadel buys bonds that other funds are dumping. Wellington +30.5%."],
-  ["December 2001", "Enron", "Hires the failed company's energy traders. An energy team of 70 by 2005."],
-  ["September 2006", "Amaranth", "Takes half of a natural gas book that had lost $4.6bn in a week. JPMorgan takes the rest."],
-  ["July 2007", "Sowood", "Buys the credit portfolio of a $3bn fund that had fallen by half."],
-  ["November 2007", "E*Trade", "Puts $2.55bn into an online broker hit by mortgage losses."],
-  ["January 2021", "Melvin Capital", "Citadel funds and partners put in $2bn during the GameStop squeeze."],
-  ["July 2026", "Situational Awareness", "Buys most of an AI-focused fund's stock book at a discount of about 10%."]
- ]
-}
-```
-
-**Amaranth, 2006.** Amaranth was a $9.5bn hedge fund that had bet on a rise in natural gas prices. Prices fell and it lost $4.6bn in one week. On 18 September Griffin negotiated with its chief operating officer, a former Citadel executive. His energy team priced the positions and Citadel took half of the book. Amaranth paid a cash fee to hand over the risk, put at about $1.5bn by one unnamed source (not verified). Citadel's funds gained about 30% in 2006, against 13% for the average hedge fund (Fortune 2007, above).
-
-**2022.** This was the best year in dollars. All five strategies made money. Commodities earned about $8bn, roughly half of the firm's profit, in a year of energy crisis in Europe ([Hedgeweek citing Bloomberg, 23 Dec 2025](https://www.hedgeweek.com/citadel-set-for-lowest-annual-return-since-2018-amid-fall-in-gas-profits/)). Commodities earned about $4bn in each of the next two years, driven by natural gas, and little in 2025 ([Fortune, 2 Dec 2024](https://fortune.com/2024/12/02/citadel-ken-griffin-commodities-4-billion-trading/)).
-
-**Situational Awareness, 2026.** A fund run by Leopold Aschenbrenner had made very large gains in companies tied to artificial intelligence, with leverage. When those stocks fell in July 2026 its lenders wanted more cash. On 30 July it sold most of its listed shares to Citadel in one trade, at a reported discount of about 10% ([Hedgeweek, 3 Aug 2026](https://www.hedgeweek.com/citadels-crisis-investing-playbook-back-in-focus-after-ai-hedge-fund-rescue/)). By 21 August Citadel had sold more than 80% of the risk in nearly 100 large trades worth over $4bn ([Bloomberg, 21 Aug 2026](https://news.bgov.com/new-york-brief/citadel-sold-more-than-80-of-situational-awareness-bets-1)). Wellington gained 6% in July (Reuters, above). The profit on the deal is not public.
-
-### The losses and failures
-
-**2008** is covered above.
-
-**E*Trade, 2007.** On 29 November 2007 Citadel provided $2.55bn to the online broker. It bought the broker's mortgage-linked securities for about $800m, a fraction of face value, took notes paying 12.5% and received just under 20% of the shares. The share price then fell for years. Citadel sold its last shares in March 2013 ([Fox Business, Mar 2013](https://www.foxbusiness.com/markets/etrades-shares-fall-as-citadel-sells-all-27-4m-of-its-shares)). Press reports say the whole investment made money (not verified). It also tied up capital ten months before the firm needed every dollar.
-
-**The investment bank, 2008 to 2011.** Griffin had spoken of building a rival to the large Wall Street banks and hired senior bankers in 2008. Two heads of the unit left within about a year each. In August 2011 about 25 bankers moved to Wells Fargo and the project ended ([Wells Fargo, 15 Aug 2011](https://www.businesswire.com/news/home/20110815005584/en/Wells-Fargo-Securities-Hires-Investment-Bankers-Citadel); not verified in full).
-
-**Melvin Capital, 2021.** Melvin was a hedge fund that had sold GameStop shares short. In January 2021 small investors, many organising online, drove the price up, and Melvin lost 53% in the month ([Wikipedia](https://en.wikipedia.org/wiki/Melvin_Capital)). On 25 January Citadel's funds and partners put in $2bn and Point72 put in $750m, for a share of Melvin's future revenue ([Melvin press release, 25 Jan 2021](https://prnewswire.com/news-releases/melvin-announces-2-75-billion-investment-from-citadel-and-point72--301214477.html)). This was the hedge fund acting, not the market maker. Citadel asked for about $500m back in August 2021 ([Bloomberg, 21 Aug 2021](https://www.bloomberg.com/news/articles/2021-08-21/citadel-to-redeem-about-500-million-from-melvin-capital-dj)). Melvin announced its closure on 18 May 2022. What Citadel finally recovered is not public.
-
-### GameStop: what was established
-
-On 28 January 2021 Robinhood and other brokers stopped customers from buying GameStop and several other shares. Citadel Securities was Robinhood's largest source of revenue, and Citadel had just financed Melvin. A claim spread that Griffin's firms had ordered the halt. A regulator and two courts have examined it.
-
-The SEC staff reported on 14 October 2021 ([SEC staff report](https://www.sec.gov/files/staff-report-equity-options-market-struction-conditions-early-2021.pdf)). Its main findings:
-
-- GameStop closed at a high of $347.51 on 27 January and touched $483.00 the next day. The number of accounts trading it rose from about 10,000 a day to nearly 900,000.
-- Short sellers buying back shares were a small part of the buying. In the staff's words, "it was the positive sentiment, not the buying-to-cover, that sustained" the rise.
-- On 27 January the clearing house (the body that stands between buyers and sellers until trades settle) demanded an extra $6.9bn from 36 member firms within the day. Brokers said this was why they restricted buying.
-- Citadel Securities handled nearly half of the GameStop volume that wholesalers filled in January.
-
-```figure
-{
- "kind": "hbar",
- "title": "GameStop shares filled in-house by Citadel Securities",
- "sub": "Dollar value per day, billions of US dollars",
- "unit": "$bn",
- "rows": [
-  ["Average day, December 2020", 0.037, "under $37m"],
-  ["27 January 2021", 4.2, "more than 100 times a normal day"],
-  ["29 January 2021", 2.2]
- ],
- "highlight": ["27 January 2021"],
- "note": "The market maker kept filling retail orders through the squeeze. Three wholesalers handled 88% of the volume filled off exchange.",
- "source": "SEC staff report, 14 October 2021, pages 37–38",
- "sourceUrl": "https://www.sec.gov/files/staff-report-equity-options-market-struction-conditions-early-2021.pdf"
-}
-```
-
-The report describes events. It does not find that any hedge fund or market maker asked for the halt, and it is not a ruling that clears anyone. It cites the sworn statements made to Congress on 18 February 2021, including Griffin's: "we had no role in Robinhood's decision" (testimony, above).
-
-Investors sued. On 17 November 2021 a federal judge in Florida dismissed the claim that Robinhood and Citadel Securities had conspired. She described the evidence as "a few vague and ambiguous emails between two firms" ([Reuters, 19 Nov 2021](https://www.amny.com/police-fire/courts/robinhood-others-win-dismissal-of-meme-stock-short-squeeze-lawsuit/)). An appeals court upheld the dismissal of the revised complaint in 2024 ([Eleventh Circuit, No. 22-11873](https://media.ca11.uscourts.gov/opinions/pub/files/202211873.pdf)). When the hashtag #KenGriffinLied spread in September 2021, Griffin said of Robinhood's chief executive: "Vlad and I have never texted, called, or met each other" ([Chief Investment Officer, 29 Sep 2021](https://www.ai-cio.com/?p=68144)).
-
-In short, the popular claim has been tested, and no regulator or court has found evidence for it.
-
-## Criticism and mistakes
-
-### The conflict of interest
-
-One person controls a hedge fund that bets on share prices and the firm that fills a large share of small investors' orders. The hedge fund's own filing lists this as a risk and says the two units keep information barriers and do not coordinate (brochure, above).
-
-The best-argued criticism came from Gary Gensler, then chair of the SEC, on 9 June 2021. Seven wholesalers handled most retail orders, he said, and one of them claimed nearly half. Brokers paid for orders also have a reason to encourage more trading. "Market concentration can deter healthy competition and limit innovation" (SEC speech, above). In December 2022 the SEC proposed sending retail orders to open auctions. The proposal was withdrawn with 13 others on 12 June 2025 ([LexBlog, 16 June 2025](https://www.lexblog.com/2025/06/16/sec-formally-withdraws-various-proposed-rules/)). Payment for order flow remains legal in the United States.
-
-Griffin's reply is that the practice is long-standing, disclosed and regulated, and is a main reason small investors can trade without commission (testimony, above).
-
-Robinhood's annual reports show the size of the relationship. Citadel Securities supplied 34% of Robinhood's revenue in 2020, 22% in 2021, 16% in 2022, 12% in 2023 and 2024, and 13% in 2025. On Robinhood's revenue of $958m in 2020 and $4,473m in 2025 that is about $326m and about $581m (computed). Sources: Robinhood Form 10-K for [2022](https://www.sec.gov/Archives/edgar/data/1783879/000178387923000045/hood-20221231.htm), [2023](https://www.sec.gov/Archives/edgar/data/1783879/000178387924000054/hood-20231231.htm) and [2025](https://www.sec.gov/Archives/edgar/data/1783879/000178387926000023/hood-20251231.htm).
-
-### The regulatory record
-
-The hedge fund's brochure reports no disciplinary history. The market maker has a list of settlements.
-
-| Date | Regulator | Amount | Finding |
-|---|---|---|---|
-| 13 Jan 2017 | SEC | $22.6m | From late 2007 to January 2010 it told brokers that retail orders would get the best price it saw. Two of its programs did not do that |
-| 20 Jan 2020 | China's securities regulator | 670m yuan, about $97m | Trading by an affiliate during the 2015 fall in Chinese shares |
-| 16 Jul 2020 | FINRA | $700,000 | A trading desk dealt for the firm's own account while holding back customers' orders in the same shares |
-| 22 Sep 2023 | SEC | $7m | A coding error labelled millions of orders wrongly as long or short sales over about five years |
-
-Sources: [SEC, 13 Jan 2017](https://www.sec.gov/news/pressrelease/2017-11.html); [Bloomberg, 20 Jan 2020](https://www.bloomberg.com/news/articles/2020-01-20/citadel-securities-agrees-to-97-million-settlement-in-china); [Bloomberg, 21 Jul 2020](https://www.bloomberg.com/news/articles/2020-07-21/citadel-securities-fined-by-finra-for-trading-ahead-of-clients); [SEC, 22 Sep 2023](https://www.sec.gov/news/press-release/2023-192). The firm neither admitted nor denied the SEC findings. The 2017 case is the most relevant to a retail trader, because it concerned the prices given to retail orders.
-
-Separately, a contractor at the US tax authority leaked Griffin's tax records. He sued in December 2022, and the case ended in June 2024 with a public apology from the agency ([CBS News, June 2024](https://www.cbsnews.com/news/irs-ken-griffin-apology-tax-return-leak)).
-
-### The cost to investors
-
-About 43% of gross gains went to costs and fees in 2021 to 2024 (figure above), and investors bear the cost of pay even in a poor year. The counter-evidence is the net result, and that investors declined to take money out when offered. No direct reply from Griffin on fees was found.
-
-### Risk to the system
-
-Regulators worry that multi-strategy funds borrow heavily and hold similar positions. The International Monetary Fund wrote in October 2026 that hedge funds held about 9% of US government bonds and that margin calls can turn them from suppliers of liquidity into amplifiers of stress ([IMF, 6 Oct 2026](https://www.imf.org/en/blogs/articles/2026/10/06/hedge-funds-improve-market-functioning-but-can-also-amplify-stress)). The governor of the Bank of England made a similar point in March 2025 (Hedgeweek, above). In 2023 the SEC raised the basis trade (buying government bonds with borrowed money against a sale of bond futures). Griffin answered that the agency was "searching for a problem", that the trade lowers the government's borrowing cost, and that regulators should look at the banks that lend ([Fortune, 8 Nov 2023](https://fortune.com/2023/11/08/ken-griffin-gary-gensler-citadel-hedge-fund-treasury-basis-trade-sec-chairman/)).
-
-His own 2008 is the strongest evidence for the critics. A hedged, diversified fund lost 55% because lenders withdrew.
-
-### The gate and the culture
-
-Investors could not withdraw for about ten months from December 2008. A gate (a suspension of withdrawals) protects the investors who stay and is allowed by the fund documents. It also shows that the lock-up is part of the product.
-
-On culture, a rival, Dan Loeb, called the firm a "gulag" in a 2005 email, and Fortune reported in 2007 that at least 15 senior managers had left in five years. In 2026 the complaint is the non-compete terms that now reach junior analysts (Hedgeweek, 14 Aug 2026, above).
-
-## Routine and mindset
-
-Little is documented about Griffin's day. Before 2008 he was at his desk by 7 am (Fortune 2008, above). He says he looks at the firm's profit and loss every day (Stanford GSB 2025, above). Former colleagues described a man who reads management books and wants only dense, technical conversations (Fortune 2007, above).
-
-His stated views:
-
-- **On being wrong.** He says he has been wrong millions of times and calls losses the cost of learning. The aim is a small edge applied often, not a high hit rate (Stanford GSB 2025).
-- **On conviction.** An investor should press an advantage and leave quickly when wrong. "We're here to win" (same interview).
-- **On emotion.** He relies on partners who challenge him when he is attached to a position.
-- **On 2008.** He had not imagined that the largest banks could all need rescue at once (Fortune 2008). The lesson he repeats is about funding, not about the trades.
-
-In public life he is a large donor. He pledged $3bn to Carnegie Mellon University on 30 September 2026, most of it for a campus in Miami ([Carnegie Mellon, Sept 2026](https://www.cmu.edu/news/stories/archives/2026/september/griffins-landmark-gift-will-shape-the-future-of-higher-education)), after more than $2bn of earlier gifts. He has given almost $250m to political candidates in a decade, mostly Republicans, and has called tariffs a regressive tax (Fortune 2026, above). He moved both firms from Chicago to Miami in 2022, and owns well-known paintings and expensive homes ([Wikipedia](https://en.wikipedia.org/wiki/Kenneth_C._Griffin)).
-
-## What carries over
-
-The returns cannot be copied. Some of the rules can be studied.
-
-### Investing (years)
-
-- **Leverage and forced selling do the damage, not volatility.** Citadel's hedged funds lost 55% in 2008 while the S&P 500 lost 36.6%. An investor who adds to index funds on a schedule, without borrowing, cannot be forced to sell in a pullback.
-- **Recovery arithmetic.** A 55% loss needed a 122% gain to repair. A 36.6% index loss needed 58%.
-
-### Swing trading (days to weeks)
-
-- **Separate the market's part from the stock's part.** Citadel's stock books must be market neutral, so a stock picker's result is the difference between longs and shorts. A swing trader who buys leading stocks on pullbacks and breakouts is deliberately taking market direction. The useful habit is to measure it.
-- **Crowding.** Citadel steers its managers away from the most widely held hedge fund names, which fall hardest when funds cut together, as in early 2016 and early 2025. The IMF found the most crowded stocks ten percentage points more volatile. Leading stocks are often crowded stocks.
-- **Stress the whole book, not one trade.** Every Citadel book has a limit on its loss in a bad scenario. The general counterpart is to ask what an account loses if every open position gaps against it at once, and to size margin borrowing so that a bad week cannot force a sale.
-- **Keeping gains.** The firm pays profits out of the funds once they exceed what the teams can use. The nearest equivalent for a trading account is withdrawing part of the profit after a strong run, so that the next drawdown is taken on a smaller base.
-
-### Day trading (minutes to hours)
-
-- **Who is on the other side.** A retail market order in a US stock is usually filled by a wholesaler, not on an exchange. In January 2021 about 80% of off-exchange GameStop trades were filled this way (SEC staff report, page 37). The wholesaler's income is the spread. The trader's cost is the spread plus any slippage.
-- **The open is the expensive time.** Spreads are generally widest and quotes thinnest in the first minutes of the session (the evidence is in the [quant primer](/research/quant-primer)). Strategies that enter on a break of the 5-minute opening range trade exactly then, often with market or stop orders.
-- **A win rate near 52% works only at very low cost.** The market maker has the cost base and the volume. An individual has neither, so the edge has to come from fewer trades with a larger payoff than loss, as in a fixed risk unit with a target of several units.
-- **Daily limits are the individual's version of a pod's loss limit.** A daily trade limit, a maximum daily loss and smaller size after a losing streak do what the central risk group does for a portfolio manager.
-
-### Seven questions
-
-| Question | What the record shows |
-|---|---|
-| Sizing up when right, cutting when wrong | At the level of books, not single trades. Each manager gets a yearly risk budget; managers who lose have capital cut or leave. Adding on strength or on pullbacks: not found |
-| After a string of losses | Loss limits exist for every book; the thresholds are not public. In September 2008 the instruction was to sell the weak positions and keep the best |
-| Keeping gains | Books are hedged, and profits are paid out of the funds in most years |
-| Market-wide filter | None for direction. The filters are liquidity and funding: stress tests, minimum trading volume, limits on crowded names |
-| Separate books by horizon | Yes, by team and by company: quantitative, stock picking, macro, commodities, and a separate market maker. E*Trade, held from 2007 to 2013, is the nearest case of a rescue deal becoming a long holding |
-| Record-keeping | A live risk centre showing every book's exposure and stress loss. A personal journal was not found |
-| Preparation against execution | No ratio found. Only 1,314 of 3,284 staff are in investment roles |
-
-> [!test] Hypotheses worth checking
-> - In a day trader's log, market-order entries in the first five minutes after the open have worse fills, measured against the price one minute later, than entries after the first fifteen minutes. If so, part of an opening range strategy's result is cost, not signal.
-> - For a swing trader, after subtracting the index's move over each holding period, the remaining return per trade is close to zero. If so, the results are mostly market direction.
-> - Across a trade history, the worst drawdowns come on days when several open positions fall together, not from single large losers. If so, a limit on total open risk matters more than the stop on any one trade.
-
-> [!take] What to take from it
-> - A small edge, repeated and controlled, built this record. A high hit rate did not: his best stock pickers are right about 54% of the time.
-> - Loss limits are set in advance and applied without debate.
-> - The 2008 loss came from financing, not from the ideas. Borrowed money turns a temporary loss into a permanent one.
-> - Cash in reserve is what allowed the best trades of his career.
-> - The party filling a retail market order is a professional whose income is the spread.
-
-## What cannot be copied
-
-- **The balance sheet.** About 8.8 dollars of gross positions for each dollar of capital, financed by the largest banks.
-- **The capital terms.** Investors who are locked in, who pay to leave early, and who can be gated.
-- **The fee structure.** $17bn of costs charged to three funds in under four years. This pays for the next two items.
-- **The people and data.** 1,314 investment staff, a risk group of more than 50, meteorologists, gas storage.
-- **The phone call.** Distressed funds and their banks ring Citadel first, because few others can price and absorb a multi-billion-dollar book in a day.
-- **The market maker.** Order flow bought from brokers and the systems to quote thousands of securities at once.
-
-The 19% a year depended on all six. The habits listed above depend on none of them.
-
-## What to learn first
-
-- **Multi-strategy fund and pod:** one fund, many small teams, each with its own book and loss limit.
-- **Market neutral:** a book built so the general market move cancels out.
-- **Leverage and margin call:** borrowed positions, and the lender's demand for more cash.
-- **Lock-up, gate and high-water mark:** limits on withdrawals, and the peak a fund must pass before it earns performance fees again.
-- **Market maker and payment for order flow:** the firm that quotes both sides, and the fee it pays brokers for orders.
-
-All of these are covered in the [quant primer](/research/quant-primer).
-
-## Sources
-
-All are linked where first used.
-
-- Primary: Citadel Advisors' [Form ADV](https://reports.adviserinfo.sec.gov/reports/ADV/148826/PDF/148826.pdf) of 11 June 2026 and its brochure of 31 March 2026; the [SEC staff report](https://www.sec.gov/files/staff-report-equity-options-market-struction-conditions-early-2021.pdf) of 14 October 2021; Griffin's [House testimony](https://democrats-financialservices.house.gov/uploadedfiles/hhrg-117-ba00-wstate-griffink-20210218.pdf) of 18 February 2021; the SEC orders of 2017 and 2023; the SEC chair's 2021 speech; Robinhood's annual reports; the Eleventh Circuit opinion; Griffin's talks at Stanford in July 2025 and May 2026.
-- Secondary: Institutional Investor's ["Boy Wonder"](https://www.institutionalinvestor.com/article/2btfmc4i914x7pya9zwg0/home/boy-wonder) (September 2001); Bloomberg Markets (29 April 2005), read through a repost; Fortune (April 2007 and December 2008), read through the Internet Archive; Risk.net's profiles of 2018, 2023 and 2024; the 2025 bond prospectus as reported by Bloomberg; the LCH Investments surveys; the yearly return reports.
-- Limits of this research: the returns for 2009 to 2013 rest on later citations. Chicago Magazine's 2011 profile, the usual source for them, was not opened. Citadel's own websites could not be read, so market-share figures come from the press, the SEC chair's speech and the SEC staff report.
-
-This is a study of how one person built and runs an investment firm. It is not advice.
+With a stop 1% away in a large company, fills take about 0.06R from a losing trade at Robinhood. With a stop half a percent away in a share outside the indices they take 0.36R, and a trader aiming at 2R needs 42 winners in 100 instead of 33. If the entry is a stop order too, fills take 0.53R and the trader needs 47.
+
+> [!evidence] What the stop figures include, and how sure they are
+> The SEC's release says that the effective spread of a stop market order is counted from the moment the stop is set off ([Federal Register, April 2024](https://www.federalregister.gov/documents/2024/04/15/2024-05556/disclosure-of-order-execution-information)). Half of it is the cost of one order. It holds half the quoted gap and any further movement until the fill, and it is measured from the middle price, never from the stop level itself. Only stops set off in regular hours count, and orders of $200,000 and more are left out.
+>
+> **Chance.** With the companies resampled 1,000 times, the S&P 500 figure lies between 43 and 59 cents at Robinhood and between 23 and 43 at Schwab. The fill against the middle price five minutes later: from 7 cents better to 9 cents worse at Robinhood, from 9 better to 4 worse at Schwab.
+>
+> **The middle company.** Half of the companies in the index cost less than 66 cents at Robinhood and 64 at Schwab, half cost more. A quarter cost more than $1.13 at either broker. So the gap between the two averages, 50 against 30, comes from the busiest shares and says little about a typical one.
+> The number of orders is large: about 206,000 at Robinhood and 372,000 at Schwab in S&P 500 shares alone. Both brokers were also compared on the same shares and sizes. In S&P 500 stops, Schwab was 15 cents cheaper per $1,000; in ETFs it was 11 cents dearer; in small companies the difference is within chance.
+>
+> Virtu's report shows stop costs several times higher than all others, with 98% of shares beyond the quote. It appears to be measured from another moment and was left out.
+>
+> **Not answered here.** Whether a wholesaler can see waiting stop orders, and what stops cost in the first five minutes. The files do not show it.
+
+## What his firms settled, what was never established, and what is before a court now
+
+**Settled.** From late 2007 to January 2010 Citadel Securities told brokers that small orders would get the best price it saw. Two of its programs did not do that. It paid **$22.6m** in January 2017 and neither admitted nor denied the findings ([SEC](https://www.sec.gov/news/pressrelease/2017-11.html)). No other case touches the subject of this page so closely.
+
+**Claimed, and not established.** On 28 January 2021 Robinhood and other brokers stopped customers from buying GameStop. The belief spread that Griffin had ordered it: three days earlier his hedge fund had put money into a fund that was losing on GameStop, and his market maker was Robinhood's largest payer. The SEC's staff reported that brokers explained the halt with sudden cash demands from the clearing house, $6.9bn across the industry in one day ([staff report, October 2021](https://www.sec.gov/files/staff-report-equity-options-market-struction-conditions-early-2021.pdf)). The report describes; it does not formally clear anyone. Griffin denied any role before Congress. A federal court dismissed the investors' claim of a conspiracy before any trial, because the facts they alleged did not support it. An appeals court upheld that in 2024 ([Eleventh Circuit](https://media.ca11.uscourts.gov/opinions/pub/files/202211873.pdf)).
+
+**Open.** On 18 December 2026 the SEC decided to abolish the rule that, with exceptions, forbids filling an order at a price worse than one displayed on another exchange. The rule stays in force until 21 June 2027 ([Federal Register](https://www.federalregister.gov/documents/2026/12/23/2026-26206/the-trade-through-rule-and-locked-and-crossed-markets-provisions-of-regulation-nms)). Brokers will still owe their customers the best reasonable execution. Citadel Securities called the move a "reckless action". On 23 December it asked a federal appeals court to review the decision ([Bloomberg](https://news.bgov.com/securities-law/citadel-securities-challenges-sec-over-trade-through-rule-repeal)). No ruling has been made.
+
+Readers of the forums may be surprised to find the firm on that side.
+
+> [!evidence] The settlements, the GameStop facts, and the score against the SEC in court
+> **Settlements of Citadel Securities**, the market maker; the list may not be complete. The hedge fund's own brochure reports no disciplinary history.
+>
+> | Date | Regulator | Amount | Finding |
+> |---|---|---|---|
+> | 13 Jan 2017 | SEC | $22.6m | Retail orders did not always get the promised price, 2007 to 2010 |
+> | 10 Dec 2018 | SEC | $3.5m | Wrong data on almost 80 million trades sent to the regulator, mostly through coding errors ([SEC](https://www.sec.gov/newsroom/press-releases/2018-275)) |
+> | 20 Jan 2020 | China's securities regulator | 670m yuan, about $97m | Trading by an affiliate during the fall of 2015 ([Bloomberg](https://www.bloomberg.com/news/articles/2020-01-20/citadel-securities-agrees-to-97-million-settlement-in-china)) |
+> | 16 Jul 2020 | FINRA | $700,000 | Traded for its own account while holding back customers' orders in unlisted shares, 2012 to 2014 ([Bloomberg](https://www.bloomberg.com/news/articles/2020-07-21/citadel-securities-fined-by-finra-for-trading-ahead-of-clients)) |
+> | March 2021 | FINRA | $275,000 | Misreported trades in government bonds |
+> | 22 Sep 2023 | SEC | $7m | A coding error labelled millions of orders wrongly as long or short ([SEC](https://www.sec.gov/news/press-release/2023-192)) |
+> | October 2024 | FINRA | $1m | Late or wrong reports to the national audit trail of trades, 2020 to 2024 ([FX News Group](https://fxnewsgroup.com/forex-news/institutional/citadel-securities-to-pay-1m-fine-for-alleged-finra-rule-violations/)) |
+>
+> In 2018 the firm admitted the findings. In the SEC cases of 2017 and 2023 it neither admitted nor denied them.
+>
+> **A fine that is still fought over.** In January 2023 South Korea's regulator imposed 11.88bn won, about $9.7m, for disturbing the market with fast automatic trading. The firm rejected the finding and won in a lower court. The regulator has appealed ([Korea Times, April 2026](https://www.koreatimes.co.kr/economy/policy/20260429/financial-regulators-sanctions-tested-by-mounting-wave-of-courtroom-battles)).
+>
+> **GameStop, from the staff report.** The shares closed at a high of $347.51 on 27 January 2021 and touched $483 the next day. Buying by short sellers was a small part of the volume. Citadel Securities handled nearly half of the GameStop volume that wholesalers filled in January; on 27 January alone $4.2bn, against less than $37m on a normal day in December. The judge in Florida described the evidence of a conspiracy as "a few vague and ambiguous emails" ([Reuters, November 2021](https://www.amny.com/police-fire/courts/robinhood-others-win-dismissal-of-meme-stock-short-squeeze-lawsuit/)).
+>
+> **Against the SEC in court.** Lost in July 2022 over an order type of the exchange IEX ([D.C. Circuit](https://law.justia.com/cases/federal/appellate-courts/cadc/20-1424/20-1424-2022-07-29.html)). Won in July 2025, with a trade association, over who pays for the national audit trail of trades ([Eleventh Circuit](https://media.ca11.uscourts.gov/opinions/pub/files/202313396.pdf)). Lost in May 2026 over the options exchange of IEX ([Eleventh Circuit](https://media.ca11.uscourts.gov/opinions/pub/files/202513631.pdf)). Pending: the petition of December 2026.
+>
+> **He was a victim once.** A contractor of the tax authority leaked his tax records. He sued, and in June 2024 the case ended with a public apology from the agency ([CBS](https://www.cbsnews.com/news/irs-ken-griffin-apology-tax-return-leak)).
+
+> [!more] The case against the model: crowded funds, high costs, hard culture
+> **Risk to others.** Many funds like Citadel hold similar positions with borrowed money. The International Monetary Fund wrote in October 2026 that hedge funds hold about 9% of US government bonds and that margin calls can turn them into amplifiers of stress ([IMF](https://www.imf.org/en/blogs/articles/2026/10/06/hedge-funds-improve-market-functioning-but-can-also-amplify-stress)). In early 2025 several cut positions at once and Citadel's main fund fell 1.7% in February, its worst month since 2021 ([Hedgeweek](https://www.hedgeweek.com/multi-strats-troubled-by-trump-trade-war/)).
+>
+> **His reply.** When the SEC raised the trade in government bonds in 2023, he said it was "searching for a problem", that the trade makes government borrowing cheaper, and that regulators should look at the banks that lend ([Fortune](https://fortune.com/2023/11/08/ken-griffin-gary-gensler-citadel-hedge-fund-treasury-basis-trade-sec-chairman/)). His own 2008 is good evidence for the critics.
+>
+> **Costs.** Investors carry the pay bill in poor years too. No direct reply from him on this was found.
+>
+> **Culture.** A rival called the firm a "gulag" in a 2005 email. Fortune counted at least 15 senior departures in the five years to 2007.
+
+## What carries over is the arithmetic of fills and the fear of borrowed money
+
+**Day trading.** The other side of a small market order is usually a professional that wants to be out of the position within hours. It makes no bet on where the share will be tomorrow. Its presence is a cost, and the cost can be measured. Strategies that enter with a stop order on a break of the first five-minute range and leave by a tight stop pay the higher figure twice, at the time of day when quotes tend to be widest.
+
+Griffin says that his market maker wins on about 52% of its trades. An edge that thin needs almost free fills and millions of trades. Fewer trades, wider stops and liquid shares are the individual's version of a low cost base.
+
+> [!test] Three tests for a day trader's log
+> - For each fill, note the middle price at the moment the order was sent or the stop was set off. The cost in cents per $1,000 is the distance between fill and middle, divided by the middle price, times 100,000. The October averages at Robinhood, for comparison: 9 for market orders in S&P 500 shares and 50 outside the indices; 50 and 132 for stops. In a typical S&P 500 share a stop cost about 65.
+> - Write the distance from the stop level to the middle price in a second column. That is the jump, which the public reports leave out. Add both up in R.
+> - Separate the entries of the first five minutes from those after the first fifteen. If the early ones lose more to the fill, part of the opening strategy's result is cost and not signal.
+
+A US broker must tell a customer, on request, where individual orders were sent in the past six months and when they were filled. That is the quickest way to learn who was on the other side.
+
+**Swing trading.** Citadel's stock teams are paid for the part of a move that the market does not explain. A swing trader who buys leading shares takes the market's part too, which is a fair choice if it is known.
+
+> [!test] One test for a swing trader's log
+> - Subtract the index's move from each trade over the same days. If little is left, the results were mostly the market. Then count the worst days: if several positions fell together, a limit on total open risk matters more than any single stop.
+
+**Investing.** In 2008 the hedged fund lost 55% and the plain index 36.6%. The index investor without loans could wait. The fund could not, and shut its doors to gain the same right. Loans that can be called in turn a fall into a sale, however good the holdings are.
+
+> [!more] Seven questions asked of every name in this series
+> | Question | What the record shows |
+> |---|---|
+> | Sizing | A yearly risk budget for each manager, set by the centre. Adding to single trades on strength or weakness: not found |
+> | After losses | Loss limits for every book; the thresholds are not public. In September 2008 the order was to sell the weak positions and keep the best |
+> | Keeping gains | Books are hedged, and profits are paid out in most years |
+> | Market filter | None for direction. The filters are liquidity and funding |
+> | Separate books by horizon | Yes, by team and by company. E*Trade, held from 2007 to 2013, is the nearest case of a rescue that became a long holding |
+> | Record-keeping | Every book's exposure and stress loss live on a wall of screens. A personal journal was not found |
+> | Preparation against execution | No ratio found. 1,314 of 3,284 staff are in investment roles |
+
+> [!more] What cannot be copied, and what he says about being wrong
+> **Out of reach.** The balance sheet of almost nine times the capital, investors who cannot leave, costs paid by others, 1,314 investment staff, and the phone call: funds in trouble and their banks ring Citadel early, because few others can price a book of billions overnight.
+>
+> **On losses.** He says he has been wrong millions of times and calls losses the price of learning. He relies on partners who challenge him when he is attached to a position (Stanford, July 2025).
+>
+> **On hindsight.** Asked in 2008 what he would have done differently: "With hindsight, of course, I would have been all in cash!" (Fortune).
+>
+> **Giving.** He pledged $3bn to Carnegie Mellon University in September 2026 ([Carnegie Mellon](https://www.cmu.edu/news/stories/archives/2026/september/griffins-landmark-gift-will-shape-the-future-of-higher-education)).
+>
+> **Next to read.** The [quant primer](/research/quant-primer) explains the vocabulary, [Jim Simons](/research/jim-simons) built the other great firm of this group, and [Stan Druckenmiller](/research/stan-druckenmiller) is the opposite case: a few large bets on one person's judgement.
+
+> [!evidence] Sources, and what was not opened
+> **Primary.** Rule 605 reports for October 2026: [Robinhood](https://public.s3.com/rule605/hood/), [Schwab](https://public.s3.com/rule605/chas/), [G1](https://public.s3.com/rule605/etmm/), [Virtu](https://www.virtu.com/about/transparency/rule-605-and-606-reporting/), [Jane Street](https://www.janestreet.com/execution-quality-reports/). Rule 606 reports of Robinhood, Schwab, Fidelity and Vanguard. The House hearing of 13 November 2008. Citadel Advisors' Form ADV and brochure. Three opinions of the Eleventh Circuit. The SEC's proposal of 2022, its staff report of 2021, its release on Rule 605 of 2024 and its release of 18 December 2026.
+>
+> **Secondary.** Fortune (2007 and 2008, through the Internet Archive because the pages are gone), Institutional Investor, Risk.net, Bloomberg, Hedgeweek, City AM.
+>
+> **Not opened.** Citadel Securities' own execution report and both firms' websites, which refuse automated reading. The petition of 23 December 2026, known here through Bloomberg. The bond prospectus, known through the press. For 2015 to 2019 and 2023 some yearly returns were seen only in extracts.
+
+This is a study of how one person built two firms. It is not advice.

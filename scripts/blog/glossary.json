@@ -49,5 +49,12 @@
   "risk-parity": "Holding several kinds of assets so that each adds the same amount of risk, not the same amount of money.",
   "permanent-capital": "Money in a fund that its investors cannot ask back. They can only sell their shares to someone else.",
   "nav": "Net asset value: what a fund's holdings are worth today, minus its debts, per share.",
-  "reflexivity": "Soros's word for a loop: prices change the facts they are supposed to measure, and the changed facts move prices again."
+  "reflexivity": "Soros's word for a loop: prices change the facts they are supposed to measure, and the changed facts move prices again.",
+  "overfitting": "Shaping a rule until it fits the accidents of one period. It then fails on new data.",
+  "out-of-sample": "Data that a rule had not seen when it was built. The only honest test.",
+  "back-test": "Running a rule over past prices to see what it would have earned.",
+  "factor": "A trait shared by a group of shares, such as being cheap or having risen, that went with higher returns over long periods.",
+  "market-neutral": "As much sold short as bought, so that a general rise or fall of the market cancels out.",
+  "capacity": "The amount of money a method can take before its own orders use up the edge.",
+  "crowding": "Many funds holding the same positions, and so likely to sell on the same day."
 }
