@@ -1,0 +1,6 @@
+// Data for the interactive figures. node pack.js gspc.csv → prints JSON lines: (1) every 5th S&P 500 close 1927-1987 as log deltas, (2) the index's months beside the fund's.
+const fs=require("fs"),L=fs.readFileSync(process.argv[2],"utf8").trim().split("\n").map(l=>l.split(",")),d=L.map(x=>x[0]),c=L.map(x=>+x[1]),e=d.indexOf("1987-08-25"),ph=e%5,S=[];
+for(let i=ph;i<=e+65;i+=5)S.push([d[i],Math.round(Math.log(c[i])*1000)]);let s="";for(let i=1;i<S.length;i++){const v=S[i][1]-S[i-1][1]+648;if(v<0||v>1295)throw v;s+=v.toString(36).padStart(2,"0")}
+let m="",cur=S[0][0].slice(0,7),n=0;const add=(k)=>{m+=n;n=0};for(const x of S){while(x[0].slice(0,7)!==cur){add();let[y,q]=cur.split("-").map(Number);q++;if(q>12){q=1;y++}cur=y+"-"+String(q).padStart(2,"0")}n++}add();
+const{Y}=require("./fund.js"),E={};L.forEach(([a,b])=>E[a.slice(0,7)]=+b);const ks=Object.keys(E),F=[],X=[];for(const y in Y)Y[y].forEach((r,i)=>{if(r==null)return;const k=y+"-"+String(i+1).padStart(2,"0"),p=ks[ks.indexOf(k)-1];F.push(r);X.push(+((E[k]/E[p]-1)*100).toFixed(1))});
+fs.writeFileSync(process.argv[3],JSON.stringify({first:S[0][0],l0:S[0][1],n:S.length,e87:S.findIndex(x=>x[0]==="1987-08-25"),s,m,F,X}));console.log(S.length,s.length,m.length,S[0],S.find(x=>x[0]>="1929-09-12"),F.length);

@@ -1,0 +1,8 @@
+[data-custom="paul-tudor-jones-overlay"] { position: relative; }
+.ptj-read { min-height: 128px; } .ptj-read p { margin: 0; font: 400 16px/1.5 var(--sans); color: var(--ink2); font-variant-numeric: tabular-nums; max-width: 760px; } .ptj-read b, .ptj-dial b { color: var(--ink); }
+.ptj-read .ptj-l { font: 700 28px/1.2 var(--sans); letter-spacing: -0.02em; color: var(--note, var(--accent)); margin-bottom: 6px; }
+.ptj-pic { position: relative; height: 340px; } .ptj-strip { position: relative; height: 104px; cursor: ew-resize; } .ptj-pic canvas, .ptj-strip canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.ptj-dial { display: block; margin-top: 12px; font: 500 15px/1.4 var(--sans); color: var(--ink2); } .ptj-dial input { width: 100%; height: 34px; margin: 0; accent-color: var(--note, var(--accent)); }
+.ptj-cap { margin: 4px 0 0; font: 400 13.5px/1.4 var(--sans); color: var(--ink2); }
+.ptj-pre { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; } .ptj-pre .ibtn { min-height: 44px; padding: 0 14px; font-size: 14px; } .ptj-pre .ibtn[aria-pressed="true"] { border-color: var(--note, var(--accent)); box-shadow: inset 0 0 0 1px var(--note, var(--accent)); }
+@media (max-width: 760px) { .ptj-pic { height: 270px; } .ptj-read { min-height: 200px; } .ptj-read .ptj-l { font-size: 24px; } }

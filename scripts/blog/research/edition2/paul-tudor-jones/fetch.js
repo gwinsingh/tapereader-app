@@ -1,0 +1,3 @@
+// Daily closes of the S&P 500 (^GSPC, Yahoo Finance) from 30 Dec 1927. Input: the raw chart JSON files. node fetch.js out.csv raw1.json raw2.json …
+const fs=require("fs"),[,,out,...f]=process.argv,m={},H={};for(const x of f){const r=JSON.parse(fs.readFileSync(x)).chart.result[0],q=r.indicators.quote[0];r.timestamp.forEach((t,i)=>{if(q.close[i]!=null)m[new Date(t*1000).toISOString().slice(0,10)]=[q.close[i],q.high[i],q.low[i],q.open[i]].map(z=>+z.toFixed(2))})}
+const k=Object.keys(m).sort();fs.writeFileSync(out,k.map(d=>d+","+m[d].join(",")).join("\n"));console.log(k.length,k[0],m[k[0]],k[k.length-1],m[k[k.length-1]]);

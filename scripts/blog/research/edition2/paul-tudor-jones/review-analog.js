@@ -1,0 +1,4 @@
+// Reviewer: look-alikes of 1987 with the year around 1929 left out. node review-analog.js gspc.csv
+const fs=require("fs"),L=fs.readFileSync(process.argv[2],"utf8").trim().split("\n").map(x=>x.split(",")),d=L.map(x=>x[0]),c=L.map(x=>+x[1]);
+const cor=(e,f)=>{let x=0,y=0;for(let i=0;i<250;i++){x+=c[e-i]/250;y+=c[f-i]/250}let p=0,q=0,r=0;for(let i=0;i<250;i++){const a=c[e-i]-x,b=c[f-i]-y;p+=a*b;q+=a*a;r+=b*b}return p/Math.sqrt(q*r)};
+const T=d.indexOf("1987-08-25"),A=d.indexOf("1929-09-16"),A2=d.indexOf("1929-08-20");for(const t of[cor(A,T),cor(A2,T)]){let n=0,h=0,f=0,fa=0,up=0,ua=0,ep=0,last=-1e9;for(let e=250;d[e]<"1986-09";e++){if(Math.abs(e-A)<=250)continue;n++;const m=Math.min(...c.slice(e+1,e+61))/c[e]-1,u=c[e+60]>c[e];fa+=m<=-.1;ua+=u;if(cor(e,T)>=t-1e-12){h++;f+=m<=-.1;up+=u;if(e-last>125)ep++;last=e}}console.log(t.toFixed(3),{n,h,share:h/n,one_in:n/h,fell:f/h,fellAll:fa/n,up:up/h,upAll:ua/n,ep})}

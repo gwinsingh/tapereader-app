@@ -1,0 +1,5 @@
+// 1929's best possible alignment with 1987, and how many separate episodes fit as well. node analog2.js gspc.csv
+const L=require("fs").readFileSync(process.argv[2],"utf8").trim().split("\n").map(l=>l.split(",")),d=L.map(x=>x[0]),c=L.map(x=>+x[1]),W=250;const cor=(e,f,s=1)=>{let n=0,x=0,y=0;for(let i=0;i<W;i+=s){x+=c[e-i];y+=c[f-i];n++}x/=n;y/=n;let p=0,q=0,r=0;for(let i=0;i<W;i+=s){p+=(c[e-i]-x)*(c[f-i]-y);q+=(c[e-i]-x)**2;r+=(c[f-i]-y)**2}return p/Math.sqrt(q*r)};
+const T=d.indexOf("1987-08-25"),R=[];for(let e=W;d[e]<"1986-09";e++)R.push([d[e],cor(e,T),cor(e,T,5),e]);
+const z=R.filter(x=>x[0]>="1929-08"&&x[0]<"1929-10-25");let b=z[0];z.forEach(x=>{if(x[1]>b[1])b=x});console.log("1929 best",b,"on the peak",z.find(x=>x[0]==="1929-09-16"),"sampled",z.filter(x=>(x[3]-T)%5===0).map(x=>x[0]+" "+x[2].toFixed(3)).join(", "));
+for(const k of[.907,b[1]]){const h=R.filter(x=>x[1]>=k);let ep=0,last=-1e9,ys=new Set();h.forEach(x=>{if(x[3]-last>125)ep++;last=x[3];ys.add(x[0].slice(0,4))});console.log("threshold",k.toFixed(3),"windows",h.length,(100*h.length/R.length).toFixed(1)+"%","separate episodes",ep,"years",[...ys].join(" "))}
