@@ -1,0 +1,5 @@
+// ARKK's own daily trade list as collected by the independent site arkfunds.io (open API). Year by year, kept in the temp folder: only our own totals are published.
+const {execFileSync}=require('child_process'),fs=require('fs'),os=require('os'),path=require('path');const T=path.join(os.tmpdir(),'cathie-wood');let all=[];
+for(let y=2020;y<=2026;y++)for(const [a,b] of [['01-01','03-31'],['04-01','06-30'],['07-01','09-30'],['10-01','12-31']]){const u=`https://arkfunds.io/api/v2/etf/trades?symbol=ARKK&date_from=${y}-${a}&date_to=${y}-${b}`;let j={};try{j=JSON.parse(execFileSync('curl',['-s','--max-time','40','-A','research-notes helper',u],{maxBuffer:1<<28}))}catch(e){console.log('fail',y,a)}
+ const t=(j.trades||[]).filter(x=>x.date>=`${y}-${a}`&&x.date<=`${y}-${b}`);all=all.concat(t);console.log(y,a,t.length,t.filter(x=>x.direction==='Buy').length,j.detail?JSON.stringify(j.detail).slice(0,100):'');Atomics.wait(new Int32Array(new SharedArrayBuffer(4)),0,0,700)}
+fs.writeFileSync(T+'/trades.json',JSON.stringify(all));console.log(all.length,[...new Set(all.map(x=>x.ticker))].length);

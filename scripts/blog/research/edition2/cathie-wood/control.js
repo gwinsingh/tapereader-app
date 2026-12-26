@@ -1,0 +1,7 @@
+// Control for halved.js: on each event day, every other share in the universe that day (>= $12, >= $20m a day, a year of history). Same three-year yardstick.
+const L=require('../mark-minervini/lib.js'),{L:Y,at}=require('./base.js'),fs=require('fs');const EV=JSON.parse(fs.readFileSync(__dirname+'/data/halved.json')).filter(e=>e[7]!=null);const SP=Y('SP500TR'),spx=L.days.map(d=>at(SP,d)[2]),N=L.days.length,pos={};L.days.forEach((d,i)=>pos[d]=i);
+const cnt={};EV.forEach(e=>{const i=pos[e[2]];cnt[i]=(cnt[i]||0)+1});const D=Object.keys(cnt).map(Number),acc={};D.forEach(i=>acc[i]=[0,0,0,0,[]]);
+for(let k=0;k<L.I.length;k++){const {n,c,v,raw,d}=L.load(k);const dv=new Float32Array(n);for(let i=0;i<n;i++)dv[i]=c[i]*v[i];const m=L.sma(dv,50);const at0=new Int32Array(N).fill(-1);for(let i=0;i<n;i++)at0[d[i]]=i;
+ for(const t of D){const i=at0[t];if(i<252||raw[i]<12||!(m[i]>=2e7))continue;let j=i;while(j+1<n&&d[j+1]<=t+756)j++;const r=c[j]/c[i];const a=acc[t];a[0]++;if(r>spx[t+756]/spx[t])a[1]++;if(r>1)a[2]++;let lo=0;for(let x=i;x<=j;x++)if(c[x]<=c[i]/2){lo=1;break}a[3]+=lo;a[4].push(r)}}
+let w=0,b=0,u=0,h=0;const M=[];for(const t of D){const a=acc[t];w+=cnt[t];b+=cnt[t]*a[1]/a[0];u+=cnt[t]*a[2]/a[0];h+=cnt[t]*a[3]/a[0];a[4].sort((x,y)=>x-y);for(let i=0;i<cnt[t];i++)M.push(a[4][Math.floor(a[4].length/2)])}M.sort((a,b)=>a-b);
+console.log('control over',w,'events: beat index',(b/w*100).toFixed(0)+'%','up',(u/w*100).toFixed(0)+'%','halved within 3y',(h/w*100).toFixed(0)+'%','typical median 3y',(M[M.length>>1]-1).toFixed(2));
