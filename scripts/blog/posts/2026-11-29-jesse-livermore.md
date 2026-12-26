@@ -1,628 +1,487 @@
 ---
-title: "Jesse Livermore: probe small, add to winners, sit through the move"
+title: "Jesse Livermore: his famous ladder, tested on 9,566 breakouts"
 date: 2026-11-29
+updated: 2026-12-26
+edition: 2
 tags: [research, profile, trader-styles, momentum, technical]
-summary: Livermore's rules (wait for a pivotal price, test it with a small position, add only to winners, never to losers, hold until the market warns) are clear enough to write down and partly supported by later research, but the sums attached to his name have no checkable record, and the documents of his own time show two bankruptcies and an estate of under $10,000.
+summary: Livermore told traders to start small, buy more only as a trade proves itself, and sit. Tested mechanically on ten years of real breakouts, the adding did no better than a smaller position bought at once, and giving a trade more room paid more. His own fortune of 1929 is press rumour; his two bankruptcies are on file.
+hook: Start small, buy more only as the trade proves you right. It sounds like the safest advice in trading. Ten years of prices say it is mainly a way of betting smaller.
+accent: "#17694a"
+accentDark: "#63c79a"
+cover: jesse-livermore-cover
+coverAlt: Meta's share price in spring 2023 with five purchases, each at a higher price than the last, and the average cost climbing like a staircase behind the price.
 series: trader-styles
 vault: Studies/35 Trader Styles/20 Profiles/Jesse Livermore
 ---
 
-Jesse Livermore (1877 to 1940) was an American speculator who traded his own money in stocks, cotton and grain for about 48 years and filed for bankruptcy in 1915 and again in 1934. His method in one line: wait for a price where a move should begin, take a small first position there, add only while every earlier piece shows a profit, never add to a loser, and hold the whole position until the market itself gives a warning. The sums attached to his name (a million dollars in a day in 1907, a hundred million in 1929) come from a novelised memoir, press talk and later biographies. None has a statement or an audit behind it, and for the largest the papers of the time point the other way. The one thing worth taking is the structure of the bet: a small test first, and the large position only after the market has agreed.
+> [!short]
+> - Jesse Livermore (1877 to 1940) bought a fifth of a position first and added the rest only at higher prices. Traders still copy this ladder.
+> - On 9,566 breakouts in US shares from 2017 to 2026, the ladder halved the average loss and earned almost nothing. Half the position, bought at once, did as well. No clear winner came out of those two.
+> - His other rule was to sit. Exits with more room did better, and the best 5% of trades made all the money. A rising market did much of that work: the S&P 500, held over the same days, earned more than the breakouts.
+> - In 1929 the papers printed rumours that he had made millions. None of those read here gives a total. He told reporters on 24 October that he was buying.
+> - He filed for bankruptcy in 1915 and again in 1934, with debts of $2,259,212. His rules covered each trade. None covered the whole account.
+> - What carries over: fix the loss first, count a ladder as a smaller bet, and check in a trade log whether the adds earned anything.
 
-The vocabulary used here (R, stop, pyramiding, pivot, trailing stop, expectancy) is explained in the [trading styles primer](/research/trading-styles-primer), which also holds the general evidence on momentum, trend following and stops. How a record is graded from A to D is in the [method post](/research/investor-styles-method).
+## In 1907 three experts were asked about him, and none knew his name
 
-## At a glance
+On 12 November 1907 a St. Louis newspaper ran an odd story from New York. If Wall Street had balanced its books that morning, it said, it would have found at least $3 million missing. A beardless man with almost white hair had it. His name was J. L. Livermore.
+
+The reporter put the name to three of the best-informed operators in the market. None had heard of him. One said a gain that large could not stay secret. Livermore chuckled when he was told. He had sold stocks [short](def:short) in lots of 30,000 to 40,000 shares through the panic of that autumn, and he preferred to enjoy the money quietly ([St. Louis Post-Dispatch, 12 November 1907](https://archive.org/details/per_st-louis-post-dispatch_1907-11-12_60_83)).
+
+That is the earliest report of his fortune found for this note, and it already has the shape of all the later ones. There is a large round number, a charming man, and nobody who has seen the account.
+
+What can be examined is the method. He left it in his own short book of 1940, *How to Trade in Stocks* ([scan](https://www.trendfollowing.com/pdfs/Jesse_Livermore-How_To_Trade_In_Stocks_%281940_original%29-EN.pdf)). A journalist, Edwin Lefèvre, had told it better in 1923 as the story of an invented trader, *Reminiscences of a Stock Operator* ([full text](https://www.gutenberg.org/ebooks/60979)). Its rules are clear enough to run on real prices. No published test of them on shares was found.
 
 ```figure
 {
- "kind": "tiles",
- "title": "Livermore in six numbers",
- "tiles": [
-  ["About 1892 to 1940", "years in the market", "from a Boston bucket shop to his own book"],
-  ["2", "bankruptcy filings on record", "February 1915 and March 1934; the press of 1934 counted four failures"],
-  ["$2,259,212", "debts listed in March 1934", "against $184,900 of assets, mostly life insurance at face value"],
-  ["Under $10,000", "estate in the will filed in December 1940"],
-  ["D", "record grade", "no statements and no audit; every profit figure is a claim"],
-  ["M1 / M3 / M4", "method grades", "the direction is tested; the entry and pyramid rules are not; the exit signals are vague"]
- ],
- "note": "The filings and the will are from Associated Press reports of the time. The grades are this note's own, on the scale of the series.",
- "source": "Evening Star, 6 March 1934; Wilmington Morning Star, 6 December 1940; Evening World, 17 February 1915",
- "sourceUrl": "https://www.loc.gov/resource/sn83045462/1934-03-06/ed-1/?sp=19"
+ "kind": "check",
+ "title": "Two guesses before the test begins",
+ "items": [
+  { "q": "Buy 100 breakouts to a new one-year high, each with a sensible stop. How many end with a profit?", "min": 0, "max": 100, "step": 1, "unit": " of 100", "answer": 33, "why": "About one in three, in ten years of US shares after costs. The method lives on a few large winners." },
+  { "q": "Now build each position his way, a fifth at a time and only at higher prices. How many end with a profit?", "min": 0, "max": 100, "step": 1, "unit": " of 100", "answer": 20, "why": "One in five. The later purchases raise the average cost, so an ordinary dip is enough to turn a gain into a loss. The size of that effect is what this note is about." }
+ ]
 }
 ```
 
-| What | Detail |
-|---|---|
-| Markets | New York Stock Exchange shares on margin (bought partly with the broker's money); cotton, wheat, corn and rye futures (contracts to buy or sell later at a price fixed now) |
-| Time frame | Until about 1906: minutes to days, read from the ticker tape. Afterwards: moves of weeks to months |
-| Trade frequency | By his own book of 1940, four or five commitments a year |
-| Holding time | Not recorded. The moves in his examples run from five days (Bethlehem Steel, 1915) to about half a year (wheat, 1924 to 1925) |
-| Risk per trade | No number in either book. A sum fixed before the trade; by a contemporary's account a few points and two or three days |
-| Record grade | D: claimed, unverifiable and in part contradicted |
-| Method grade | M1 for the direction (trend and strength), M3 for the entry and the pyramid, M4 for the exit signals |
+> [!more] Before 1907: the shops where he learned, and why the trick stopped working
+> By both books he began as a boy chalking prices on a board in a Boston broker's office. His first trade was a half share in five railroad shares, and his part of the profit was $3.12.
+>
+> He then bet in bucket shops. A **bucket shop** looked like a broker's office and sent no order anywhere. The customer bet against the shop on the next prices printed by the ticker, the machine that printed every trade on a paper tape.
+>
+> | | Bucket shop | Stock exchange broker |
+> |---|---|---|
+> | Price of the trade | The last price on the tape, known before the bet | Whatever the floor pays when the order arrives |
+> | Effect of a large order | None | Moves the price against the buyer |
+> | Largest loss | The stake, about one point | Can run far past the plan |
+> | Cost | A quarter of the stake | Commission plus the slip in price |
+> | A steady winner | Is handicapped, then refused | Is welcome |
+>
+> A bet on a stock at 90 was written at 90⅛ and was wiped out under 89¼. Costs were 25% of the amount at risk, so a player aiming for one point had to win 57.1% of the time to break even (calculated here from chapter 1 of Reminiscences).
+>
+> He says he had $10,000 by the age of twenty. In New York the same skill failed: the tape was minutes old when his orders reached the floor. He made $50,000 and lost it in the panic of 9 May 1901 (Reminiscences, ch. 2 and 3). None of these early sums has an outside record.
 
-Two books carry the method. *Reminiscences of a Stock Operator* (1923) was written by the journalist Edwin Lefèvre as the first-person story of a trader called Larry Livingston, and first ran as a magazine serial in 1922 ([Wiley listing, 2009](https://www.wiley.com/en-us/Reminiscences+of+a+Stock+Operator%3A+With+New+Commentary+and+Insights+on+the+Life+and+Times+of+Jesse+Livermore%2C+Annotated+Edition-p-9780470481592)). It is cited as "Reminiscences" ([Project Gutenberg text](https://www.gutenberg.org/ebooks/60979)). *How to Trade in Stocks* (1940) is Livermore's own short book, cited as "1940 book" ([scan of the first edition](https://www.trendfollowing.com/pdfs/Jesse_Livermore-How_To_Trade_In_Stocks_%281940_original%29-EN.pdf)).
+> [!more] His life in thirteen dates
+> | When | What | How it is known |
+> |---|---|---|
+> | 1877 | Born in Massachusetts | Press, 1915 |
+> | About 1892 | First trade, profit $3.12 | His account |
+> | 9 May 1901 | Loses $50,000 in New York | His account |
+> | October 1907 | Short through the panic | $3 million in the press; "over one million" in the 1923 book |
+> | Summer 1908 | The papers call him the Cotton King; he loses nine tenths of his money in cotton | Press for the title, the 1923 book for the loss |
+> | 17 February 1915 | First bankruptcy petition, debts of $102,474 | [Evening World](https://www.loc.gov/resource/sn83030193/1915-02-17/ed-1/?sp=3) |
+> | April 1915 | Bethlehem Steel through 100 rebuilds his stake | His account |
+> | 1921 | Short Mexican Petroleum from about 170 to 92 | Told to Clarence Barron at the time |
+> | 1924 to 1925 | Wheat, long and then short, over $3 million | His account |
+> | October 1929 | Reported to have made millions; denies leading a pool | Press |
+> | 5 March 1934 | Second petition, debts of $2,259,212 | [Evening Star](https://www.loc.gov/resource/sn83045462/1934-03-06/ed-1/?sp=19) |
+> | 27 June 1934 | Discharged by the court; that report puts the debts at $2.9 million | [Evening Star](https://www.loc.gov/resource/sn83045462/1934-06-28/ed-1/?sp=20) |
+> | 28 November 1940 | Dies by suicide in New York; his will values the estate at under $10,000 | [Wilmington Morning Star](https://www.loc.gov/resource/sn78002169/1940-12-06/ed-1/?sp=7) |
 
-## How he got started
+## His method asks the market a question with a small bet
 
-By both books he began as a board boy (a clerk who chalked prices on a board) in a Boston brokerage office, kept a notebook of price changes, and tested his forecasts on paper first. His first real trade was a half share in five shares of a railroad, and his part of the profit was $3.12 (1940 book, ch. III).
+Livermore waited for a price at which a move should either start at once or show that it would not. He called it the pivotal point. It could be a new high after a long quiet range, or the first cross of a round number such as 100 or 200.
 
-He then traded in bucket shops. A **bucket shop** looked like a broker's office but sent no order to any exchange. The customer bet against the shop on the next prices printed by the ticker (the telegraph machine that printed each trade on a paper tape).
+There he bought a small first lot, a probe. If the price fell back, he sold, and little was lost. If it rose, he bought the next lot higher, and the next one higher still. His book uses 500 shares as the example, bought 100 at a time (1940 book, ch. VI). The result is a ladder of purchases, also called a pyramid.
 
-```figure
-{
- "kind": "compare",
- "title": "Why the bucket shop was a different game",
- "sub": "The same forecast, placed in two venues of the 1890s",
- "cols": [
-  { "title": "Bucket shop", "tag": "A bet on the tape",
-    "items": [
-     "The shop takes the other side. No share changes hands",
-     "The fill is the last price on the tape, known before the bet is placed",
-     "Any size the shop accepts is filled at that one price: the bet does not move the market",
-     "The stake is a margin of about one point. When it is gone the bet is closed automatically, so the loss is capped",
-     "Cost: an eighth of a point each way, a quarter of the amount at risk",
-     "A customer who keeps winning is handicapped with extra charges, then refused"
-    ] },
-  { "title": "Stock exchange house", "tag": "A real order",
-    "items": [
-     "A broker carries the order to the trading floor",
-     "The fill is whatever the floor pays when the order arrives. In a fast market the tape is minutes behind",
-     "A large order moves the price against itself",
-     "Margin is about 10% of the value. A loss can run far past the plan",
-     "Cost: commission plus the slippage of the fill",
-     "Nobody bars a winner"
-    ] }
- ],
- "note": "The bucket shop gave a short-term tape reader three things no real market gives: a known price, no market impact and a capped loss. It also took a quarter of each stake in charges.",
- "source": "Reminiscences of a Stock Operator (1923), chapters 1 and 2; cost arithmetic for this note",
- "sourceUrl": "https://www.gutenberg.org/ebooks/60979"
-}
-```
+Then came the part he found hardest, which was to do nothing until the market gave a warning. Lefèvre's trader sums up his fortune in one line: "It was always my sitting" (Reminiscences, ch. 5).
 
-The arithmetic of the venue explains both his early success and its end. A bet on a stock quoted at 90 was written at 90⅛ and was wiped out if the price broke 89¼. The price stop was three quarters of a point, and two eighths of commission made up the rest of the one-point stake (Reminiscences, ch. 1). Costs were 25% of the amount at risk, so a bettor aiming for one point had to win 57.1% of the time to break even (calculated here). When the last shop that would take his bets added a premium of up to a point and a half and tripled the margin, the book says he was bound to lose (same chapter).
-
-By that account he had made $10,000 by the age of twenty and came to New York at 21 with $2,500. The method failed there. On the exchange the price on the tape was already old when his order arrived, and his own orders moved the price. He reached $50,000 at about 22 and lost it in the panic of 9 May 1901 (Reminiscences, ch. 2 and 3). None of these early sums has an outside record.
-
-Two lessons from the following years shaped everything later. The first came from an old customer in a broker's office who would not sell in a rising market for fear of losing his position. Lefèvre has the narrator conclude: "It never was my thinking that made the big money for me." It was the sitting (Reminiscences, ch. 5). The second was to build a position in steps instead of buying it at one price (ch. 7). The edge had moved from a venue to behaviour: reading the trend, waiting and holding.
+The chart below walks through one ladder on real prices. In April 2007 Apple crossed $100 for the first time since its share split of 2005. The trade is an example chosen for this note. The choice of days is an interpretation of his rules, made with the whole chart in view.
 
 ```figure
 {
- "kind": "timeline",
- "title": "Livermore's career, 1877 to 1940",
- "note": "Entries marked (his account) rest on the two books alone. The filings, the press items and the will are documents of the time.",
- "events": [
-  ["1877", "Born in Massachusetts"],
-  ["About 1892", "First trade", "A half share in five railroad shares; profit $3.12 (his account)."],
-  ["1890s", "Bucket shops in Boston and beyond", "Barred or handicapped for winning (his account)."],
-  ["9 May 1901", "Loses $50,000 in New York", "Fills far from the tape price in a panic (his account)."],
-  ["October 1907", "Short through the panic", "Worth over $1m at the end of the worst day by the 1923 book; $3m in a press item of November 1907."],
-  ["Summer 1908", "The 'Cotton King'", "Press reports of a corner in October cotton. By the 1923 book he lost nine tenths of his capital in cotton."],
-  ["17 February 1915", "First bankruptcy petition", "Debts of $102,474; assets given no value."],
-  ["April 1915", "Bethlehem Steel through 100", "The trade that rebuilt his capital (his account)."],
-  ["1922 to 1923", "Reminiscences of a Stock Operator", "Lefèvre's book about 'Larry Livingston'."],
-  ["1924 to 1925", "Wheat, long then short", "Over $3m (his account)."],
-  ["21 to 24 October 1929", "The crash", "Named as leader of a bear pool; denies it; says on 24 October that he is buying."],
-  ["5 March 1934", "Second bankruptcy petition", "Debts of $2,259,212 against assets of $184,900."],
-  ["Spring 1940", "How to Trade in Stocks"],
-  ["28 November 1940", "Dies in New York", "The will values the estate at under $10,000."]
- ],
- "source": "The two books; Evening World, 17 Feb 1915; Wausau Pilot, 19 Nov 1907; Evening Star, 22 and 24 Oct 1929 and 6 Mar 1934; Wilmington Morning Star, 29 Nov and 6 Dec 1940"
-}
-```
-
-## The method on a chart
-
-The setup is a **pivotal point**: a price at which, in his experience, a real move either starts at once or shows that it will not. The term is from the 1940 book (ch. V). It comes in three kinds.
-
-- **A round number.** When an active stock crossed 100, 200 or 300 for the first time, a fast advance usually followed. Reminiscences states the same rule without the name and puts the usual gain at 30 to 50 points (ch. 14).
-- **A new high out of a long range.** His example: a stock that has held between 22 and 28 is not bought at 25 on an opinion. It is bought when it becomes active and makes a new high near 30 (1940 book, ch. I). The mirror image is a short sale when a low that has held for a year or two gives way (ch. V).
-- **A swing point from his price record.** After a trend, the first counter-move of about six points marks two prices: the last extreme of the trend and the extreme of the reaction. A move three points through one of them confirms the direction. A failure there, followed by three points the other way, says the trend is over (ch. V and IX).
-
-The context comes first: the stock must be a leader, and the trade must run with what Reminiscences calls the line of least resistance (the direction in which prices move most easily at the time) (ch. 10). The trigger is the price itself. An opinion is not acted on until the price confirms it.
-
-The trade he names most often is Bethlehem Steel in April 1915. No usable price data for it was found, so the sketch below is drawn, and only the prices he states are real.
-
-```figure
-{
- "kind": "price",
- "title": "Bethlehem Steel through 100 in April 1915, as he told it. Illustration, not real prices",
- "sub": "Every bar is invented. Only the prices named in the marks come from his 1940 book.",
- "drawn": { "bars": 26, "seed": 7, "path": [[1, 58], [10, 67], [20, 86.8], [21, 114.2], [25, 155.6], [26, 152]], "volPath": [[1, 0.8], [19, 1.0], [21, 2.6], [26, 1.8]] },
- "marks": [
-  [20, "note", "7 April 1915 by his account: a record high of 87¾."],
-  [21, "buy", "8 April: he says he bought from 99 to 99¾, sure that the stock would go through 100. The same day it traded at 117.", 99.5],
-  [25, "note", "13 April: a high of 155, five days after the purchase."]
- ],
- "levels": [[100, "The pivotal point: 100"]],
- "note": "He waited for the round number although he was already sure of the direction: three weeks by this account. The 1923 book tells the same trade with other numbers: 500 shares at 98 to 99 after six weeks of waiting, 500 more near 114, and 145 the next day."
-}
-```
-
-The prices in the marks are the ones he gives in the 1940 book (ch. V): a record high of 87¾ on 7 April 1915, his purchases from 99 to 99¾ on 8 April, a high of 117 the same day and of 155 on 13 April. They are his account, not market data, and everything between them on the sketch is invented. The two books disagree on the details of this trade and of his Anaconda trades, a first warning against treating either as a ledger (1940 book, ch. V; Reminiscences, ch. 14). They agree on the rule: wait until the price is at the level, buy as it goes through, and expect a profit at once. In both tellings his own orders were filled a point or so under 100.
-
-A modern chart shows the shape on real bars. Apple traded above $100 on 26 April 2007. In the two years before that day its highest price had been $97.80 (Yahoo Finance daily bars).
-
-```figure
-{
- "kind": "price",
- "title": "A round number as a pivotal point: Apple crosses 100",
- "sub": "Apple, mid-March to August 2007, daily bars. An example of the pattern chosen for this note, not a trade by Livermore.",
- "symbol": "AAPL", "name": "Apple", "from": "2007-03-15", "to": "2007-08-31",
- "marks": [
-  ["2007-04-26", "note", "First trade above 100: high {h}, but the close is {c}. No carry-through yet."],
-  ["2007-05-07", "buy", "{chg}, close {c}: three points through the pivot. First lot.", "c"],
-  ["2007-05-18", "buy", "A new high after a two-day reaction, close {c}. Second lot.", "c"],
-  ["2007-07-05", "buy", "A new high after four weeks of reaction and rest, close {c}. Third lot.", "c"],
-  ["2007-07-24", "note", "An abnormal break: {chg} on {vx} the average volume."],
-  ["2007-07-27", "sell", "A new high at {h} that does not hold: close {c}. Read in this note as the danger signal. The line is sold.", "c"]
- ],
- "levels": [
-  [100, "Pivotal point: 100", "2007-04-26", "2007-07-27"],
-  [97, "First stop: three points under", "2007-05-07", "2007-05-18"],
-  ["l@2007-06-13", "Low of the June reaction, {l@2007-06-13}", "2007-06-13", "2007-08-31"]
- ],
- "spans": [["2007-06-08", "2007-07-03", "reaction and rest"]],
- "note": "After the first cross the price closed under 100 for four sessions and within a point of it for three more. The move began when it cleared the level by three points. On 16 August the low was {l@2007-08-16}, under the June low."
-}
-```
-
-Read with his rules, the first trade above the level proved nothing: the close back under 100 was a reason to wait. The entry came when the price carried three points through, the confirmation distance of his record-keeping rules. Each add was made at a new high after a reaction. The exit came on what he called a danger signal, described below. The choice of 27 July as that signal is this note's interpretation, made with the whole chart in view. It is a loose fit to his own description: the recovery of 26 July did reach a new high, and what failed on the 27th was the close. A trader at the screen that day could have read it either way.
-
-Eight months later the same stock met the next round number, and the rule failed.
-
-```figure
-{
- "kind": "price",
- "title": "The pivotal point that did not carry through: Apple at 200",
- "sub": "Apple, mid-November 2007 to February 2008, daily bars. An example of the pattern chosen for this note, not a trade by Livermore.",
- "symbol": "AAPL", "name": "Apple", "from": "2007-11-15", "to": "2008-02-29",
- "marks": [
-  ["2007-12-26", "buy", "First trade above 200: high {h}, close {c}. A probe is bought at the round number.", 200],
-  ["2007-12-27", "note", "The high of the move, {h}: less than three points through. Close {c}."],
-  ["2008-01-02", "sell", "The fifth session in a row with a high above 200 and a close below it: {c}. The probe is closed.", "c"],
-  ["2008-01-04", "note", "{chg} on {vx} the average volume."],
-  ["2008-01-23", "note", "{chg} in one session; close {c}."],
-  ["2008-02-26", "note", "The low of the fall, {l}."]
- ],
- "levels": [
-  [200, "Pivotal point: 200", "2007-12-10", "2008-01-04"],
-  [203, "Three points through: never reached", "2007-12-10", "2008-01-04"]
- ],
- "note": "A buyer at 200 lost 2.6% by the close of 2 January. A buyer who waited for three points through the level never bought. From its high the price fell 43% in two months."
-}
-```
-
-This is close to his own account of Anaconda at 300. He bought as it crossed, saw it reach only 302¾, judged that a stock which does not run after its pivotal point is being sold to all comers, and sold 8,000 shares at once (1940 book, ch. V). The failure is cheap when the test is small and the exit prompt. It is expensive for the trader who bought the whole position at the level and stayed.
-
-## Entry, stop and size
-
-**The trigger.** The first order goes in as the pivotal point is crossed, at the market. He counts an order at a fixed price, placed before the opening, as a broken rule (1940 book, ch. VII). The test of the entry is immediate: the position should show a profit from the start. If it does not, the timing was wrong, whatever the opinion behind it (ch. II).
-
-**The first stop.** Neither book gives a formula. What is stated:
-
-- When the first position is taken, decide the amount of money that may be lost if the reading is wrong (1940 book, ch. VI).
-- Take the first small loss at once. "Profits always take care of themselves, but losses never do" (ch. I).
-- A margin call (the broker's demand for more money on a losing position) is a signal to close, never to pay in (ch. IV).
-- In his record-keeping rules a move of three points back through the pivotal point ends the trend (ch. IX).
-
-A contemporary gives the practice. Richard Wyckoff, a market publisher who knew him, wrote in 1922 that Livermore closed any trade that showed no profit within two or three days, and that he used a mental stop a few points away instead of stop orders, because positions of 10,000 to 50,000 shares were too large for them ([Wyckoff, *How I Trade and Invest in Stocks and Bonds*, 1922, ch. VIII](https://archive.org/details/cu31924031269552)). So he ran two stops at once, one on price and one on time.
-
-**The 10% limit.** Livermore is widely quoted as limiting any loss to 10%. The rule is not in the 1940 first edition: the scan was read in full for this note and searched again in review, and the book names no loss limit in percent anywhere. It is not in Reminiscences, and it is not in the Livermore passage of Wyckoff's 1922 book. The earliest place it was found is a reissue of the 1940 book by Traders Press "with added material from Richard Smitten", a biographer writing some sixty years after his death, as quoted by a market writer ([Kitco, 2 May 2023](https://www.kitco.com/news/article/2023-05-02/jesse-livermore-worlds-greatest-trader)). Two former portfolio managers of William O'Neil's firm also write that he kept "a strict stop-loss rule of 10 percent", without a source ([Morales and Kacher, 2013, ch. 1](https://catalogimages.wiley.com/images/db/pdf/9781118273029.excerpt.pdf)). Whether the number goes back to Livermore himself, for example to Wyckoff's magazine interviews of 1921 to 1922, could not be checked (not verified). Until it is, the rule is best treated as attributed to him and not as stated by him. It also has two readings. Ten percent of the price paid is a stop distance. Ten percent of the account lost on one trade is a very large bet, as the table of losing streaks below shows.
-
-**The nearest testable version** (an interpretation): buy at the first close three points, or about 3%, through the level; stop three points under the level; close the trade if it shows no profit after three sessions.
-
-**One position size worked out.** On the Apple chart the first lot is bought at $103.92, the close of 7 May 2007, with the stop at $97. The risk is $6.92 a share, 6.7% of the price. With $1,000 set as the sum that may be lost, the lot is 1,000 ÷ 6.92 = 144 shares, costing $14,964 (Yahoo Finance daily bars; calculated here). The size follows from the stop, as in the [primer](/research/trading-styles-primer). Livermore states the principle and never a percentage.
-
-## Adding, reducing and getting out
-
-**Adding.** The position is built in parts, and each part is bought at a higher price than the last (for a short sale, each part lower). The schedules he gives:
-
-| Source | Planned position | Steps |
-|---|---|---|
-| 1940 book, ch. VI | 500 shares | 100 at a time, each purchase higher |
-| Reminiscences, ch. 7 | 10,000 shares | 2,000 at 110, 2,000 at 111, 2,000 higher; then 4,000 after the first reaction, and only if that order is hard to fill |
-| Reminiscences, ch. 10 | 40,000 to 50,000 bales of cotton | 10,000; 10,000 more after a 10-point gain; 20,000 more after a 20-point gain |
-
-His reason: a position that shows a profit is evidence that the reading is right, so the larger bet is placed only after the evidence arrives (1940 book, ch. VI).
-
-On the Apple example, with three lots of 100 shares and the stop moved to the low of the last reaction after each add (an interpretation; he gives no rule for moving it):
-
-| After | Shares | Average cost | Stop | Open risk |
-|---|---|---|---|---|
-| Lot 1 at $103.92 | 100 | $103.92 | $97.00 | $692 (1R) |
-| Lot 2 at $110.02 | 200 | $106.97 | $103.42 | $710 |
-| Lot 3 at $132.75 | 300 | $115.56 | $115.40 | $49 |
-
-Calculated here from Yahoo Finance daily bars. The position tripled while the money at risk fell to almost nothing. The cost appears at the exit.
-
-```figure
-{
- "kind": "bar",
- "title": "The pyramid raises the stakes on the exit",
- "sub": "Result of the Apple example in R (one R is the $692 first risked), by where the position is closed",
- "unit": "R", "dp": 2, "labels": "all",
- "x": ["27 July", "31 July", "Stop, 16 Aug"],
- "series": [
-  { "name": "One lot, no adds", "values": [5.77, 4.02, 1.66] },
-  { "name": "Three lots, pyramided", "values": [12.26, 7.02, -0.07] }
- ],
- "note": "Calculated here. 27 July: sold at the close of the day read here as the danger signal, $143.85. 31 July: sold two sessions later at $131.76. Stop: held until the low of the June reaction, $115.40, was broken on 16 August. The last lot was bought high, so a late exit takes back the gain of the first two.",
- "source": "Yahoo Finance daily bars for Apple; arithmetic for this note",
- "sourceUrl": "https://finance.yahoo.com/quote/AAPL/history"
-}
-```
-
-With a good exit the pyramid made twice what the single lot made. Held to the stop, it made nothing while the single lot kept 1.66R. A pyramid does not improve a trade. It multiplies whatever the exit rule produces, and it makes giving back an open gain more costly. At the high of 27 July the pyramid stood at +14.5R.
-
-**Never averaging down.** The 1940 book makes the case with a schedule of its own: 100 shares at 50, 100 more at 47, then a doubling of the position every three points down (ch. IV).
-
-```figure
-{
- "kind": "bar",
- "title": "His own arithmetic against averaging down",
- "sub": "Loss on the whole position in dollars, after doubling it every three points on the way down from 50",
- "unit": "$", "dp": 0, "labels": "all",
- "x": ["47", "44", "41", "38", "35", "32", "29"],
- "series": [ { "name": "Loss at this price", "values": [300, 900, 2100, 4500, 9300, 18900, 38100] } ],
- "note": "Calculated here from the schedule in his book. At 29 the buyer holds 12,800 shares at an average cost of $31.98. The first purchase was 100 shares, and the loss stood at $300 when the averaging began.",
- "source": "How to Trade in Stocks (1940), chapter IV; arithmetic for this note"
-}
-```
-
-He knew the cost at first hand. In the cotton trade told in Reminiscences he held a losing position, added to it until it reached 440,000 bales, and sold a profitable wheat position to keep it. By that account he lost nine tenths of his capital (ch. 12).
-
-**Getting out.** There is no price target and no partial sale in either book. The exit is a **danger signal**:
-
-- An abnormal reaction: a fall of six points or more in one day from that day's high, in a stock that had shown only small, normal reactions. If the recovery of the next days fails to carry through, the position is sold (1940 book, ch. II).
-- A failure at a pivotal point, as with Anaconda at 300.
-- A leader that stops making new highs while the rest of its group goes on (Reminiscences, ch. 14; 1940 book, ch. VIII).
-
-These are judgments, and he says no such rule is always right (ch. II).
-
-**The time element** is in the subtitle of his book and has two halves. The first is waiting: most of the year no position is justified, and he names trading for the sake of activity as his own weakness (ch. I and II). The second is sitting: a real move takes weeks or months, and its fastest part often comes at the end (ch. V). In his wheat trade of 1924 he sold the whole position with a profit of 25 cents a bushel, watched the price rise 20 cents more within days, and bought half of it back 25 cents above his sale (ch. VII).
-
-**The money.** After each successful trade, half the profit is taken out of the account in cash (ch. IV). He regretted not having kept to it.
-
-## The market filter and what gets traded
-
-The filter is the trend of the market, judged from its leaders. He tracked two leading stocks in each of the four groups that led at the time (steel, motors, aircraft and mail-order shares in 1940) and held that a trader who cannot make money in the leaders will not make it elsewhere (1940 book, ch. III). Leaders change, so the list has to be rebuilt.
-
-The tool for judging the trend was his price record, the **Market Key**.
-
-```figure
-{
- "kind": "flow",
- "title": "The Market Key in outline",
- "note": "The record ignores every move smaller than the swing size. It is a way of drawing a swing chart with numbers. The distances are in points and were set for active stocks priced above about $30.",
+ "kind": "replay",
+ "title": "Build his ladder on Apple, one purchase at a time",
+ "sub": "Apple, spring and summer 2007, daily bars at the prices of the time. The read-out counts the first lot only.",
+ "symbol": "AAPL", "name": "Apple", "from": "2007-03-15", "to": "2007-08-31", "start": "2007-04-20",
+ "trade": { "side": "long", "entry": "c@2007-05-07", "stop": 97 },
+ "levels": [[100, "Pivotal point: 100", "2007-04-26", "2007-08-31"], ["l@2007-06-13", "Low of the June rest, {l@2007-06-13}", "2007-06-13", "2007-08-31"]],
  "steps": [
-  ["Pick two leaders of one group", "His example: U.S. Steel and Bethlehem Steel. Their two prices added together are the Key Price."],
-  ["Rule a page with six columns", "Secondary Rally, Natural Rally, Upward Trend, Downward Trend, Natural Reaction, Secondary Reaction."],
-  ["Write down only new extremes", "A price is entered when it is higher (or lower) than the last entry in the column in use. Days without one leave no mark."],
-  ["Change column after a six-point swing", "About six points against the last extreme starts a reaction or a rally. For the Key Price the distance is twelve."],
-  ["Underline the turning prices", "The last extreme of the trend and the extreme of the reaction become the two pivotal points."],
-  ["Read the next approach", "Three points through a pivotal point: the trend resumes. A failure there and three points the other way: the trend is over."]
+  { "at": "2007-04-26", "act": "note", "say": "The first trade above 100. The high is {h}, the close {c}.", "ask": { "q": "Does his first lot go in today?", "options": ["Buy the first touch", "Wait for three points through"], "best": null, "after": "Both are his. He bought as a stock crossed 100, and sold at once if it did not run. This one closed under 100 for four days. His price record asks for three points through, and this ladder waits for them." } },
+  { "at": "2007-05-07", "act": "buy", "ring": "c", "say": "Close {c}, more than three points through. **Lot 1.** The stop is at 97, three points under the level. The risk is $6.92 a share: call it 1R." },
+  { "at": "2007-05-18", "act": "add", "ring": "c", "say": "A new high after a two-day dip, close {c}. **Lot 2.** Average cost is now $106.97." },
+  { "at": "2007-06-13", "act": "note", "say": "Four weeks of rest. The low is {l}. A ladder bought in a hurry would be sitting on a small gain by now.", "ask": { "q": "The price stands still. What would he do?", "options": ["Sell, it is stale", "Hold, nothing broke", "Buy the dip"], "best": 1, "after": "He called this a normal reaction. No rule was broken, so the position stays. Buying lower was forbidden." } },
+  { "at": "2007-07-05", "act": "add", "ring": "c", "say": "A new high, close {c}. **Lot 3.** The average cost jumps to $115.56 and the stop goes to the June low, $115.40. Three times the shares, and almost nothing at risk." },
+  { "at": "2007-07-27", "act": "sell", "ring": "c", "say": "A new high of {h} that does not hold. Read here as his danger signal and sold at {c}. The first lot alone made **5.8R**. All three made **12.3R**." },
+  { "at": "2007-08-16", "act": "note", "say": "Nobody rings a bell on the 27th of July. Held to the stop, the first lot still made 1.7R. The ladder made **nothing**." }
  ],
- "source": "How to Trade in Stocks (1940), chapters VIII and IX"
+ "note": "Results before costs. The three lots are 100 shares each. R is the $692 first risked."
 }
 ```
 
-He insisted that the record be kept by hand and by the trader in person, and said that charts confused him (ch. I). The two-stock rule is a guard against a false move in a single name.
+The last two steps hold the whole problem. The ladder doubled the result of a good exit and wiped out the result of a late one. Its average cost had climbed from $104 to $116 and stood right behind the price. One chart cannot say which case is the usual one.
 
-The filter worked, by his account, in autumn 1907: money grew scarce through the year, he stayed short, and he covered and bought on the day lenders vanished (Reminiscences, ch. 8 and 9). It failed in the late 1920s. He saw copper stocks top and then motor stocks, concluded that the whole market could be sold, and lost more in the following six months looking for the top in utility shares than he had made on the first two groups (1940 book, ch. III). The rule he drew from it: act in a group only when that group gives its own signal.
+> [!evidence] The rules as he wrote them, and which book each one comes from
+> | Rule | Reminiscences (1923, Lefèvre) | How to Trade in Stocks (1940, his own) |
+> |---|---|---|
+> | Trade with the general trend | Yes, the "line of least resistance" (ch. 5, 10) | Yes (ch. V) |
+> | Buy as a stock crosses 100, 200 or 300 | Yes, as an old habit (ch. 14) | Yes, named the pivotal point and widened to new highs and swing points (ch. V) |
+> | Test small, add only at better prices | Yes, with sizes (ch. 7, 10) | Yes (ch. VI) |
+> | Never average down | Shown by the cotton loss (ch. 12) | A flat rule, with arithmetic (ch. I, IV) |
+> | Sit through the move | Yes, its best-known passage (ch. 5) | Yes (ch. I, V, VII) |
+> | Four or five trades a year | No | Yes (ch. II) |
+> | Two leaders in each leading group | In part (ch. 14) | Yes (ch. III) |
+> | Take half of each large profit out in cash | In part (ch. 14) | Yes (ch. IV) |
+> | A loss limit as a percentage | No | No. A sum fixed before the trade (ch. VI) |
+>
+> **His sizes.** 500 shares as 100 at a time (1940 book, ch. VI). 10,000 shares as 2,000 at 110, 2,000 at 111, 2,000 higher, and 4,000 after the first reaction (Reminiscences, ch. 7). Up to 50,000 bales of cotton as 10,000, then 10,000 after a gain of 10 points, then 20,000 after 20 (ch. 10).
+>
+> **The exit** is a danger signal: a fall of six points or more in one day in a stock that had shown only small ones, followed by a recovery that fails (1940 book, ch. II). Neither book has a price target or a partial sale.
+>
+> **The first stop** is a sum of money. A contemporary, the publisher Richard Wyckoff, wrote in 1922 that Livermore kept a mental stop a few points away and closed any trade that showed no profit within two or three days ([How I Trade and Invest in Stocks and Bonds, ch. VIII](https://archive.org/details/cu31924031269552)).
 
-## The numbers of the method
+> [!evidence] The famous 10% rule is in neither of his books
+> Livermore is widely quoted as limiting every loss to 10%. The 1940 first edition was read in full and searched for this note. It names no loss limit in percent. Reminiscences has none either, and neither has the passage on him in Wyckoff's book of 1922.
+>
+> The earliest place it was found is a later reissue of the 1940 book "with added material from Richard Smitten", a biographer, as quoted by a [market writer in 2023](https://www.kitco.com/news/article/2023-05-02/jesse-livermore-worlds-greatest-trader). Two former portfolio managers of William O'Neil's firm repeat it [without a source](https://catalogimages.wiley.com/images/db/pdf/9781118273029.excerpt.pdf). It is best treated as attributed to him. The magazine interviews he gave Wyckoff in 1921 and 1922 could not be opened and may hold the origin.
 
-No measured win rate, payoff ratio, expectancy or drawdown exists for Livermore. No account statement is public and no one audited him. Two estimates are in print. Reminiscences has the narrator say that his early tape-reading plan, had he kept to it, would have been right perhaps seven times in ten (ch. 2). At the bucket shop's costs that is about +0.2R a bet, and the 57.1% break-even shows how little room there was (calculated here). TIME wrote in 1934 that he worked on the theory of being right 60% of the time ([TIME, 19 March 1934](https://time.com/archive/6894439/business-fourth-down)). Neither is a measurement.
+> [!more] The Market Key: a swing chart kept by hand, in six columns
+> His second tool was a record of prices that ignores every small move. He said charts confused him and insisted that a trader write the numbers personally.
+>
+> 1. Pick the two leaders of a group. His example is U.S. Steel and Bethlehem Steel.
+> 2. Write a price down only when it is a new extreme. Most days leave no mark.
+> 3. Change column after a move of about six points against the last extreme.
+> 4. Underline the extreme of the trend and the extreme of the reaction. These two are the pivotal points.
+> 5. Three points through one of them confirms the trend. A failure there, and three points the other way, ends it.
+>
+> The points were meant for active stocks above about $30 (1940 book, ch. VIII and IX). Turned into percent and run on the whole US market from July 1926 to October 2026, the rule was tried with eight swing sizes from 3% to 20%. Holding the market earned 10.2% a year. The rule earned between 8.1% and 10.6%, and only one size of the eight beat holding. Its worst fall was 45% to 78%, against 84% for holding. Method: dividends included, Treasury bills while out, 0.1% a switch, dealt one day late, on [Kenneth French's daily data](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/data_library.html).
 
-The shape of the bet can be reconstructed from the one episode where he gives the numbers. He expected a large rise in cotton and planned to buy 100,000 bales once a certain price was passed. Before it was passed he bought 20,000 bales five times in six weeks, each time selling at a loss of $25,000 to $30,000. He then had the cotton ticker removed from his office. Two days later the move began, without him (1940 book, ch. VI).
+## On 9,566 real breakouts the ladder bet smaller and won less
+
+So the rule was run on every case that could be found. The test took ten years of daily prices for US shares, including companies that have since vanished. It bought each time a liquid share made a new one-year [breakout](def:breakout) after at least three months without one. That is his "new high out of a long range".
+
+Each breakout was traded in two ways with the same [stop](def:stop) and the same exit. One bought the full position at once. The other bought a fifth, and a further fifth each time the price had risen by half the first risk. One R is what the full position loses at its first stop. Costs are included.
+
+Deal a few trades one by one and watch the green staircase. Then deal them all.
 
 ```figure
 {
- "kind": "hbar",
- "title": "Five failed probes and the move they were meant to catch",
- "sub": "Thousands of US dollars, by his own account of the cotton trade",
- "unit": "$k", "sign": true, "dp": 0,
- "rows": [
-  ["Five early entries, total loss", -200, "his figure; five times $25,000 to $30,000 is $125,000 to $150,000"],
-  ["The planned trade: 100,000 bales, 200 points", 1000, "never taken"],
-  ["Net if the sixth entry had been made", 800, "arithmetic"]
- ],
- "highlight": ["The planned trade: 100,000 bales, 200 points"],
- "note": "A cotton point was one hundredth of a cent a pound and a bale 500 pounds, so 200 points on 100,000 bales is $1,000,000, as he says. One failed probe cost 25 to 30 points on 20,000 bales. The gain aimed at was 33 to 40 times one loss.",
- "source": "How to Trade in Stocks (1940), chapter VI; arithmetic for this note"
+ "kind": "custom",
+ "module": "jesse-livermore-ladder",
+ "title": "Deal the next breakout",
+ "sub": "Real shares in a random order. Dashed red is the stop. Circles are purchases.",
+ "height": 640,
+ "data": { "full": { "lump": { "win": 33.3, "mean": 0.0274, "avgL": -0.909 }, "ladder": { "win": 19.9, "mean": 0.0012, "avgL": -0.444 } } },
+ "alt": "9,566 breakouts of liquid US shares, 2017 to 2026, each traded twice. Bought all at once they returned +0.027R on average with 33% winners. Bought as a ladder of five they returned +0.001R with 20% winners. The ladder's average loss was half as large.",
+ "table": { "head": ["Plan", "Average trade", "Winners", "Average loser", "Total"], "rows": [["All at once", "+0.027R", "33.3%", "−0.91R", "+262R"], ["His ladder", "+0.001R", "19.9%", "−0.44R", "+11R"], ["Half the size, at once", "+0.014R", "33.3%", "−0.45R", "+131R"]] },
+ "note": "A simulation on past prices. The first 24 trades carry their charts; the rest are results only.",
+ "source": "Calculated for this note from Alpaca daily bars, December 2026"
 }
 ```
 
-A method with a payoff of 33 to 1 breaks even with one win in 34 (calculated here). What failed was the trader: he entered before his own signal, and after five losses he stopped looking. A probing method produces runs of small losses by design, and the rule for what happens after them has to exist before they start. His rule after losses was to remove the ticker.
+The ladder does what it promises to a loser. A third of all breakouts failed before the second purchase, and those cost a fifth of a full loss. The average loser was half as big.
 
-**Streaks and ruin.** If a method wins 40% of the time, five losses in a row have a chance of 7.8%; at 60% the chance is 1.0% (calculated here). What a streak costs depends only on the share of capital lost per trade:
+The bill arrives with the winners. A full ladder has an average cost one whole R above the breakout, so every winner starts one R behind. In 4,313 trades the price closed at least one R above the breakout. Bought at once, 27% of them still ended as losses. As ladders, 57% did: at that point a ladder owns three small lots and is only 0.3R ahead.
 
-| Capital lost per losing trade | After 5 straight losses | Gain needed to recover | After 10 |
-|---|---|---|---|
-| 10% | −41.0% | +69.4% | −65.1% |
-| 5% | −22.6% | +29.2% | −40.1% |
-| 1% | −4.9% | +5.2% | −9.6% |
+There is a simpler way to lose less, which is to buy half as much. The dashed line shows it. Half the shares, bought at the breakout, had the same average loss as the ladder. Its average result was 0.012R higher, which is within the range of luck. In nine versions of the test neither plan pulled clearly ahead of the other.
 
-Calculated here. Livermore traded on margin with no stated limit of this kind, and was wiped out at least four times.
+So the test does not say that adding to a winner is a mistake. It says what the adding was worth. With the normal exit each added lot, judged as a trade of its own, lost 0.01R. With an exit under the 50-day average each made 0.14R, and the first lot, bought lower, made 0.11R. An add earns what the exit lets it earn.
 
-**Costs.** In the bucket shop costs took a quarter of each stake. On the exchange his cost was market impact: an order for 20,000 bales moved a quiet cotton market 15 points, and each of three sales of 200,000 bushels of rye moved that market about three cents (1940 book, ch. VI and VII). A small account today pays far less: on the illustrative cost assumption of the [primer](/research/trading-styles-primer), about 0.9% of R on a swing trade in a $100 share with a stop 5% away.
+Four changes were tried for readers who add in other ways: a first lot of half the position, an add after a pullback, only strong markets, only the strongest fifth of shares. The answer stayed the same, a tie with a smaller position bought at once. Adding by judgment, to a few chosen leaders, was not tested. That is what Livermore said he did.
 
-**Capacity and decay.** He wrote in 1940 that the large speculator of the old kind had little chance left: markets were too narrow to move 5,000 or 10,000 shares without loss, grain positions were limited to two million bushels, and the rules on short selling ruled out a large short position (ch. III and VII).
+> [!evidence] How the test was built, all nine versions, and what it cannot show
+> **Rules, written down before the first run.** US-listed shares, no funds, delisted ones included. Price of at least $10 and $20 million traded a day over the last 20 days. Signal: a high above the highest high of 252 sessions, when that old high is at least 60 sessions old. Bought at the old high, or at the open if it opened above. R is twice the average daily range of the last 20 days, gaps between sessions included. The stop starts 1R under the purchase and follows 1.5R under the best close. Adds are possible from the second day. Cost 0.1% of every purchase and sale, no dividends. If the stop and an add fall on one day, the stop is assumed to come first.
+>
+> | Version | At once | Ladder | Reached +1R, then lost: at once | … ladder |
+> |---|---|---|---|---|
+> | Main test | +0.027 | +0.001 | 27% | 57% |
+> | Tighter exit, 2 daily ranges | +0.002 | −0.010 | 6% | 54% |
+> | Wider exit, 5 daily ranges | +0.096 | +0.062 | 41% | 58% |
+> | Exit under the 50-day average | +0.106 | +0.073 | 37% | 58% |
+> | Rungs every 0.25R | +0.027 | +0.005 | 27% | 47% |
+> | Rungs every 1R | +0.027 | −0.005 | 27% | 64% |
+> | First stop 1 daily range | +0.025 | +0.014 | 45% | 60% |
+> | First stop 3 daily ranges | +0.034 | +0.001 | 5% | 55% |
+> | Range of six months or more | +0.011 | +0.005 | 27% | 56% |
+>
+> The last two columns count the trades in which the price closed one R above the breakout. The ladder itself is then about 0.3R ahead. Ladders that were a full R ahead themselves ended as losses in 26% of cases.
+>
+> **How sure is it?** Breakouts come in clusters, so the errors were counted by month. They are 0.047 for the full position and 0.031 for the ladder, larger than either average, so neither differs from zero. The best year was 2017 (+0.38) and the worst 2022 (−0.46). Scaled to the same average loss, the lump sum was ahead of the ladder in six of nine versions, level in one and behind in two, always by less than two standard errors.
+>
+> **The first day.** Daily bars do not show whether a low came before or after the purchase. The test counts a stop on that day when the share was bought at its open or also closed under the stop. That leaves 741 unclear cases. If all of them were stops, the full position would average −0.05R and the ladder −0.01R, and the order would turn round. One-minute bars exist for 129 of the 741: 24 had been stopped.
+>
+> **What it cannot show.** These are mechanical entries in every liquid share. Livermore picked leaders and judged each case. The test has one decade, daily bars, no market impact and no interest. Six trades were removed by hand because the company was being divided and the price fall was no loss. The very largest losses of the doubling plan come from shares with a tiny first risk, so its worst case depends on a handful of odd charts. Prices: Alpaca, all US exchanges, 4 January 2017 to 24 December 2026.
 
-## Trades and episodes
+> [!evidence] Other ways to add: half first, after a pullback, in strong markets, in strong shares
+> Average result in R after costs. In brackets, a single purchase scaled to the same average loss, which is the fair rival.
+>
+> | Plan | Normal exit | Exit under the 50-day average | Sold after 60 sessions, first stop kept |
+> |---|---|---|---|
+> | All at once | +0.027 | +0.106 | +0.125 |
+> | Ladder of five | +0.001 (0.013) | +0.074 (0.064) | +0.092 (0.082) |
+> | Half first, half at +1R | +0.009 (0.019) | +0.086 (0.081) | +0.106 (0.102) |
+> | Half first, half after a pullback | +0.009 (0.017) | +0.087 (0.078) | +0.106 (0.098) |
+> | Ladder, whole stop 1R under the newest lot | −0.017 (0.008) | +0.005 (0.029) | +0.003 (0.031) |
+>
+> A pullback means a dip of at least 0.5R from the best close, after a gain of 0.5R. The second half is bought when the price passes the high of the day before.
+>
+> The first three ways of adding tie with their rivals. The last one falls behind by two to three standard errors with the first and third exits. Pulling the stop for everything up under each new lot kept losses small and threw out the winners.
+>
+> **Strong markets and strong shares.** With the S&P 500 above its 50-day average and that above the 200-day (7,193 trades), and in the fifth of shares with the best six months behind them (1,913 trades), the averages rise a little. The ladder stays within one and a quarter standard errors of its rival.
+>
+> These figures come from a second program, written separately as a check. It reproduces each of the 9,566 main results to within 0.001R.
 
-**1907, the short campaign (a win, by his account).** Through 1907 he judged that money was becoming scarce and sold stocks short (sold borrowed shares to buy them back cheaper). On the day in October when brokers could not borrow at any price, he covered and bought 100,000 shares. Reminiscences says he was worth over $1 million at the close of business that day, and that an unnamed banker had sent word asking him to sell no more (ch. 9). The book gives his worth that evening, not a profit for the day. The Federal Reserve's history puts the day lenders vanished from the exchange at 24 October 1907 ([Federal Reserve History](https://www.federalreservehistory.org/essays/panic-of-1907)). Later retellings name the banker as J. P. Morgan. The book does not.
+> [!more] When the pivotal point fails: Apple at 200
+> Eight months after the trade above, Apple met the next round number. On 26 December 2007 it traded above $200, and for five sessions in a row it traded above the level and closed below it. The high was $202.96, short of three points through. A buyer at 200 who sold on 2 January 2008 lost 2.6%. By 26 February the price was 43% under its high.
+>
+> Livermore tells the same story about Anaconda at 300. He bought as it crossed, saw it reach only 302¾, and sold 8,000 shares at once (1940 book, ch. V). A small first lot is cheap insurance against exactly this. The test above shows the premium.
 
-**Wheat, 1924 to 1925 (a win, by his account).** The 1940 book gives this one almost as a trade record (ch. VII).
+## Sitting paid more, and the rising market did much of the work
 
-- Entry and add: 5 million bushels as wheat passed a pivotal point in the summer of 1924, and 5 million more as it passed the next.
-- First exit: all sold at a profit of 25 cents a bushel, which is $2.5 million (calculated here). He called the sale a mistake and bought half back 25 cents higher.
-- The turn: May wheat peaked at about $2.06 on 28 January 1925 and recovered to $2.02 by 2 March. Rye, which had led all the way up, recovered much less.
-- The test: he sold 200,000 bushels of rye three times to see what buying stood under the market. The third sale brought no rally.
-- The short: 5 million bushels of wheat sold between $2.01 and $1.99, increased to 15 million, and all bought back on 17 March between $1.61 and about $1.53.
-- Result as stated: over $3 million. A wire-service obituary of 1940 gave $20 million for the same episode, made by selling 50 million bushels ([Waterbury Democrat, United Press, 29 November 1940](https://www.loc.gov/resource/sn82014085/1940-11-29/ed-1/?sp=4)).
-
-**Cotton, 1908 (a loss).** That summer the New York press called him the Cotton King and described a corner (control of the available supply) in October cotton, with paper losses of tens of thousands of dollars in one morning ([Evening World, 12 August 1908](https://www.loc.gov/resource/sn83030193/1908-08-12/ed-1/?sp=14)). Reminiscences tells the inside of it: persuaded by a well-known cotton expert, he held and added to a losing position (ch. 12).
-
-**October 1929 (not on record).** His fame rests on this trade, and it is the least documented.
+On his other rule the test is kinder to him. It was repeated with exits that leave more and more room. The tightest sold when the price fell two average daily ranges under its best close. The loosest waited for a close under the 50-day average.
 
 ```figure
 {
- "kind": "price",
- "title": "October 1929: what the papers recorded about Livermore",
- "sub": "S&P 500, daily closing prices, August to December 1929. The index stands in for the shares he traded; his own trades of 1929 are not on record.",
- "symbol": "^GSPC", "name": "S&P 500", "from": "1929-08-01", "to": "1929-12-31",
- "marks": [
-  ["1929-09-16", "note", "The closing high, {c}."],
-  ["1929-10-21", "note", "{chg}. Papers report talk that he leads a bear pool. He denies it in a statement."],
-  ["1929-10-24", "note", "Close {c}. He tells reporters he has been a heavy buyer of stocks all morning.", "c"],
-  ["1929-10-28", "note", "{chg} in one session."],
-  ["1929-10-29", "note", "{chg} again; close {c}."],
-  ["1929-11-13", "note", "The low close of the year, {c}: {move:1929-10-24,1929-11-13} from the close of 24 October."]
+ "kind": "bar",
+ "title": "The more room the exit left, the better the average trade",
+ "sub": "Average result of about 9,500 breakouts in R, after costs, by exit rule",
+ "unit": "R", "dp": 3, "labels": "all",
+ "x": ["2 daily ranges", "3 ranges", "5 ranges", "50-day average"],
+ "series": [
+  { "name": "All at once", "values": [0.002, 0.027, 0.096, 0.106] },
+  { "name": "His ladder", "values": [-0.010, 0.001, 0.062, 0.073] }
  ],
- "note": "From the high to the low close the index lost {size:1929-09-16,1929-11-13}. Saturday sessions are missing from the data.",
- "source": "Yahoo Finance, daily closes for the S&P 500; Washington Times, 21 Oct 1929; Evening Star, 22 and 24 Oct 1929"
+ "note": "The average holding time was 12, 19, 31 and 27 sessions. The best single results came from shares that rose for months.",
+ "source": "Calculated for this note from Alpaca daily bars, 2017 to 2026"
 }
 ```
 
-On 21 October a Washington paper reported the Wall Street rumour that he headed a large bear pool (a group selling short together) and added that he had lately been on the right side of the market ([Washington Times, 21 October 1929](https://www.loc.gov/resource/sn84026749/1929-10-21/ed-1/?sp=2)). He denied it in a statement that blamed the fall on stocks having been pushed to many times their worth ([Evening Star, 22 October 1929](https://www.loc.gov/resource/sn83045462/1929-10-22/ed-1/?sp=13)). On 24 October, the first day of panic, he told reporters that he had been buying heavily all morning ([Evening Star, 24 October 1929](https://www.loc.gov/resource/sn83045462/1929-10-24/ed-1/?sp=1)). The index closed 20.7% lower on 29 October and 31.4% lower on 13 November (Yahoo Finance daily closes, calculated here). On 30 October the Associated Press carried a New York World survey that named large losers and found nobody in the bear camp, Livermore included, who would admit to a profit ([Bismarck Tribune, 30 October 1929](https://www.loc.gov/resource/sn85042243/1929-10-30/ed-1/?sp=9)).
+The reason is a very lopsided pile of results. In the main test the best 478 trades, one in twenty, made 2,669R. The other 9,088 lost 2,407R between them. A rule that sells early must miss some of the 478, and nothing else in the pile pays for that.
 
-None of this shows what he held. A statement to reporters is not a position, and a short seller blamed for a crash had reasons to say he was buying. What can be said is narrower: no document of 1929 was found under the figure of $100 million.
+There is a second reason, and it has nothing to do with him. Share prices rose in most of these years, and a longer trade spends longer in a rising market. The same money in the S&P 500 over the same days would have made 0.12R to 0.16R a trade with the normal exit, and 0.18R to 0.22R with the 50-day exit. The breakouts made less than that with every exit tried. Sitting was worth more than selling early. Buying every breakout was worth no more than owning the index.
 
-One note on the chart. The index of 1929 was not yet 500 shares. Standard Statistics computed a composite of 90 shares daily from 1926, and the index of 500 shares was introduced on 4 March 1957 ([Reuters timeline, 10 April 2013](https://www.foxbusiness.com/markets/timeline-key-dates-and-milestones-in-the-sp-500s-history)). The data provider carries the older series back under today's name. Only closing prices exist for these years, so a day's range, such as the fall and recovery inside 24 October, does not show.
+Livermore's own best-documented trade is a case of sitting. In October 1921 he told Clarence Barron, whose company published the Wall Street Journal, that he had sold Mexican Petroleum short from 160 to 180 and bought it back at an average of 92. A friend had given Barron nearly the same prices three weeks earlier. In the same talk he admitted the opposite case. He had bought the car maker Stutz at 58, sold it at 55, and watched it go to 700 ([They Told Barron, 1930, pp. 44 to 47](https://archive.org/details/theytoldbarronco0000clar)).
 
-**1929 to 1932, the time element.** Whatever he did in October, the next three years were the hardest kind of market for his method on either side.
+On the total he was coy. He might or might not have made $15 million, he said. He also said that he had not dared to be short more than 7,000 shares. That many shares over that fall comes to about $550,000.
+
+> [!evidence] Selling half at a target, and selling what does not work at once
+> **Partial sales.** Livermore had no rule for them. In the main test, selling half at +2R left the average where it was (+0.025 against +0.027) and made the results less uneven. With the two wide exits it cost a quarter to a third of the average trade. A partial sale buys calm, and the price depends on how far the rest is allowed to run.
+>
+> **The two-day test.** Wyckoff says Livermore dropped any trade without a profit in two or three days. The observation behind it is right. Breakouts in profit at the close of the second session went on to average +0.49R. The others averaged −0.28R.
+>
+> The action did not help. Selling the second group at that close would have locked in −0.34R. Keeping them with the stop in place lost 0.28R. By the time a trade looks bad, the price has already taken the damage. With a deadline of three sessions the whole test fell from +0.027R to +0.001R.
+
+## Doubling down wins 99 times in 100
+
+Never add to a loser is the rule Livermore repeats most. His book makes the case with one stock: 100 shares at 50, 100 more at 47, then twice the holding every three points down (1940 book, ch. IV). At 29 the buyer owns 12,800 shares and has lost $38,100. The first loss would have been $300.
+
+The same 9,566 breakouts show why people do it anyway. The test bought one unit and had no stop. At every further R of loss it bought as much as it already held, up to six times. It sold at the first small profit. It won 99.0% of the time.
+
+The average loser was 47 times the average winner. The worst one lost 308R, enough to ruin an account that risks 1% of itself per R three times over. The total came out positive because the test always had the money for six doublings, almost thirteen full positions in one share. A person who trades this way sees months of steady proof that it works.
+
+The dials below set the three shapes side by side. Each is one of the results above.
 
 ```figure
 {
- "kind": "price",
- "title": "The bear market of 1929 to 1932 and its four rallies",
- "sub": "S&P 500, weekly closing prices, August 1929 to August 1932, with the 10- and 40-week averages. Context for the time element; no position of his in these years is on record.",
- "symbol": "^GSPC", "name": "S&P 500", "from": "1929-08-01", "to": "1932-08-31", "interval": "1wk", "ma": ["sma10", "sma40"],
- "marks": [
-  ["1929-09-16", "note", "The week of the closing high."],
-  ["1929-11-13", "note", "The first low. The week ends at {c}."],
-  ["1930-04-10", "note", "Top of the first rally. The week ends at {c}."],
-  ["1931-02-24", "note", "Top of the second rally. The week ends at {c}."],
-  ["1931-11-09", "note", "Top of the fourth rally. The week ends at {c}."],
-  ["1932-07-05", "note", "The lowest weekly close, {c}."]
- ],
- "spans": [["1929-11-13", "1930-04-10", "rally 1"], ["1930-12-16", "1931-02-24", "rally 2"], ["1931-10-05", "1931-11-09", "rally 4"]],
- "note": "Between the week of the high and the lowest weekly close the index lost {size:1929-09-16,1932-07-05}. The third rally, in June 1931, lasted under four weeks and is not shaded."
+ "kind": "sim",
+ "model": "trades",
+ "title": "Three ways to lose: often, very often, almost never",
+ "sub": "Simulated accounts with the win rates and payoffs measured on the breakouts",
+ "params": {
+  "win": { "value": 33, "min": 15, "max": 99, "step": 1 },
+  "payoff": { "value": 2.1, "min": 0.02, "max": 6, "step": 0.02 },
+  "risk": { "value": 1, "min": 0.25, "max": 16, "step": 0.25 },
+  "n": { "value": 200, "fixed": true }
+ },
+ "presets": [["All at once", { "win": 33, "payoff": 2.1, "risk": 1 }], ["His ladder", { "win": 20, "payoff": 4.04, "risk": 0.5 }], ["Doubling down", { "win": 99, "payoff": 0.02, "risk": 16 }]],
+ "say": "Pick a preset, then look at the longest losing run. The ladder asks for the most patience of the three.",
+ "note": "A simulation with independent trades. Risk is the size of an average loss when 1R is 1% of the account: 1%, 0.5% and 16%."
 }
 ```
+
+The ladder's losing run is the practical reason few people can follow it. Four out of five trades lose. On the real breakouts, taken in order of date, the longest run of losing ladders was more than 70.
+
+> [!evidence] An uncomfortable result: buying lower inside the same stop did no harm
+> A fourth plan bought one unit at the breakout and one more at a quarter, a half and three quarters of the way down to the stop. The stop itself never moved. It averaged +0.030R, about the same as the full position bought at once, with an average loss of 0.37R in place of 0.91R.
+>
+> So the harm in averaging down came from the missing stop and the doubling. A lower price inside an unchanged stop is a smaller risk per share. The plan also holds its largest size in the trades that hesitate, and it misses most of the size in the ones that run. The fills are optimistic: a resting buy order in a falling share is filled at once in this test.
+
+> [!more] Five failed probes, and the million he then missed
+> He once planned to buy 100,000 bales of cotton when a certain price was passed. He could not wait. Over six weeks he bought 20,000 bales early, five times, and lost $25,000 to $30,000 each time. Then he had the cotton ticker taken out of his office. Two days later the move began without him. It would have been worth $1 million (1940 book, ch. VI).
+>
+> The gain he aimed at was 33 to 40 times one loss, so one hit in 34 would have paid for all the misses (calculated here; he puts the five losses at almost $200,000, which his own figures do not reach). A method of small tests produces runs of small losses by design. What to do after such a run has to be written down before it starts.
+
+## In 1929 the papers printed millions, and he said he was buying
+
+The most famous Livermore story is that he made $100 million in the crash of 1929. The biographies that say so appeared decades later, and no document behind the figure was found for this note. The papers of the time tell a smaller story.
 
 ```figure
 {
- "kind": "hbar",
- "title": "Nine swings from the high of 1929 to the low of 1932",
- "sub": "S&P 500, change between turning points on daily closes, percent. A turn is counted after a move of 20% or more.",
- "unit": "%", "sign": true, "dp": 1,
- "rows": [
-  ["16 Sep to 13 Nov 1929", -44.6],
-  ["to 10 Apr 1930", 46.8],
-  ["to 16 Dec 1930", -44.3],
-  ["to 24 Feb 1931", 25.8],
-  ["to 2 Jun 1931", -32.9],
-  ["to 26 Jun 1931", 25.8],
-  ["to 5 Oct 1931", -42.5],
-  ["to 9 Nov 1931", 30.6],
-  ["to 1 Jun 1932", -61.8]
+ "kind": "story",
+ "title": "Five weeks of Livermore in the newspapers",
+ "graphic": {
+  "kind": "price", "symbol": "^GSPC", "name": "S&P 500", "from": "1929-08-01", "to": "1929-12-31", "ma": [],
+  "marks": [["1929-10-21", "note", "Rumour: he leads a bear pool and has made millions. He denies the pool."], ["1929-10-24", "note", "He says he has been buying all morning.", "c"], ["1929-11-13", "note", "He says it should go no further.", "c"], ["1929-11-22", "note", "The next day's paper prints talk of a huge payout."]]
+ },
+ "steps": [
+  { "say": "The index closes at a record {c@1929-09-16} on 16 September and starts to slide.", "focus": { "from": "1929-09-03", "to": "1929-10-18" } },
+  { "say": "**21 October.** A wire story says he has reportedly made millions on the way down and may lead a pool of bears. He denies the pool and says he trades only for himself.", "focus": { "from": "1929-10-21", "to": "1929-10-23" } },
+  { "say": "**24 October**, the first day of panic. He tells reporters he has been buying heavily all morning. By a later account the Treasury repeats the rumour to calm the public. Three sessions of the chart later the index is {size:1929-10-24,1929-10-29} lower.", "focus": { "from": "1929-10-24", "to": "1929-10-29" } },
+  { "say": "**13 November.** \"To my mind this situation should go no further\", he says, according to a collection of such remarks printed in 1931. It is the lowest close of the year, {c@1929-11-13}.", "focus": { "from": "1929-11-08", "to": "1929-11-14" } },
+  { "say": "**23 November.** A Canadian paper prints Wall Street talk that he paid friends $1.5 million for every $100,000 put in his pool, and that five armed guards protect him.", "focus": { "from": "1929-11-18", "to": "1929-11-29" } }
  ],
- "note": "Calculated here. From the first close to the last the index fell 86.2%. A short seller was right about the direction for 32 months and still met four rallies of 26% to 47%. A buyer at the close of 24 October 1929 was back to break-even in the second week of April 1930 and 83% down by June 1932.",
- "source": "Yahoo Finance, daily closes for the S&P 500; arithmetic for this note",
- "sourceUrl": "https://finance.yahoo.com/quote/%5EGSPC/history"
+ "note": "The index of that time held 90 shares. His own trades of 1929 are not on record.",
+ "source": "Yahoo Finance; newspapers as listed under the figure"
 }
 ```
 
-His own chapter on the late 1920s describes being early on the short side and paying for it. Both wire-service obituaries of 1940 list 1929 among the years in which he lost a fortune (Waterbury Democrat, above; [Wilmington Morning Star, Associated Press, 29 November 1940](https://www.loc.gov/resource/sn78002169/1940-11-29/ed-1/?sp=12)).
+The papers can still be read: [21 October](https://archive.org/details/new-castle-news-1929-10-21), [24 October](https://www.loc.gov/resource/sn83045462/1929-10-24/ed-1/?sp=1), [the Treasury](https://archive.org/details/sim_new-republic_1930-10-29_64_830), [13 November](https://archive.org/details/c-95-9-an-44-oh-yeah) and [23 November](https://archive.org/details/victoriadailytimes19291123). On his profits, every one of them passes on talk. TIME wrote on 4 November that his duel with the bulls was "not a matter of public knowledge" ([TIME, 1929](https://archive.org/details/sim_time_1929-11-04_14_19)). A survey of Wall Street on 30 October found no bear, Livermore included, who would admit a profit ([Bismarck Tribune](https://www.loc.gov/resource/sn85042243/1929-10-30/ed-1/?sp=9)). A man accused of causing a crash also had good reason to say he was buying.
 
-## The record
-
-Grade D. There is no audited year, no statement and no ledger. What exists is a legend and a thin set of documents, and they do not agree.
+He may well have made millions on the way down. His own book tells of the cost before it: in the late 1920s he sold short too early, and in six months lost more than he had made on the first shares to turn (1940 book, ch. III). The remark of 13 November shows that what came next was harder still. Take the line from that month and draw what followed.
 
 ```figure
 {
- "kind": "compare",
- "title": "The sums in the legend and the documents of the time",
- "cols": [
-  { "title": "The legend", "tag": "Books and retellings",
-    "items": [
-     "1907: worth over $1 million at the end of the panic's worst day (the 1923 book, written by a journalist). $3 million from the panic (a syndicated press item of November 1907; TIME in 1934). $3 million made on that one day (a magazine account of 1999)",
-     "1925: over $3 million in wheat (his own book, 1940). $20 million (a wire-service obituary, 1940)",
-     "1929: about $100 million from the crash (biographies written decades later; the first printed source was not found)",
-     "Every creditor of his earlier failures repaid in full with interest (his lawyers, March 1934)"
-    ] },
-  { "title": "The record", "tag": "Filings and reports of the day",
-    "items": [
-     "17 February 1915: a bankruptcy petition with debts of $102,474 and assets given no value",
-     "October 1929: he denies leading a bear pool and says on the 24th that he is buying. A survey finds no bear who admits a profit",
-     "5 March 1934: a petition with debts of $2,259,212 and assets of $184,900, of which $150,000 is life insurance at face value. Discharged on 27 June 1934",
-     "December 1940: a will that values the estate at under $10,000. Both wire-service obituaries list 1929 among his losing years"
-    ] }
- ],
- "note": "The left column may be partly true. None of it can be checked. The right column is all that can.",
- "source": "Evening World, 17 Feb 1915; Evening Star, 22 and 24 Oct 1929, 6 Mar and 28 Jun 1934; Bismarck Tribune, 30 Oct 1929; Wausau Pilot, 19 Nov 1907; Wilmington Morning Star, 29 Nov and 6 Dec 1940"
+ "kind": "draw",
+ "title": "“This situation should go no further.” Draw the next three years",
+ "sub": "S&P 500, last close of each month, 1929 to 1932",
+ "x": ["Jan 1929","Feb 1929","Mar 1929","Apr 1929","May 1929","Jun 1929","Jul 1929","Aug 1929","Sep 1929","Oct 1929","Nov 1929","Dec 1929","Jan 1930","Feb 1930","Mar 1930","Apr 1930","May 1930","Jun 1930","Jul 1930","Aug 1930","Sep 1930","Oct 1930","Nov 1930","Dec 1930","Jan 1931","Feb 1931","Mar 1931","Apr 1931","May 1931","Jun 1931","Jul 1931","Aug 1931","Sep 1931","Oct 1931","Nov 1931","Dec 1931","Jan 1932","Feb 1932","Mar 1932","Apr 1932","May 1932","Jun 1932","Jul 1932","Aug 1932"],
+ "values": [25.74,25.59,25.53,25.94,24.83,27.41,28.88,31.71,30.16,24.15,20.92,21.45,22.79,23.28,24.15,24.9,24.49,20.46,21.21,21.37,18.59,16.94,16.38,15.34,16.19,18.03,16.69,15.09,13.02,14.83,13.73,13.86,9.71,10.43,9.5,8.12,7.94,8.29,7.31,5.83,4.47,4.43,6.03,8.39],
+ "known": 11,
+ "min": 0, "max": 34,
+ "prompt": "Late November 1929. The fall has stopped and he has been proved right for two weeks. Draw the rest.",
+ "reveal": "Your low is {glow} in {glowx}. The real one is **{low}** in {lowx}. He was right for five months. From the high of April 1930 the index then lost five sixths.",
+ "marks": [["Apr 1930", "Up 47% from the low"], ["Jun 1932", "The bottom"]],
+ "source": "Yahoo Finance, daily closes of the S&P composite"
 }
 ```
 
-**1907.** The earliest figure found is a syndicated item of November 1907 that gave "J. L. Livermore", a newcomer of 28, at least $3 million from the bear market of the preceding six weeks ([Wausau Pilot, 19 November 1907](https://www.loc.gov/resource/sn85040749/1907-11-19/ed-1/?sp=2)). He was 30. The same sum was in the papers the next summer ([Times and Democrat, 3 July 1908](https://www.loc.gov/resource/sn86063756/1908-07-03/ed-1/?sp=5)). Reminiscences, sixteen years later, says the papers reported several millions and that he was worth over one million that evening (ch. 9). A magazine account of 1999 has him make $3 million on the single day of 24 October ([Forbes, 27 December 1999](https://www.forbes.com/global/1999/1227/073_01.html)). No source of 1907 says that. The sum grew in the retelling.
+Four rallies of 26% to 47% interrupted the fall. A trader who was short was right for 32 months and could be ruined four times. A buyer in November 1929 was right until April. What he held in those years is unknown. How he came out is on file.
 
-**1915.** The petition of 17 February 1915 listed debts of $102,474 and assets on which he placed no value. Most claims were promissory notes for market trades of the years just before the filing; the years are hard to read in the scan ([Evening World, 17 February 1915](https://www.loc.gov/resource/sn83030193/1915-02-17/ed-1/?sp=3)). Reminiscences says he owed over $1 million in all and that the large creditors had released him, which left about $100,000 on the schedule (ch. 14). The 1999 magazine account gives debts of $2 million (Forbes, above); the filing as reported does not show that.
+> [!evidence] Every sum in the legend, beside the paper that supports it
+> | The claim | Who says so | What the documents of the time show |
+> |---|---|---|
+> | $3 million from the 1907 panic | The press, 12 November 1907, after an interview. TIME repeated it in 1934 | The 1923 book says he was worth "over one million" on the evening of the worst day. No account was shown |
+> | $3 million on one day, 24 October 1907 | [Forbes, 1999](https://www.forbes.com/global/1999/1227/073_01.html) | No source of 1907 says it |
+> | A great banker asked him to stop selling in 1907 | The 1923 book, which gives no name | No report of 1907 found for this note says it |
+> | About $15 million on Mexican Petroleum, 1921 | He told Barron he "might or might not" have | At most 7,000 shares short, by his own words in the same talk |
+> | Worth about $8 million in 1922 | One man's hearsay in Barron's notes | Nothing |
+> | $3 million in wheat, 1925 | His own book. A [wire obituary](https://www.loc.gov/resource/sn82014085/1940-11-29/ed-1/?sp=4) made it $20 million | He gives prices and dates, no statement |
+> | $100 million in 1929 | Modern biographies | Reports of "millions" in October and November 1929, all as talk. Both wire obituaries of 1940 list 1929 among the years he lost a fortune |
+> | Every creditor before 1934 repaid in full | His lawyer, March 1934 | Not contradicted by anything found |
+>
+> The Senate investigated short selling and stock pools from 1932 to 1934. Its printed hearings were searched for his name for this note, and he does not appear in the parts that could be read ([FRASER](https://fraser.stlouisfed.org/title/stock-exchange-practices-87)). Two parts loaded incomplete.
+>
+> His record is graded D on the [scale of this series](/research/investor-styles-method): claimed and unverifiable. No statement, audit or ledger is public.
 
-**1934.** He filed a voluntary petition in the federal court in New York on 5 March 1934. The Associated Press reported debts of $2,259,212 and assets of $184,900, including life insurance at its face value of $150,000, and quoted his lawyer as saying that he had failed three times before and had each time repaid in full ([Evening Star, 6 March 1934](https://www.loc.gov/resource/sn83045462/1934-03-06/ed-1/?sp=19)). TIME added tax arrears of more than $560,000 (TIME, above). He was discharged on 27 June ([Evening Star, 28 June 1934](https://www.loc.gov/resource/sn83045462/1934-06-28/ed-1/?sp=20)). A widely copied version, $2.5 million against $84,000, comes from the 1999 account and does not match the wire report.
+## He went broke with good rules because none covered the account
 
-**1940.** He published his book in the spring. On 28 November 1940 he died by suicide in a New York hotel, leaving a note to his wife (Waterbury Democrat and Wilmington Morning Star, above). The will filed a week later valued the estate at under $10,000 ([Wilmington Morning Star, 6 December 1940](https://www.loc.gov/resource/sn78002169/1940-12-06/ed-1/?sp=7)).
+On 5 March 1934 he filed for bankruptcy in New York. The petition listed debts of $2,259,212 and assets of $184,900, of which $150,000 was life insurance at face value ([Evening Star, 6 March 1934](https://www.loc.gov/resource/sn83045462/1934-03-06/ed-1/?sp=19)). His lawyer said he had failed three times before. Tax arrears came to more than $560,000 ([TIME, 19 March 1934](https://time.com/archive/6894439/business-fourth-down)).
 
-Part of his income did not come from the method. He ran pools (groups that traded a stock together to move its price), which was legal before the securities laws of 1934. TIME reported that he was hired to push up the shares of the grocery chain Piggly Wiggly and raised them 52 points in one day (TIME, above), and Reminiscences describes such work (ch. 20 to 22). No criminal charge or regulator's order against him was found.
+It had happened before in the same way. In 1908 he took a cotton expert's advice against his own rules. He sold a wheat position that was winning, kept a cotton position that was losing, and added to it until he held 440,000 bales. Nine tenths of his money went (Reminiscences, ch. 12).
 
-## The evidence for the method itself
+Look at what his rules govern: the entry, the next purchase, the exit of one trade. Neither book limits the sum at risk across all positions, the use of borrowed money, or the size after a run of losses. He traded on [margin](def:margin) of about 10%. A run of five losses that each take 10% of the capital leaves 59%, and the way back is a gain of 69%.
 
-The method has parts, and they have different standing.
+He knew his own weak point. He names the wish to have a position at all times as the mistake that cost him most (1940 book, ch. I). George Whelan, who had worked with him, put it more simply to Barron in 1924. It was in his blood, he said, to be just a trader.
 
-**Trading with the trend and buying strength: M1 as a direction.** Published studies find that shares which have risen keep outperforming for some months, and that nearness to the 52-week high carries much of that effect. On the Dow from 1897 to 1986, a sample that covers his whole career, simple moving-average and range-break rules were followed by better returns after buy signals than after sell signals, before costs; a later study found that the best of those rules earned no reliable extra return in the ten years after the sample. The numbers, sources and limits are in the [primer](/research/trading-styles-primer), which grades the momentum and 52-week-high results M1 and the index rules as M1 evidence that there is no reliable extra return. The limit that matters here: these are portfolios of many shares, mostly before costs. They do not test a pivotal point.
+His book of rules came out in the spring of 1940. He died by suicide that November. The will put his estate at less than $10,000 ([Wilmington Morning Star, 6 December 1940](https://www.loc.gov/resource/sn78002169/1940-12-06/ed-1/?sp=7)). Biographers mention trusts for his family, which could not be checked.
 
-**Leaders of leading groups: M1 as a direction.** A study of US shares found that much of the momentum of single stocks comes from their industries, and that buying the industries that had risen most stayed profitable after the usual controls ([Moskowitz and Grinblatt, *Journal of Finance*, 1999](https://ideas.repec.org/a/bla/jfinan/v54y1999i4p1249-1290.html)). The limit is the same: monthly long-short portfolios, not two hand-picked leaders.
+> [!more] The book came last, and part of the income had another source
+> He published his rules in the spring of 1940, six years after the last bankruptcy and months before his death. They are conclusions, written by a man who had broken them. They do not describe a practice that was paying at the time.
+>
+> He was also hired to move prices. He ran pools, groups that traded a share together to push it, which was legal before the securities laws of 1934. TIME reported that he raised the shares of the grocery chain Piggly Wiggly by 52 points in one day for its owner. No criminal charge or order of a regulator against him was found.
 
-**Cutting losses.** The academic work on stops is thin and concerns portfolios. A working paper reports that a 10% stop sharply cut the worst month of a stock momentum strategy; the primer gives the figures, which come from the paper's abstract and are before costs. A much-cited study of the trading records of 10,000 accounts at a large discount broker tested the tendency to hold losing investments too long and sell winning ones too soon. It found a strong preference for realising winners over losers, which later performance did not justify and which lowered after-tax returns in taxable accounts ([Odean, *Journal of Finance* 53(5), 1998](https://doi.org/10.1111/0022-1082.00072); from the abstract). That is the reverse of his rule. The study shows what private investors do and what it costs them. It does not test his rule as a trading method.
-
-**The pivotal-point entry, the pyramid and the Market Key: M3.** The round-number rule, the three-point confirmation, the six-point swing and the adding schedule are precise enough to program. No independent test of any of them was found, so they remain hypotheses.
-
-**Danger signals: M4.** Too much rests on judgment to test.
-
-**What has changed.** His distances are in points on shares priced above $30, when prices moved in eighths of a dollar; a modern test would use percent or a volatility measure such as the average true range. Pools are illegal and quotes are instant. Testing the market's depth with large orders of his own, which he relied on, is not open to a small account.
-
-## Criticism, mistakes and common misreadings
-
-**Which rule comes from which book.** Much of what is quoted as Livermore is Lefèvre's prose of 1923. The two books compared:
-
-| Rule | Reminiscences (1923, Lefèvre) | How to Trade in Stocks (1940, his own) |
-|---|---|---|
-| Trade with the general trend | Yes: the line of least resistance (ch. 5, 10) | Yes, as upward and downward trend (ch. V) |
-| Buy as a stock crosses 100, 200, 300 | Yes, as an old habit without a name (ch. 14) | Yes, named the pivotal point and widened to new highs and swing points (ch. V) |
-| Test small; add only at better prices | Yes, with schedules (ch. 7, 10) | Yes (ch. VI) |
-| Never average down | Implied; shown by the cotton loss (ch. 7, 12) | A flat rule, with arithmetic (ch. I, IV) |
-| Sit through the move | Yes, its best-known passage (ch. 5) | Yes (ch. I, V, VII) |
-| Four or five trades a year | No | Yes (ch. II) |
-| Two leaders in each leading group | In part: leaders that stop leading end a bull market (ch. 14) | Yes (ch. III) |
-| The time element and the Market Key | No | Yes (ch. VIII, IX) |
-| A loss limit as a number | No | No. A sum fixed in advance (ch. VI) |
-| Take out half of each profit | In part: annuities and trusts after 1917 (ch. 14) | Yes (ch. IV) |
-| Distrust tips and inside information | Yes, throughout | Yes (ch. VI) |
-
-**The rule as written against the rule as traded.** He broke his own rules in the episodes that cost most, and said so: cotton in 1908, the early short sales of the late 1920s, the five cotton probes. The 1940 book was written six years after the last bankruptcy and months before his death. It is a set of conclusions, not the description of a practice that was paying.
-
-**Common misreadings.**
-
-- *He was a day trader.* The young bucket-shop bettor was. The mature method holds for weeks or months and trades a few times a year.
-- *He sold short at tops.* He wrote that selling a stock because it looks too high had ruined many traders, and that he sold only after the trend had turned (1940 book, ch. I).
-- *Pyramiding means adding size as confidence grows.* In his schedules the trigger for an add is a price, and the first lot is the test.
-
-**The largest criticism is the record itself.** A trader who is ruined four times had no working limit on total risk. The rules cover one trade. Nothing in either book limits the whole account, the use of margin, or a string of probes.
-
-Two modern traders are linked to him by documents. Two former portfolio managers of William O'Neil's firm write that much of [O'Neil's](/research/william-oneil) method derives from Livermore's rules, and that O'Neil's pivot point is a narrower form of the pivotal point (Morales and Kacher, above). [Paul Tudor Jones](/research/paul-tudor-jones) wrote the foreword to the 2009 annotated edition of Reminiscences (Wiley listing, above).
-
-## Routine, review and mind
-
-**Records.** He kept his price record by hand every day and held that the work could not be delegated, because the ideas come while writing the numbers down (1940 book, ch. I). He carried a notebook for observations (ch. VI). His first trades were paper trades in such a notebook (ch. III).
-
-**Distance.** He admired a trader who lived in the California mountains, read prices three days old, and came to town to trade two or three times a year (ch. II).
-
-**Review.** Each chapter of the 1940 book is built on a reviewed mistake: an early entry, an early exit, a limit order, a false top. The loss is traced to the rule that was broken, and the result is judged over many trades (ch. VI). That is grading the process apart from the outcome.
-
-**Hope and fear.** Both books carry the same observation. A trader with a small profit fears losing it and sells; a trader with a small loss hopes and holds. Both feelings point the wrong way (Reminiscences, ch. 10; 1940 book, ch. I). In Wyckoff's version, when he caught himself hoping a trade would come right, he closed it (Wyckoff, above).
-
-**Over-trading and boredom.** He names the wish to have a position at all times as the weakness that cost him most (1940 book, ch. I).
-
-**After losses.** The stated rule is to admit the error, leave, and study the record (ch. VI). The cotton episode shows the risk of the middle step.
-
-## The playbook card
-
-```figure
-{
- "kind": "compare",
- "title": "Livermore's method as rules",
- "sub": "Each rule is marked as stated by the trader or inferred for this note",
- "cols": [
-  { "title": "Before and at the entry",
-    "items": [
-     "Setup: a leading stock of a leading group, in a market trending the same way, near a pivotal point: a round number, a new high out of a long range, or a swing point of the price record (stated by the trader)",
-     "Trigger: buy as the pivotal point is crossed, at the market (stated by the trader). Nearest testable form: the first close three points, or about 3%, through it (inferred from his record-keeping rules)",
-     "Stop: a sum of money fixed before the trade (stated by the trader). Out if the price falls back three points through the level (inferred from his record-keeping rules), or if there is no profit in two or three days (reported by Wyckoff, 1922). The 10% loss limit quoted under his name is in neither of the two books: attributed, source not verified",
-     "Size: the first lot is a fifth to a quarter of the planned position, and its risk a small, fixed sum (stated as a schedule; the fixed sum is inferred)"
-    ] },
-  { "title": "In the trade and after",
-    "items": [
-     "Add: only at a higher price than the last purchase, after a normal reaction has held, and never to a position that shows a loss (stated by the trader)",
-     "Exit: no target. Sell on a danger signal: an abnormal one-day break whose recovery fails, a failure at a pivotal point, or a leader that stops leading (stated by the trader; not measurable)",
-     "Market filter: trade only with the trend shown by two leaders in each of the leading groups; a few trades a year; act in a group only on that group's own signal (stated by the trader)",
-     "Review habit: keep the price record by hand; trace each loss to the rule that was broken; take half of each profit out of the account (stated by the trader)"
-    ] }
- ],
- "note": "Missing from his own card: a loss limit in percent, a limit on total risk across positions, a rule for size after a run of losses, and any rule for partial sales. Stated rules are from his 1940 book unless the text above names the 1923 book, which a journalist wrote."
-}
-```
+> [!evidence] What published research says about the parts of his method
+> - **Buying strength.** Shares that have risen keep outperforming for some months, and nearness to the one-year high carries much of the effect. The studies use portfolios of many shares, mostly before costs. Numbers and limits are in the [trading styles primer](/research/trading-styles-primer).
+> - **Leading groups.** Much of the momentum of single shares comes from their industries ([Moskowitz and Grinblatt, 1999](https://ideas.repec.org/a/bla/jfinan/v54y1999i4p1249-1290.html)).
+> - **Cutting losers.** Private investors do the reverse. In 10,000 accounts at a discount broker, winners were sold more readily than losers, which later prices did not justify ([Odean, 1998](https://doi.org/10.1111/0022-1082.00072)).
+> - **The ladder.** The best argument for it comes from the Turtles, the trend followers trained in the 1980s. Their [rules](https://www.turtletrader.com/average-up/) add a unit each time the price moves half an average daily range, up to four. The test here agrees that such a method needs room: with the two widest exits the ladder tied a smaller lump sum. A trader's [test on gold](https://www.mql5.com/en/blogs/post/785538) in December 2026, with 56,724 trades of a different kind, also found that adding lowered the win rate and created no edge where the single entry had none.
+> - **The pivotal point and the Market Key.** No independent test was found. The calculations in this note are a first attempt.
+> - **The danger signals.** Too much rests on judgment to test.
 
 ## What carries over
 
-**Day trading.** The bucket-shop years are the nearest thing in his career to a 5-minute opening range breakout: a short-term bet at a known price with a capped loss. Costs took a quarter of each stake and he could win only while fills were perfect, so any test of an intraday rule stands or falls on its slippage assumption. The time stop that Wyckoff recorded, out if the trade has not worked soon, translates directly into minutes.
+**Day trading.** The same questions were put to the 5-minute opening range: buy the first trade above the high of the first five minutes, with the stop under the low. The sample is 9,920 such breakouts, 2016 to 2026, in shares already up at least 3% before the open.
 
-**Swing trading.** Most of the method lives here: leaders of leading groups, entries at new highs out of ranges, a first position that must work at once, adds only on strength. The Apple example shows the weak point for a trader whose standing problem is giving back gains. A pyramid makes the exit matter more, and his exit signals are the vaguest part of the method. A measurable exit, and a limit on how much open profit a pyramided position may give back, are not in his books.
+Bought blindly, they lost 0.08R a trade after costs. The risk was about 3% of the price, so an assumed cost of 0.2% for the round trip ate 0.07R of that. Slippage decides a method like this before any rule for adding does.
 
-**Investing.** For a long-term index investor two observations hold without any trading. Averaging down into one falling share differs from buying a broad index at intervals: a single share can go to zero, as his list of once-safe railroad shares selling for cents in 1940 shows (1940 book, ch. I). Most of the result comes from sitting.
+The ladder behaved as it did on daily charts. It lost half as much per trade, as half the size would have, and it turned more good starts into losses.
 
-> [!test] Hypothesis: a trade that is not in profit soon is a worse trade
-> In a trade log, split the trades into those that showed an open profit at the close of the second session after entry and those that did not. If Livermore and Wyckoff are right, the second group has a clearly lower average result in R, and closing it at that point would have raised the expectancy of the log.
+```figure
+{
+ "kind": "bar",
+ "title": "The price was one R up, and the trade still lost",
+ "sub": "Of all trades whose price closed at least 1R above the first purchase, the share that ended below zero, percent",
+ "unit": "%", "dp": 0, "labels": "all",
+ "x": ["Daily breakouts", "5-minute opening range"],
+ "series": [
+  { "name": "All at once", "values": [27.4, 27.9] },
+  { "name": "His ladder", "values": [57.2, 43.9] }
+ ],
+ "note": "At that price a ladder is itself only about 0.3R ahead. 4,313 daily and 3,907 intraday trades. Daily: trailing stop. Intraday: the first stop stays and the rest is sold at 15:55.",
+ "source": "Calculated for this note from Alpaca bars, 2016 to 2026"
+}
+```
 
-> [!test] Hypothesis: adds on strength pay only with a tight exit
-> For every past trade that reached +2R, compute two results: as traded, and with a half-size add at +2R and the stop for the whole position moved to +1R. Compare the total in R and the largest give-back from the peak.
+Two popular fixes changed nothing on average. Selling half at 2R left the result at −0.08R and lifted the winners from 36% to 39%. Dropping a trade that showed no profit after 30 minutes was a tie: those trades lost 0.39R when sold at that moment, and 0.39R when kept.
 
-> [!test] Hypothesis: three points through beats the first touch
-> On daily history of liquid shares, take every first cross of a round number or a 52-week high after a range of three months or more. Compare buying at the first touch with buying at the first close 3% through, each with a stop 3% under the level and a time stop of three sessions. Count the win rate, the average result in R and the trades avoided.
+> [!evidence] How the opening-range test was built
+> Each morning's 25 most actively traded movers at 09:00 New York time, no funds, delisted shares included. Kept when the gap was 3% to 60%, the price at least $5 and the pre-market turnover at least $5 million. Long only. Entry between 09:35 and 10:59, one cent above the range or at the minute's open if higher. Inside one minute the stop is assumed to come first. Cost 0.1% on each side.
+>
+> | Plan | Average | Winners | Average loser |
+> |---|---|---|---|
+> | All at once | −0.080R | 36% | −0.94R |
+> | Ladder of five, a rung every 0.5R | −0.044R | 27% | −0.43R |
+> | Half the size, at once | −0.040R | 36% | −0.47R |
+> | Half sold at +2R | −0.080R | 39% | −0.94R |
+> | Out after 30 minutes without a profit | −0.078R | 28% | −0.74R |
+>
+> The standard error of the first line is 0.015. With a stop trailing 1R behind the best close the picture is nearly the same. This is a test of the bare trigger. It uses no chart reading, no market filter and no choice between the shares, so it says how the plans compare and nothing about a trader who selects.
 
-## What cannot be copied
 
-- **The venue.** Fills at the tape price with no impact and a capped loss do not exist in a real market.
-- **The size.** Testing the market with orders of hundreds of thousands of bushels, and running pools, belong to an era without position limits or securities law.
-- **The leverage.** Ten percent margin made the fortunes and the bankruptcies alike.
-- **The discretion.** Which leader, which level, which reaction is normal: the books describe a judgment formed over decades of watching the tape.
-- **The outcome.** Nothing in the documents suggests that the method, as he practised it, preserved capital.
+**Swing trading.** Three numbers from the test are worth holding against any log of multi-day breakouts. The top 5% of trades made all the profit. When the price closed one R above the breakout, the ladder still lost more often than it won. Selling half at 2R changed the average by almost nothing with a normal trailing stop, and cost a quarter of it or more with a wide one.
 
-## Where to study this style further
+Mechanical adding did no better here than one purchase of a matching size, so an add needs a reason besides comfort. One that fits the numbers: the position is smaller than planned because the first stop was wide, and the add brings it to the planned risk. Another is a new entry with its own stop, judged as its own trade. A purchase made because the first lot shows a profit moves the average cost up to the price, and an ordinary dip then turns a good trade red.
 
-1. *How to Trade in Stocks* (1940), chapters V to VII: the pivotal point, the cotton blunder and the wheat trade. Short, and his own.
-2. *Reminiscences of a Stock Operator* (1923), chapters 5, 7, 10 and 12: sitting, building a position, the line of least resistance and the cotton loss. Read as a journalist's novel, not as a ledger.
-3. Wyckoff, *How I Trade and Invest in Stocks and Bonds* (1922), chapter VIII: his rules as a contemporary outsider recorded them.
-4. The evidence part of the [trading styles primer](/research/trading-styles-primer), then the papers on the 52-week high and on industry momentum.
-5. The profiles of [William O'Neil](/research/william-oneil) and [Mark Minervini](/research/mark-minervini), who turned the same ideas into rules with numbers.
-6. A test: program the Market Key in percent for two leaders of one modern group and compare its signals with a 200-day average.
+**Investing.** Livermore's rule against buying lower was about one share bought with borrowed money. In 1940 he listed once-safe railroads selling for cents. A broad index bought at regular intervals is a different thing: it cannot go to zero with one company, and there is no lender who can force a sale. His second rule carries over whole. Run on a century of the US market, seven of eight versions of his timing record earned less than doing nothing.
 
-## Sources
+```figure
+{
+ "kind": "compare",
+ "title": "Livermore's method as rules, with what the test found",
+ "cols": [
+  { "title": "As he stated it",
+    "items": [
+     "Trade the leading stock of a leading group, in the direction of the market",
+     "Buy as the price goes through a pivotal point: a round number, a new high out of a long range",
+     "Fix the sum that may be lost before buying",
+     "Start with a fifth. Add only at a higher price than the last purchase",
+     "Never buy more of a loser",
+     "Sit until a danger signal, then sell everything",
+     "Take half of each large profit out of the account"
+    ] },
+  { "title": "What to do with it",
+    "items": [
+     "Untested here. Published studies support the direction for portfolios of many shares",
+     "Bought everywhere without selection, breakouts earned about nothing after costs with a normal stop, and less than the index with any",
+     "Keep it. Everything else is measured from this number",
+     "A way of betting smaller. Half the size, bought at once, did the same job. Adds chosen by judgment are untested",
+     "Never without a stop. The danger lies in the doubling and the missing exit",
+     "Keep it, with an exit that can be measured. More room paid more, in a decade when the index rose",
+     "Missing from his card: a limit on the total at risk, and a rule for the size after a run of losses"
+    ] }
+ ]
+}
+```
 
-**His own words and the books**
+> [!test] Were the adds worth it?
+> Take every past trade with an add. Work out its result with the same first lot, no add and the same exit, and again with the full size bought at the start. Compare the three averages in R. In the daily test the add cost about 0.03R a trade against buying at once, and in 30 of every 100 trades whose price had been one R up, it turned a win into a loss. Adds that pass this check on real choices are worth keeping.
 
-- Jesse L. Livermore, *How to Trade in Stocks*, Duell, Sloan & Pearce, 1940, first edition. [Scan](https://www.trendfollowing.com/pdfs/Jesse_Livermore-How_To_Trade_In_Stocks_%281940_original%29-EN.pdf)
-- Edwin Lefèvre, *Reminiscences of a Stock Operator*, George H. Doran, 1923. [Project Gutenberg](https://www.gutenberg.org/ebooks/60979)
-- Richard D. Wyckoff, *How I Trade and Invest in Stocks and Bonds*, Magazine of Wall Street, 1922. [Scan](https://archive.org/details/cu31924031269552)
+> [!test] Which twentieth made the money?
+> Sort all closed trades by result in R. Add up the best 5% and the rest separately. If the rest is negative, as it was here, check how many of the best were cut by a target or a partial sale, and what the exit left behind.
 
-**Newspapers of the time (Library of Congress, Chronicling America)**
+> [!test] Does the deadline help?
+> Split the trades into those in profit at a fixed time after the entry and those that were not. Then compare selling the second group at that moment with holding it to the stop. The first comparison will look convincing. Only the second one decides.
 
-- 1907 and 1908: [Wausau Pilot, 19 Nov 1907](https://www.loc.gov/resource/sn85040749/1907-11-19/ed-1/?sp=2); [Times and Democrat, 3 Jul 1908](https://www.loc.gov/resource/sn86063756/1908-07-03/ed-1/?sp=5); [Evening World, 12 Aug 1908](https://www.loc.gov/resource/sn83030193/1908-08-12/ed-1/?sp=14)
-- 1915: [Evening World, 17 Feb](https://www.loc.gov/resource/sn83030193/1915-02-17/ed-1/?sp=3); [Evening Public Ledger, 17 Feb](https://www.loc.gov/resource/sn83045211/1915-02-17/ed-1/?sp=1)
-- 1929: [Washington Times, 21 Oct](https://www.loc.gov/resource/sn84026749/1929-10-21/ed-1/?sp=2); [Evening Star, 22 Oct](https://www.loc.gov/resource/sn83045462/1929-10-22/ed-1/?sp=13) and [24 Oct](https://www.loc.gov/resource/sn83045462/1929-10-24/ed-1/?sp=1); [Bismarck Tribune, 30 Oct](https://www.loc.gov/resource/sn85042243/1929-10-30/ed-1/?sp=9)
-- 1934: [Evening Star, 6 Mar](https://www.loc.gov/resource/sn83045462/1934-03-06/ed-1/?sp=19) and [28 Jun](https://www.loc.gov/resource/sn83045462/1934-06-28/ed-1/?sp=20)
-- 1940: [Waterbury Democrat, 29 Nov](https://www.loc.gov/resource/sn82014085/1940-11-29/ed-1/?sp=4); [Wilmington Morning Star, 29 Nov](https://www.loc.gov/resource/sn78002169/1940-11-29/ed-1/?sp=12) and [6 Dec](https://www.loc.gov/resource/sn78002169/1940-12-06/ed-1/?sp=7)
+> [!more] Where to study this style further
+> 1. *How to Trade in Stocks* (1940), chapters V to VII: the pivotal point, the cotton blunder and the wheat trade. Short, and his own.
+> 2. *Reminiscences of a Stock Operator* (1923), chapters 5, 7, 10 and 12. Best read as a journalist's novel.
+> 3. *They Told Barron* (1930), pages 43 to 48: an hour in the room with him in October 1921, written down by a man who did not believe everything he heard.
+> 4. The profiles of [William O'Neil](/research/william-oneil) and [Mark Minervini](/research/mark-minervini), who turned the same ideas into rules with numbers. [Paul Tudor Jones](/research/paul-tudor-jones) wrote the foreword to the annotated Reminiscences of 2009.
 
-**Magazines and later accounts**
-
-- [TIME, "Fourth Down", 19 March 1934](https://time.com/archive/6894439/business-fourth-down); [Forbes, "The Original Day Trader", 27 December 1999](https://www.forbes.com/global/1999/1227/073_01.html); [Kitco, 2 May 2023](https://www.kitco.com/news/article/2023-05-02/jesse-livermore-worlds-greatest-trader)
-- [Morales and Kacher, *In the Trading Cockpit with the O'Neil Disciples*, Wiley, 2013, chapter 1](https://catalogimages.wiley.com/images/db/pdf/9781118273029.excerpt.pdf); [Wiley's listing of the annotated *Reminiscences*, 2009](https://www.wiley.com/en-us/Reminiscences+of+a+Stock+Operator%3A+With+New+Commentary+and+Insights+on+the+Life+and+Times+of+Jesse+Livermore%2C+Annotated+Edition-p-9780470481592)
-- [Federal Reserve History, "The Panic of 1907"](https://www.federalreservehistory.org/essays/panic-of-1907)
-
-**Research and data**
-
-- [Moskowitz and Grinblatt, *Journal of Finance* 54(4), 1999](https://ideas.repec.org/a/bla/jfinan/v54y1999i4p1249-1290.html); [Odean, *Journal of Finance* 53(5), 1998](https://doi.org/10.1111/0022-1082.00072); the other studies are cited in the [trading styles primer](/research/trading-styles-primer).
-- Prices: Yahoo Finance daily bars for the S&P 500 (closing prices only before 1962; a 90-share composite before March 1957, per a [Reuters timeline of 2013](https://www.foxbusiness.com/markets/timeline-key-dates-and-milestones-in-the-sp-500s-history)) and for Apple, as traded at the time.
-
-Not opened: the biographies by Sarnoff (1967), Smitten (2001) and Rubython (2014), the New York Times archive, and Wyckoff's interviews of 1921 to 1922. Claims resting on them alone are marked or omitted.
+> [!evidence] Sources, and what could not be checked
+> **His words.** Livermore, *How to Trade in Stocks*, Duell, Sloan & Pearce, 1940. Lefèvre, *Reminiscences of a Stock Operator*, Doran, 1923. Wyckoff, *How I Trade and Invest in Stocks and Bonds*, 1922. Barron, *They Told Barron*, Harper, 1930. Angly, *Oh Yeah?*, Viking, 1931.
+>
+> **Newspapers and magazines, read as scanned text.** St. Louis Post-Dispatch, 12 November 1907. [Evening World, 12 August 1908](https://www.loc.gov/resource/sn83030193/1908-08-12/ed-1/?sp=14) and 17 February 1915. New Castle News, 21 October 1929. [Circleville Herald, 22 October 1929](https://archive.org/details/circleville-herald-1929-10-22). Evening Star, [22](https://www.loc.gov/resource/sn83045462/1929-10-22/ed-1/?sp=13) and 24 October 1929, 6 March and [28 June 1934](https://www.loc.gov/resource/sn83045462/1934-06-28/ed-1/?sp=20). Bismarck Tribune, 30 October 1929. Victoria Daily Times, 23 November 1929. Wilmington Morning Star, [29 November](https://www.loc.gov/resource/sn78002169/1940-11-29/ed-1/?sp=12) and 6 December 1940. TIME, [18 March](https://archive.org/details/sim_time_1929-03-18_13_11) and 4 November 1929, 19 March 1934.
+>
+> **Prices.** Alpaca daily and one-minute bars for the tests. Yahoo Finance for Apple and for the S&P 500, which before March 1957 is a composite of 90 shares with closing prices only ([Reuters, 2013](https://www.foxbusiness.com/markets/timeline-key-dates-and-milestones-in-the-sp-500s-history)).
+>
+> **Not settled.** Who first printed $100 million. Which paper carried the remark of 13 November 1929 first. The court file of 1934, which would name his brokers and creditors. The biographies by Sarnoff, Smitten and Rubython were not read in full; claims that rest on them alone are marked or left out.
