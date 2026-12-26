@@ -1,0 +1,5 @@
+pool 9920 spread 1.51 win 36.1
+30 trades | 1: -0.02 (one in twenty over 0.48) | 5: 0.30 (one in twenty over 0.74) | 20: 0.56 (one in twenty over 0.94) | 100: 0.82 (one in twenty over 1.19) | 1000: 1.14 (one in twenty over 1.49)
+100 trades | 1: -0.00 (one in twenty over 0.27) | 5: 0.17 (one in twenty over 0.39) | 20: 0.29 (one in twenty over 0.48) | 100: 0.40 (one in twenty over 0.56) | 1000: 0.56 (one in twenty over 0.70)
+300 trades | 1: -0.00 (one in twenty over 0.15) | 5: 0.10 (one in twenty over 0.21) | 20: 0.17 (one in twenty over 0.26) | 100: 0.23 (one in twenty over 0.30) | 1000: 0.30 (one in twenty over 0.36)
+1000 trades | 1: 0.00 (one in twenty over 0.08) | 5: 0.05 (one in twenty over 0.12) | 20: 0.09 (one in twenty over 0.14) | 100: 0.12 (one in twenty over 0.16) | 1000: 0.16 (one in twenty over 0.19)

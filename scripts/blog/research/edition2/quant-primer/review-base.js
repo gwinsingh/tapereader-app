@@ -1,0 +1,9 @@
+const J=JSON.parse(require("fs").readFileSync(process.argv[2])),{off,R,name}=J;const n=R.length,gr=i=>off.filter(o=>o<=i).length-1;
+const combos=[];name.forEach((_,i)=>{combos.push([i]);name.forEach((_,j)=>{if(gr(j)>gr(i)){combos.push([i,j]);name.forEach((_,k)=>{if(gr(k)>gr(j))combos.push([i,j,k])})}})});
+const st=v=>{const m=v.reduce((s,x)=>s+x,0)/v.length;const q=v.reduce((s,x)=>s+(x-m)**2,0)/(v.length-1);return{n:v.length,m,t:m/Math.sqrt(q/v.length)}};
+const C=[];for(const c of combos){const a=[],z=[];for(const r of R)if(c.every(x=>r[2][gr(x)]===x-off[gr(x)]))(r[0]<"2023"?a:z).push(r[1]);if(a.length>=100&&z.length>1)C.push({c,A:st(a),Z:st(z)})}
+C.sort((x,y)=>y.A.m-x.A.m);const s=(l,v)=>console.log(l,v.length,"lost later",(100*v.filter(x=>x.Z.m<0).length/v.length).toFixed(1)+"%","mean later",(v.reduce((q,x)=>q+x.Z.m,0)/v.length).toFixed(3),"median later n",v.map(x=>x.Z.n).sort((a,b)=>a-b)[v.length>>1],"search mean",(v.reduce((q,x)=>q+x.A.m,0)/v.length).toFixed(3),"later t<-2",v.filter(x=>x.Z.t<-2).length);
+s("all",C);s("top100",C.slice(0,100));s("top 500",C.slice(0,500));s("bottom100",C.slice(-100));s("middle",C.slice(2000,2100));for(const a of[0,1,2,3,4])s("decile "+a,C.slice(Math.floor(a*C.length/5),Math.floor((a+1)*C.length/5)));
+console.log("positive in search",C.filter(x=>x.A.m>0).length,"Mondays in top100",C.slice(0,100).filter(x=>x.c.includes(0)).length, "names in top 10 nonsense letter",C.slice(0,10).filter(x=>x.c.some(i=>gr(i)===11)).length);
+const y={};R.forEach(r=>y[r[0].slice(0,4)]=(y[r[0].slice(0,4)]||0)+1);console.log(y);
+const w=R.filter(r=>r[0]>="2023"&&r[2][0]===0&&r[2][3]===0&&r[2][4]===2);const D={};w.forEach(r=>(D[r[0]]=D[r[0]]||[]).push(r[1]));console.log(Object.entries(D).map(([d,v])=>[d,v.length,+v.reduce((a,b)=>a+b,0).toFixed(1)]).sort((a,b)=>a[2]-b[2]).slice(0,4));

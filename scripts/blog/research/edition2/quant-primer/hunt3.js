@@ -1,0 +1,6 @@
+// The winner's neighbours and what two old years would have shown. node hunt3.js <hunt.json>
+const J=JSON.parse(require("fs").readFileSync(process.argv[2])),{off,R,name}=J;const st=(l,v)=>{const m=v.reduce((s,x)=>s+x,0)/v.length,sd=Math.sqrt(v.reduce((s,x)=>s+(x-m)**2,0)/(v.length-1));console.log(l.padEnd(56),v.length,(m>=0?"+":"")+m.toFixed(3),"±"+(1.96*sd/Math.sqrt(v.length)).toFixed(2))};
+const S=R.filter(r=>r[0]<"2023"),g=(d,p,m)=>S.filter(r=>(d<0||r[2][0]===d)&&(p<0||r[2][3]===p)&&(m<0||r[2][4]===m)).map(r=>r[1]);["Mon","Tue","Wed","Thu","Fri"].forEach((x,d)=>st("quiet, over $1bn, "+x,g(d,0,2)));st("Tue to Fri together",S.filter(r=>r[2][0]>0&&r[2][3]===0&&r[2][4]===2).map(r=>r[1]));
+["under 2x","2-10x","over 10x"].forEach((x,p)=>st("Monday, over $1bn, pre-market volume "+x,g(0,p,2)));["under $100m","$100m-1bn","over $1bn"].forEach((x,m)=>st("Monday, quiet, "+x,g(0,0,m)));
+const w=S.filter(r=>r[2][0]===0&&r[2][3]===0&&r[2][4]===2);st("winner",w.map(r=>r[1]));st("winner without 6 April 2020",w.filter(r=>r[0]!=="2020-04-06").map(r=>r[1]));const D={};w.forEach(r=>D[r[0]]=(D[r[0]]||0)+r[1]);console.log("days",Object.keys(D).length,"days that made money",Object.values(D).filter(x=>x>0).length);
+let c=0,p=0,b=null;w.forEach(r=>{c+=r[1];p=Math.max(p,c)});const all=R.map(r=>r[1]);st("all trades",all);

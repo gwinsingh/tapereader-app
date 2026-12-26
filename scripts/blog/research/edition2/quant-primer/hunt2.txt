@@ -1,0 +1,16 @@
+winner by year 2018: 5 +0.181  2019: 2 -1.118  2020: 44 +1.750  2021: 49 -0.080  2022: 16 +0.790  2023: 4 -0.974  2024: 20 +0.184  2025: 88 -0.097  2026: 120 -0.315
+search years: days 58 sum 84.4 best five days 2020-04-06 13 33.0; 2020-04-13 1 9.9; 2020-02-03 1 8.3; 2020-11-23 2 5.9; 2022-04-04 5 5.4 without them +0.233
+winner t with days as clusters 2.71
+winner later, range ± 0.213 days 72
+as in hunt.js                      tried 4109 best +0.728 (116) later -0.200 (232) | top 100: +0.377 later -0.126, 14 above zero | corr -0.03 | Monday + pre-market volume under 2x normal + over $1bn
+search 2016-2020, later 2021-26    tried 2731 best +0.990 (114) later -0.067 (519) | top 100: +0.424 later -0.095, 9 above zero | corr 0.05 | Monday + pre-market volume under 2x normal
+search 2016-2021, later 2022-26    tried 3629 best +0.813 (123) later -0.176 (208) | top 100: +0.399 later -0.119, 11 above zero | corr -0.02 | Monday + pre-market volume under 2x normal + first half of the month
+search 2023-26, tested on 2016-22  tried 4115 best +0.370 (128) later -0.017 (120) | top 100: +0.178 later -0.095, 26 above zero | corr -0.06 | Monday + price under $20 + S&P 500 fell yesterday
+odd years, tested on even years    tried 3793 best +0.326 (115) later -0.121 (173) | top 100: +0.178 later -0.052, 34 above zero | corr 0.01 | Tuesday + gap of 5 to 10% + S&P 500 fell yesterday
+even years, tested on odd          tried 4342 best +0.589 (138) later -0.298 (53) | top 100: +0.272 later -0.121, 20 above zero | corr -0.02 | Thursday + stop closer than 2% + S&P 500 below its 50-day average
+no costs                           tried 4109 best +0.819 (116) later -0.105 (232) | top 100: +0.500 later -0.026, 37 above zero | corr 0.11 | Monday + pre-market volume under 2x normal + over $1bn
+cost 0.05%                         tried 4109 best +0.773 (116) later -0.153 (232) | top 100: +0.437 later -0.082, 24 above zero | corr 0.03 | Monday + pre-market volume under 2x normal + over $1bn
+at least 50 trades                 tried 4710 best +1.038 (56) later -0.199 (168) | top 100: +0.477 later -0.132, 17 above zero | corr -0.08 | Monday + price over $100 + pre-market volume under 2x normal
+at least 200 trades                tried 2654 best +0.448 (258) later -0.101 (375) | top 100: +0.200 later -0.075, 21 above zero | corr 0.07 | Monday + pre-market volume under 2x normal
+at least 400 trades                tried 1105 best +0.188 (410) later -0.058 (267) | top 100: +0.072 later -0.089, 10 above zero | corr 0.12 | stop closer than 2% + S&P 500 rose yesterday + second half of the month
+control, whole days: best average 5/50/95% 0.358 / 0.494 / 0.662 as good as the winner 1.3%

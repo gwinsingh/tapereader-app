@@ -1,0 +1,5 @@
+// Runs the packed data of interactive/quant-primer-hunt.js through the module's own decoder and prints the table of the post. node hunt-check.js
+const s=require("fs").readFileSync(__dirname+"/../../../interactive/quant-primer-hunt.js","utf8"),S=eval(/var S = ("(?:[^"\\]|\\.)*")/.exec(s)[1]),G=eval(/G = (\[\[.*?\]\]\]), WIN/.exec(s)[1]),Y=eval(/YR = (\[\[.*?\]\])/.exec(s)[1]),n=S.length/5,cut=Y.find(y=>y[0]===2023)[1];
+const code=i=>{const c=S.charCodeAt(i)-35;return c>56?c-1:c},r=[],f=[];for(let i=0;i<n;i++){r[i]=(code(5*i)*90+code(5*i+1))/100-20;let v=(code(5*i+2)*90+code(5*i+3))*90+code(5*i+4)>>1;const a=[];for(let j=11;j>=0;j--){a[j]=v%G[j][1].length;v=Math.floor(v/G[j][1].length)}f.push(a)}
+const show=(l,t)=>console.log(l,[[0,cut],[cut,n]].map(([a,b])=>{let q=0,k=0,w=0;for(let i=a;i<b;i++)if(t(f[i])){q+=r[i];k++;w+=r[i]>0}return (q/k).toFixed(3)+" ("+k+", "+Math.round(100*w/k)+"%)"}).join(" | "));
+show("all",()=>1);show("Monday",a=>a[0]===0);show("over $100",a=>a[2]===2);show("after 10",a=>a[5]===2);show("winner",a=>a[0]===0&&a[3]===0&&a[4]===2);

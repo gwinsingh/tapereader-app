@@ -56,5 +56,10 @@
   "factor": "A trait shared by a group of shares, such as being cheap or having risen, that went with higher returns over long periods.",
   "market-neutral": "As much sold short as bought, so that a general rise or fall of the market cancels out.",
   "capacity": "The amount of money a method can take before its own orders use up the edge.",
-  "crowding": "Many funds holding the same positions, and so likely to sell on the same day."
+  "crowding": "Many funds holding the same positions, and so likely to sell on the same day.",
+  "yield": "The yearly return a buyer earns on a bond at today's price. It rises when the price falls.",
+  "yield-curve": "The yields of short and long government loans side by side. It is inverted when the short ones pay more.",
+  "credit-spread": "What companies pay to borrow above the government's rate. It widens when lenders worry.",
+  "future": "A contract, traded on an exchange, to buy or sell something later at a price fixed now, backed by a deposit.",
+  "carry-trade": "Borrowing where interest is low and lending where it is high. It pays slowly and can lose fast."
 }
