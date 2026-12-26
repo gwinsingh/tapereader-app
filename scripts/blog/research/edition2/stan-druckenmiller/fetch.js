@@ -1,0 +1,7 @@
+// Daily closes from the Yahoo chart endpoint. node fetch.js [symbol] fetches one series only
+const https=require("https"),fs=require("fs");
+const S={"^GSPC":1959,"^SP500TR":1988,"^IXIC":1998,"GC=F":2000,"HG=F":2012,"TLT":2012,"^HSCE":2012,"AMZN":2014,"NVDA":2021,"^DJI":2020,"DX-Y.NYB":2012,"CL=F":2012,"SHY":2018,"HYG":2018,"XLP":2018,"XLY":2018,"^N225":2014};const ONLY=process.argv[2];
+const get=u=>new Promise((ok,no)=>https.get(u,{headers:{"User-Agent":"research-notes helper",Accept:"application/json"},timeout:30000},r=>{let b="";r.on("data",d=>b+=d);r.on("end",()=>r.statusCode==200?ok(b):no(new Error(r.statusCode)))}).on("error",no));
+(async()=>{for(const s in S){if(ONLY&&s!==ONLY)continue;try{const j=JSON.parse(await get(`https://query1.finance.yahoo.com/v8/finance/chart/${encodeURIComponent(s)}?period1=${Date.UTC(S[s],0,1)/1e3}&period2=${Math.floor(Date.now()/1e3)}&interval=1d`)).chart.result[0];
+const q=j.indicators.quote[0].close,a=(j.indicators.adjclose||[{adjclose:q}])[0].adjclose,off=j.meta.gmtoffset||0;const rows=[];j.timestamp.forEach((t,i)=>{if(q[i]!=null)rows.push([new Date((t+off)*1e3).toISOString().slice(0,10),+q[i].toFixed(4),+a[i].toFixed(4)])});
+fs.writeFileSync("data/y_"+s.replace(/[^A-Z0-9]/gi,"")+".json",JSON.stringify(rows));console.log(s,rows.length,rows[0],rows[rows.length-1])}catch(e){console.log(s,"ERR",e.message)}await new Promise(r=>setTimeout(r,400))}})();

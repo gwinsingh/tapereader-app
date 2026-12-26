@@ -1,230 +1,358 @@
 ---
-title: "Stan Druckenmiller: big bets, small losses"
+title: "Stan Druckenmiller: a big bet pays only when it is a better bet"
 date: 2026-11-23
+updated: 2026-12-26
+edition: 2
+short: Stan Druckenmiller
 order: 3
 tags: [research, profile, investor-styles, global-macro]
 series: investor-styles
-summary: Druckenmiller's results came less from being right than from betting large in liquid markets when conviction was high, cutting fast when wrong, and standing aside when cold; the famous 30% a year rests on press reports of his own firm's numbers, not on a public audited series.
+summary: Stan Druckenmiller is famous for betting big. This note measures when extra size pays and when it only deepens the falls, follows his three technology trades of 1999 and 2000, scores 33 of his public calls, and shows who stands behind the famous 30% a year.
+hook: He bought $6 billion of technology shares about an hour before the top. His most famous bet was far larger, and could hardly lose.
+accent: "#2c5282"
+accentDark: "#90b8e8"
+cover: stan-druckenmiller-cover
+coverAlt: Every close of the Nasdaq from January 1999 to October 2000 as a row of thin upright bars. The bars are coloured while he held technology shares, by his own account. The colour stops in January 2000, leaves a pale gap, and starts again at the highest bar, on 10 March.
 vault: Studies/30 Investor Styles/20 Profiles/Stan Druckenmiller
 ---
 
-Stan Druckenmiller is a global macro trader (someone who bets on whole markets: interest rates, currencies, stock indexes) who ran Duquesne Capital, a hedge fund (a private fund that can bet on falls as well as rises and use borrowed money), from 1981 to 2010 and George Soros's Quantum Fund from 1989 to 2000. He now invests only his own money through a family office (a private firm that manages one family's wealth). His method is to read central bank policy first, picture the world 18 months ahead, use price charts for timing, and put a very large share of capital into the few ideas he trusts most. The one thing worth taking from him is the sizing habit: start small, add only when price agrees, press hard only when already ahead, and get out quickly when the reason is gone. The record behind the legend is strong but thinner in public evidence than most retellings admit.
+> [!short]
+> - In January 2000 Stan Druckenmiller sold his technology shares in good time. On 10 March he bought $6bn of them back, **about an hour before the peak**, and lost $3bn in six weeks.
+> - That bet was a little over half of his fund, by our estimate. His bet against the pound in 1992 was larger than the whole fund, and by his own account **risked 1 to make 40**. Size and risk are different things.
+> - In a simulation with equal total risk, betting three times more on the trades that feel strongest lifts the middle result **only if those trades really win more often**. If the feeling is a mood, the falls get deeper and nothing is gained.
+> - We scored 33 of his dated public calls from 2013 to 2024: **12 right, 15 wrong, 6 neither**, about what a coin would do. His real positions are not public.
+> - "30% a year with no losing year" is his own firm's number, reported by the press without saying whether fees are taken off. He credits the second half to "the luck of the calendar".
+> - What carries over is the order of things: first the evidence that some trades are better, then the extra size.
 
-The background for this profile (bonds, interest rates, currencies, leverage, how a macro fund is built) is in the [global macro primer](/research/global-macro-primer).
+## He sold in time, then bought it all back at the top
 
-## At a glance
+On Friday, 10 March 2000 the Nasdaq closed at 5,049, its highest close of the technology bubble. Stan Druckenmiller, then 46, was running George Soros's Quantum Fund. By his own estimate he had bought $6bn of technology shares about an hour before the peak ([speech, January 2015](https://gist.github.com/timhwang21/e6a2b24e064182dd9099ad00e4f4f9a6)).
 
-| What | Detail |
-|---|---|
-| Style | Global macro plus a concentrated book of stocks held long (owned for a rise) and short (sold for a fall) |
-| Markets | Stocks, stock-index futures, government bonds, currencies, commodities |
-| Thesis horizon | 18 months to three years; positions often change within weeks |
-| Peak assets | About $12bn at Duquesne (2010); about $22bn across Soros's firm |
-| Now | Family office, own money; $4.47bn of reported US stock holdings at 30 September 2026 |
-| Headline record | About 30% a year at Duquesne with no losing calendar year (press reports, not audited) |
-| Status, November 2026 | Age 73, still trading daily |
-
-Sources for the table: the Bloomberg report on the closing ([InvestmentNews, 2010](https://www.investmentnews.com/alternatives/stanley-druckenmiller-closing-up-shop/30897)), the latest quarterly holdings filing ([SEC EDGAR, 16 Nov 2026](https://www.sec.gov/Archives/edgar/data/1536411/000153641126000011/xslForm13F_X02/primary_doc.xml)) and a 2026 interview ([Morgan Stanley, 27 Feb 2026](https://www.morganstanley.com/insights/videos/hard-lessons/duquesne-stan-druckenmiller-iliana-bouzali)).
+He had owned such shares before. He had sold them all in January, because he thought the prices absurd. It was the third time in fourteen months that he took a side on the same subject.
 
 ```figure
 {
- "kind": "timeline",
- "title": "Druckenmiller's career, 1975–2026",
- "note": "From 1988 to 2000 he held two jobs at once, Duquesne and Quantum. After 2010 he managed only his own money.",
- "events": [
-  ["1975", "Graduates from Bowdoin College", "English and economics."],
-  ["1976", "Joins Pittsburgh National Bank as a trainee", "Mentor: Speros Drelles."],
-  ["1981", "Founds Duquesne Capital", "$800,000 and two clients."],
-  ["1985", "Starts at Dreyfus while keeping Duquesne"],
-  ["1987", "The crash", "Long on Friday 16 October, short on Monday 19 October."],
-  ["1988", "Hired by George Soros"],
-  ["1989", "Takes the lead at the Quantum Fund", "Deutsche mark trade after the Berlin Wall falls."],
-  ["1992", "Sterling trade", "16 September, Black Wednesday."],
-  ["1994", "Yen loss", "Quantum loses about $600m in one day, 14 February."],
-  ["1999", "Internet short", "Loses $600m; Quantum still ends the year +35%."],
-  ["2000", "Technology loss", "About $3bn in six weeks; leaves Soros on 28 April."],
-  ["2010", "Closes Duquesne", "Announced on 18 August with about $12bn."],
-  ["2011", "Duquesne Family Office", "Kevin Warsh joins as partner."],
-  ["2022", "Buys Nvidia in the fourth quarter"],
-  ["2024", "Sells the last Nvidia shares by 30 September"],
-  ["2026", "Reports $4.47bn of US stocks at 30 September"]
- ]
-}
-```
-
-## How he got started
-
-Druckenmiller studied English and economics at Bowdoin College, graduated in 1975, and left an economics doctorate at the University of Michigan after about a semester and a half. He joined Pittsburgh National Bank as a trainee in 1976. The head of investments there, Speros Drelles, became his mentor and made him director of research at about 25, over much older analysts ([Pittsburgh Quarterly, 8 Jan 2025](https://pittsburghquarterly.com/articles/what-do-i-know-stanley-druckenmiller/)).
-
-Drelles taught him three things that he still repeats. The first was to find the one or two factors that actually move a given stock. The second was technical analysis (using price charts to time buying and selling), which he found very effective ([Schwager, *The New Market Wizards*, 1992, chapter summary](https://the7circles.uk/?p=15746)). The third was to invest for conditions about 18 months ahead and to watch the central bank before anything else. In a 2015 speech he quoted Drelles as saying that "earnings don't move the overall market; it's the Federal Reserve Board" ([Lost Tree Club speech, 18 Jan 2015](https://gist.github.com/timhwang21/e6a2b24e064182dd9099ad00e4f4f9a6)).
-
-> [!warn] Where the famous line comes from
-> The sentence about earnings and the Federal Reserve is often dated to a 1988 Barron's interview. The wording that circulates is from the 2015 speech, and there he credits it to Drelles. The Barron's interview exists (28 March 1988, titled "Money Manager Stan Druckenmiller Is Still Bearish"), but its full text is paywalled and the line could not be confirmed in it ([Hedge Fund Alpha](https://hedgefundalpha.com/strategies/stan-druckenmiller-barrons/)).
-
-He founded Duquesne Capital in February 1981 with two clients and $800,000 (Pittsburgh Quarterly, above). Two early mistakes shaped his rules. In 1981 he was bearish but went only half to cash and lost 12% in a quarter; after that he went fully to cash when he felt that way. In 1982 a leveraged bet on Treasury-bill futures (contracts that control a large amount of government debt for a small deposit) wiped out the firm's own capital in four days, although his view on interest rates later proved right. He sold a quarter of the firm to a client for $150,000 to stay in business. The lesson he drew was that too much leverage (borrowed exposure) can ruin a correct idea (Schwager summary, above).
-
-From 1985 to 1988 he also managed funds at Dreyfus. Soros hired him in 1988, and he led the Quantum Fund from 1989 while keeping Duquesne ([International Directory of Company Histories](https://www.encyclopedia.com/books/politics-and-business-magazines/soros-fund-management-llc)).
-
-## Where the edge came from
-
-The returns came mainly from behaviour and analysis, helped by structure and by the era.
-
-| Edge | Evidence | Open to an individual? |
-|---|---|---|
-| Analysis: central bank money first, earnings second | Short before the 1987 crash on a tightening Fed and a narrow rally; bond bet in 2000 | Yes, the inputs are public |
-| Behaviour: large size at high conviction, fast exits | Sterling 1992; long-to-short reversal on 19 October 1987 | Partly; the size needed very deep markets |
-| Behaviour: knowing when not to trade | Small bets during a cold spell, aggressive only when ahead for the year | Yes |
-| Information: a wide network | Phoned about 50 business owners before the 2000 bond trade | Mostly no |
-| Structure: Soros as coach on size; later a team | About 10 managers ran half of Duquesne by 2010 | No |
-| Era: falling interest rates from 1981 | He says about 70% of earlier profits came from bonds and currencies | No |
-
-He names the behavioural part himself. In 2026 he said his advantage was "trigger pulling", not intelligence ([Morgan Stanley, 27 Feb 2026, transcript copy](https://sozai.app/transcript/hard-lessons-stan-druckenmiller-invest-then-investig-transcript/)). The era point is also his: he said in 2018 that near-zero interest rates had turned bonds and currencies, the source of most of his earlier profits, into weak profit centres ([notes on the Real Vision interview, Sept 2018](https://hedgefundalpha.com/strategies/my-notes-on-the-druckenmiller-real-vision-interview/)).
-
-The contrast with [Ray Dalio](/research/ray-dalio) is direct. Dalio spread risk over many unrelated bets run by written rules. Druckenmiller put most of his risk into a few positions and relied on judgement.
-
-## The process
-
-```figure
-{
- "kind": "flow",
- "title": "How a Druckenmiller trade is built",
- "note": "Size grows only after price agrees with the thesis. The exit is tied to the reason for the trade, not to a price target.",
+ "kind": "replay",
+ "title": "Three trades on one bubble",
+ "sub": "Nasdaq Composite, weekly bars. The index stands in for the shares he held, which moved far more",
+ "symbol": "^IXIC", "name": "Nasdaq Composite", "from": "1998-10-01", "to": "2000-08-31", "interval": "1wk", "start": "1999-02-01",
+ "ma": ["sma10", "sma40"], "volume": false,
  "steps": [
-  ["Read liquidity", "Is the central bank adding money or draining it?"],
-  ["Picture the economy 18 months ahead", "Today's conditions are already in the price."],
-  ["Find where the view is least priced", "A bond, a currency, an index or a stock."],
-  ["Check the chart and price against news", "Is price starting to agree?"],
-  ["Enter with about one third", "Of the intended size."],
-  ["Add after a technical confirmation", "Very large only at high conviction and in a liquid market."],
-  ["Exit when the reason is gone", "Or when the view changes. No price target."],
-  ["If cold or down on the year, trade small", "Until results return."]
- ]
+  {"at": "1999-02-01", "act": "short", "ring": "c", "say": "**First trade.** Around February 1999 he sells short $200m of internet shares that he considers poor companies."},
+  {"at": "1999-03-15", "act": "cover", "ring": "c", "say": "By mid-March he has lost $600m, three times the size of the bet. The fund is about 15% down. The Nasdaq as a whole has hardly moved: {move:1999-02-01,1999-03-15}."},
+  {"at": "1999-12-27", "act": "note", "ring": "c", "say": "**Second trade.** He hires two young managers who buy technology. In early November the fund is still behind. It ends 1999 up 35%, and the index closes at {c}."},
+  {"at": "2000-01-24", "act": "sell", "ring": "c", "say": "In January he sells every technology share. The two young managers keep theirs. He says they were making 3% a day.", "ask": {"q": "He is out, he is ahead for the year, and the next room gets richer daily. What now?", "options": ["Stay out", "Buy back a little", "Buy back everything"], "best": null, "after": "He held out for about six weeks. Then he bought back everything, and more."}},
+  {"at": "2000-03-06", "act": "buy", "ring": "h", "say": "**Third trade.** Friday, 10 March: $6bn. The index touches {h} that day and does not see it again for fifteen years."},
+  {"at": "2000-03-13", "act": "note", "ring": "l", "say": "On Wednesday the 15th the fund is 2% ahead for the year. Five trading days later it is 11% behind."},
+  {"at": "2000-04-10", "act": "note", "ring": "c", "say": "Friday, 14 April: {c}. The Nasdaq has lost 34% since the peak. By his account the $6bn bought at the top loses $3bn within six weeks."},
+  {"at": "2000-04-24", "act": "sell", "ring": "c", "say": "28 April: he leaves the firm, with the fund 22% down. The index closes at {c}, almost exactly where it stood when he sold in January."}
+ ],
+ "note": "Dates before 10 March 2000 are to the month, as he told them. The two lines are averages of 10 and 40 weeks.",
+ "source": "Bars: Yahoo Finance. Story: his speech of January 2015; Wall Street Journal, 22 May 2000; Bloomberg, 28 April 2000"
 }
 ```
 
-### Finding ideas
+Read the last step again. An investor who sold in January and went fishing until the end of April missed nothing. In between the Nasdaq rose 28% and gave it all back. The price of not being able to watch was $3bn.
 
-He works top-down. The first question is liquidity (how much money central banks are making available), because he believes it moves the whole market more than company earnings do (Lost Tree Club speech, above). The second tool is price against news: a group of stocks that rises on bad news, or lags on good news, is telling something. He said this was his main discipline for about 35 years, and that algorithmic trading (trading by computer programs) has made the signal less reliable (Real Vision notes, above).
+Technology had paid him first. By his own account it made the fund about $5bn in the last two months of 1999. Bloomberg later put his gain on such bets over the two years together at $3bn ([2010](https://www.investmentnews.com/alternatives/stanley-druckenmiller-closing-up-shop/30897)).
 
-Ideas also come from his team. Nvidia was brought to him by a younger partner in autumn 2022. Teva Pharmaceutical came from his analysts when it traded at about six times earnings, and he bought before finishing his own work (Morgan Stanley transcript, above). He calls this "invest, then investigate", a habit he took from Soros.
+Asked what he learned, he said in 2015 that he had learned nothing: he already knew not to do it. In November 2026 he told the story again and called it the worst fear of missing out ([TomorrowX transcript](https://singjupost.com/transcript-stan-druckenmiller-interview-with-iliana-bouzali-at-tomorrowx-summit/)). He had recognised the bubble in early 1999, a year too soon, and again in January 2000. Seeing it did not help him hold still.
 
-### Forming a thesis
+There is a second surprise. Between 15 and 22 March the fund lost 13 points while the Nasdaq **rose** 6%. The Wall Street Journal reported that the firm was also [short](def:short) "Old Economy" shares ([excerpt, May 2000](https://technically--speaking.blogspot.com/2011/04/george-soros-maybe-i-dont-understand.html)). The S&P 500 gained 8% in those five days, so the short sales may have hurt him that week too. The index may also flatter the shares he really held.
 
-The thesis is a picture of the world 18 months to three years out, because prices already reflect today. The sterling trade of 1992 is the cleanest example: Britain was in recession and needed lower interest rates, while its promise to hold the pound against the German mark required high ones. One of the two had to give (Lost Tree Club speech, above).
+> [!evidence] One story told three times, with three sets of numbers
+> | | Press in 2000 | His talk of 2009 | His speech of 2015 |
+> |---|---|---|---|
+> | Loss on the 1999 short | | about $800m in 13 days | $600m |
+> | The fund in spring 1999 | | −18% in May | −15% by mid-March |
+> | All of 1999 | +35% (Quantum) | about +42% after fees | about +35% |
+> | January 2000 | | +13%, then flat | sells everything |
+> | After buying back | −22% by 28 April | −18% in about six weeks | $3bn lost in six weeks |
+>
+> Sources: [Bloomberg, 28 April 2000](https://webhome.auburn.edu/~pughwi1/soros.html); [talk with Citi's Jeff Feig, 2009](https://aletteraday.substack.com/p/letter-300-stan-druckenmiller-and); the 2015 speech. He ran two funds at the time, Quantum and his own Duquesne, and does not always say which he means. That may explain part of the difference.
+>
+> The $3bn can be checked roughly. Quantum had $8.2bn at the end of April, 22% down, so it began the year with about $10.5bn if nobody added or withdrew money. From +2% on 15 March to −22% is $2.5bn. From +13% in January it is $3.7bn. His figure lies between them.
+>
+> He also said that the Nasdaq rose 400% in 1999. It rose 86%.
+>
+> The Wall Street Journal's insiders remembered a hesitant man. In early March, they said, he told a Monday meeting that he disliked the market and that the firm should reduce its bets. His own accounts have him buying $6bn on the 10th. We could not reconcile the two.
 
-### Timing the entry
+## The bet that hurt him was smaller than the bet that made him
 
-He does not use valuation (how expensive something is) to time a trade. He uses liquidity and charts for timing, and valuation only to judge how far a move can go once it starts (Schwager summary, above). In 2021 he said he wants both a good chart and sound fundamentals before buying ([The Hustle, interview of May 2021](https://thehustle.co/stanley-druckenmiller-q-and-a-trung-phan)).
+Six billion dollars sounds like the reckless number in this story. Measured against the fund it was a little over half. The bet against the pound in September 1992 reached about $10bn, on a fund he puts at $7bn (Bloomberg, 2010).
 
-### Sizing
-
-He starts with about a third of the planned position and adds after price confirms. His example is the euro in 2014: he began selling near 1.40 dollars per euro and became aggressive only near 1.35, after the market had started to move his way (Real Vision notes, above). He keeps very large bets to liquid markets such as bonds and currencies, so that he can reverse.
-
-The rule he credits to Soros is that the share of winning trades matters less than the amount made on winners and lost on losers ([excerpt summary of *The New Market Wizards*](https://acquirersmultiple.com/2017/11/stanley-druckenmiller-the-greatest-lesson-i-ever-learned-from-george-soros/)). The same 1992 book has the anecdote behind the phrase "go for the jugular": he held a $1bn position against the dollar, Soros thought it too small for the conviction behind it, and he doubled it.
-
-### Managing and exiting
-
-He uses no price stop-losses. He sells when the reason for owning is gone (The Hustle, above). He becomes more aggressive only when already profitable in the year, and he reverses without ceremony: by his own count he changes his mind about every three weeks, and he once reversed a planned three-year trade after five days (Morgan Stanley transcript, above).
-
-## Risk and drawdowns
-
-His stated risk rules are few: preserve capital, go fully to cash when very bearish, avoid leverage that can end the game, and do not play big while down. He described judging whether he was in a hot or a cold spell as one of his most important jobs, and using small bets when cold to test whether his rhythm had returned (Real Vision notes, above).
-
-The record still contains large losses. The first was the 1982 futures bet that took all of the firm's own capital. The later ones were larger in money.
+The pound was held inside a narrow band by a government promise. If the promise held, a seller lost very little. If it broke, he made perhaps 20%. Druckenmiller called it "a 40-1 one-way risk-reward bet" ([CNBC, 2022](https://www.cnbc.com/2022/09/28/cnbc-transcript-duquesne-family-office-chairman-ceo-stanley-druckenmiller-speaks-with-cnbcs-joe-kernen-live-during-the-cnbc-delivering-alpha-conference-today.html)). How that week went, and who did what, is told in the note on [George Soros](/research/george-soros).
 
 ```figure
 {
  "kind": "hbar",
- "title": "The largest documented dollar losses at Quantum, 1994–2000",
- "sub": "Billions of US dollars lost on one position or theme",
- "unit": "$bn",
+ "title": "His smallest bet of the three was the dangerous one",
+ "sub": "What each bet lost, or could have lost, in percent of the fund. The size of the bet stands beside it",
+ "unit": "%",
  "rows": [
-  ["Yen, 14 February 1994", 0.6, "in one day; sources give $0.35bn to $0.8bn"],
-  ["Russia, 1998", 2.0, "the fund still ended the year +12.4%"],
-  ["Internet short, February to March 1999", 0.6, "on a $0.2bn short; the fund still ended the year +35%"],
-  ["Technology stocks, March to April 2000", 3.0, "in about six weeks; he left the fund"]
+  ["Pound, 1992", 1.6, "bet: about 143% of the fund"],
+  ["US notes, late 2000", 11, "bet: 300%, in ten-year equivalents"],
+  ["Technology, March 2000", 28, "bet: about 56%"]
  ],
- "highlight": ["Technology stocks, March to April 2000"],
- "note": "Three of the four were recovered within the year. The fourth ended his time at Quantum, which was down 22% for 2000 when he left. The 1998 figure is from a press report that was not opened for this profile.",
- "source": "Los Angeles Times 1994 and New York Times 1998 as cited by Wikipedia; Lost Tree Club speech 2015; Bloomberg, 28 Apr 2000"
+ "highlight": ["Technology, March 2000"],
+ "note": "Estimates. Pound: a return to the rate of 14 September 1992. Notes: yields half a point higher. Technology: the $3bn he says he lost, on a fund of about $10.7bn.",
+ "source": "His speech of 2015 and talk of 2009; Bloomberg, 2000 and 2010; Bank of England; calculated"
 }
 ```
 
-Sources: [Los Angeles Times, 7 Mar 1994](https://www.latimes.com/archives/la-xpm-1994-03-07-fi-31188-story.html) as cited by [Wikipedia](https://en.wikipedia.org/wiki/Soros_Fund_Management) (1994, 1998); Lost Tree Club speech (1999, 2000); [Bloomberg, 28 Apr 2000](https://webhome.auburn.edu/~pughwi1/soros.html) (Quantum −22%). Duquesne itself was down about 15% at one point in 2000 and about 5% when he announced its closing in August 2010 (Real Vision notes and InvestmentNews, above).
+The third bet followed the disaster. He took four months off and avoided the financial press. Back at work, he saw oil, the dollar and interest rates all rising and telephoned about 50 owners of small businesses. They told him that trade was terrible ([interview notes, 2018](https://hedgefundalpha.com/strategies/my-notes-on-the-druckenmiller-real-vision-interview/)). He put three times his fund, measured in ten-year bonds, into US government notes of two and five years.
 
-What he did after the worst one is instructive. After leaving Quantum in April 2000 he took four months off and stayed away from the financial press. On his return he saw oil, the dollar and interest rates all higher, phoned about 50 business owners, and built a large position in two- and five-year Treasury notes (US government debt). He calls it one of his best trades (Real Vision notes, above).
+The two-year yield fell from about 6.0% in late September to 5.1% at the end of December. On a bet of that size this is worth roughly 20% of the fund, before the cost of borrowing. He recalls ending the year 15 to 20% ahead after being 9% behind in late summer, which fits.
 
-His current book is concentrated. At 30 September 2026 one stock, Natera, was 29.2% of the $4.47bn he reported, and the five largest stock rows were 48.8% ([SEC EDGAR, Form 13F for 30 Sept 2026](https://www.sec.gov/Archives/edgar/data/1536411/000153641126000011/xslForm13F_X02/form13f_20260930.xml)).
+A share can halve while everyone sleeps. A government note cannot. The useful measure of a bet is the damage it does when it is wrong, and by that measure the pound was his small bet and technology his large one.
 
-> [!define] Form 13F
-> A quarterly US filing in which large managers list their long positions in US-listed stocks and options. It leaves out short positions, bonds, currencies, futures and foreign holdings. For a macro trader it shows only part of the book.
+> [!evidence] How he builds a position, in his own numbers
+> - He starts with about a third of the size he has in mind and adds when the price agrees. A mechanical version of adding at higher prices, tested in the [Jesse Livermore note](/research/jesse-livermore), did no better than one smaller purchase. In 2014 he began selling the euro near $1.40 and became bold only near $1.35 (interview notes, 2018).
+> - In 2026 he described a variant: buy on about 15% of the information, "a big enough bet to really hurt if I'm wrong", let the analysts work for two or three weeks, then add or leave (TomorrowX transcript).
+> - In younger years: 150 to 200% of the fund in one currency, 300% in ten-year equivalents of bonds. In shares he was rarely more than 100% net long or 50% net short, and total [leverage](def:leverage) was rarely above four to one.
+> - He limits size by the exit. No position may be so large that leaving it would cost the fund 1 to 2% (all from the talk of 2009).
+> - He has never used a stop-loss order. He leaves when the price stops behaving as the idea says it should.
+> - He does not use valuation to choose the moment. It only tells him how far a move can go once it has begun (chapter summary, below).
+> - He credits the lesson on size to Soros: the number of winners matters less than what is made on them and lost on the others ([summary of Schwager's chapter, 1992](https://acquirersmultiple.com/2017/11/stanley-druckenmiller-the-greatest-lesson-i-ever-learned-from-george-soros/)). He says that he had the better hit rate and Soros the better result.
 
-## The record
+## Extra size pays only if the feeling knows something
 
-### The headline number
+Druckenmiller told students and investors to wait for the one or two ideas a year that truly excite them, and then to put all their eggs in one basket (speech, 2015). That advice contains an assumption: that excitement is a good judge.
 
-The usual statement is that Duquesne returned about 30% a year for 30 years with no losing year. Its origin is the coverage of his closing letter on 18 August 2010. Bloomberg reported that returns had averaged about 30% a year since 1986, when the fund began charging 1% of assets and 20% of profits a year, and that the firm had never had a losing year in 30 years (InvestmentNews, above). Institutional Investor repeated it ([Institutional Investor, 1 Sep 2010](https://www.institutionalinvestor.com/article/2btgburh7ac9eno4khpmo/portfolio/druckenmiller-hangs-it-up)). In 2015 the host who introduced him said $1,000 had become about $2.6m in 30 years, which is simply 30% compounded 30 times (Lost Tree Club speech, above).
-
-No source found says whether the figure is before or after fees. No year-by-year table for Duquesne is public.
+The assumption can be tried out. The figure simulates 200 trades that win twice the risk 40 times in 100. One trade in four comes with a strong feeling. Both plans risk the same total amount. One treats every trade alike, the other bets more when the feeling is strong.
 
 ```figure
 {
- "kind": "compare",
- "title": "The legend and the record",
- "cols": [
-  {
-   "title": "What is usually said",
-   "tag": "legend",
-   "items": [
-    "30% a year for 30 years.",
-    "Never a losing year.",
-    "Soros broke the Bank of England.",
-    "The line about earnings and the Fed comes from a 1988 Barron's interview.",
-    "He holds only 15 to 20 names."
-   ]
-  },
-  {
-   "title": "What the sources show",
-   "tag": "record",
-   "items": [
-    "About 30% a year **since 1986**, as reported by the press from the firm's own numbers. Before or after fees is not stated.",
-    "True of Duquesne by calendar year, as claimed. Quantum lost 1.5% in 1996 and was down 22% when he left in April 2000.",
-    "The idea was Druckenmiller's. Soros's part was the size.",
-    "The wording that circulates is from a 2015 speech, where he credits his first boss.",
-    "The filings list 41 to 95 rows a quarter in 2023–26. The book is top-heavy, not small: one stock is 29%."
-   ]
-  }
- ],
- "note": "The 15-to-20 figure is his own statement in a 2021 interview. The filings cover only long US-listed stocks and options."
+ "kind": "custom",
+ "module": "stan-druckenmiller-size",
+ "title": "What is the feeling worth?",
+ "sub": "Simulation: 200 trades, 1% of capital at risk on average in both plans. Choose what a strong feeling means",
+ "height": 600,
+ "alt": "Two lines of growing capital. When strong trades win 50 times in 100, sizing by feeling ends far above equal sizes. When they win 40 in 100 like all others, the lines nearly meet and the falls are deeper. When they win 30 in 100, sizing by feeling ends far below.",
+ "data": {},
+ "table": {"head": ["Strong trades that win", "Three times the size: middle result", "Its worst fall", "Equal sizes: middle result", "Its worst fall"], "rows": [["50 in 100", "+76%", "12%", "+46%", "12%"], ["40 in 100", "+45%", "14%", "+46%", "12%"], ["30 in 100", "+18%", "17%", "+46%", "12%"]]},
+ "note": "All trades together always win 40 in 100. The shaded area holds eight of ten runs of the sized plan. No trading costs. Real trades lose together more often than these do.",
+ "source": "Simulation, 800 runs; 20,000 runs agree within a point"
 }
 ```
 
-> [!warn] Record confidence
-> - Duquesne headline (about 30%, no losing year): grade B. Several reliable outlets, but one underlying source, the firm itself.
-> - Its detail (net or gross, start date, single years): grade C.
-> - Quantum Fund calendar years: grade B, reported in the press at the time.
-> - Family office since 2011: grade D, his own statements only.
+If strong trades win 50 times in 100, sizing turns +46% into about +76%, with falls of the same depth. If they win 40 in 100 like all the others, the profit stays where it was and the worst fall deepens from 12% to 14%. At 30 in 100, more than half of the profit is gone.
 
-### What is public by year
+So the sizing adds no skill. It multiplies whatever knowledge the feeling contains, including none.
 
-For Duquesne, four years can be found, and the sources disagree on two. Nothing in the table is audited.
+How long until a trader knows? Suppose strong trades do win 50 in 100 and the rest 37. To have four chances in five of seeing that gap clearly takes about 150 strong trades, and so about 600 trades in all. With a smaller gap, 45 against 38, it takes about 2,400. Until then nobody can tell knowledge from mood. A fixed unit gives up some profit if the feeling is good, and protects if it is not.
 
-| Year | Duquesne | Comparison |
-|---|---|---|
-| 1987 | +99% (his own retelling in 2025) | S&P 500 +5.8% |
-| 2008 | +11% (Bloomberg) or +3% (Institutional Investor) | Average hedge fund −19%; S&P 500 −36.6% |
-| 2009 | +10% (Bloomberg) or +18% to September (Institutional Investor) | Average hedge fund +20% |
-| 2010 | −5% at 18 August; a small gain by year end (not verified) | S&P 500 +14.8% |
+He also changes size by streak: small when cold, large when hot. We ran that habit by itself on 72,947 real breakouts of US shares since 2016, after costs, each with the same stop and an exit after 20 days at the latest. Such breakouts earned nothing on average. After a run of good results the next ones were no better; if anything they were slightly worse.
 
-Sources: Pittsburgh Quarterly and InvestmentNews, above; [Institutional Investor, 29 Oct 2009](https://www.institutionalinvestor.com/article/b18bl2wd3zfs2s/duquesne-gains-18-following-solid-2008); index returns from [NYU Stern](https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/histretSP.html).
+In simulated small accounts that picked from these trades, half size after three losses in a row reduced the typical worst fall from 46% to 41%. Average size had dropped by 14%, which explains the whole difference. Double size after three wins deepened the fall to 51% and earned nothing extra. A streak in a mechanical signal carries no news. A streak in a person may, because tired and angry people trade worse, and only that person's own log can show it.
 
-The Quantum Fund is better documented, because its results were reported at the time.
+> [!evidence] How the streaks were tested
+> A breakout is the first close above the highest close of 60 days, in shares above $5 with at least $20m traded a day, delisted companies included. Purchase at the next opening, stop two average daily ranges below, out after 20 sessions, 0.05% cost each way. April 2016 to November 2026.
+>
+> "Hot" means that the last 200 finished breakouts in the whole market had a positive average. The next ones then made 0.10 of the risk less than after cold stretches (range 0.21 less to nothing, from resampling months). With the last 20 or 50 the difference is within chance. With the last 1,000 it is 0.15 less.
+>
+> The accounts: 400 random ones, at most five positions, 1% risk, about 960 trades each. All sizing plans took the same trades. The rule is run by itself; it says nothing about his judgement of when he is seeing the market well.
+
+## His compass worked when he learned to read it
+
+Before size comes direction. His mentor at a Pittsburgh bank, Speros Drelles, taught him in the late 1970s that company earnings do not move the whole market. The Federal Reserve does. "It's liquidity that moves markets", he said in 2015: whether central banks are adding money or draining it.
+
+That can be tested in public data. We took the crudest version: is the Fed's rate no higher than a year ago, or is it higher?
 
 ```figure
 {
  "kind": "bar",
- "title": "Quantum Fund against the S&P 500, 1993–2000",
- "sub": "Return per calendar year, percent. Index returns include dividends.",
+ "title": "The Fed's direction used to tell a lot about shares",
+ "sub": "S&P 500 with dividends, percent a year, in months after the policy rate was level or lower than a year before, and after it was higher",
+ "unit": "%",
+ "x": ["1960 to 1989", "1990 to 2026"],
+ "xName": "Period",
+ "series": [{"name": "Rate level or lower", "values": [21.1, 9.3]}, {"name": "Rate higher", "values": [2.8, 13.1]}],
+ "note": "357 months before 1990, 443 after. The gap before 1990 is 18 points, give or take 9. After 1990 it is −4, give or take 8: no clear difference.",
+ "source": "Calculated from FRED (FEDFUNDS) and Shiller's monthly S&P 500 data"
+}
+```
+
+For thirty years the difference was enormous. A rule that owned shares only while the rate was level or lower would have made 13.2% a year, against 10.4% for holding, and its worst fall was 9% instead of 39%. After 1990 the same rule made 5.8% against 10.8%, and it sat through the whole fall of 2008. Both figures charge 0.1% for each switch, too little for the early decades.
+
+He learned the compass in the years in which it pointed most clearly. This is the crudest rule run by itself, and he adds judgement, charts and telephone calls. Still, it fits his own complaint that his work was harder in the 2010s, when rates stayed near zero. In 2018 he said that bonds and currencies had earned about 70% of his money before that.
+
+> [!evidence] The test, a second version, and what he watches today
+> **Method.** Each month's return is assigned by the policy rate of the month before, compared with twelve months earlier. Prices are monthly averages, bills pay the three-month Treasury rate. Comparing with 3, 6 or 18 months earlier, or splitting the period at 1980, 1985 or 1995, gives the same picture: a large gap before, none that can be told from chance after. So does a delay of two months, or setting apart the months in which the rate had moved by less than a quarter point.
+>
+> **His own sentence, tested.** In 2009 he said that shares generally go up when the money supply grows a lot faster than industrial production. We compared the yearly growth of M2 with that of industrial production, two months late as the data are published. Since 1960 shares made 10.5% a year when money grew faster and 12.4% when it did not. Before 1990 the rule pointed the right way, 12.2% against 2.9%, but that gap is within chance. The figures used are today's revised ones, which nobody had at the time.
+>
+> **The same gauges in November 2026.** Money +6.2% over a year, industrial production +1.8%. The Fed's rate was 3.88%, the same as a year before, after falling to 3.63% and rising again from September. The ten-year yield was 5.02% on 22 December.
+>
+> **What else he watches.** The inside of the stock market, which he called the best economic predictor in [June 2019](https://www.domainmondo.com/2019/06/druckenmiller-on-macro-analysis-of.html). In November 2026 he named four signs: the advance-decline line peaked on 14 August although the index peaked in October; defensive shares had begun to lead; copper had turned; the extra yield on risky company debt was widening.
+
+> [!more] The boy without a business degree who was promoted over his boss
+> He studied English and economics at Bowdoin College, left a doctorate in economics after about a semester and a half, and joined Pittsburgh National Bank as a trainee in 1976. Drelles made him head of research at about 25, over older analysts. By Druckenmiller's account the reason was that he was too young and inexperienced to know that he should not charge.
+>
+> He founded Duquesne Capital in February 1981 with $800,000 and two clients ([Pittsburgh Quarterly, 2025](https://pittsburghquarterly.com/articles/what-do-i-know-stanley-druckenmiller/)). Two early mistakes made two rules. In 1981 he was pessimistic, went only half to cash and lost 12% in a quarter. After that he went all the way. In 1982 a borrowed bet on Treasury-bill futures wiped out the firm's own capital in four days, and his view then proved right. He sold a quarter of the firm for $150,000 to survive ([chapter summary](https://the7circles.uk/?p=15746)).
+>
+> From 1985 he also worked for Dreyfus, and in 1988 Soros hired him. He kept Duquesne throughout.
+
+## In public he did no better than a coin
+
+Druckenmiller speaks in public several times a year, and his warnings travel far. We took the dated calls on a market or the economy, 2013 to 2024, from the interviews and reports we could open. The list is not complete.
+
+One rule scores them all. What did the price do by the date he named, or after twelve months if he named none? A move of 3% his way is right, 3% against him is wrong (0.15 point for bond yields). Neither means less than that, a level he named that was not reached, or a move of 10% his way that was lost again.
+
+```figure
+{
+ "kind": "custom",
+ "module": "stan-druckenmiller-calls",
+ "title": "Thirty-three calls and what followed",
+ "sub": "Each small line is the price or figure he spoke about, from the day of the call. ▲ he expected a rise, ▼ a fall. Touch one",
+ "height": 610,
+ "alt": "A board of 33 small charts, one for each public call from 2013 to 2024. Twelve are marked right, fifteen wrong and six neither.",
+ "data": {},
+ "table": {"head":["When","About","He said","What followed","Score"],"rows":[["11 September 2013","US stocks","The market is topping.","It rose 18.3% in a year.","Wrong"],["18 January 2015","Euro","One euro will cost less than a dollar within a year or two.","The euro fell 8% in two years and never reached one dollar. Right about the way, wrong about the place.","Neither"],["April 2015","Chinese shares","A boom in China within 6 to 12 months is very likely.","He spoke of the economy, and called the shares cheap. The Hong Kong index of Chinese companies fell 36% in a year.","Wrong"],["April 2015","US stocks","US shares will keep climbing.","The index fell 1.2% in a year.","Neither"],["April 2015","Japanese shares","Japanese shares will keep climbing.","The Nikkei index fell 15% in a year.","Wrong"],["April 2015","Euro","Bets that the dollar keeps rising against the euro.","The euro rose 6.6% in a year.","Wrong"],["April 2015","Fed rate","No confidence that the Fed will raise rates in 2015.","The Fed raised its rate on 16 December 2015.","Wrong"],["April 2015","Oil","The price will rise by next year.","US crude was 28% cheaper a year later.","Wrong"],["November 2015","US stocks","Works on the assumption that a bear market began in July.","The index fell 13% to February, then came back: −1% after a year.","Neither"],["November 2015","Euro","Still betting against the euro.","It rose 1.4% in a year.","Neither"],["November 2015","Amazon","Praises the company, which he had just bought.","It rose 22.7% in a year.","Right"],["4 May 2016","US stocks","Get out of the stock market.","It rose 16.5% in a year.","Wrong"],["4 May 2016","Gold","His largest currency holding.","It fell 3.7% in a year.","Wrong"],["10 November 2016","US stocks","A large bet on economic growth.","It rose 19.1% in a year.","Right"],["10 November 2016","US bond yields","Bets that bonds fall and yields rise.","The ten-year yield rose from 2.15% to 2.40%.","Right"],["10 November 2016","Gold","Sold it all on election night.","Gold fell 11% in five weeks. A year later it was back where he had sold. By then he had bought again.","Neither"],["10 November 2016","Euro","Likes the dollar, above all against the euro.","The euro fell to $1.04 in December, then rose: +7% after a year.","Wrong"],["18 December 2018","US bond yields","Even at these yields he likes Treasuries.","The ten-year yield fell from 2.82% to 1.92% in a year.","Right"],["3 June 2019","Bonds against stocks","Has sold his stocks and bought Treasuries.","Long Treasury bonds returned 23% in a year, the index 16%. For the first six months the index had led, and he called himself wrong.","Right"],["12 May 2020","US stocks","Risk and reward may be the worst of his career.","It rose 41.6% in a year.","Wrong"],["8 June 2020","US stocks","The breadth of the rally could carry shares higher.","It rose 30.8% in a year. Four weeks earlier he had warned against shares.","Right"],["9 September 2020","US stocks","The next three to five years will be very, very challenging.","The index was 31% higher after three years and 92% higher after five.","Wrong"],["9 September 2020","US inflation","Could reach 5% to 10% in four or five years.","It peaked at 9.0% in June 2022. By 2025 it was near 3%.","Right"],["3 February 2021","Dollar","Has a very, very short dollar position.","The dollar index rose 4.7% in a year.","Wrong"],["3 February 2021","US bond yields","Is short long-term Treasuries.","The ten-year yield rose from 1.15% to 1.82% in a year.","Right"],["3 February 2021","Commodities","Holds commodities against inflation (scored on US crude).","US crude, our stand-in, rose 62% in a year.","Right"],["11 May 2021","US stocks","Would be surprised to own any at the end of the year.","It was 15% higher at the end of the year he named, then fell: −5% a year after the call.","Right"],["9 June 2022","US stocks","The bear market has a ways to run.","The index fell another 11% to October, then turned: +7% after a year.","Neither"],["28 September 2022","US economy","A hard landing by the end of 2023.","He later defined it as unemployment above 5%. It was 3.8% in December 2023.","Wrong"],["25 April 2023","Dollar","His one trade with high conviction: the dollar falls.","It rose 4.4% in a year.","Wrong"],["7 June 2023","Nvidia","Could own it for two or three more years.","The share price more than tripled in a year. He sold early.","Right"],["October 2023","Short against long bonds","Buys two-year notes, sells 30-year bonds.","The 30-year yield went from level with the two-year to 0.4 point above it.","Right"],["7 May 2024","Nvidia","AI may be a little overhyped now, but underhyped in the long term. He has cut his shares.","It rose 29.3% in a year.","Wrong"]]},
+ "note": "His words are shortened. This scores what he said in public. It says nothing about what he owned, how much, or for how long.",
+ "source": "Calls: press reports and transcripts, listed below. Prices: Yahoo Finance and FRED"
+}
+```
+
+Twelve right, fifteen wrong, six neither. A coin would do about as well, and so few calls prove neither skill nor the lack of it. Measured after six months or after two years the balance is much the same.
+
+Seven of the calls were warnings about US shares. A year later the index was higher after five of them, by 15.6% on average over all seven. An ordinary twelve months in those years brought 12.6%. A gap of that size is chance: seven days picked at random do as well one time in four. The warnings carried no news either way.
+
+None of this measures his money. In May 2020 he called the risk in shares perhaps the worst of his career, changed his mind within four weeks, and later said that his family office had ended the year up 42% ([CNBC, 2021](https://www.cnbc.com/2021/05/11/stanley-druckenmiller-is-riding-the-raging-mania-in-stocks.html)). In June 2019 he said that he had gone from 93% invested to nothing after one tweet about tariffs in May ([CNBC](https://www.cnbc.com/2019/06/04/stan-druckenmiller-bought-treasurys-after-trumps-may-china-tweet.html)). Six months later he said he could not have been more wrong, and that his return for the year had just reached double digits ([CNBC](https://www.cnbc.com/2019/12/18/stanley-druckenmiller-says-he-couldnt-have-been-more-wrong-this-year.html)). A listener who stopped at June had half of the story.
+
+> [!evidence] Every call with its source, and five that are still open
+> | When | Call | Score |
+> |---|---|---|
+> | 11 September 2013 | [US stocks](https://thefelderreport.com/2013/09/12/stan-druckenmiller-i-believe-the-market-is-topping/): The market is topping | Wrong |
+> | 18 January 2015 | [Euro](https://gist.github.com/timhwang21/e6a2b24e064182dd9099ad00e4f4f9a6): One euro will cost less than a dollar within a year or two | Neither |
+> | April 2015 | [Chinese shares](https://www.marketfolly.com/2015/04/stan-druckenmiller-on-oil-china.html): A boom in China within 6 to 12 months is very likely | Wrong |
+> | April 2015 | [US stocks](https://www.investmentnews.com/ria-news/3-surprises-billionaire-stan-druckenmiller-expects/61963): US shares will keep climbing | Neither |
+> | April 2015 | [Japanese shares](https://www.investmentnews.com/ria-news/3-surprises-billionaire-stan-druckenmiller-expects/61963): Japanese shares will keep climbing | Wrong |
+> | April 2015 | [Euro](https://www.investmentnews.com/ria-news/3-surprises-billionaire-stan-druckenmiller-expects/61963): Bets that the dollar keeps rising against the euro | Wrong |
+> | April 2015 | [Fed rate](https://www.investmentnews.com/ria-news/3-surprises-billionaire-stan-druckenmiller-expects/61963): No confidence that the Fed will raise rates in 2015 | Wrong |
+> | April 2015 | [Oil](https://www.investmentnews.com/ria-news/3-surprises-billionaire-stan-druckenmiller-expects/61963): The price will rise by next year | Wrong |
+> | November 2015 | [US stocks](https://www.marketfolly.com/2015/11/stan-druckenmillers-dealbook-conference.html): Works on the assumption that a bear market began in July | Neither |
+> | November 2015 | [Euro](https://www.wealthprofessional.ca/news/industry-news/one-of-the-worlds-best-investors-shares-his-insights/199039): Still betting against the euro | Neither |
+> | November 2015 | [Amazon](https://www.marketfolly.com/2015/11/stan-druckenmillers-dealbook-conference.html): Praises the company, which he had just bought | Right |
+> | 4 May 2016 | [US stocks](https://awealthofcommonsense.com/2016/11/you-are-not-stanley-druckenmiller/): Get out of the stock market | Wrong |
+> | 4 May 2016 | [Gold](https://awealthofcommonsense.com/2016/11/you-are-not-stanley-druckenmiller/): His largest currency holding | Wrong |
+> | 10 November 2016 | [US stocks](https://www.cnbc.com/2016/11/10/druckenmiller-making-large-bet-on-economic-growth-on-trump-win-sells-gold.html): A large bet on economic growth | Right |
+> | 10 November 2016 | [US bond yields](https://www.marketfolly.com/2016/11/stan-druckenmiller-i-basically-have.html): Bets that bonds fall and yields rise | Right |
+> | 10 November 2016 | [Gold](https://www.cnbc.com/2016/11/10/stanley-druckenmiller-says-all-the-reason-hes-owned-gold-are-ending.html): Sold it all on election night | Neither |
+> | 10 November 2016 | [Euro](https://www.marketfolly.com/2016/11/stan-druckenmiller-i-basically-have.html): Likes the dollar, above all against the euro | Wrong |
+> | 18 December 2018 | [US bond yields](https://www.bnnbloomberg.ca/investing/video/druckenmiller-says-even-at-these-yields-i-like-treasuries~1567565/): Even at these yields he likes Treasuries | Right |
+> | 3 June 2019 | [Bonds against stocks](https://www.cnbc.com/2019/06/04/stan-druckenmiller-bought-treasurys-after-trumps-may-china-tweet.html): Has sold his stocks and bought Treasuries | Right |
+> | 12 May 2020 | [US stocks](https://www.cnbc.com/2020/06/08/stanley-druckenmiller-said-hes-been-humbled-by-market-comeback-underestimated-the-fed.html): Risk and reward may be the worst of his career | Wrong |
+> | 8 June 2020 | [US stocks](https://www.cnbc.com/2020/06/08/stanley-druckenmiller-said-hes-been-humbled-by-market-comeback-underestimated-the-fed.html): The breadth of the rally could carry shares higher | Right |
+> | 9 September 2020 | [US stocks](https://www.cnbc.com/2020/09/09/stanley-druckenmiller-says-were-in-a-raging-mania-and-the-next-3-to-5-years-will-be-challenging.html): The next three to five years will be very, very challenging | Wrong |
+> | 9 September 2020 | [US inflation](https://www.cnbc.com/2020/09/09/druckenmiller-is-worried-about-inflation-says-it-could-hit-as-high-as-10percent-in-coming-years.html): Could reach 5% to 10% in four or five years | Right |
+> | 3 February 2021 | [Dollar](http://www.international-economy.com/TIE_W21_Druckenmiller.pdf): Has a very, very short dollar position | Wrong |
+> | 3 February 2021 | [US bond yields](http://www.international-economy.com/TIE_W21_Druckenmiller.pdf): Is short long-term Treasuries | Right |
+> | 3 February 2021 | [Commodities](http://www.international-economy.com/TIE_W21_Druckenmiller.pdf): Holds commodities against inflation (scored on US crude) | Right |
+> | 11 May 2021 | [US stocks](https://www.cnbc.com/2021/05/11/stanley-druckenmiller-is-riding-the-raging-mania-in-stocks.html): Would be surprised to own any at the end of the year | Right |
+> | 9 June 2022 | [US stocks](https://www.bnnbloomberg.ca/druckenmiller-warns-bear-market-has-a-ways-to-run-as-fed-hikes-rates-1.1776859): The bear market has a ways to run | Neither |
+> | 28 September 2022 | [US economy](https://www.cnbc.com/2022/09/28/cnbc-transcript-duquesne-family-office-chairman-ceo-stanley-druckenmiller-speaks-with-cnbcs-joe-kernen-live-during-the-cnbc-delivering-alpha-conference-today.html): A hard landing by the end of 2023 | Wrong |
+> | 25 April 2023 | [Dollar](https://ii.co.uk/analysis-commentary/hedge-fund-icons-steadfast-stance-us-dollar-ii527792): His one trade with high conviction: the dollar falls | Wrong |
+> | 7 June 2023 | [Nvidia](https://www.bloomberg.com/news/videos/2023-06-07/druckenmiller-sees-owning-nvidia-for-two-to-three-years-video): Could own it for two or three more years | Right |
+> | October 2023 | [Short against long bonds](https://fortune.com/2023/11/01/stanley-druckenmiller-nervous-economy-asset-bet/): Buys two-year notes, sells 30-year bonds | Right |
+> | 7 May 2024 | [Nvidia](https://www.nbcconnecticut.com/news/business/money-report/stanley-druckenmiller-cut-his-nvidia-stake-in-late-march-says-ai-may-be-a-bit-overhyped-short-term/3284318/): AI may be a little overhyped now, but underhyped in the long term. He has cut his shares | Wrong |
+>
+> **Still open.** The Dow will not be much higher in ten years (28 September 2022): it stood 70% higher on 24 December 2026, with six years to go. The dollar loses its place as the main reserve currency within 15 years (May 2021). Bonds fall, in "six months or six years" ([October 2024](https://www.fool.com/investing/2024/10/20/does-stanley-druckenmiller-know-something-wall-str)): the ten-year yield was 4.0% then and 5.0% now. The dollar falls (Morgan Stanley interview of early 2026): the dollar index has gained about 9% since the end of January. In the same talk he was short US bonds as a hedge, and there the ten-year yield has risen from 4.3% to 5.0%.
+>
+> **How firm is the score?** With a threshold of 5% it is 12 right, 12 wrong, 9 neither. The 26 calls on a single price give 8 right and 11 wrong after six months, 9 and 13 after twelve, 11 and 12 after twenty-four.
+>
+> **Limits.** Reporters choose striking remarks, some calls overlap, and other calls surely exist. These need a caution:
+>
+> - **Euro, January 2015.** Said in a private club; the transcript spread later. Dated from the April interview it would also be neither.
+> - **China, 2015.** He spoke of the economy. The share index is our stand-in, as US crude is for commodities in 2021.
+> - **Hints.** Gold in May 2016, the bear market of November 2015 and shares in June 2020 were less than firm forecasts.
+> - **June 2019.** He said he bought the bonds to stay out of the market, without trying to make money.
+> - **May 2021.** He expected to be out of shares by the end of the year. Counted to that day the call is wrong, since the index was 15% higher.
+> - **Early 2021.** The talk was recorded on 21 January and released on 3 February.
+
+## The reversal is his method, and listeners often miss it
+
+The columnist Ben Carlson made the case against following him in 2016: the public hears the call and misses the change of mind ([A Wealth of Common Sense](https://awealthofcommonsense.com/2016/11/you-are-not-stanley-druckenmiller/)). Druckenmiller jokes that he changes his mind every three weeks. In the five cases we could date it took him between three days and ten months.
+
+```figure
+{
+ "kind": "hbar",
+ "title": "How long until he was on the other side",
+ "sub": "Calendar days between two opposite positions, as he or the press dated them",
+ "unit": "days",
+ "dp": 0,
+ "rows": [
+  ["Shares, October 1987", 3, "130% long on Friday, short on Monday"],
+  ["A trade planned for three years", 5, "his own example, 2026"],
+  ["Technology, 2000", 45, "sold late January, bought 10 March"],
+  ["Gold, 2016", 50, "sold on election night, bought again from late December"],
+  ["Copper, 2026", 291, "long on 30 January, short on 17 November"]
+ ],
+ "note": "January 2000 and December 2016 are known only to the part of the month, so those two are estimates. Copper: the two days on which he spoke; he may have turned earlier.",
+ "source": "Schwager 1992 (summary); Morgan Stanley 2026; speech of 2015; Bloomberg, February 2017; TomorrowX 2026"
+}
+```
+
+October 1987 shows why the habit is worth more than the forecast. He was short and ahead, thought the fall was over, and bought on the Friday afternoon. The plan was to leave on Monday morning if the market did not bounce. Monday brought the largest one-day fall in the history of the US market. He sold into the first small recovery, went short, and by his account ended the month with a gain (Schwager summary).
+
+The same speed has a price. He bought Nvidia in late 2022 and said in June 2023 that he might own it for two or three more years ([Bloomberg](https://www.bloomberg.com/news/videos/2023-06-07/druckenmiller-sees-owning-nvidia-for-two-to-three-years-video)). His filings show the rest.
+
+```figure
+{
+ "kind": "line",
+ "title": "A plan of years, over in fifteen months",
+ "sub": "Nvidia shares held by his family office at the end of each quarter, in millions, adjusted for the 10-for-1 split of June 2024",
+ "unit": "m",
+ "points": true,
+ "x": ["Sep 22", "Dec 22", "Mar 23", "Jun 23", "Sep 23", "Dec 23", "Mar 24", "Jun 24", "Sep 24"],
+ "series": [{"name": "Nvidia shares", "values": [0, 5.83, 7.91, 9.5, 8.75, 6.17, 1.76, 0.21, 0]}],
+ "marks": [["Jun 23", "says two or three more years"], ["Mar 24", "sold at $80 to $95"]],
+ "note": "Call options, which he also held at the end of 2023, are left out.",
+ "source": "SEC, Forms 13F of Duquesne Family Office",
+ "sourceUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001536411&type=13F-HR&dateb=&owner=include&count=40"
+}
+```
+
+He sold because the price had tripled in a year and looked expensive. In October 2024, with the share at $136, he called it "a big mistake" ([NBC](https://www.nbcchicago.com/news/business/money-report/stanley-druckenmiller-says-hes-licking-my-wounds-from-selling-nvidia-too-soon/3576080)). His own rule is to sell when the reason has gone. The reason was still there.
+
+He can also hold. His filings show Natera, a maker of genetic tests, from late 2022 to today. At the end of September 2026 it was 29% of the shares he reported.
+
+> [!more] The family office in September 2026, and what such a filing hides
+> A Form 13F lists the US-listed shares and options a large manager owns at the end of a quarter, up to 45 days late. It leaves out short sales, bonds, currencies, futures and most foreign shares. For this investor that is much of the book.
+>
+> The filing for 30 September 2026 lists 65 rows worth $4.47bn, down from 95 rows and $5.21bn in June. The largest were Natera (29.2%), Seagate (7.1%), Amazon (4.3%), Fox (4.3%) and YPF (4.0%) ([SEC](https://www.sec.gov/Archives/edgar/data/1536411/000153641126000011/xslForm13F_X02/form13f_20260930.xml)).
+>
+> - Natera: 643,530 shares at the end of 2022, about 3.6m in September 2024, between 2.5m and 3.6m since.
+> - Teva: 1.4m shares in September 2024, 16.6m a year later, none by September 2026, after the price had about doubled.
+> - Coupang: 22.9m shares cut to 2.7m.
+> - Taiwan Semiconductor: 589,680 shares cut to 32,700 in the latest quarter. Alphabet: sold.
+>
+> He said in 2021 that he holds 15 to 20 names ([The Hustle](https://thehustle.co/stanley-druckenmiller-q-and-a-trung-phan)). The filings of 2023 to 2026 list 41 to 95 rows. A few are large and the rest are small.
+
+## The 30% a year is his own firm's number
+
+When he announced the end of Duquesne on 18 August 2010, Bloomberg wrote that its returns had averaged 30% a year since 1986 and that it had never had a losing year. The later versions we found repeat that figure. It starts in 1986 because that is when he set up a formal fund, with fees of 1% a year and 20% of the profit. The report cites no audited table, and does not say whether the figure is before or after fees. No list of the yearly returns is public.
+
+| Claim | Who says so | What stands behind it |
+|---|---|---|
+| 30% a year on average | Bloomberg, 2010 | "Since 1986". No table, no auditor named |
+| No losing year at Duquesne | Bloomberg, 2010; he himself, often | Calendar years only. Down about 15% during 2000 |
+| The year 1987: +99% | He himself, 2025 | Nothing published |
+| The year 2008 | Bloomberg: +11%. Institutional Investor: +3% | The second figure is "according to an investor" |
+| 42% a year, 1981 to 1985 | He himself, 2025 | Small sums |
+| No losing year since 2010 | He himself, 2022 and 2026 | His own money, nothing published |
+
+In November 2026 he took some of the shine off himself. He had large falls within the years, he said. He "was just never down from December 31st to December 31st", and that was "the luck of the calendar" (TomorrowX transcript).
+
+A little arithmetic supports him. Take a fund that really earns 30% a year on average, with yearly results spread by about 20 points around it. It gets through 29 years without a loss in roughly one case in five, if the years do not depend on each other. With a spread of 25 points it is one in twenty. An average of 30% makes the clean sheet possible, and luck does the rest.
+
+The Quantum Fund, which he led from 1989 to April 2000, is better documented, because its results were printed at the time.
+
+```figure
+{
+ "kind": "bar",
+ "title": "Quantum was brilliant, then ordinary",
+ "sub": "Return per calendar year, percent. The index includes dividends",
  "unit": "%",
  "x": ["1993", "1994", "1995", "1996", "1997", "1998", "1999", "2000"],
  "xName": "Year",
@@ -232,276 +360,73 @@ The Quantum Fund is better documented, because its results were reported at the 
   {"name": "Quantum Fund", "values": [61.5, 3.5, 39.0, -1.5, 17.0, 12.4, 35.0, -22.0]},
   {"name": "S&P 500", "values": [10.0, 1.3, 37.2, 22.7, 33.1, 28.3, 20.9, -9.0]}
  ],
- "note": "From 1993 to 1999 the fund compounded at about 22.2% a year against 21.3% for the index (computed from these figures), and it lagged the index in 1996, 1997 and 1998. The 2000 bar for the fund runs only to late April, when he left; the index bar is the full year.",
- "source": "International Directory of Company Histories (1993–98); Bloomberg, 28 Apr 2000 (1999, 2000); NYU Stern (index)"
+ "note": "The bar for the fund in 2000 ends in late April, when he left. The index bar is the whole year.",
+ "source": "International Directory of Company Histories (1993-98); Bloomberg, 28 April 2000; NYU Stern (index)"
 }
 ```
 
-Sources: International Directory of Company Histories, Bloomberg 28 Apr 2000 and NYU Stern, all linked above. For 1989 to 1993 the same history gives an average of about 40% a year; single-year figures for 1989 to 1991 could not be found in an open source.
+From 1989 to 1993 it made about 40% a year ([company history](https://www.encyclopedia.com/books/politics-and-business-magazines/soros-fund-management-llc)). From 1993 to 1999 it made 22.2% a year and the index 21.3%. It carried different risks, so the comparison is rough. The years that made the legend were the early ones.
 
-Two points follow. First, "no losing year" describes Duquesne, not his whole career: Quantum lost 1.5% in 1996 and was down 22% when he left. Second, the exceptional numbers sit in the early years, on smaller capital: 42% a year at Duquesne from 1981 to 1985 by his own account, and about 40% a year at Quantum to 1993.
+> [!more] Why he stopped, and what critics say
+> **2010.** He closed Duquesne with about $12bn. His letter spoke of the toll of each fall and of three years below his own standard. More than $10bn was harder to manage, and ten other managers already ran about half of the money (Bloomberg, 2010).
+>
+> **Other large losses at Quantum.** About $600m in one day on the yen, 14 February 1994; other reports range from $350m to $800m ([Los Angeles Times](https://www.latimes.com/archives/la-xpm-1994-03-07-fi-31188-story.html)). About $2bn in Russia in 1998, by a press report we did not open. In 2009 he called the Indonesian rupiah his worst memory, a loss of well over $1bn.
+>
+> **Forecasts.** The Irish Times listed his reversals in [2023](https://www.irishtimes.com/business/2023/05/16/druckenmiller-sees-lost-decade-ahead-for-stocks) as a warning to followers. He has described his own bearish bias.
+>
+> **Debt.** He has warned of US public debt and pension promises since at least 2013. Critics answered that the framing blames pensions for problems caused by low wages ([Demos, 2013](https://www.demos.org/blog/how-baby-boomers-stole-trillions-dollars-millennials)).
+>
+> **An article written with AI.** In August 2026 he criticised the bond purchases of Treasury Secretary Scott Bessent, once his colleague at Soros. The text had been written with an AI tool, which he confirmed and defended ([NOTUS](https://www.notus.org/media/stanley-druckenmillers-wsj-op-ed-bessent-ai)). Another former partner, Kevin Warsh, has chaired the Federal Reserve since May 2026 ([CBS](https://www.cbsnews.com/news/kevin-warsh-sworn-in-federal-reserve-chair/)).
+>
+> We found no regulatory or legal action against him.
 
-### Since 2010
+## In November 2026 he is betting small, on purpose
 
-The family office publishes no returns. He has said several times that he has still had no down year, most recently in 2022 and 2023, and that he no longer makes 30% ([CNBC transcript, 28 Sep 2022](https://www.cnbc.com/2022/09/28/cnbc-transcript-duquesne-family-office-chairman-ceo-stanley-druckenmiller-speaks-with-cnbcs-joe-kernen-live-during-the-cnbc-delivering-alpha-conference-today.html)). That cannot be checked.
+At a conference in Austin on 17 November 2026 he said that he could not remember having less clarity about the next twelve months. His shares, long and short, roughly cancel out. He is short copper, which he had owned in January ([report](https://pro.edgex.exchange/en-US/news/article/druckenmiller-goes-neutral-on-stocks)).
 
-## Signature trades
+Asked whether this was one of his cold streaks, he said no: his results had been excellent for three or four years. What he lacked was a clear view. In both cases he bets small. "When I'm cold, I try and make little bunts", he said, a term from baseball for a soft tap that only tries to reach first base (TomorrowX transcript). The man known for the largest bets describes most of his years as quiet ones of 5 to 8%, with a run of three or four strong years in between.
 
-### Sterling, September 1992
+That is the part of the legend that seldom gets quoted. The large bet is rare, and what surrounds it is small and patient.
 
-The pound was tied to the German mark through the European Exchange Rate Mechanism (a promise by member countries to keep their currencies inside set bands, defended with central bank reserves and interest rates). Druckenmiller judged that Britain could not hold the rate. In August 1992 he sold short about $1.5bn of sterling; the Quantum Fund was then about $7bn. Selling short means selling something borrowed in order to buy it back cheaper.
+## What carries over is the order: evidence first, size second
 
-After remarks by the head of the German central bank in September he went to Soros and proposed to put 100% of the fund into the trade. Soros answered that this was poor money management for an idea that good and that the position should be 200% (Lost Tree Club speech, above). The position reached about $10bn (InvestmentNews, above).
+**Day trading.** A fixed unit is the right default until a log shows that one kind of trade is better than the others. The label has to be written down before the entry, because after the result every winner felt strong. If the labelled trades do better over some 150 cases, a larger unit has a reason, and half as much again is a gentler start than three times. His other habit needs no proof: decide before the entry what will end the trade, as he did on the Friday before the crash.
 
-```figure
-{
- "kind": "hbar",
- "title": "The sterling short at each stage, 1992",
- "sub": "Size of the position in billions of US dollars, against a fund of about $7bn",
- "unit": "$bn",
- "rows": [
-  ["August: first short", 1.5, "21% of the fund"],
-  ["September: his proposal to Soros", 7.0, "100% of the fund"],
-  ["Soros's answer", 14.0, "200% of the fund"],
-  ["Reached by 16 September", 10.0, "about 143% of the fund (press figure)"]
- ],
- "highlight": ["Reached by 16 September"],
- "note": "The idea was Druckenmiller's; the push to size came from Soros. The first three rows are his own retelling in 2015, and the $14bn is 200% of the $7bn he gives for the fund. The $10bn is the figure Bloomberg reported in 2010.",
- "source": "Lost Tree Club speech, 18 Jan 2015; Bloomberg via InvestmentNews, 2010"
-}
-```
+**Swing trading.** Size and risk are different numbers. A position of 30% of an account with a stop 3% away puts 0.9% at risk, if the stop holds. A share can open far below it, and a company report is the usual occasion. The pound's narrow band spared him that. Technology shares did not. The second lesson is January 2000: a good exit still has to be survived. A rule such as "no return without a new entry signal" is dull and would have saved $3bn.
 
-```figure
-{
- "kind": "timeline",
- "title": "Black Wednesday, 16 September 1992",
- "note": "Two interest rate rises in one day failed to hold the pound.",
- "events": [
-  ["Morning", "Heavy selling of sterling", "The Bank of England buys pounds with its reserves."],
-  ["11:00", "Official interest rate raised from 10% to 12%", "The pound stays on its floor."],
-  ["14:15", "A further rise to 15% is announced for the next day", "Selling continues."],
-  ["About 19:30", "Britain suspends the pound's membership of the Exchange Rate Mechanism", "Announced by the Chancellor; the rise to 15% is cancelled."],
-  ["17 September", "The rate returns to 10%"],
-  ["Later", "The UK Treasury puts the cost at about £3.3bn"]
- ],
- "source": "Bank of England Quarterly Bulletin, November 1992",
- "sourceUrl": "https://www.bankofengland.co.uk/-/media/boe/files/quarterly-bulletin/1992/operation-of-monetary-policy-qb-1992-q4.pdf"
-}
-```
+> [!test] Three tests for a trade log
+> - Before each entry write A or B, where A means "I would like to bet more". After 150 A trades compare the average result, in multiples of the amount risked. With 150 A trades a gap below about 0.3 can still be chance.
+> - Compare trades entered right after three losses in a row with all others. In the mechanical breakouts above the difference was 0.02 of the amount risked, too small to matter. A clearly larger gap points to the trader.
+> - List every trade re-entered within a few weeks of a planned exit, without a new signal. Compare it with first entries.
 
-The profit on sterling was at least $1bn, with perhaps another $1bn from related trades in other currencies and in Tokyo stocks (International Directory of Company Histories, above). The trade's shape mattered as much as its size. If the peg held, the pound could move only a little inside its band, so the loss was small. If it broke, the gain was many times larger.
+**Investing.** For someone who buys an index fund every month, his public record is an argument for staying with the schedule. A year after his warnings the index was usually higher. In the spring of 2020 he had made 3% while the market rose 40% from its low, and said that it had humbled him ([CNBC](https://www.cnbc.com/2020/06/08/stanley-druckenmiller-said-hes-been-humbled-by-market-comeback-underestimated-the-fed.html)). He could correct the mistake within weeks because the markets are his whole day. A listener would have had to hear the second call as well.
 
-> [!warn] Legend against record
-> Soros is remembered as "the man who broke the Bank of England". By the accounts of people who were there, including Scott Bessent, then in the firm's London office, the idea was Druckenmiller's and Soros's contribution was the size ([Fortune, 25 Aug 2026](https://fortune.com/2026/08/25/scott-bessent-stanley-druckenmiller-and-a-hedge-fund-legend-hoist-on-his-own-petard/)). The phrase "go for the jugular" appears in Schwager's 1992 book as Soros's general lesson and was in print before Black Wednesday; later writers attached it to this trade.
+> [!more] What cannot be copied
+> - **Deep markets.** Bets of several billion need currencies and government bonds, and the credit lines of a large fund.
+> - **People.** Soros as a second opinion on size, a team of analysts, and business owners who take his call.
+> - **The era.** Long US government bonds yielded about 14% when he began. Their long fall paid for much of his early record.
+> - **Terms.** Client money with a yearly share of the profit then, several billion dollars of his own and nobody to answer to now.
 
-### Deutsche mark, 1989
+> [!more] Seven questions asked of every name in this series
+> | Question | What the record shows |
+> |---|---|
+> | Sizing | About a third first, more when the price agrees, very large only in deep markets with a small loss if wrong |
+> | After losses | Small bets until results return. One break of four months, in 2000 |
+> | Keeping gains | No targets. Sells when the reason has gone. Nvidia is the exception he regrets |
+> | Market filter | Central banks first, then the inside of the stock market, then price against news |
+> | Separate books | Not found for himself. At Duquesne ten managers ran about half of the money |
+> | Records | No journal found. He retells his worst trades in public, with varying numbers |
+> | Preparation against execution | 15% of the information, then the bet, then the research. He says his edge is pulling the trigger |
+>
+> [Ray Dalio](/research/ray-dalio) took the opposite road, with many small unrelated bets run by written rules. The [global macro primer](/research/global-macro-primer) explains the terms. The note on [Ed Thorp](/research/ed-thorp) shows how to work out a ceiling for size.
 
-When the Berlin Wall fell in November 1989, he expected Germany to run large deficits to rebuild the east while its central bank kept money tight. A theory in Soros's book held that this mix lifts a currency. He bought about $2bn of marks and called it a terrific trade (Schwager summary, above).
-
-### Nvidia, 2022 to 2024
-
-The filings give the full path of a winning trade sold early.
-
-```figure
-{
- "kind": "bar",
- "title": "Duquesne Family Office: Nvidia shares held at each quarter end",
- "sub": "Thousands of shares, on the basis before the 10-for-1 split of June 2024",
- "unit": "k",
- "x": ["Sep 22", "Dec 22", "Mar 23", "Jun 23", "Sep 23", "Dec 23", "Mar 24", "Jun 24", "Sep 24"],
- "xName": "Quarter end",
- "series": [
-  {"name": "Nvidia shares", "values": [0, 583, 791, 950, 875, 617, 176, 21, 0]}
- ],
- "note": "Bought in late 2022, the largest holding by mid-2023 ($402m), mostly sold in the first quarter of 2024. The June 2024 filing lists 214,060 shares after the split, shown here as 21 thousand. At 31 December 2023 he also held call options on 489,500 shares, not shown.",
- "source": "SEC EDGAR, Duquesne Family Office LLC, Form 13F filings",
- "sourceUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001536411&type=13F-HR&dateb=&owner=include&count=40"
-}
-```
-
-A call option is the right to buy at a set price. The first reported position was valued at about $146 a share at the end of 2022, and he planned to hold for two or three years. The price tripled within a year, he judged it expensive, and he sold between $800 and $950. The stock went on rising. "It was a big mistake," he said in October 2024 ([Fortune, 18 Oct 2024](https://fortune.com/2024/10/18/billionaire-investor-druckenmiller-sold-nvidia-regrets-huang-musk-ellison/)). It is his own counter-example to the rule of selling only when the reason is gone: the reason was intact and he sold on price.
-
-### Two losses: October 1987 and March 2000
-
-**1987.** He had been short and in profit. On Friday 16 October, after the close, he switched to about 130% long, expecting the market to find support, with a plan to leave on Monday if there was no bounce. On Monday 19 October the market opened sharply lower. He sold into a brief bounce and went short. He called the Friday purchase one of the costliest mistakes of his career, yet he ended the month with a gain (Schwager summary, above).
-
-**1999–2000.** This one he has told in detail himself (Lost Tree Club speech, above).
-
-```figure
-{
- "kind": "timeline",
- "title": "The technology round trip, 1999–2000",
- "note": "Short too early, then long at the top. The second error cost five times the first.",
- "events": [
-  ["February to March 1999", "Shorts $200m of internet stocks", "Covers about three weeks later for a $600m loss; the fund is down about 15%."],
-  ["1999", "Hires two younger managers who buy technology", "Quantum ends the year +35%."],
-  ["January 2000", "Sells the technology stocks"],
-  ["January to March 2000", "Watches the younger managers keep gaining"],
-  ["March 2000", "Buys about $6bn of technology stocks", "Near the peak."],
-  ["March to April 2000", "Loses about $3bn in roughly six weeks"],
-  ["28 April 2000", "Leaves Soros", "Quantum is down 22% for the year."],
-  ["May to August 2000", "Four months off"],
-  ["Late 2000", "Large position in two- and five-year Treasury notes"]
- ],
- "source": "Lost Tree Club speech, 18 Jan 2015; Bloomberg, 28 Apr 2000; notes on the Real Vision interview, 2018"
-}
-```
-
-Asked what he learned, he said he learned nothing new: he already knew not to do it and acted on emotion. The trade broke none of his analysis. It broke his discipline, under the pressure of watching others make money.
-
-## The family office today
-
-The September 2026 filing lists 65 rows worth $4.47bn, down from 95 rows and $5.21bn three months earlier.
-
-```figure
-{
- "kind": "hbar",
- "title": "Largest reported holdings, 30 September 2026",
- "sub": "Share of the $4.47bn of long US-listed positions in the filing, percent",
- "unit": "%",
- "rows": [
-  ["Natera", 29.2, "$1,306m"],
-  ["Seagate Technology", 7.1, "$315m in shares"],
-  ["Amazon", 4.3, "$192m in shares"],
-  ["Fox class A", 4.3, "$191m"],
-  ["YPF", 4.0, "$178m"],
-  ["Unity Software", 3.6, "$162m"],
-  ["Sea Ltd", 3.5, "$155m"],
-  ["Four gold miners together", 3.1, "Agnico Eagle, Barrick, Newmont, Skeena: $138m"],
-  ["iShares MSCI Brazil ETF", 2.8, "$126m"],
-  ["Insmed", 2.8, "$125m in shares"]
- ],
- "highlight": ["Natera"],
- "note": "One stock is 29% of the reported book; the next is 7%. An ETF is a fund that trades like a stock. The filing also lists call options on Amazon, Seagate, Insmed, CDW and Tesla, not shown. Short positions, bonds and currencies are not in the filing.",
- "source": "SEC EDGAR, Form 13F for 30 September 2026, filed 16 Nov 2026",
- "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1536411/000153641126000011/xslForm13F_X02/form13f_20260930.xml"
-}
-```
-
-The position history shows his habits. Natera grew from 643,530 shares at the end of 2022 to about 3.6m in September 2024 and has stayed between 2.5m and 3.6m since, while its value rose to $1.3bn: he added to a winner and kept it. Teva went from 1.4m shares in September 2024 to 16.6m a year later and was gone by September 2026, after the price roughly doubled. Coupang, his largest holding in 2022, was cut from 22.9m shares to 2.7m. In the latest quarter he cut Taiwan Semiconductor from 589,680 shares to 32,700 and sold all of his Alphabet.
-
-His bets against US government bonds do not appear in these filings. He said in October 2024 that they were 15% to 20% of his portfolio ([Motley Fool, 20 Oct 2024](https://www.fool.com/investing/2024/10/20/does-stanley-druckenmiller-know-something-wall-str)) and in February 2026 that he was still short bonds as a hedge. Whether that has made money is not public.
-
-## Criticism and mistakes
-
-**His public forecasts have a poor record.** The Irish Times columnist Proinsias O'Mahony listed the reversals: stocks exhausted and gold favoured in May 2016, then gold sold on election night that November; the worst risk and reward of his career in May 2020, then an admission three weeks later that the rally had humbled him ([Irish Times, 16 May 2023](https://www.irishtimes.com/business/2023/05/16/druckenmiller-sees-lost-decade-ahead-for-stocks)). He has said as much himself. In 2018 he described a bearish bias he called "bear-itis" (Real Vision notes, above). In December 2019: "I couldn't have been more wrong" ([CNBC, 18 Dec 2019](https://www.cnbc.com/2019/12/18/stanley-druckenmiller-says-he-couldnt-have-been-more-wrong-this-year.html)).
-
-| Date | The call | What followed |
-|---|---|---|
-| May 2016 | Leave stocks; gold is the largest currency holding | Sold all gold on election night in November 2016 and bought growth stocks |
-| Late 2018 to June 2019 | Global bear market; sold all stocks for Treasuries in June | S&P 500 +31.2% in 2019; his return barely reached double digits |
-| 12 May 2020 | Risk and reward for stocks among the worst of his career | He made 3% during the 40% rally to 8 June 2020 |
-| September 2022 and May 2023 | Hard landing by the end of 2023: unemployment above 5%, profits down 20% | S&P 500 +26.1% in 2023 and +24.9% in 2024; in June 2023 he said the timing was probably wrong |
-| September 2022 | The Dow will be little higher in ten years | Open until 2032 |
-
-Sources: Irish Times and CNBC 2019 and 2022, above; [CNBC, 8 Jun 2020](https://www.cnbc.com/2020/06/08/stanley-druckenmiller-said-hes-been-humbled-by-market-comeback-underestimated-the-fed.html); [Fortune, 9 May 2023](https://fortune.com/2023/05/09/how-bad-recession-billionaire-stanley-druckenmiller-hard-landing/); NYU Stern. The forecasts were often wrong while his own year, by his account, still ended positive, because he changed position faster than he changed his public view.
-
-**Copying him from the outside does not work.** Ben Carlson made the point in 2016: the public hears the call but not the reversal, and a trader who flips within weeks cannot be followed through interviews ([A Wealth of Common Sense, 10 Nov 2016](https://awealthofcommonsense.com/2016/11/you-are-not-stanley-druckenmiller/)).
-
-**His debt warnings are old.** He has warned about US government debt and pension promises since at least 2013, when he toured universities with a talk called "Generational Theft". Critics such as Bob Kuttner argued that the framing blamed pensions for problems caused by low wages; David Callahan of Demos gave a mixed verdict ([Demos, 24 Oct 2013](https://www.demos.org/blog/how-baby-boomers-stole-trillions-dollars-millennials)). As a trading view it has had more than a decade without a clear public result.
-
-**The record cannot be audited.** That is covered above.
-
-**A 2026 episode.** An opinion article under his name in August 2026, criticising the bond buybacks of Treasury Secretary Scott Bessent, his former colleague, turned out to have been written with an AI tool. He confirmed it and defended the practice ([NOTUS, 25 Aug 2026](https://www.notus.org/media/stanley-druckenmillers-wsj-op-ed-bessent-ai)).
-
-No regulatory or legal action against him was found.
-
-## Routine and mindset
-
-He is in the office from very early until 5:30 pm every day and spends about 15 more hours a week on philanthropy (Pittsburgh Quarterly, above). No journal or decision log is documented. What he does instead is review mistakes in public, in detail, decades later.
-
-He treats his own state as a variable. When results are poor he trades small. After the emotional error of 2000 he stopped for four months. In 2010 he closed the fund. His letter said each drawdown (fall from a peak in the fund's value) had taken a cumulative toll, that he had fallen short of his own standard for three years, and that more than $10bn was harder to manage. "Thirty years is enough," he told Bloomberg (InvestmentNews, above).
-
-His relationship with Soros was close and not easy. In 1989 Soros closed out one of his positions and he objected to having two decision-makers; Soros then stepped back and let him run the fund (Schwager summary, above). He credits Soros for the sizing lesson and for his interest in philanthropy.
-
-Two people who worked with him went on to the two most important economic posts in the United States. Scott Bessent, who worked on the sterling trade, has been Treasury Secretary since 2025 ([Reuters via AOL, 22 Nov 2024](https://www.aol.com/news/scott-bessents-rise-finance-us-233737503.html)). Kevin Warsh, a partner at the family office from 2011, was sworn in as chair of the Federal Reserve on 22 May 2026 ([CBS News](https://www.cbsnews.com/news/kevin-warsh-sworn-in-federal-reserve-chair/)).
-
-## What carries over
-
-### Investing (years)
-
-- **The policy backdrop explains more of the whole market than earnings do.** Evidence: the Drelles teaching and the 1987 and 2000 trades. In general terms, a pullback can be read differently when central banks are adding money than when they are draining it.
-- **Stepping aside was costly even for him.** He made 3% during a 40% rally in 2020 and barely reached double digits in 2019, when the index returned 31%. For investors who add to index funds on a schedule, this is evidence on the cost of trying to sidestep pullbacks.
-- **Look 18 months ahead.** Today's news is already in the price.
-
-### Swing trading (days to weeks)
-
-- **A third first, the rest on confirmation.** Evidence: the euro in 2014. This fits strategies that buy leading stocks on pullbacks or breakouts and add only once the stock proves the entry.
-- **Sell when the reason is gone.** Evidence: his stated rule, and Nvidia as the case where he broke it. A swing trader who wants to keep gains when the market turns could compare exits tied to a reason (trend broken, news fully priced) against exits at fixed targets.
-- **A market-wide filter.** He used a tightening Fed and narrow breadth (how many stocks take part in a move) to turn short in 1987, and the small number of stocks at new lows to turn long in January 1991.
-- **Press only when ahead.** He was aggressive after gains and small after losses. This bears on the common problem of giving back gains when the market turns.
-
-### Day trading (minutes to hours)
-
-Nothing in the record shows him trading on an intraday time frame. Only principles transfer.
-
-- **Decide the exit condition before entering.** The Friday 1987 purchase came with a Monday exit plan, and he followed it within hours of being wrong.
-- **Small defined loss, large possible gain.** The sterling trade had that shape. It is the same structure as a fixed risk unit with a profit target of several units, as used in 5-minute opening range breakout strategies.
-- **Smaller after losses, and stop after an emotional error.** His cold-spell rule resembles half size after a losing streak; his four months off resembles a daily trade limit, on a longer scale.
-
-### Seven questions
-
-| Question | What the record shows |
-|---|---|
-| Sizing up when right, cutting when wrong | Starts at about a third, adds after price confirms, goes very large only at high conviction in liquid markets. Cuts on a broken thesis, with no price stop. Adds on strength; a preference between pullbacks and breakouts was not found |
-| After a string of losses | Small bets until results return. No numeric rule found. One four-month break |
-| Keeping gains | No targets. Sells when the reason is gone. Aggressive only with a profit cushion. Also documented selling a winner too early |
-| Market-wide filter | Yes: central bank liquidity first, then breadth and price against news |
-| Separate books by horizon | At Duquesne about 10 managers ran half the capital. A personal split was not found. A three-year trade reversed in five days is documented; a short-term trade that became a long holding is not |
-| Record-keeping | No journal found. Detailed public post-mortems of his worst trades |
-| Preparation against execution | No split found. Long office days; about 50 phone calls before the 2000 bond trade. He names execution as the scarce skill |
-
-> [!test] Hypotheses worth checking
-> - In a trader's own history, trades taken right after three or more consecutive losses have lower expectancy (average result per trade) than the rest. If so, half size after a streak reduces drawdown more than it reduces profit.
-> - For swing entries in leading stocks, one third at entry plus two thirds after a confirming close gives a better return per unit of risk than full size at entry.
-> - Breakout results, daily or on a 5-minute opening range, differ between periods of expanding and contracting breadth, or between periods of easing and tightening central bank policy.
-
-> [!take] What to take from it
-> - The hit rate is not the point. Size on the best ideas and speed of exit on the bad ones carried the record.
-> - Size was earned in steps: a third, then more after confirmation, then more only when ahead.
-> - His worst loss came from emotion while watching others win, not from analysis.
-> - His public forecasts were often wrong. His positions changed faster than his interviews.
-
-## What cannot be copied
-
-- **Scale and market depth.** A $10bn currency position in a few days needs the largest markets in the world and the credit lines of a major fund.
-- **People.** Soros as a second opinion on size, a team of portfolio managers and sector analysts, economists who run numbers on request.
-- **Fees and capital.** A yearly reset of performance fees while he ran client money; today, several billion dollars of his own with nobody to answer to.
-- **The era.** Long-term US government bonds yielded about 14% when he started. The long fall in interest rates supplied most of his early profits.
-
-The early returns of 40% a year and more depended on all four. The habits listed above did not.
-
-## What to learn first
-
-- **Global macro:** trading whole markets on views about economies and policy.
-- **Liquidity:** how much money central banks make available.
-- **Bond prices and yields** move in opposite directions.
-- **Currency peg:** a promise to hold an exchange rate, defended with reserves and interest rates.
-- **Short selling:** selling something borrowed; the possible loss has no ceiling.
-- **Leverage and futures:** controlling a large position with a small deposit.
-- **Breadth:** how many stocks take part in a move.
-- **Drawdown:** the fall from a peak in account value.
-- **Form 13F:** what it shows and what it leaves out.
-
-## Sources
-
-Primary
-
-- Lost Tree Club speech, 18 Jan 2015, transcript: https://gist.github.com/timhwang21/e6a2b24e064182dd9099ad00e4f4f9a6
-- Jack Schwager, *The New Market Wizards* (1992), read through summaries: https://the7circles.uk/?p=15746 and https://acquirersmultiple.com/2017/11/stanley-druckenmiller-the-greatest-lesson-i-ever-learned-from-george-soros/
-- SEC EDGAR, Duquesne Family Office LLC, Forms 13F and 13G: https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001536411&type=13F-HR&dateb=&owner=include&count=40
-- Real Vision interview with Kiril Sokoloff, Sept 2018, notes: https://hedgefundalpha.com/strategies/my-notes-on-the-druckenmiller-real-vision-interview/
-- Morgan Stanley, Hard Lessons, 27 Feb 2026: https://www.morganstanley.com/insights/videos/hard-lessons/duquesne-stan-druckenmiller-iliana-bouzali
-- Pittsburgh Quarterly, 8 Jan 2025: https://pittsburghquarterly.com/articles/what-do-i-know-stanley-druckenmiller/
-- CNBC, 2019, 2020 and 2022, linked in the text
-
-Secondary
-
-- Bloomberg on the closing, Aug–Sept 2010: https://www.investmentnews.com/alternatives/stanley-druckenmiller-closing-up-shop/30897
-- Institutional Investor, 2009 and 2010, linked in the text
-- Bloomberg, 28 Apr 2000: https://webhome.auburn.edu/~pughwi1/soros.html
-- International Directory of Company Histories, Soros Fund Management: https://www.encyclopedia.com/books/politics-and-business-magazines/soros-fund-management-llc
-- Fortune, 2023 to 2026; Reuters; Irish Times; A Wealth of Common Sense; Demos, linked in the text
-- Sebastian Mallaby, *More Money Than God* (2010): the standard account of 1992 and 2000, not opened for this profile
+> [!more] Sources, and what was not opened
+> **His own words:** talk with Jeff Feig for Citi, 2009 (transcript); speech at the Lost Tree Club, January 2015 (transcript with garbled passages); CNBC transcript, September 2022; Morgan Stanley, [early 2026](https://www.morganstanley.com/insights/videos/hard-lessons/duquesne-stan-druckenmiller-iliana-bouzali); TomorrowX, November 2026 (transcript). Transcripts made by third parties can contain errors.
+>
+> **Data:** Yahoo Finance, FRED, Shiller's monthly S&P 500 series, Forms 13F.
+>
+> **Read only in summary or excerpt:** Schwager's *The New Market Wizards* (1992); the Wall Street Journal of 22 May 2000; the 2018 Real Vision interview. **Not opened:** Sebastian Mallaby's *More Money Than God* (2010). A line about earnings and the Federal Reserve is often dated to a Barron's interview of 1988. The wording that circulates is from the 2015 speech, where he credits Drelles.
+>
+> **Not done:** a count of how much of his share portfolio changes each quarter. The figures from filings in this note were read for its first edition in November 2026 and not downloaded again.
 
 This is a study of how one person invests. It is not advice.
