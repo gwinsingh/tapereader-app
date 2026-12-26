@@ -80,7 +80,22 @@
       place(r.left + r.width / 2, r.top);
     });
     doc.addEventListener("focusout", hide);
-    window.addEventListener("scroll", hide, { passive: true });
+    window.addEventListener("scroll", function () { closeDef(); hide(); }, { passive: true });
+  }
+
+  // ---- words with a meaning one tap away: <button class="def" data-def="…">
+  var openDef = null;
+  function closeDef() { if (openDef) { openDef.setAttribute("aria-expanded", "false"); openDef = null; hide(); } }
+  if (tip) {
+    var showDef = function (b) { tip.textContent = b.getAttribute("data-def"); var r = b.getClientRects()[0]; place(r.left + r.width / 2, r.top); };
+    doc.addEventListener("click", function (e) {
+      var b = e.target.closest && e.target.closest(".def");
+      if (!b || b === openDef) { closeDef(); return; }
+      closeDef(); openDef = b; b.setAttribute("aria-expanded", "true"); showDef(b);
+    });
+    doc.addEventListener("pointerover", function (e) { var b = e.pointerType === "mouse" && e.target.closest && e.target.closest(".def"); if (b) showDef(b); });
+    doc.addEventListener("pointerout", function (e) { if (!openDef && e.target.closest && e.target.closest(".def")) hide(); });
+    doc.addEventListener("keydown", function (e) { if (e.key === "Escape") closeDef(); });
   }
 
   // ---- line charts: crosshair with every series' value at the nearest point
@@ -264,6 +279,6 @@
     };
     window.addEventListener("scroll", function () { if (!queued) { queued = true; requestAnimationFrame(mark); } }, { passive: true });
     mark();
-    if (window.matchMedia("(max-width: 999px)").matches) { var d = $(".toc details"); if (d) d.open = false; }
+    if (window.matchMedia(doc.body.classList.contains("e2") ? "(max-width: 1299px)" : "(max-width: 999px)").matches) { var d = $(".toc details"); if (d) d.open = false; }
   }
 })();

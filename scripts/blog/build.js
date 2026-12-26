@@ -20,6 +20,8 @@ const problems = [];
 //   node scripts/blog/build.js --check --only <slug>   validate one post (draft or not) against the published ones; writes nothing
 const CHECK = args.indexOf("--check") >= 0;
 const ONLY = args.indexOf("--only") >= 0 ? args[args.indexOf("--only") + 1] : "";
+// --only <slug> --out <folder>: write just that page (and the assets) into a scratch folder; used by research/edition2/page.js
+const TO = args.indexOf("--out") >= 0 ? args[args.indexOf("--out") + 1] : "";
 const notes = [];
 // Two switches in site.json keep finished work in the repository but off the public site:
 //   "hidden": [slugs] (or "hidden: true" in a post's front matter): the post is not built; links to it become plain text.
@@ -30,8 +32,9 @@ const SHOW_HIDDEN = args.indexOf("--hidden") >= 0;
 const SHOW_PLANNED = site.showPlanned !== false || SHOW_HIDDEN;
 const hiddenList = [].concat(site.hidden || []);
 const hidden = {};
+// "onlyExpanded": true shows only the notes that have had their second edition (edition: 2 in the front matter)
 const posts = loadPosts({ drafts: args.indexOf("--drafts") >= 0, only: ONLY }).filter((p) => {
-  const h = p.hidden === true || hiddenList.indexOf(p.slug) >= 0;
+  const h = p.hidden === true || hiddenList.indexOf(p.slug) >= 0 || (site.onlyExpanded === true && p.edition !== "2" && !p.link);
   if (h && !SHOW_HIDDEN && p.slug !== ONLY) { hidden[p.slug] = 1; return false; }
   return true;
 });
@@ -56,7 +59,10 @@ const shelf = site.collections.filter((c) => c.posts.length);
 // ---------------------------------------------------------------- Markdown
 const slugify = (s) => s.toLowerCase().replace(/<[^>]+>/g, "").replace(/&[a-z]+;/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 let ctx = null;
-const CALLOUT = { take: "What to take from it", warn: "Limits", define: "In plain words", test: "A test worth running", note: "Note", memo: "In memory" };
+const CALLOUT = { take: "What to take from it", warn: "Limits", define: "In plain words", test: "A test worth running", note: "Note", memo: "In memory", short: "The one-minute version" };
+// folds: closed until the reader opens them. "> [!more] Title" for detail, "> [!evidence] Title" for proof and method
+const FOLD = { more: "More on this", evidence: "The evidence" };
+const glossary = JSON.parse(fs.readFileSync(path.join(ROOT, "glossary.json"), "utf8"));
 
 marked.use({
   renderer: {
@@ -72,17 +78,28 @@ marked.use({
       let spec;
       try { spec = JSON.parse(code); } catch (e) { problems.push(`${ctx.file}: figure ${ctx.figs + 1} is not valid JSON (${e.message})`); return ""; }
       ctx.figs += 1;
+      if (fig.extra[spec.kind]) { [spec.kind].concat(fig.extra[spec.kind].uses || []).forEach((k) => { ctx.kinds[k] = 1; }); if (spec.kind === "custom") ctx.customs[spec.module] = 1; }
       try { return fig.render(spec, ctx.figs) + "\n"; } catch (e) { problems.push(`${ctx.file}: figure ${ctx.figs}: ${e.message}`); return ""; }
     },
     blockquote(quote) {
       const m = /^\s*<p>\[!(\w+)\][ \t]*([^\n<]*)(\n|<\/p>)/.exec(quote);
       if (!m) return false;
       const type = CALLOUT[m[1]] ? m[1] : "note";
+      if (FOLD[m[1]]) {
+        const inner = quote.slice(m[0].length);
+        return `<details class="fold ${m[1]}"><summary>${m[2].trim() || FOLD[m[1]]}</summary><div>${m[3] === "\n" ? "<p>" + inner : inner}</div></details>\n`;
+      }
       const rest = quote.slice(m[0].length);
       const body = m[3] === "\n" ? "<p>" + rest : rest;
       return `<aside class="callout ${type}"><div class="ct">${m[2].trim() || CALLOUT[type]}</div>${body}</aside>\n`;
     },
     link(href, title, text) {
+      // [stop](def:stop): a word with its meaning one tap away (glossary.json)
+      if (/^def:/.test(href)) {
+        const g = glossary[href.slice(4)];
+        if (!g) { problems.push(`${ctx.file}: "${href}" is not in glossary.json`); return text; }
+        return `<button type="button" class="def" data-def="${esc(g)}">${text}</button>`;
+      }
       const ext = /^https?:\/\//.test(href);
       if (!ext && href.indexOf(BASE + "/") === 0) {
         // a link to a part of a series that is planned but not published yet is shown as plain text; it turns into a
@@ -100,19 +117,27 @@ marked.use({
 });
 
 function renderBody(p) {
-  ctx = { file: p.file, toc: [], ids: {}, figs: 0, links: [] };
+  ctx = { file: p.file, toc: [], ids: {}, figs: 0, links: [], kinds: {}, customs: {} };
+  if (p.cover) ctx.customs[p.cover] = 1;
   const src = SHOW_PLANNED ? p.body : p.body.replace(/<!--\s*planned\s*-->[\s\S]*?<!--\s*\/planned\s*-->\s*/g, "");
   let html = marked.parse(src, { gfm: true, smartypants: true, headerIds: false, mangle: false });
   if (/<!--\s*FIGURE/.test(html)) problems.push(`${p.file}: a FIGURE placeholder is left in the text (turn it into a \`\`\`figure block)`);
   // numeric table cells right-aligned: a cell holding only a number, percent or money amount
   html = html.replace(/<td>(\s*[+−-]?[$£€]?\d[\d,.]*\s?(?:%|x|bn|m|k|pp)?\s*)<\/td>/g, '<td class="num">$1</td>');
-  const out = { html, toc: ctx.toc, figs: ctx.figs, links: ctx.links };
+  const out = { html, toc: ctx.toc, figs: ctx.figs, links: ctx.links, kinds: Object.keys(ctx.kinds).filter((k) => k !== "custom"), customs: Object.keys(ctx.customs) };
   ctx = null;
   return out;
 }
 
 // ---------------------------------------------------------------- shell
 const assetHash = crypto.createHash("md5").update(fs.readFileSync(path.join(ROOT, "site/assets/blog.css"))).update(fs.readFileSync(path.join(ROOT, "site/assets/blog.js"))).digest("hex").slice(0, 8);
+// a file of the interactive figures: site/assets/kinds/x.js is served as assets/kinds/x.js, interactive/x.js as assets/custom/x.js
+const assetFile = (f) => (f.indexOf("custom/") === 0 ? path.join(ROOT, "interactive", f.slice(7)) : path.join(ROOT, "site/assets", f));
+const fileHash = (f) => crypto.createHash("md5").update(fs.readFileSync(assetFile(f))).digest("hex").slice(0, 8);
+const assetsFor = (r, ext) => {
+  const list = r.kinds.map((k) => `kinds/${k}.${ext}`).concat(r.customs.map((m) => `custom/${m}.${ext}`)).filter((f) => fs.existsSync(assetFile(f)));
+  return ext === "js" && list.length ? ["kinds/_core.js"].concat(list) : list;
+};
 const url = (p) => BASE + (p ? "/" + p : "");
 // the mark: a strip of tape running in and wrapping round a point (a reel, an eye, an orbit)
 const MARK = '<svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M2 27H17A11 11 0 1 0 6 16" fill="none" stroke="currentColor" stroke-width="5"/><circle cx="17" cy="16" r="4" fill="#eb6834"/></svg>';
@@ -150,7 +175,9 @@ ${o.image ? `<meta property="og:image" content="${esc(site.url + o.image)}">
 <link rel="icon" href="${url("assets/icon.svg")}" type="image/svg+xml">
 <link rel="apple-touch-icon" href="${url("assets/icon-180.png")}">
 <script>(function(){try{var t=localStorage.getItem("blog-theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)}catch(e){}})()</script>
-<link rel="stylesheet" href="${url("assets/blog.css")}?v=${assetHash}">
+<link rel="stylesheet" href="${url("assets/blog.css")}?v=${assetHash}">${(o.css || []).map((f) => `
+<link rel="stylesheet" href="${url("assets/" + f)}?v=${fileHash(f)}">`).join("")}${o.style ? `
+<style>${o.style}</style>` : ""}
 </head>
 <body class="${o.cls || ""}">
 <a class="skip" href="#main">Skip to the text</a>
@@ -167,7 +194,8 @@ ${o.body}
   <p><a href="/">Home</a> · <a href="${url("")}">Collections</a> · <a href="${url("archive")}">All notes</a> · <a href="${url("tags")}">Tags</a> · <a href="${url("feed.xml")}">RSS</a></p>
 </div></footer>
 <div id="tip" role="tooltip" hidden></div>
-<script src="${url("assets/blog.js")}?v=${assetHash}" defer></script>
+<script src="${url("assets/blog.js")}?v=${assetHash}" defer></script>${(o.js || []).map((f) => `
+<script src="${url("assets/" + f)}?v=${fileHash(f)}" defer></script>`).join("")}
 </body>
 </html>
 `;
@@ -182,7 +210,7 @@ function postRow(p, inCollection) {
   return `<article class="row" data-tags="${esc(p.tags.join(" "))}">
   <time datetime="${p.date}">${p.dateText}</time>
   <div>
-    <h3><a href="${url(p.slug)}">${esc(p.title)}</a>${p.link ? `<span class="badge">${esc(p.linkBadge || "Full study")}</span>` : ""}</h3>
+    <h3><a href="${url(p.slug)}">${esc(p.title)}</a>${p.edition === "2" ? '<span class="badge new">Interactive</span>' : ""}${p.link ? `<span class="badge">${esc(p.linkBadge || "Full study")}</span>` : ""}</h3>
     <p>${esc(p.summary)}</p>
     <div class="meta">${p.tags.map(tagLink).join("")}<span>${p.link ? esc(p.linkKind || "multi-page study") : p.minutes + " min read"}</span>${c ? `<span>In: <a href="${colUrl(c)}">${esc(c.title)}</a></span>` : ""}</div>
   </div>
@@ -398,25 +426,36 @@ posts.forEach((p) => {
   }
   const toc = r.toc.length >= 3 ? `<nav class="toc" aria-label="On this page"><details open><summary>On this page</summary><ol>${r.toc.map((t) => `<li><a href="#${t.id}">${t.text}</a></li>`).join("")}</ol></details></nav>` : "";
   const linkBox = p.link ? `<p class="cta"><a href="${esc(p.link)}">${esc(p.linkText || "Open the full study")}<span>→</span></a></p>` : "";
-  const body = `<div class="wrap post${toc ? " has-toc" : ""}">
-<header class="phead">
+  const e2 = p.edition === "2";
+  if (e2) ["hook", "accent", "accentDark", "cover", "coverAlt", "updated"].forEach((k) => { if (!p[k]) problems.push(`${p.file}: edition 2 needs "${k}" in the front matter`); });
+  if (p.cover && !fs.existsSync(assetFile(`custom/${p.cover}.js`))) problems.push(`${p.file}: cover scene interactive/${p.cover}.js does not exist`);
+  const cover = !e2 ? "" : `<header class="cover"><div class="scene" data-cover="${esc(p.cover)}" role="img" aria-label="${esc(p.coverAlt)}"></div><div class="wrap"><div class="ctext">
+  ${kicker ? `<p class="kicker">${kicker}</p>` : ""}
+  <h1>${esc(p.title)}</h1>
+  <p class="hook">${esc(p.hook)}</p>
+  <p class="cmeta2"><span>${p.minutes} min read</span><span>Expanded ${p.updatedText}</span></p>
+</div></div></header>
+`;
+  const body = `${cover}<div class="wrap post${toc ? " has-toc" : ""}">
+${e2 ? "" : `<header class="phead">
   ${kicker ? `<p class="kicker">${kicker}</p>` : ""}
   <h1>${esc(p.title)}</h1>
   <p class="standfirst">${esc(p.summary)}</p>
   <div class="meta"><time datetime="${p.date}">${p.dateText}</time>${p.updatedText ? `<span>updated ${p.updatedText}</span>` : ""}<span>${p.link ? esc(p.linkKind || "multi-page study") : p.minutes + " min read"}</span>${p.tags.map(tagLink).join("")}</div>
   ${linkBox}
-</header>
+</header>`}
 ${toc}
 <article class="prose">
 ${r.html}
 ${p.link ? linkBox : ""}
 </article>
 <footer class="pfoot">
+  ${e2 ? `<p class="meta">First published ${p.dateText}. ${p.tags.map(tagLink).join("")}</p>` : ""}
   ${seriesNav}
   <p class="disc">${esc(site.disclaimer)} Figures and facts are dated; check the sources before relying on them.</p>
 </footer>
 </div>`;
-  out[`${p.slug}.html`] = page({ title: p.title, path: url(p.slug), description: p.summary, article: true, body, cls: "article", image: p.image, date: p.date,
+  out[`${p.slug}.html`] = page({ title: p.title, path: url(p.slug), description: p.summary, article: true, body, cls: "article" + (e2 ? " e2" : ""), js: assetsFor(r, "js"), css: assetsFor(r, "css"), style: e2 ? `:root{--note:${p.accent}}:root[data-theme="dark"]{--note:${p.accentDark}}@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--note:${p.accentDark}}}` : "", image: p.image, date: p.date,
     jsonld: { "@context": "https://schema.org", "@type": "Article", headline: p.title, description: p.summary, datePublished: p.date, dateModified: p.updated || p.date,
       url: site.url + url(p.slug), image: site.url + (p.image || site.image), publisher: { "@type": "Organization", name: site.title, url: site.url + BASE, logo: site.url + url("assets/icon-180.png") } } });
   r.links.forEach((href) => {
@@ -446,6 +485,18 @@ ${p.link ? linkBox : ""}
 })();
 
 // ---------------------------------------------------------------- write
+if (TO) {
+  const mine = problems.filter((m) => m.indexOf(ONLY + ".md") >= 0);
+  if (mine.length) console.error("Problems to fix:\n- " + mine.join("\n- "));
+  if (!out[ONLY + ".html"]) process.exit(1);
+  fs.mkdirSync(TO, { recursive: true });
+  fs.writeFileSync(path.join(TO, ONLY + ".html"), out[ONLY + ".html"]);
+  copyDir(path.join(ROOT, "site", "assets"), path.join(TO, "assets"));
+  copyDir(path.join(ROOT, "interactive"), path.join(TO, "assets", "custom"));
+  const p = bySlug[ONLY];
+  console.log(`${p.words} words open, ${p.minutes} min, ${rendered[ONLY].figs} figures, interactive: ${rendered[ONLY].kinds.concat(rendered[ONLY].customs).join(", ") || "none"}`);
+  process.exit(0);
+}
 if (CHECK) {
   const mine = (list) => (ONLY ? list.filter((m) => m.indexOf(ONLY + ".md") >= 0) : list);
   const p = ONLY && bySlug[ONLY];
@@ -479,6 +530,7 @@ function copyDir(from, to) {
 }
 copyDir(path.join(ROOT, "site", "assets"), path.join(OUT, "assets"));
 copyDir(path.join(ROOT, "site", "img"), path.join(OUT, "img"));
+copyDir(path.join(ROOT, "interactive"), path.join(OUT, "assets", "custom"));
 // the home page of the Next app shows the latest notes from this file
 const published = posts.filter((p) => !p.draft);
 fs.writeFileSync(path.join(ROOT, "..", "..", "web", "lib", "blog-latest.json"), JSON.stringify({

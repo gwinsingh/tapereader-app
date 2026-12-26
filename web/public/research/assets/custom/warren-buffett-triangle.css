@@ -1,0 +1,10 @@
+[data-custom="warren-buffett-triangle"] { position: relative; }
+.wbt-read { min-height: 118px; } .wbt-read p { margin: 0; font: 400 16px/1.5 var(--sans); color: var(--ink2); font-variant-numeric: tabular-nums; } .wbt-read b { color: var(--ink); }
+.wbt-read .wbt-l { font: 700 27px/1.2 var(--sans); letter-spacing: -0.02em; color: var(--note, var(--accent)); margin-bottom: 6px; } .wbt-read.neg .wbt-l { color: #a84712; } [data-theme="dark"] .wbt-read.neg .wbt-l { color: #e8925c; }
+.wbt-pic { position: relative; height: 440px; margin-top: 6px; cursor: crosshair; } .wbt-pic canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.wbt-key { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; margin: 8px 0 14px; font: 500 13.5px/1.3 var(--sans); color: var(--ink2); }
+.wbt-key i, .wbt-key b { width: 26px; height: 12px; border-radius: 3px; background: #c45c28; } .wbt-key b { width: 90px; background: linear-gradient(90deg, color-mix(in srgb, var(--note, var(--accent)) 20%, var(--surface)), var(--note, var(--accent))); margin-left: 8px; }
+.wbt-dials { display: grid; grid-template-columns: 1fr 1fr; gap: 10px 28px; } .wbt-dials label { font: 500 15px/1.4 var(--sans); color: var(--ink2); } .wbt-dials b { color: var(--ink); } .wbt-dials input { width: 100%; height: 34px; accent-color: var(--note, var(--accent)); margin: 0; }
+.wbt-pre { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; } .wbt-pre .ibtn { min-height: 40px; padding: 0 14px; font-size: 14px; } .wbt-pre .ibtn[aria-pressed="true"] { border-color: var(--note, var(--accent)); box-shadow: inset 0 0 0 1px var(--note, var(--accent)); }
+@media (max-width: 760px) { .wbt-pic { height: 360px; } .wbt-dials { grid-template-columns: 1fr; } .wbt-read { min-height: 142px; } .wbt-read .wbt-l { font-size: 24px; } }
+@media (min-width: 761px) { [data-custom="warren-buffett-triangle"] .wbt-read { position: absolute; z-index: 1; right: 0; top: 6px; width: 42%; min-height: 0; pointer-events: none; } .wbt-pic { height: 500px; } .wbt-read .wbt-l { font-size: 34px; } }

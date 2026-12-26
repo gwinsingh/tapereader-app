@@ -1,0 +1,33 @@
+/* check: a question, a commitment, the answer beside it */
+.check { --ck: var(--note, var(--accent)); }
+.ck-plain { margin: 0; padding-left: 1.3em; font: 17px/1.5 var(--serif); } .ck-plain p { margin: 0 0 6px; } .ck-plain ul { padding-left: 1.1em; margin: 0 0 6px; } .ck-plain summary { cursor: pointer; min-height: 32px; } .ck-plain > li + li { margin-top: 18px; }
+.check.on .ck-plain { display: none; }
+.ck-pips { display: flex; gap: 2px; margin: 0 0 8px -10px; }
+.ck-pip { width: 40px; height: 40px; padding: 0; border: 0; background: none; font: 600 14px/40px var(--sans); color: var(--muted); cursor: pointer; border-radius: 50%; } .ck-pip:disabled { cursor: default; opacity: 0.6; }
+.ck-pip.done { color: var(--ck); } .ck-pip[aria-current] { color: var(--ink); font-weight: 750; text-decoration: underline 2px var(--ck); text-underline-offset: 6px; }
+.ck-q { margin: 0 0 18px; max-width: 640px; font: 500 23px/1.32 var(--serif); letter-spacing: -0.008em; color: var(--ink); text-wrap: pretty; } .ck-q:focus { outline: none; }
+.ck-opts { display: grid; gap: 10px; }
+.ck-opt { display: flex; align-items: center; justify-content: space-between; gap: 8px 16px; width: 100%; min-height: 58px; padding: 12px 20px; text-align: left; font: 500 17px/1.35 var(--sans); color: var(--ink); background: var(--raise); border: 1.5px solid var(--axis); border-radius: 12px; cursor: pointer; transition: border-color 0.25s, background 0.35s, opacity 0.35s; }
+.ck-opt:hover:not([aria-disabled]) { border-color: var(--ck); background: color-mix(in srgb, var(--ck) 6%, var(--raise)); }
+.ck-opt em { flex: none; font: 600 13.5px/1.2 var(--sans); color: var(--ink2); } .ck-opt[aria-disabled] { cursor: default; }
+.ck-opt.true { border-color: var(--ck); background: color-mix(in srgb, var(--ck) 14%, var(--raise)); } .ck-opt.true em { color: var(--ck); }
+.ck-opt.mine { border-color: var(--ink2); border-style: dashed; } .ck-opt.rest { opacity: 0.5; }
+.ck-why { max-width: 640px; margin-top: 18px; padding-left: 18px; border-left: 3px solid var(--ck); font: 400 18px/1.5 var(--serif); color: var(--ink); animation: ck-in 0.5s 0.25s both; }
+@keyframes ck-in { from { opacity: 0; transform: translateY(6px); } }
+ .ck-why p { margin: 0; text-wrap: pretty; }
+.ck-big { min-height: 74px; display: flex; gap: 44px; } .ck-big output { display: block; font: 700 46px/1.05 var(--sans); letter-spacing: -0.035em; font-variant-numeric: tabular-nums; color: var(--ink); } .ck-big small { display: block; font: 500 14px/1.3 var(--sans); color: var(--ink2); margin-top: 4px; }
+.ck-card:not(.num) .ck-big { display: block; } .num .ck-big > div:first-child output { color: var(--ink2); } .ck-big .tr output, .ck-big .tr small { color: var(--ck); }
+.ck-track { position: relative; height: 48px; margin-top: 10px; --k: 30px; }
+.ck-track input { -webkit-appearance: none; appearance: none; position: absolute; inset: 0; width: 100%; height: 48px; margin: 0; background: none; cursor: pointer; touch-action: pan-y; border-radius: 24px; }
+.ck-track input::-webkit-slider-runnable-track { height: 48px; background: none; } .ck-track input::-moz-range-track { height: 48px; background: none; }
+.ck-track input::-webkit-slider-thumb { -webkit-appearance: none; width: 30px; height: 48px; background: none; border: 0; } .ck-track input::-moz-range-thumb { width: 30px; height: 48px; background: none; border: 0; }
+.ck-track input:disabled { cursor: default; }
+.ck-bar { position: absolute; left: 15px; right: 15px; top: 21px; height: 6px; border-radius: 3px; background: var(--line); }
+.ck-bar i { position: absolute; top: 50%; } .ck-bar .mine { left: calc(var(--g) * 100%); width: 30px; height: 30px; margin: -15px 0 0 -15px; border-radius: 50%; background: var(--raise); border: 2px solid var(--axis); box-shadow: 0 1px 5px rgba(0, 0, 0, 0.14); }
+.ck-track.set .mine { border-color: var(--ink); } .ck-track input:focus-visible { outline: 2px solid var(--accent); }
+.ck-bar .truth { left: calc(var(--a, 0.5) * 100%); width: 18px; height: 18px; margin: -9px 0 0 -9px; border-radius: 50%; background: var(--ck); opacity: 0; z-index: 2; box-shadow: 0 0 0 3px var(--surface); } .ck-bar .gap { top: 0; height: 6px; left: calc(var(--l, 0.5) * 100%); width: 0; background: var(--ck); opacity: 0.45; border-radius: 3px; }
+.open .truth { opacity: 1; transition: left 0.9s cubic-bezier(0.2, 0.7, 0.2, 1), opacity 0.2s; } .open .gap { width: calc(var(--w) * 100%); transition: opacity 0.4s 0.5s; } .open .mine { box-shadow: none; border-color: var(--ink2); border-style: dashed; }
+.ck-ends { display: flex; justify-content: space-between; font: 500 13.5px/1.3 var(--sans); color: var(--ink2); font-variant-numeric: tabular-nums; }
+.ck-card .irow { margin-top: 20px; }
+@media (max-width: 760px) { .e2 .prose > .fig.k-check { width: calc(100vw - 20px); } .ck-q { font-size: 20.5px; } .ck-opt { padding: 12px 16px; font-size: 16.5px; flex-wrap: wrap; } .ck-big output { font-size: 40px; } .ck-big { gap: 32px; } .ck-why { font-size: 17.5px; } }
+@media (prefers-reduced-motion: reduce) { .check * { transition: none !important; animation: none !important; } }

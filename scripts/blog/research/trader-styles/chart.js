@@ -197,7 +197,10 @@ async function main() {
     if (!files.length) throw new Error(`usage: ${a[0]} posts/<file>.md`);
     let bad = 0, count = 0;
     for (const file of files) {
-      for (const s of specsIn(file)) {
+      for (let s of specsIn(file)) {
+        // the same bars serve "replay" and the price chart inside a "story"
+        if (s.kind === "replay") s = Object.assign({}, s, { kind: "price", marks: (s.steps || []).map((q) => [q.at, q.act === "buy" || q.act === "add" || q.act === "cover" ? "buy" : q.act === "sell" || q.act === "short" ? "sell" : "note", String(q.say || "")].concat(q.ring ? [q.ring] : [])) });
+        else if (s.kind === "story" && s.graphic && s.graphic.kind === "price") s = Object.assign({}, s.graphic, { _n: s._n, title: s.graphic.title || s.title });
         if (s.bad) { console.log(`\nFigure ${s.n}: NOT VALID JSON (${s.bad})`); bad++; continue; }
         if (s.kind !== "price") continue;
         count++;

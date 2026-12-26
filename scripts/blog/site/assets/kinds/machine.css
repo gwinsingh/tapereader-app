@@ -1,0 +1,34 @@
+/* machine: tabs, one line of explanation, the boxes and their channels */
+.machine { --mc: var(--note, var(--accent)); }
+.tn-in { --mc: var(--s3); } .tn-out { --mc: var(--s1); } .tn-risk { --mc: var(--neg); }
+.mc-plain { margin: 0; padding-left: 1.3em; font: 16px/1.5 var(--serif); } .mc-plain li { margin-bottom: 8px; } .mc-plain ul { padding-left: 1.1em; font: 14px/1.5 var(--sans); color: var(--ink2); } .mc-plain ul li { margin: 0; }
+.machine.on .mc-plain { display: none; }
+.mc-tabs { display: flex; flex-wrap: wrap; gap: 8px; }
+.mc-tab { font: 600 15px/1.2 var(--sans); min-height: 44px; padding: 8px 18px; border-radius: 22px; border: 1px solid var(--axis); background: var(--raise); color: var(--ink2); cursor: pointer; }
+.mc-tab:hover { border-color: var(--ink2); color: var(--ink); }
+.mc-tab[aria-selected="true"] { background: var(--ink); border-color: var(--ink); color: var(--page); }
+.mc-tabs.fill .mc-tab { flex: 1 1 auto; } .mc-tabs.cut { row-gap: 4px; } .mc-tabs > i { flex: 0 0 100%; height: 0; }
+.mc-say { display: grid; margin: 16px 0 20px; max-width: 700px; font: 400 18px/1.5 var(--serif); color: var(--ink); }
+.mc-say p { grid-area: 1 / 1; margin: 0; visibility: hidden; opacity: 0; text-wrap: pretty; } .mc-say p.on { visibility: visible; opacity: 1; }
+.mc-stage { position: relative; min-height: 260px; }
+.mc-stage svg, .mc-stage canvas { position: absolute; left: 0; top: 0; width: 100%; height: 100%; display: block; pointer-events: none; }
+.mc-ch { fill: none; stroke: var(--axis); stroke-width: 1.5px; stroke-dasharray: 2 5; stroke-linecap: butt; }
+.mc-ch.on { stroke: color-mix(in srgb, var(--mc) 17%, var(--surface)); stroke-dasharray: none; }
+.mc-ar { fill: var(--axis); opacity: 0.8; } .mc-ar.on { fill: var(--mc); opacity: 1; }
+.mc-node { position: absolute; z-index: 3; padding: 11px 13px 12px; border: 1px solid var(--axis); border-radius: 12px; background: var(--raise); font: 13px/1.36 var(--sans); color: var(--ink2); }
+.mc-node > b { display: block; font: 650 15.5px/1.22 var(--sans); letter-spacing: -0.01em; color: var(--ink); text-wrap: balance; }
+.mc-node > span { display: block; margin-top: 3px; text-wrap: pretty; }
+.mc-node.hot { border-color: var(--mc); box-shadow: 0 0 0 1px var(--mc), 0 0 0 7px color-mix(in srgb, var(--mc) 13%, transparent); }
+.mc-node.idle > * { opacity: 0.5; } .mc-node.idle { border-color: var(--line); }
+.mc-val { display: grid; margin-top: 7px; } .mc-val em { grid-area: 1 / 1; font: 700 17px/1.2 var(--sans); letter-spacing: -0.012em; font-variant-numeric: tabular-nums; color: var(--mc); visibility: hidden; opacity: 0; }
+.mc-val em.on { visibility: visible; opacity: 1; }
+.mc-lab { position: absolute; z-index: 2; width: max-content; padding: 2px 6px; border-radius: 6px; background: var(--surface); font: 600 12.5px/1.25 var(--sans); overflow-wrap: normal; color: var(--muted); text-align: center; text-wrap: balance; }
+.mc-lab.on { color: color-mix(in srgb, var(--mc) 52%, var(--ink)); }
+.mc-lab[data-dir]::before { content: attr(data-dir) " "; }
+.mc-key { display: flex; flex-wrap: wrap; gap: 4px 18px; margin-top: 14px; font: 12.5px/1.3 var(--sans); color: var(--ink2); }
+.mc-key span { display: inline-flex; align-items: center; gap: 6px; } .mc-key i { width: 8px; height: 8px; border-radius: 50%; background: var(--mc); } .mc-key .tn-risk i { border-radius: 1px; transform: rotate(45deg); }
+.machine.live .mc-tab { transition: background 0.2s, color 0.2s, border-color 0.2s; }
+.machine.live .mc-node, .machine.live .mc-node > * { transition: border-color 0.4s, box-shadow 0.4s, opacity 0.4s; }
+.machine.live .mc-ch { transition: stroke-width 0.5s, stroke 0.5s; } .machine.live .mc-say p, .machine.live .mc-val em, .machine.live .mc-lab { transition: opacity 0.4s, color 0.4s; }
+@media (max-width: 760px) { .mc-tabs { gap: 7px; } .mc-tab { padding: 8px 14px; font-size: 14.5px; } .mc-tabs.tight { gap: 5px; } .mc-tabs.tight .mc-tab { padding: 8px 10px; font-size: 14px; letter-spacing: -0.01em; } .mc-say { font-size: 17.5px; margin: 14px 0 16px; } .mc-node { padding: 10px 11px 11px; } .mc-node > b { font-size: 15px; } }
+@media (prefers-reduced-motion: reduce) { .machine * { transition: none !important; } }

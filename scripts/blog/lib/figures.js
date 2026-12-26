@@ -178,10 +178,12 @@ function line(s) {
     return `<div class="mk${right ? " r" : ""}${markCount % 2 === 0 ? " up" : ""}" style="left:${r2(px(i))}%"><span>${inl(m[1])}</span></div>`;
   }).join("");
   const xl = xLabels(s.x);
+  const count = Math.floor((n - 1) / xl.step) + 1;
   const xs = s.x.map((lab, i) => {
     if (!xl.show(i) && i !== 0) return "";
     if (i === 0 && !xl.show(0) && (n - 1) % xl.step < Math.max(2, Math.ceil(xl.step * 0.6))) return "";
-    const al = i === 0 ? " a0" : i === n - 1 ? " a1" : "";
+    // every second label, counted from the last, is dropped on a phone
+    const al = (i === 0 ? " a0" : i === n - 1 ? " a1" : "") + (count > 4 && (xl.show(i) ? ((n - 1 - i) / xl.step) % 2 === 1 : ((count - 1) % 2 === 0)) ? " alt" : "");
     return `<span class="${al.trim()}" style="left:${r2(px(i))}%">${esc(lab)}</span>`;
   }).join("");
   const leg = series.length > 1
@@ -441,7 +443,11 @@ ${slider("v", "Implied volatility", s.iv, "the size of move the market is pricin
 </div>${dataTable(t.head, t.rows)}`;
 }
 
+// interactive kinds live in lib/kinds/, one module each (see lib/kinds/index.js)
+const extra = require("./kinds");
+const H = { esc, inl, fmt, num, nice, tick, dataTable: (h, r) => dataTable(h, r), mdTable: (h, r) => mdTable(h, r), price, tape: (s) => tape(s), render: (s) => (s.kind === "price" ? tape(price.resolve(s)) : KINDS[s.kind](s)) };
 const KINDS = { bar, hbar, line, stack, timeline, flow, compare, quadrant, tiles, tape, price: (s) => tape(price.resolve(s)), scatter, explorer };
+Object.keys(extra).forEach((k) => { KINDS[k] = (s) => extra[k].render(s, H); });
 
 function render(spec, n) {
   if (spec.kind === "price") spec = price.resolve(spec);
@@ -460,6 +466,10 @@ function mdTable(head, rows) {
 }
 function toMarkdown(spec, n) {
   if (spec.kind === "price") spec = price.resolve(spec);
+  if (extra[spec.kind]) {
+    const tail = [spec.note, spec.source ? `Source: ${spec.sourceUrl ? `[${spec.source}](${spec.sourceUrl})` : spec.source}` : ""].filter(Boolean).join(" ");
+    return `**Figure ${n}. ${spec.title || ""}**${spec.sub ? ` ${spec.sub}` : ""}\n\n${extra[spec.kind].md(spec, H)}${tail ? `\n\n*${tail}*` : ""}`;
+  }
   const unit = spec.unit == null ? (spec.kind === "stack" ? "%" : "") : spec.unit;
   let body = "";
   if (spec.kind === "bar" || spec.kind === "line") {
@@ -502,4 +512,4 @@ function toMarkdown(spec, n) {
   return `**Figure ${n}. ${spec.title || ""}**${spec.sub ? ` ${spec.sub}` : ""}\n\n${body}${tail ? `\n\n*${tail}*` : ""}`;
 }
 
-module.exports = { render, toMarkdown, esc, KINDS };
+module.exports = { render, toMarkdown, esc, KINDS, extra };

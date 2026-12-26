@@ -13,8 +13,8 @@ const { loadSite, loadPosts, seriesOrder } = require("./lib/posts");
 const VAULT = process.env.VAULT || require("../vault-path");
 const DRY = process.argv.indexOf("--dry") >= 0;
 const MARK = "%% ✍️ YOUR NOTES BELOW — the generator never touches anything under this line %%";
-const CALLOUT = { take: "summary", warn: "warning", define: "info", test: "question", note: "note" };
-const DEFAULT_TITLE = { take: "What to take from it", warn: "Limits", define: "In plain words", test: "A test worth running", note: "Note" };
+const CALLOUT = { short: "abstract", more: "example", evidence: "quote", take: "summary", warn: "warning", define: "info", test: "question", note: "note" };
+const DEFAULT_TITLE = { take: "What to take from it", warn: "Limits", define: "In plain words", test: "A test worth running", note: "Note", short: "The one-minute version", more: "More on this", evidence: "The evidence" };
 
 const site = loadSite();
 const posts = loadPosts();
@@ -27,6 +27,7 @@ function convert(p) {
   let md = p.body.replace(/```figure\r?\n([\s\S]*?)```/g, (m, json) => { n += 1; return fig.toMarkdown(JSON.parse(json), n); });
   // callouts: the blog's own types → Obsidian's built-in ones
   md = md.replace(/^> \[!(\w+)\][ \t]*(.*)$/gm, (m, type, title) => `> [!${CALLOUT[type] || "note"}] ${title.trim() || DEFAULT_TITLE[type] || ""}`.trimEnd());
+  md = md.replace(/\[([^\]]+)\]\(def:[a-z0-9-]+\)/g, "$1");
   // links: another post that is also in the vault becomes a wikilink; everything else on the site becomes a full address
   md = md.replace(/\[([^\]]+)\]\((\/research\/([a-z0-9-]+))(#[^)]*)?\)/g, (m, text, href, slug) => {
     const t = bySlug[slug];

@@ -1,6 +1,7 @@
 # The blog (TapeReader Research)
 
-Dated research notes at **https://tapereader.us/blog**, which is also the home page: `tapereader.us` redirects there (since 2 Dec 2026). Posts are Markdown files; a small build script turns them into
+Dated research notes at **https://tapereader.us/research** (until 26 Dec 2026 `/research`; old addresses redirect). The front door
+`tapereader.us` is built by `scripts/home` (six views, default The Long Tape). "Blog" survives only as the name of this folder. Posts are Markdown files; a small build script turns them into
 static pages with charts, tags, a series map and an RSS feed. The same Markdown is written into the Obsidian vault as
 text. No install step: plain Node, the Markdown parser is in `vendor/`.
 
@@ -10,22 +11,27 @@ text. No install step: plain Node, the Markdown parser is in `vendor/`.
 cd tapereader-app
 node scripts/blog/new.js "Title of the note" research technical   # start a post (draft: true)
 node scripts/blog/build.js --drafts                               # build, drafts included (--loose: build despite problems, preview only)
-node scripts/blog/serve.js                                        # look at it: http://localhost:4174/blog
+node scripts/blog/serve.js                                        # look at it: http://localhost:4174/research
 node scripts/blog/build.js                                        # build for publishing (drafts left out)
+node scripts/home/build.js                                        # the home page (it shows the number of notes)
 bash scripts/blog/publish.sh                                      # copy into the worktree ~/tapereader-worktrees/blog
-cd ~/tapereader-worktrees/blog && git add -A scripts/blog web/public/blog web/lib/blog-latest.json
+cd ~/tapereader-worktrees/blog && git add -A scripts/blog scripts/home web/public/research web/public/home web/lib/blog-latest.json
 git commit -m "Blog: <what changed>" && git push origin blog:main # Cloudflare deploys in a few minutes
 node scripts/blog/vault.js                                        # full text into the vault (posts with a vault: line)
 node scripts/vault-sync/check.js --push                           # until it prints "in sync" (Obsidian must be open)
 ```
 
-The main checkout stays on its own branch; `scripts/blog/` and `web/public/blog/` are untracked there and tracked on
+The main checkout stays on its own branch; `scripts/blog/` and `web/public/research/` are untracked there and tracked on
 `main` through the worktree (the same pattern as the market-drops study). Do not stash, reset or switch branches in the
 main checkout.
 
+**Second editions (since 26 Dec 2026):** notes are being rewritten one wave at a time, with a cover scene, a one-minute version, folds and
+interactive figures. State and method: `research/edition2/RUN.md`; author's brief `BRIEF.md`; interactive kinds `KINDS.md`; look at one note
+with `node scripts/blog/research/edition2/page.js <slug> --shot out.png 1280 900`.
+
 ## Writing a post
 
-A post is `posts/YYYY-MM-DD-some-slug.md`. The slug is its address: `/blog/some-slug`.
+A post is `posts/YYYY-MM-DD-some-slug.md`. The slug is its address: `/research/some-slug`.
 
 ```
 ---
@@ -159,24 +165,24 @@ Switches that keep work in the repository but off the site (2 Dec 2026, the user
   file's `introPlanned` is shown in place of `intro` when planned work is shown.
 - `"hidden": [slugs]`, or `hidden: true` in a post's front matter: the post stays in git but is not built; links to it
   become plain text. `node scripts/blog/build.js --drafts --hidden` previews everything.
-- The old scanner pages (`/`, `/setups`, `/ticker`, `/watchlist`, `/about`) redirect to `/blog`: `SHOW_SCANNER` in
+- The old scanner pages (`/`, `/setups`, `/ticker`, `/watchlist`, `/about`) redirect to `/research`: `SHOW_SCANNER` in
   `web/next.config.mjs` brings them back.
 
 Share cards (the picture X, LinkedIn and messengers show with a link): `cards/cards.json` describes them and
 `node scripts/blog/cards/make.js [id]` draws each one to `site/img/og-<id>.png` (1200x630) with headless Chrome. A post
-uses one with `image: /blog/img/og-<id>.png`; `site.json` `"image"` is the default for every other page. Pages also
+uses one with `image: /research/img/og-<id>.png`; `site.json` `"image"` is the default for every other page. Pages also
 carry `twitter:card summary_large_image` and schema.org Article data.
 
-Search: the home page box opens `/blog/archive?q=...`, which filters the list by every word typed (title, summary, tags).
+Search: the home page box opens `/research/archive?q=...`, which filters the list by every word typed (title, summary, tags).
 
 ## Collections (the shelf on the home page)
 
 The home page is a shelf: one card per collection, then a short "Latest" list with one line per collection and day.
 Every published post sits in exactly one collection, and the build stops if one has none. Collections are listed in
 `site.json` under `collections`, in shelf order. A collection is either a series (`{ "id", "series" }`; its page is the
-series map at `/blog/series/<id>`) or a plain list (`{ "id", "title", "summary" }`; its page is
-`/blog/collections/<id>`, and posts join it with `collection: <id>`). A new topic needs one new entry there; a
-collection with no posts is not shown. `/blog/archive` keeps the full dated list with the tag filter. Post addresses do
+series map at `/research/series/<id>`) or a plain list (`{ "id", "title", "summary" }`; its page is
+`/research/collections/<id>`, and posts join it with `collection: <id>`). A new topic needs one new entry there; a
+collection with no posts is not shown. `/research/archive` keeps the full dated list with the tag filter. Post addresses do
 not depend on the collection, so a post can be moved without breaking links. Vault folders so far: `Studies/30 Investor
 Styles`, `Studies/35 Trader Styles`, `Studies/40 Options`, `Studies/50 Reading Notes`.
 
@@ -190,7 +196,7 @@ Styles`, `Studies/35 Trader Styles`, `Studies/40 Options`, `Studies/50 Reading N
 - **Every number has a source, a date and a unit.** Cite inline, right after the claim. Mark what could not be confirmed.
 - **Copyright:** paraphrase; at most one short quotation (under 15 words) per source.
 - Search engines may index the blog (`"index": true` in `site.json`, since 2 Dec 2026; `false` adds a noindex tag to every page).
-  The build writes `sitemap.xml`; `web/public/robots.txt` allows `/blog` and `/studies/` and points to the sitemap, and
+  The build writes `sitemap.xml`; `web/public/robots.txt` allows `/research` and `/studies/` and points to the sitemap, and
   keeps every other path (the personal tools) out of search engines.
 
 ## Files
@@ -200,12 +206,12 @@ Styles`, `Studies/35 Trader Styles`, `Studies/40 Options`, `Studies/50 Reading N
 | `site.json` | Title, texts, the tag list with descriptions, the series list, the collections (the shelf), `index` (search engines) |
 | `series/*.json` | A series: groups, members, primers, reading order, vault folder |
 | `posts/*.md` | The posts |
-| `build.js` | Markdown → pages in `web/public/blog/`, plus `web/lib/blog-latest.json` for the home page. Stops on broken links, bad figures, unknown tags |
+| `build.js` | Markdown → pages in `web/public/research/`, plus `web/lib/blog-latest.json` for the home page. Stops on broken links, bad figures, unknown tags |
 | `lib/figures.js` | The figure kinds: HTML for the site, tables for the vault |
 | `lib/price.js`, `bars/` | The `price` figure: stored bars (one file per symbol, interval and window) turned into a chart |
 | `lib/posts.js` | Front matter, post loading, series order |
 | `site/assets/` | `blog.css` (theme, light and dark), `blog.js` (theme switch, tag filter, chart read-outs) |
-| `site/img/` | Images for posts, served at `/blog/img/` (keep them small; none so far) |
+| `site/img/` | Images for posts, served at `/research/img/` (keep them small; none so far) |
 | `vault.js` | Full text of posts into the vault; keeps everything under the ✍️ marker |
 | `serve.js`, `new.js`, `publish.sh` | Preview, new post, copy to the deployment worktree |
 | `research/options/` | The two options posts (27 Nov 2026): post templates with `{{figure}}` placeholders, `blogfigs.py` (builds the chart blocks from Yahoo chart data fetched with `fetch.py` into `data/`, not kept in the repo) and `compile.py` (fills the templates into `posts/`). `cleanvol.py` repairs impossible 1-minute volumes before VWAP |
@@ -215,8 +221,8 @@ Styles`, `Studies/35 Trader Styles`, `Studies/40 Options`, `Studies/50 Reading N
 
 ## How it is served
 
-`web/next.config.mjs` (on `main`) maps `/blog` → `/blog/index.html`, `/blog/<slug>` → `/blog/<slug>.html`, and the same
-for `/blog/tags/<tag>`, `/blog/series/<id>` and `/blog/collections/<id>` (`/blog/archive` is served by the slug rule). The home page of the site shows the same collection cards
+`web/next.config.mjs` (on `main`) maps `/research` → `/research/index.html`, `/research/<slug>` → `/research/<slug>.html`, and the same
+for `/research/tags/<tag>`, `/research/series/<id>` and `/research/collections/<id>` (`/research/archive` is served by the slug rule). The home page of the site shows the same collection cards
 (`web/components/BlogSection.tsx`, fed by `collections` in `web/lib/blog-latest.json`).
 
 Studies with their own pages stay under `web/public/studies/` and get a dated post with a `link:`:

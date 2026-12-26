@@ -1,0 +1,47 @@
+/* replay: the chart keeps its light panel in both themes; the words and the controls belong to the page */
+@media (scripting: enabled) { .rp:not(.on) .rp-still { visibility: hidden; animation: rp-late 0s 4s forwards; } }
+@keyframes rp-late { to { visibility: visible; } }
+.rp.on .rp-still { display: none; }
+.rp-live { display: grid; grid-template-columns: minmax(0, 1fr) 292px; gap: 24px; margin-top: 16px; }
+.rp-stage { position: relative; height: 470px; border-radius: 6px; overflow: hidden; box-shadow: 0 0 0 1px var(--axis); background: #fff; cursor: crosshair; touch-action: pan-y; }
+.rp-stage:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.rp-stage canvas { display: block; width: 100%; height: 100%; }
+.rp-b { position: absolute; left: 0; top: 0; visibility: hidden; will-change: transform; cursor: default; }
+.rp-b.tb { background: #dddcd5; color: #111; box-shadow: 0 0 0 1.5px #fff; }
+.rp-b.tb.buy { background: #131722; color: #fff; }
+.rp-b.tb.sell { background: #fff; color: #131722; box-shadow: inset 0 0 0 1.5px #131722, 0 0 0 1.5px #fff; }
+.rp-side { display: flex; flex-direction: column; min-width: 0; }
+.rp-rail { display: flex; gap: 4px; }
+.rp-rail i { flex: 1; height: 3px; border-radius: 2px; background: var(--line); transition: background 0.3s; }
+.rp-rail i.on { background: var(--note, var(--accent)); }
+.rp-r { display: flex; align-items: baseline; gap: 10px; margin-top: 16px; font: 500 14px/1 var(--sans); color: var(--ink2); }
+.rp-r b { font: 700 30px/1 var(--sans); letter-spacing: -0.02em; font-variant-numeric: tabular-nums; color: var(--ink); }
+.rp-r { min-height: 30px; } .rp-r.off { gap: 0; }
+.rp-r.neg b { color: var(--neg); }
+.rp-r.pos b { color: var(--good); }
+/* every text lies in the same cell, so the longest one sets the height and nothing below ever moves */
+.rp-says { display: grid; margin-top: 16px; flex: 1; align-items: start; }
+.rp-say { grid-area: 1 / 1; visibility: hidden; opacity: 0; transition: opacity 0.35s; }
+.rp-say.now { visibility: visible; opacity: 1; }
+.rp-says.wait .rp-say.now { opacity: 0.28; }
+.rp-say p { font: 400 17.5px/1.48 var(--serif); color: var(--ink); margin: 0 0 10px; text-wrap: pretty; }
+.rp-say .rp-q { font: 650 16px/1.4 var(--sans); }
+.rp-say .rp-you { font: 500 14.5px/1.45 var(--sans); color: var(--ink2); }
+.rp-opts { display: flex; flex-direction: column; gap: 8px; }
+.rp-opt.ibtn { text-align: left; line-height: 1.25; padding: 9px 16px; }
+.rp-opt[aria-pressed="true"] { border-color: var(--ink); box-shadow: inset 0 0 0 1px var(--ink); }
+.rp-ctl { display: flex; gap: 8px; margin-top: 14px; }
+.rp-ctl .ibtn { padding: 0 16px; }
+.rp-ctl .ibtn:last-child { flex: 1; }
+.rp-play { display: grid; place-items: center; width: 46px; padding: 0 !important; flex: none; }
+.rp-live.nar { grid-template-columns: minmax(0, 1fr); gap: 12px; margin-top: 12px; }
+.nar .rp-stage { height: 344px; }
+.nar .rp-r { margin-top: 10px; min-height: 24px; }
+.nar .rp-r b { font-size: 24px; }
+.nar .rp-says { margin-top: 10px; }
+.nar .rp-say p { font-size: 17px; line-height: 1.42; margin-bottom: 8px; }
+.nar .rp-ctl { margin-top: 8px; }
+/* on a phone the question opens under the text when its turn comes, instead of keeping an empty place from the start */
+.nar .rp-say:not(.now) .rp-ask { display: none; }
+.nar .rp-opts { flex-flow: row wrap; }
+@media (prefers-reduced-motion: reduce) { .rp-say, .rp-rail i { transition: none; } }

@@ -9,6 +9,7 @@
   "index": true,
   "showPlanned": false,
   "hidden": [],
+  "onlyExpanded": false,
   "image": "/research/img/og-default.png",
   "front": {
     "lead": {

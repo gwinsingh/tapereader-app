@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Blog: copy the generator, the posts and the built pages into the deployment worktree (branch blog, which tracks
 # origin/main) and show what changed. It does NOT commit or push; do that by hand after looking at the diff:
-#   node scripts/blog/build.js && node scripts/home/build.js && bash scripts/blog/publish.sh
+#   bash scripts/blog/publish.sh    (it builds the pages in the worktree)
 #   cd ~/tapereader-worktrees/blog && git add -A scripts/blog scripts/home web/public/research web/public/home web/lib/blog-latest.json \
 #     && git commit -m "Blog: <what changed>" && git push origin blog:main
 # The main checkout stays on its own branch; nothing there is staged, stashed or switched.
@@ -23,7 +23,7 @@ for f in "$WT"/scripts/blog/posts/*.md; do
   fi
 done
 # working notes stay local: run ledgers, plans and reviewers' leads quote the author's instructions and budget
-rm -f "$WT"/scripts/blog/research/*/RUN.md "$WT"/scripts/blog/research/*/PLAN.md "$WT"/scripts/blog/research/*/LEADS.md
+rm -f "$WT"/scripts/blog/research/edition2/*.md "$WT"/scripts/blog/research/*/RUN.md "$WT"/scripts/blog/research/*/PLAN.md "$WT"/scripts/blog/research/*/LEADS.md
 # fact-sheet stubs of posts that do not exist yet
 for f in "$WT"/scripts/blog/research/investor-styles/*.facts.md; do
   slug="$(basename "$f" .facts.md)"
@@ -35,13 +35,21 @@ for f in "$WT"/scripts/blog/research/trader-styles/*.facts.md "$WT"/scripts/blog
   slug="$(basename "$f" | sed 's/.facts.md$//; s/.review.md$//')"
   ls "$WT"/scripts/blog/posts/*-"$slug".md >/dev/null 2>&1 || rm -f "$f"
 done
-# built pages and the file the home page reads
-rm -rf "$WT/web/public/research"; cp -r "$SRC/web/public/research" "$WT/web/public/research"
-cp "$SRC/web/lib/blog-latest.json" "$WT/web/lib/blog-latest.json"
-# the home page: six views of one front door (scripts/home), built after the posts because it shows their number
-rm -rf "$WT/scripts/home" "$WT/web/public/home"; mkdir -p "$WT/scripts/home"
-( cd "$SRC/scripts/home" && tar cf - --exclude=preview --exclude=shots --exclude='*.md' . ) | ( cd "$WT/scripts/home" && tar xf - )
-cp -r "$SRC/web/public/home" "$WT/web/public/home"
+# notes that are being rewritten right now (research/edition2/in-progress.txt, one slug a line) stay as they are published
+if [ -f "$SRC/scripts/blog/research/edition2/in-progress.txt" ]; then
+  while read -r slug; do
+    slug="$(echo "$slug" | tr -d '\r ')"; [ -n "$slug" ] || continue
+    for f in "$WT"/scripts/blog/posts/*-"$slug".md; do [ -e "$f" ] && git -C "$WT" checkout -q HEAD -- "scripts/blog/posts/$(basename "$f")"; done
+    rm -rf "$WT"/scripts/blog/interactive/"$slug"-* "$WT/scripts/blog/research/edition2/$slug"
+    echo "kept as published: $slug"
+  done < "$SRC/scripts/blog/research/edition2/in-progress.txt"
+fi
+rm -f "$WT"/scripts/blog/research/edition2/in-progress.txt "$WT"/scripts/blog/interactive/demo-*
+# the home page: six views of one front door (scripts/home)
+rm -rf "$WT/scripts/home"; mkdir -p "$WT/scripts/home"
+( cd "$SRC/scripts/home" && tar cf - --exclude=preview --exclude=shots --exclude='*.md' --exclude='chooser*' . ) | ( cd "$WT/scripts/home" && tar xf - )
+# the pages are built from the copy, so that what is public is exactly what is in the repository
+( cd "$WT" && node scripts/blog/build.js | grep "^Built" && node scripts/home/build.js | tail -1 )
 # studies that are linked from the blog and live outside it (copied only when asked: bash publish.sh --studies)
 if [ "${1:-}" = "--studies" ]; then
   mkdir -p "$WT/web/public/studies"

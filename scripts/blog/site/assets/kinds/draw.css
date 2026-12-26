@@ -1,0 +1,55 @@
+/* draw: the known line in ink, the reader's line in the note's colour, the truth in ink again */
+@media (scripting: enabled) { .dw:not(.on) .dw-still { visibility: hidden; animation: dw-late 0s 4s forwards; } }
+@keyframes dw-late { to { visibility: visible; } }
+.dw.on .dw-still { display: none; }
+.dw-still .isay { margin: 14px 0 0; }
+.dw-live { --me: var(--note, var(--s2)); margin-top: 14px; }
+.dw-stage { position: relative; height: 400px; overflow-x: clip; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; }
+.dw-stage svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+.dw-g line { stroke: var(--line); } .dw-g line.z { stroke: var(--axis); }
+.dw-t { font: 12px/1 var(--sans); fill: var(--muted); font-variant-numeric: tabular-nums; }
+.dw-t.on { fill: var(--ink); font-weight: 650; }
+.dw-zone { fill: color-mix(in srgb, var(--me) 7%, transparent); transition: opacity 0.5s; }
+.is-rev .dw-zone, .is-done .dw-zone { opacity: 0; }
+.dw-known, .dw-truth, .dw-guess { fill: none; stroke-width: 2.6px; stroke-linejoin: round; stroke-linecap: round; }
+.dw-known, .dw-truth { stroke: var(--ink); }
+.dw-guess { stroke: var(--me); stroke-width: 3.2px; }
+.is-rev .dw-guess, .is-done .dw-guess { stroke-width: 2.4px; stroke-dasharray: 1 6; }
+.dw-gap { fill: var(--me); opacity: 0.16; }
+.dw-head { fill: var(--ink); opacity: 0; } .is-rev .dw-head, .is-done .dw-head { opacity: 1; }
+.dw-pin { opacity: 0; transition: opacity 0.45s; } .dw-pin.on { opacity: 1; }
+.dw-pin circle { fill: var(--surface); stroke: var(--ink); stroke-width: 2px; }
+.dw-pt { font: 500 12.5px/1 var(--sans); fill: var(--ink2); paint-order: stroke; stroke: var(--surface); stroke-width: 4px; stroke-linejoin: round; }
+.dw-end { font: 700 14px/1 var(--sans); paint-order: stroke; stroke: var(--surface); stroke-width: 5px; stroke-linejoin: round; animation: dw-in 0.4s; }
+.dw-end.t { fill: var(--ink); } .dw-end.g { fill: var(--me); }
+@keyframes dw-in { from { opacity: 0; } }
+.dw-pad { position: absolute; top: 0; right: 0; bottom: 0; cursor: crosshair; touch-action: pan-y; outline-offset: -2px; border-radius: 6px; }
+.dw-grab { position: absolute; left: -29px; top: -29px; width: 58px; height: 58px; cursor: grab; touch-action: none; display: grid; place-items: center; }
+.dw-grab i { width: 20px; height: 20px; border-radius: 50%; background: var(--me); box-shadow: 0 0 0 3px var(--surface), 0 2px 8px rgba(0, 0, 0, 0.35); transition: transform 0.18s; }
+.dw-grab:hover i { transform: scale(1.15); } .held .dw-grab i { transform: scale(1.3); } .held .dw-grab, .held .dw-pad { cursor: grabbing; }
+.dw-grab::before { content: ""; position: absolute; left: 50%; top: 50%; width: 20px; height: 20px; margin: -10px; border-radius: 50%; background: var(--me); opacity: 0; }
+.is-wait .dw-grab::before { animation: dw-pulse 2.6s ease-out infinite; }
+.is-wait .dw-grab i { animation: dw-nudge 5.2s ease-in-out 1s infinite; }
+@keyframes dw-pulse { 0% { transform: scale(1); opacity: 0.45; } 70%, 100% { transform: scale(2.7); opacity: 0; } }
+@keyframes dw-nudge { 0%, 68%, 100% { transform: none; } 80% { transform: translateX(16px); } }
+.is-rev .dw-grab, .is-done .dw-grab, .is-rev .dw-pad, .is-done .dw-pad { visibility: hidden; }
+.dw-hint { position: absolute; left: 0; top: 0; font: 650 14px/1.6 var(--sans); color: var(--me); pointer-events: none; opacity: 0; transition: opacity 0.25s; white-space: nowrap; }
+.is-wait .dw-hint { opacity: 1; }
+.dw-bub { position: absolute; left: 0; top: 0; font: 700 13px/1 var(--sans); font-variant-numeric: tabular-nums; color: var(--page); background: var(--ink); padding: 6px 8px; border-radius: 6px; pointer-events: none; opacity: 0; transition: opacity 0.2s; white-space: nowrap; }
+.held .dw-bub, .dw-pad:focus-visible ~ .dw-bub { opacity: 1; }
+.is-wait .dw-bub, .is-rev .dw-bub, .is-done .dw-bub { opacity: 0 !important; }
+.dw-foot { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 8px 24px; align-items: start; margin-top: 14px; }
+/* prompt and answer share one cell: the page never moves */
+.dw-say { display: grid; }
+.dw-say .isay { grid-area: 1 / 1; margin: 0; min-height: 0; transition: opacity 0.4s; text-wrap: pretty; }
+.dw-say .isay:last-child, .told .dw-say .isay:first-child { opacity: 0; visibility: hidden; }
+.told .dw-say .isay:last-child { opacity: 1; visibility: visible; }
+.is-rev .dw-say .isay:first-child { opacity: 0.3; }
+.dw-row { min-width: 190px; display: flex; justify-content: flex-end; }
+.dw-row .ibtn.main { animation: dw-in 0.35s; }
+.dw-row .dw-skip { color: var(--ink2); }
+.nar .dw-foot { grid-template-columns: minmax(0, 1fr); }
+.nar .dw-row { justify-content: flex-start; }
+.nar .dw-row .ibtn.main { width: 100%; }
+.nar .dw-stage { height: 320px; }
+@media (prefers-reduced-motion: reduce) { .is-wait .dw-grab::before, .is-wait .dw-grab i, .dw-end, .dw-row .ibtn.main { animation: none; } .dw-pin, .dw-say .isay, .dw-zone { transition: none; } }

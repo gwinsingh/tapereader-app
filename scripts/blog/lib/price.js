@@ -127,7 +127,7 @@ function resolve(s) {
   const warmC = D.warm.map((w) => w[0]), warmV = D.warm.map((w) => w[1]);
   const unit = s.unit != null ? s.unit : drawn || /^\^/.test(s.symbol) ? "" : "$";
   const dp = s.dp != null ? s.dp : Math.max.apply(null, H) < 2 ? 4 : 2;
-  const money = (v) => (unit === "$" ? "$" : "") + group(v.toFixed(dp)) + (unit && unit !== "$" ? unit : "");
+  const money = (v) => (unit === "$" ? "$" : "") + group(v.toFixed(Math.abs(v) >= 10000 ? 0 : dp)) + (unit && unit !== "$" ? unit : "");
 
   // a date (or bar number on a drawn chart) → bar index
   const idx = (ref, what) => {
@@ -253,14 +253,14 @@ function resolve(s) {
   const panels = [main];
   if (s.compare && D.cmp) {
     const base = C[0] / D.cmp.bars[0];
-    panels.push({ name: `Strength against ${s.compareName || s.compare}`, short: "Relative strength", desc: "price divided by the index; the first bar is 100", unit: "", dp: 1, height: 90, ticks: 3, tight: true,
+    panels.push({ name: `Strength against ${s.compareName || { "^GSPC": "the S&P 500", "^IXIC": "the Nasdaq Composite", "^DJI": "the Dow Jones" }[s.compare] || s.compare}`, short: "Relative strength", desc: "price divided by the index; the first bar is 100", unit: "", dp: 1, height: 90, ticks: 3, tight: true,
       lines: [{ name: "Relative strength", c: "px", values: C.map((c, i) => (D.cmp.bars[i] ? +((c / D.cmp.bars[i] / base) * 100).toFixed(1) : null)) }] });
   }
   const vmax = Math.max.apply(null, V);
   if (s.volume !== false && vmax > 0) {
     const sc = vmax >= 2e9 ? [1e9, "B"] : vmax >= 2e6 ? [1e6, "M"] : vmax >= 2e3 ? [1e3, "K"] : [1, ""];
     const p = { name: "Volume", short: "Volume", desc: drawn ? "invented" : sc[1] ? `${{ B: "billions", M: "millions", K: "thousands" }[sc[1]]} of shares` : "shares", unit: sc[1], dp: vmax / sc[0] >= 100 ? 0 : 1, height: 78, ticks: 2, min: 0, bars: V.map((v) => +(v / sc[0]).toFixed(2)) };
-    if (!intraday && volAvg.some((v) => v != null)) p.lines = [{ name: "50-bar average", c: "ma2", values: volAvg.map((v) => (v == null ? null : +(v / sc[0]).toFixed(2))) }];
+    if (!intraday && volAvg.some((v) => v != null)) p.lines = [{ name: "50-bar average", c: "va", values: volAvg.map((v) => (v == null ? null : +(v / sc[0]).toFixed(2))) }];
     panels.push(p);
   }
 

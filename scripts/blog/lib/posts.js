@@ -73,7 +73,8 @@ function loadPosts(opts) {
     if (!nm) throw new Error(`${f}: name the file YYYY-MM-DD-some-slug.md`);
     ["title", "summary"].forEach((k) => { if (!meta[k]) throw new Error(`${f}: front matter needs "${k}"`); });
     const date = meta.date || nm[1];
-    const words = body.replace(/```figure[\s\S]*?```/g, " ").replace(/<[^>]+>/g, " ").split(/\s+/).filter(Boolean).length;
+    // reading time counts what is open on the page: folds (> [!more], > [!evidence]) are left out
+    const words = body.replace(/^> \[!(?:more|evidence)\][^\n]*\n(?:>[^\n]*\n?)*/gm, " ").replace(/```figure[\s\S]*?```/g, " ").replace(/<[^>]+>/g, " ").split(/\s+/).filter(Boolean).length;
     return Object.assign({}, meta, {
       file: f, slug: meta.slug || nm[2], date, dateText: fmtDate(date), updatedText: meta.updated ? fmtDate(meta.updated) : "",
       tags: [].concat(meta.tags || []), body, words, minutes: Math.max(1, Math.round(words / 220)),

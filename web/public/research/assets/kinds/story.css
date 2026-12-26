@@ -1,0 +1,54 @@
+/* story: without the script it is the picture and a numbered list; .on.st-side = picture left, steps right; .on.st-top = picture pinned above */
+.story { --st-acc: var(--note, var(--accent)); position: relative; }
+.st-in > .chart:first-child .plot { margin-top: 18px; }
+.st-steps { list-style: none; margin: 20px 0 6px; padding: 0; counter-reset: st; }
+.st-steps li { counter-increment: st; position: relative; margin: 0 0 14px; padding-left: 30px; font: 400 17.5px/1.5 var(--serif); color: var(--ink); }
+.st-steps li p { margin: 0; text-wrap: pretty; }
+.st-steps li p::before { content: counter(st); position: absolute; left: 0; font: 700 15px/1.75 var(--sans); color: var(--st-acc); font-variant-numeric: tabular-nums; }
+.st-steps b { font-weight: 700; }
+
+.st-veil { position: absolute; top: -2px; bottom: 0; width: 0; z-index: 3; pointer-events: none; background: var(--surface); opacity: 0.8; }
+.st-veil.l { left: 0; } .st-veil.r { right: 0; }
+.tape.das .st-veil { background: var(--paper); top: 0; }
+.st-band { position: absolute; bottom: -2px; height: 3px; border-radius: 2px; z-index: 4; pointer-events: none; background: var(--st-acc); opacity: 0; }
+.st-dim { opacity: 0.16 !important; }
+.hrow.st-dim, .legend > .st-dim, .tpn .st-dim, .tp.st-dim { opacity: 0.32 !important; }
+.tape .lv.st-up { z-index: 4; }
+.story.live .st-veil { transition: width 0.7s cubic-bezier(0.3, 0.1, 0.2, 1); }
+.story.live .st-band { transition: left 0.7s cubic-bezier(0.3, 0.1, 0.2, 1), width 0.7s cubic-bezier(0.3, 0.1, 0.2, 1), opacity 0.4s; }
+.story.live .st-part, .story.live .st-steps li { transition: opacity 0.5s; }
+
+.story.on .st-steps { margin: 0; }
+.story.on .st-steps li { margin: 0; min-height: var(--st-step); opacity: 0.3; }
+.story.on .st-steps li.now { opacity: 1; }
+.story.on .st-pic { position: sticky; top: var(--st-top, 0); }
+
+.story.st-side { display: grid; grid-template-columns: minmax(0, 1.95fr) minmax(0, 1fr); gap: 0 38px; }
+.story.st-side .st-pic { align-self: start; }
+.story.st-side .chart { --h: clamp(270px, 52vh, 460px) !important; }
+.story.st-side .tape .tp:first-child .plot { --h: clamp(270px, 46vh, 430px) !important; }
+.story.st-side .hbar { gap: clamp(9px, 2.1vh, 20px); }
+.story.st-side .st-steps li { display: flex; align-items: center; padding-left: 0; font-size: 18.5px; line-height: 1.5; }
+.story.st-side .st-steps li:first-child, .story.st-side .st-steps li:last-child { min-height: var(--st-end); }
+.story.st-side .st-steps li p { padding: 2px 0 2px 20px; border-left: 3px solid var(--line); transition: border-color 0.5s; }
+.story.st-side .st-steps li.now p { border-left-color: var(--st-acc); }
+.story.st-side .st-steps li p::before { content: none; }
+
+.story.st-top .st-pic { z-index: 5; background: var(--surface); padding-top: 4px; }
+.story.st-top .st-pic::before { content: ""; position: absolute; left: 0; right: 0; top: 100%; height: 26px; background: linear-gradient(var(--surface), transparent); pointer-events: none; }
+.story.st-top .st-pic::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 1px; background: var(--line); }
+.story.st-top .st-steps li { padding-top: 30px; font-size: 18px; }
+.story.st-top .st-steps li p::before { line-height: 27px; }
+.story.st-top .st-steps li:last-child { min-height: var(--st-end); }
+.story.st-top .chart { --h: min(30vh, 260px) !important; }
+.story.st-top .chart.sc { --h: min(36vh, 300px) !important; }
+.story.st-top .tape .plot { --h: 40px !important; }
+.story.st-top .tape .tp:first-child .plot { --h: min(26vh, 230px) !important; }
+.story.st-top .tape .tp + .tp { margin-top: 8px; }
+.story.st-top .tape .tp + .tp .tpn em, .story.st-top .tape .tp .tpn > span { display: none; }
+.story.st-top .tape.das .lv span { white-space: nowrap; max-width: none; }
+.story.st-top .tpn em span:has(.cdl) { display: none; }
+.story.st-top .chart .xaxis { height: 20px; }
+.story.st-top .hrow small { display: none; }
+@media (prefers-reduced-motion: reduce) { .story * { transition: none !important; } }
+@media print { .story.on .st-pic { position: static; } .story.on .st-steps li { min-height: 0; opacity: 1; margin-bottom: 10px; } .st-veil, .st-band { display: none; } .story.st-side { display: block; } }
