@@ -332,7 +332,7 @@ A rough sense of the odds, using only what the option prices themselves implied:
 > - **Position size was the whole risk.** There were no stops and there could not be: these options gap. The only control on a bought option is how much goes in, and here it was about half the account, repeatedly.
 > - **The outcome hung on a sale two minutes after the open.** The same position held six and a half hours longer lost $264,000.
 > - **The account's own history is the base rate.** By the poster's telling: a $9,000 loss, a $3,000 loan to pay bills, then this. About $65,000 of losses inside the winning fortnight are not in the screenshots.
-> - **The post exists because all three landed.** The accounts where the same bets expired worthless do not get posted. Studies of retail option buyers find losses on average; the figures are in the [primer](/research/options-primer#how-the-screenshot-gains-are-made).
+> - **The post exists because all three landed.** The accounts where the same bets expired worthless do not get posted. Studies of retail option buyers find losses on average; the figures are in the [primer](/research/options-primer#for-private-traders-the-spread-is-the-biggest-bill).
 
 ## Sources and method
 
