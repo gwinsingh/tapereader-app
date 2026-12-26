@@ -65,7 +65,7 @@ Two things had moved. The index was closer to the strike, which explains about a
 > [!evidence] How the model put is priced, and how the prices were checked
 > **Formula.** Black-Scholes, with the Treasury-bill rate of the day and dividends of 1.8% a year. Closing values of the S&P 500 from Yahoo Finance, of the VIX from [Cboe](https://www.cboe.com/tradable_products/vix/vix_historical_data/).
 >
-> **The volatility of a far-off put is higher than the VIX.** How much higher was measured on real prices. Cboe publishes an index that owns the S&P 500 and buys a one-month put 5% below it at every monthly expiry ([method](https://cdn.cboe.com/api/global/us_indices/governance/PPUT_Methodology.pdf)). The growth of that index against the S&P 500 reveals what each put cost. The 361 usable months since 1990 lie close to a line: volatility of the put = VIX × (0.84 + 0.26 × distance), with the distance in standard deviations.
+> **The volatility of a far-off put is higher than the VIX.** How much higher was measured on real prices. Cboe publishes an index that owns the S&P 500 and buys a one-month put 5% below it at every monthly expiry ([method](https://www.cboe.com/insights/posts/benchmark-indices-series-hedging-downside-exposure-with-pput-cll-and-cllz-indices)). The growth of that index against the S&P 500 reveals what each put cost. The 361 usable months since 1990 lie close to a line: volatility of the put = VIX × (0.84 + 0.26 × distance), with the distance in standard deviations.
 >
 > **What is a guess.** The puts of the recipe lie about two standard deviations away and run 56 days, further than most of the real ones. With a flatter or a steeper line the count of losing sales (two or three) and the worst evenings (15% to 17%) change little. The put of September 2014 moves more, because the VIX was so low: a premium of $173 to $303, a bill on 15 October of $2,600 to $2,990, so 9 to 17 premiums. Priced at the VIX alone, without the extra, the recipe would put the strike closer, lose 11 times in 442 and earn a third as much.
 >
@@ -147,7 +147,7 @@ Sellers of index options are paid for a service. That can be shown with real pri
  ],
  "note": "January 1990 to December 2026, 442 months, before trading costs; one more is left out for missing data. The seller kept 47% of all premiums and won 94% of the months. The worst month, from February to March 2020, cost 22% of the index, 37 average wins.",
  "source": "Computed from Cboe's S&P 500 5% Put Protection Index and the S&P 500 with dividends",
- "sourceUrl": "https://cdn.cboe.com/api/global/us_indices/governance/PPUT_Methodology.pdf"
+ "sourceUrl": "https://www.cboe.com/insights/posts/benchmark-indices-series-hedging-downside-exposure-with-pput-cll-and-cllz-indices"
 }
 ```
 

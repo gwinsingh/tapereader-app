@@ -225,7 +225,7 @@ The last ingredient is luck. At the real frequency, 7 crash years in 98, an inve
 
 ## Bought by rule at real prices, the insurance cost three points a year
 
-There is a public record of what plain puts would have cost. The options exchange Cboe publishes an index, called PPUT, that holds the S&P 500 and buys a put 5% below the market every month. It was launched in August 2015 and calculated back to June 1986 from the option prices of those years ([Cboe](https://cdn.cboe.com/api/global/us_indices/governance/PPUT_Methodology.pdf)).
+There is a public record of what plain puts would have cost. The options exchange Cboe publishes an index, called PPUT, that holds the S&P 500 and buys a put 5% below the market every month. It was launched in 2015 and calculated back to June 1986 from the option prices of those years ([Cboe](https://www.cboe.com/insights/posts/benchmark-indices-series-hedging-downside-exposure-with-pput-cll-and-cllz-indices)).
 
 ```figure
 {
@@ -404,7 +404,7 @@ Spitznagel's answer is a third one: stay fully in shares and pay a specialist fo
 > - **"The rules are secret, so nothing can be tested."** The firm has published both an example and a simple rule. The first is tested above.
 
 > [!more] Sources, and what was not opened
-> **New in this edition, primary.** CalPERS transcripts of [18 March](https://www.calpers.ca.gov/docs/board-agendas/202003/full/transcript-boa_a.pdf) and [20 April 2020](https://www.calpers.ca.gov/docs/board-agendas/202004/invest/transcript-ic_a.pdf). Universa papers from its website, most of them read in the Internet Archive: January 2015, the four parts of *Safe Haven Investing* (2017 and 2018), November 2022 and [August 2025](https://web.archive.org/web/20250815213635/https://www.universa.net/UniversaResearch_TotalPortfolioApproach_202508.pdf). The firm's letters to its clients are used only as far as the press reported them. The [methodology](https://cdn.cboe.com/api/global/us_indices/governance/PPUT_Methodology.pdf) of Cboe's PPUT index.
+> **New in this edition, primary.** CalPERS transcripts of [18 March](https://www.calpers.ca.gov/docs/board-agendas/202003/full/transcript-boa_a.pdf) and [20 April 2020](https://www.calpers.ca.gov/docs/board-agendas/202004/invest/transcript-ic_a.pdf). Universa papers from its website, most of them read in the Internet Archive: January 2015, the four parts of *Safe Haven Investing* (2017 and 2018), November 2022 and [August 2025](https://web.archive.org/web/20250815213635/https://www.universa.net/UniversaResearch_TotalPortfolioApproach_202508.pdf). The firm's letters to its clients are used only as far as the press reported them. The [methodology](https://www.cboe.com/insights/posts/benchmark-indices-series-hedging-downside-exposure-with-pput-cll-and-cllz-indices) of Cboe's PPUT index.
 >
 > **Kept from the first edition.** The [Form ADV](https://reports.adviserinfo.sec.gov/reports/ADV/146052/PDF/146052.pdf) of 31 March 2026; the publisher's samples of [The Dao of Capital](https://catalogimages.wiley.com/images/db/pdf/9781118347034.excerpt.pdf) and [Safe Haven](https://catalogimages.wiley.com/images/db/pdf/9781119401797.excerpt.pdf); the press reports linked in the text; the [Universa note](https://www.universa.net/UniversaResearch_SafeHaven_AmorFati.pdf) of January 2019.
 >

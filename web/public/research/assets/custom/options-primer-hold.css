@@ -1,0 +1,8 @@
+.oph-pic { min-height: 400px; } .oph-pic svg { display: block; }
+.oph-now { display: grid; grid-template-columns: 0.9fr 1fr 1.2fr; gap: 12px; margin-top: 8px; } .oph-now span, .oph-why span { display: block; font: 400 14px/1.4 var(--sans); color: var(--ink2); } .oph-now b { display: block; font: 650 21px/1.3 var(--sans); color: var(--ink); font-variant-numeric: tabular-nums; }
+.oph-why { display: grid; gap: 7px; margin: 14px 0 6px; padding-top: 12px; border-top: 1px solid var(--line); } .oph-why p { margin: 0 0 2px; font: 600 14.5px/1.4 var(--sans); color: var(--ink); }
+.oph-r { display: grid; grid-template-columns: 158px 1fr 74px; gap: 10px; align-items: center; } .oph-bar { position: relative; height: 16px; background: linear-gradient(var(--axis), var(--axis)) 50% 0 / 1px 100% no-repeat; } .oph-bar i { position: absolute; top: 1px; bottom: 1px; border-radius: 3px; transition: left 0.25s, width 0.25s; } .oph-r b { text-align: right; font: 600 15px/1.3 var(--sans); color: var(--ink); font-variant-numeric: tabular-nums; }
+.oph-say { margin: 12px 0 12px; min-height: 76px; font: 400 16.5px/1.5 var(--sans); color: var(--ink); } .oph-go { display: flex; flex-wrap: wrap; gap: 8px; }
+.oph-dial input { display: block; width: 100%; height: 36px; margin: 4px 0; accent-color: var(--note, var(--accent)); }
+@media (prefers-reduced-motion: reduce) { .oph-bar i { transition: none; } }
+@media (max-width: 760px) { .oph-now { grid-template-columns: 1fr 1fr; } .oph-now div:last-child { grid-column: 1 / -1; } .oph-r { grid-template-columns: 112px 1fr 66px; gap: 8px; } .oph-say { min-height: 126px; } .oph-pic { min-height: 350px; } .oph-go .ibtn { padding: 0 14px; } }
