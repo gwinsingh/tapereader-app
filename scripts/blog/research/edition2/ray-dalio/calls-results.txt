@@ -1,0 +1,26 @@
+S&P close: low 1982-08-12 102.42 testimony 139.23 gain 35.9
+lowest close after the testimony 1982-11-23 132.93 -4.5
+10y / 30y yield 1982-08-12 13.55 13.15 | 10-20 10.69 10.91 | peak after 13.94 1984-05-30 | 1986-08-29 7.21
+3m bill avg 1982-07-01 11.35; 1982-08-01 8.68; 1982-09-01 7.92; 1982-10-01 7.71; 1982-11-01 8.07; 1982-12-01 7.94; 1983-01-01 7.86; 1983-02-01 8.11
+CPI yoy Dec 1981:8.9 1982:3.8 1983:3.8 1984:4.0 1985:3.8 GDP 1980:-0.3 1981:2.5 1982:-1.8 1983:4.6 1984:7.2 1985:4.2 1986:3.5
+gold avg 1982-06:314.98 1982-10:422.15 1983-02:491.09 1983-12:388.34 1984-12:319.54
+from 1982-10-20, 1 y: stocks 22% 30y Treasury 6% bills 9% gold -7%
+from 1982-10-20, 2 y: stocks 24% 30y Treasury 17% bills 20% gold -19%
+from 1982-10-20, 5 y: stocks 63% 30y Treasury 87% bills 46% gold 10%
+from 1982-10-20, 10 y: stocks 235% 30y Treasury 242% bills 100% gold -18%
+March to mid-1983 call: 30y from 1982-03-31 to 1983-06-30 42% to 1983-05-04 49%
+
+calls
+1982-10-20 | testimony: 75% failure, 25% very high inflation | 1y 22.4 3y/yr 12.1 5y/yr 10.3 | worst in 1y -4.3 | to date total 10882% | bills 1y 8.8 | gold 1y -
+2015-03-17 | 1937-style risk if the Fed raises rates | 1y 0.4 3y/yr 12.1 5y/yr 6.0 | worst in 1y -10.2 | to date total 330% | bills 1y 0.1 | gold 1y 8.9
+2018-01-23 | cash holders will feel stupid | 1y -5.4 3y/yr 12.6 5y/yr 8.9 | worst in 1y -15.8 | to date total 197% | bills 1y 2.0 | gold 1y -3.9
+2018-09-12 | downturn in about two years | 1y 6.2 3y/yr 17.5 5y/yr 10.8 | worst in 1y -18.2 | to date total 188% | bills 1y 2.3 | gold 1y 24.0
+2019-01-22 | significant risk of recession in 2020 | 1y 28.6 3y/yr 20.6 5y/yr 14.8 | worst in 1y 0.0 | to date total 214% | bills 1y 2.0 | gold 1y 21.3
+2020-01-21 | cash is trash | 1y 18.0 3y/yr 7.7 5y/yr 14.4 | worst in 1y -32.4 | to date total 145% | bills 1y 0.3 | gold 1y 19.9
+2022-10-11 | perfect storm | 1y 23.8 3y/yr 23.9 5y/yr n/a | worst in 1y -0.3 | to date total 118% | bills 1y 4.9 | gold 1y 12.3
+2023-09-28 | US debt crisis | 1y 35.2 3y/yr 22.8 5y/yr n/a | worst in 1y -4.2 | to date total 79% | bills 1y 5.3 | gold 1y 43.0
+2025-03-03 | debt crisis in about three years | 1y 17.8 3y/yr n/a 5y/yr n/a | worst in 1y -14.7 | to date total 29% | bills 1y 4.0 | gold 1y 76.6
+2025-04-13 | worse than a recession | 1y 29.8 3y/yr n/a 5y/yr n/a | worst in 1y -3.8 | to date total 41% | bills 1y 4.0 | gold 1y 50.3
+share of all days since 1980 with a higher value 1 years later 81%
+share of all days since 1980 with a higher value 3 years later 89%
+share of all days since 1980 with a higher value 5 years later 90%

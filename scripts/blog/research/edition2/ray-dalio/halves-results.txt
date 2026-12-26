@@ -1,0 +1,6 @@
+PA II                2008-25 7.87%/yr worst year -12.6 yearly fall -13.0 | 2008-11 19.50%/yr worst year 3 yearly fall 0.0 | 2012-24 2.85%/yr worst year -12.6 yearly fall -13.0
+60/40                2008-25 8.08%/yr worst year -20.2 yearly fall -20.2 | 2008-11 2.34%/yr worst year -20.2 yearly fall -20.2 | 2012-24 9.51%/yr worst year -16.2 yearly fall -16.2
+stocks               2008-25 10.91%/yr worst year -37 yearly fall -37.0 | 2008-11 -1.69%/yr worst year -37 yearly fall -37.0 | 2012-24 14.58%/yr worst year -18.2 yearly fall -18.2
+half PA, half 60/40  2008-25 8.40%/yr worst year -5.3999999999999995 yearly fall -5.4 | 2008-11 11.35%/yr worst year -5.3999999999999995 yearly fall -5.4 | 2012-24 6.46%/yr worst year -3.5 yearly fall -3.5
+yearly correlation PA-stocks -0.19 PA-60/40 -0.17
+sd 13.8 11.7 8.3

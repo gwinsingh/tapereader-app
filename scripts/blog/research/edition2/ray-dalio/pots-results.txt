@@ -1,0 +1,25 @@
+swing trades 72947 last entry 2026-11-25 | day trades 9920 last 2026-12-24 days with a day trade 2325 of 2761
+weeks 557 2016-04-01 2026-11-27
+index-swing 0.77 index-day 0.12 swing-day 0.15 effective bets at equal risk 1.77
+day trades vs SPY open-to-close 0.17 vs SPY overnight -0.00
+index swing 95% range 0.71 0.83
+index day 95% range 0.04 0.20
+swing day 95% range 0.07 0.23
+2016 40 idx-sw 0.89 idx-day 0.19 sw-day 0.20
+2017 52 idx-sw 0.80 idx-day 0.01 sw-day 0.05
+2018 52 idx-sw 0.87 idx-day 0.06 sw-day 0.07
+2019 52 idx-sw 0.88 idx-day -0.14 sw-day -0.15
+2020 52 idx-sw 0.78 idx-day 0.12 sw-day 0.25
+2021 53 idx-sw 0.83 idx-day 0.17 sw-day 0.20
+2022 52 idx-sw 0.79 idx-day 0.30 sw-day 0.33
+2023 52 idx-sw 0.88 idx-day 0.25 sw-day 0.28
+2024 52 idx-sw 0.76 idx-day 0.17 sw-day 0.13
+2025 52 idx-sw 0.80 idx-day 0.02 sw-day 0.04
+2026 48 idx-sw 0.46 idx-day 0.25 sw-day 0.03
+worst index weeks n 56 index avg -0.0408 share losing 100% | other weeks avg 0.0077 losing 35% | weekly sd 0.0235
+worst index weeks n 56 swing avg -0.6163 share losing 96% | other weeks avg 0.0823 losing 38% | weekly sd 0.3792
+worst index weeks n 56 day avg -0.9554 share losing 71% | other weeks avg -0.3796 losing 63% | weekly sd 1.9441
+all three lose: worst weeks 68% other 19%
+one account is median 0.52 range 0.47 0.57
+one account id median 0.10 range 0.05 0.16
+one account sd median 0.08 range 0.02 0.15

@@ -20,7 +20,7 @@ vault: Studies/35 Trader Styles/10 Primers/Trading Styles — Primer
 > - The same 150 plans, run on 408 random days of the past eleven years, had no winner. **After small costs three averages were above zero, none by more than chance.** The best plans of 4 November were not among them.
 > - The stop decides the size. Money at risk, divided by the distance to the stop, gives the number of shares.
 > - Win rate alone says nothing. Of the ten traders in this series, only one is on record with both her win rate and her average win and loss per trade, and she later wrote that she keeps no such figures.
-> - Of 1,551 Brazilians who day-traded futures on more than 300 days, **3% were ahead after fees**. Seventeen people earned more than the minimum wage.
+> - Of 1,551 Brazilians who day-traded futures on more than 300 days, **3% ended with a net profit**. Seventeen people earned more than the minimum wage.
 > - What carries over: decide the loss first, let it set the size, write everything down, and be suspicious of any result that leaves out costs.
 
 ## On the morning after the election, Microsoft came within reach of its high
@@ -286,20 +286,20 @@ Books and interviews show the traders who lasted. A few countries have records o
 
 ```figure
 { "kind": "check", "title": "Three guesses about people who trade", "items": [
-  { "q": "In Brazil 1,551 people day-traded index futures on more than 300 days. Of every 100, how many had made money at the end?", "min": 0, "max": 60, "step": 1, "unit": "%", "answer": 3, "why": "Three in a hundred. One in a hundred earned more than the minimum wage, then about $16 a day. These are results after fees and before tax. The records are the regulator's own and cover everyone who began between 2013 and 2015." },
+  { "q": "In Brazil 1,551 people day-traded index futures on more than 300 days. Of every 100, how many had made money at the end?", "min": 0, "max": 60, "step": 1, "unit": "%", "answer": 3, "why": "Three in a hundred. One in a hundred earned more than the minimum wage, then about $16 a day. The records are the regulator's own and cover everyone who began between 2013 and 2015." },
   { "q": "Which group did best?", "options": ["Those who stopped after one day", "Those who traded for 51 to 100 days", "Those who kept going for more than 300 days"], "answer": 0, "why": "Of those who traded on a single day, 29.8% ended ahead. After that the share falls at every step. Practice did not show up in the money." },
   { "q": "In India in the year to March 2023, 71% of people who day-traded shares lost money. Among those who made more than 500 trades?", "min": 40, "max": 100, "step": 1, "unit": "%", "answer": 80, "why": "Four in five. Those who lost also paid costs equal to 57% of their trading losses, on top of them." }
- ], "source": "Chague, De-Losso and Giovannetti, 2019; Securities and Exchange Board of India, July 2024", "sourceUrl": "https://web.archive.org/web/20260728081436/https://repec.eae.fea.usp.br//documentos/Chague_Losso_Giovannetti_47WP.pdf" }
+ ], "source": "Chague, De-Losso and Giovannetti, quoted by Quantpedia; Securities and Exchange Board of India, July 2024", "sourceUrl": "https://quantpedia.com/retail-day-trading-is-an-uphill-battle/" }
 ```
 
-The Brazilian researchers followed all 19,646 people who took up day trading in the country's main index future in those three years ([working paper, archived copy](https://web.archive.org/web/20260728081436/https://repec.eae.fea.usp.br//documentos/Chague_Losso_Giovannetti_47WP.pdf)). Fees made it worse and were not the whole story. In the most persistent group 11.5% were ahead before any fee, and 3% after fees.
+The Brazilian researchers followed all 19,646 people who took up day trading in the country's main index future in those three years ([passage quoted by Quantpedia](https://quantpedia.com/retail-day-trading-is-an-uphill-battle/); [abstract](https://ideas.repec.org/p/fgv/eesptd/525.html)). The paper itself could not be opened for this note.
 
 ```figure
 { "kind": "bar", "title": "Persistence did not help", "sub": "Share of day traders with a net profit, by the number of days on which they traded. Brazil, index futures, everyone who began in 2013 to 2015",
   "unit": "%", "dp": 1, "labels": "all", "x": ["1 day", "2 to 50", "51 to 100", "101 to 200", "201 to 300", "Over 300"],
   "series": [ { "name": "Ended with a net profit", "values": [29.8, 15.5, 8.9, 6.8, 5.4, 3.0] } ],
-  "note": "The groups hold 1,111, 9,978, 3,100, 2,738, 1,168 and 1,551 people. Results after exchange and brokerage fees, before tax. The authors compare the pattern with roulette, where a small expected loss catches up with more players the longer they play.",
-  "source": "Chague, De-Losso and Giovannetti, 2019", "sourceUrl": "https://web.archive.org/web/20260728081436/https://repec.eae.fea.usp.br//documentos/Chague_Losso_Giovannetti_47WP.pdf" }
+  "note": "The groups hold 1,111, 9,978, 3,100, 2,738, 1,168 and 1,551 people. After a single day luck still decides a lot.",
+  "source": "Chague, De-Losso and Giovannetti, quoted by Quantpedia", "sourceUrl": "https://quantpedia.com/retail-day-trading-is-an-uphill-battle/" }
 ```
 
 India's regulator counts too. In the year to March 2026, [87.7% of individuals](https://www.sebi.gov.in/sebi_data/attachdocs/aug-2026/1787233506209.pdf) who traded share futures and options lost money after costs. The year before it was 90.9%.
@@ -323,7 +323,7 @@ What do the few who lasted have in common? In the ten notes of this series three
 > | United States, 26 accounts at one firm | 70% lost | [NASAA, 1999](https://www.nasaa.org/wp-content/uploads/2011/08/NASAA_Day_Trading_Report.pdf) |
 > | United States, 66,465 households, 1991 to 1996 | The most active earned 11.4% a year, the market 17.9% | [Barber and Odean, 2000](https://ideas.repec.org/a/bla/jfinan/v55y2000i2p773-806.html) |
 >
-> Markets, years and definitions differ, so the percentages are not a ranking. The Brazilian and Indian futures figures concern borrowed-money products, where losses come faster than in shares. The authors of the Brazilian study found no sign of learning: the average daily result was −$47 in the first 250 days and −$52 after them. [A critic](https://arxiv.org/abs/1912.04274) answers that an earlier version of the study does not prove improvement impossible. Two versions differ slightly: one abstract says 0.4% earned more than a bank teller, the text eight people, 0.5%.
+> Markets, years and definitions differ, so the percentages are not a ranking. The Brazilian and Indian futures figures concern borrowed-money products, where losses come faster than in shares. The authors of the Brazilian study found no sign of learning. [A critic](https://arxiv.org/abs/1912.04274) answers that an earlier version of the study does not prove improvement impossible. Two versions differ slightly: one abstract says 0.4% earned more than a bank teller, the text eight people, 0.5%.
 
 ## Momentum paid for most of a century, and has hardly paid since 2000
 
@@ -402,7 +402,7 @@ It behaves like insurance. It costs a little, often, and pays in the rare long f
 > 7. **What is the exit?** Two people with the same entries can have opposite results. The first figure on this page has 150 of them.
 
 > [!evidence] Sources, methods and limits
-> - **Checked again for this edition:** the opening range papers and three repeats; FINRA's notice 26-10; India's studies of 2024 and 2026; the Brazilian working paper of 2019, in an archived copy; the French data; every number in the interactive figures.
+> - **Checked again for this edition:** the opening range papers and three repeats; FINRA's notice 26-10; India's studies of 2024 and 2026; the Brazilian figures through Quantpedia's quotation and the abstract, because the paper could not be opened; the French data; every number in the interactive figures.
 > - **Read only as an abstract or in another version:** India's study of 2024 (a reprint of the press release; the regulator's own page shows only the title to automatic readers); Sullivan, Timmermann and White (the working paper of 1998); Han, Zhou and Zhu; Bernard and Thomas (through a later review).
 > - **Prices:** Yahoo Finance, daily and five-minute bars, share prices as traded at the time. One-minute bars from Alpaca were used for the tests and are not shown. They include shares that were later delisted.
 > - **Results days on the charts** come from company filings: Nvidia on [23 August 2023](https://www.sec.gov/Archives/edgar/data/1045810/000104581023000171/nvda-20230823.htm) and [22 May 2024](https://www.sec.gov/Archives/edgar/data/1045810/000104581024000113/nvda-20240522.htm), Amazon on [29 April](https://www.sec.gov/Archives/edgar/data/1018724/000101872421000008/amzn-20210429.htm) and [29 July 2021](https://www.sec.gov/Archives/edgar/data/1018724/000101872421000018/amzn-20210729.htm).
