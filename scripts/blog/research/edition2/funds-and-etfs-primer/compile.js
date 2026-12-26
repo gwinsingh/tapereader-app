@@ -1,0 +1,2 @@
+// post.src.md -> the post. A fold is written between "@@more Title" or "@@evidence Title" and "@@end"; the same for short, test, take, warn. node compile.js
+const fs=require("fs");let q=false;const out=[];fs.readFileSync(__dirname+"/post.src.md","utf8").split(/\r?\n/).forEach(l=>{const m=/^@@(\w+)\s*(.*)$/.exec(l);if(m&&m[1]==="end"){q=false;return}if(m){out.push(("> [!"+m[1]+"] "+m[2]).trim());q=true;return}out.push(q?(l?"> "+l:">"):l)});fs.writeFileSync(__dirname+"/../../../posts/2026-11-29-funds-and-etfs-primer.md",out.join("\n"));

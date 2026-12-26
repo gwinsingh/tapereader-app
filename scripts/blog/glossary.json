@@ -69,5 +69,18 @@
   "cape": "Price of the market divided by its average profit of the past ten years, after inflation.",
   "free-cash-flow": "Cash a business brings in minus what it spends on buildings and equipment.",
   "discounting": "Turning money due later into today's money, at the yearly return the buyer wants.",
-  "book-value": "What a company owns minus what it owes; the owners' share in the accounts."
+  "book-value": "What a company owns minus what it owes; the owners' share in the accounts.",
+  "expense-ratio": "A fund's yearly running cost in percent of the money in it, taken out a little each day.",
+  "total-return": "The change in price plus dividends, as if the dividends had been reinvested.",
+  "index-fund": "A fund that follows a published list of shares, so nobody has to choose.",
+  "etf": "A fund whose shares trade on an exchange all day, like a company's share.",
+  "time-weighted": "The return of one dollar that stayed in a fund from the first day to the last.",
+  "money-weighted": "The return of the dollars that were really in a fund, each counted from the day it came.",
+  "leveraged-fund": "A fund that aims at a multiple of an index's move for one day, and starts anew every evening.",
+  "strike": "The fixed price at which an option lets its holder buy or sell.",
+  "expiry": "The last day of an option. After it the contract no longer exists.",
+  "implied-volatility": "The future swings that an option's price assumes, as a yearly percentage.",
+  "delta": "How much an option gains when the share rises by $1. Also the number of shares it behaves like.",
+  "theta": "What an option loses each day because time passes.",
+  "at-the-money": "An option whose strike is at the current share price."
 }

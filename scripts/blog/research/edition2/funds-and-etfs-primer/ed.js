@@ -1,0 +1,25 @@
+const fs=require("fs");function sub(f,L){let s=fs.readFileSync(f,"utf8");for(const [a,b] of L){if(!s.includes(a)){console.log("MISSING in",f,":",a.slice(0,70));continue}s=s.replace(a,()=>b)}fs.writeFileSync(f,s)}module.exports=sub;
+if(require.main===module){
+sub("post.src.md",[
+['<p class="small">25 June 2009 to 24 December 2026, dividends reinvested, no tax. Computed from <a href="https://finance.yahoo.com/quote/UPRO/history/">Yahoo Finance</a> prices. Fees as of 2026, rounded.</p>','*25 June 2009 to 24 December 2026, dividends reinvested, no tax. Computed from [Yahoo Finance](https://finance.yahoo.com/quote/UPRO/history/) prices. Fees as of 2026, rounded.*'],
+["They are two of many ways to buy the same 500 companies.","They are two of many funds tied to the same 500 companies."],
+["and one of the best moments in a century to borrow and buy","and a very good moment to borrow and buy"],
+["The two plain funds in the table own the same companies in the same weights. One charges [0.04%](https://www.aaii.com/fund/ticker/VFIAX) a year. The other is a share class sold through advisers and charges [2.36%]","The two plain funds in the table aim at the same index, one for one. The first charges [0.04%](https://www.aaii.com/fund/ticker/VFIAX) a year, this class of the second [2.36%]"],
+["No statement ever shows this. The fee leaves the fund a little each day, and the owner sees a number that has gone up.","No bill is ever sent. The fee leaves the fund a little each day, and the owner sees a number that has gone up."],
+["The share that goes to the fee hardly moves.","The part that goes to the fee stays at a third."],
+["An order with a limit would have waited 13 minutes.","An order with a price limit could have sat out the 13 minutes."],
+["What was missing in 2021 was seldom a true story. Batteries and clean energy did grow. The price had grown first: in the two years before the list came out, the lithium fund had more than tripled.","In 2021 that fits some of the list. In the two years before it came out, the lithium fund had more than tripled and the clean energy fund had gained 87%. The largest purchase was the opposite, a hunt for a bargain. China's internet shares had already fallen by almost half in a year when the money came, and they fell further."],
+["It worked for people who began in the 1950s and 1960s, before the long, poor markets of the 1970s. It has not worked from any starting month since January 1980.","The 20% wait worked for people who began in the 1950s and 1960s, before the long, poor markets of the 1970s. It has not worked from any starting month since January 1980."],
+["It came on 12 March 2001. The index stood at 1,180.\n\nThe person who waits has seen the falls coming correctly. What is missing is the height from which they start.","The fall did come, on 12 March 2001. It had started from 1,527, and the index stood at 1,180."],
+["The first day of the month was no wise choice either, and it did not need to be. Over 79 periods of twenty years, a buyer who found","The exact day matters less than it feels. Take a person who invests once a year, on the first trading day, for twenty years, and look at all 79 such periods since 1928. In the middle case somebody who found"],
+["ended 10% ahead of one who bought on the first trading day. A buyer who hit **the highest day of every year** ended 15% behind. Twenty years of perfect timing and twenty years of the worst luck were that far apart.","ended 10% ahead of that person. Somebody who hit **the highest day of every year** ended 15% behind. That is the distance between perfect timing and the worst luck, kept up for twenty years."],
+["**Test.** Every trading day","**Test.** The fund's closing price on the exchange is used, so part of the one-day difference is the distance between price and value. Every trading day"],
+['"height": 690','"height": 640'],['"height": 520','"height": 440'],['"height": 850','"height": 880'],
+]);
+sub("src/days.js",[['$(".fed-r b").textContent = HN[S.h];','$(".fed-r b").textContent = HN[S.h]; $(".fed-key").style.visibility = S.h ? "visible" : "hidden";']]);
+sub("src/wait.js",[
+["sy = 74, sh = 44;","sy = 78, sh = 62;"],["bot: 148","bot: 164"],["t1 = 176","t1 = 196"],
+['var bw = (x1 - l) / NS; for (i = 0; i < NS; i++) { var v = V[i], hh = v > 0 ? v / 0.4 * sh * 1.0 : v / 0.4 * sh; g.fillStyle = v < 0 ? th.orange : th.blue; g.globalAlpha = i === S.i ? 1 : 0.85; g.fillRect(l + i * bw, v > 0 ? sy - 24 * 0 - hh : sy, bw + 0.35, Math.max(0.8, Math.abs(hh))); } g.globalAlpha = 1;','var bw = (x1 - l) / NS; [[-1, th.orange], [1, th.blue]].forEach(function (s) { g.fillStyle = s[1]; g.beginPath(); g.moveTo(l, sy); V.forEach(function (v, j) { g.lineTo(l + (j + 0.5) * bw, sy - (v * s[0] > 0 ? v / 0.4 * sh + s[0] * 0.8 : 0)); }); g.lineTo(x1, sy); g.closePath(); g.fill(); });'],
+['for (i = 0; i < H; i++) if (!B[S.k][S.i + i]) g.fillRect(X(i), t1, (x1 - l) / H + 0.4, b1 - t1); g.globalAlpha = 1;','for (i = 0; i < H; i++) if (!B[S.k][S.i + i]) { var z0 = i; while (i < H && !B[S.k][S.i + i]) i++; g.fillRect(X(z0), t1, X(i) - X(z0), b1 - t1); } g.globalAlpha = 1;'],
+]);
+}
