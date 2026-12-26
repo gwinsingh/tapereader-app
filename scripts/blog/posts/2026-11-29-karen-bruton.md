@@ -11,7 +11,7 @@ Karen Bruton is a retired accountant and corporate controller from Tennessee who
 
 Her legal history has separate parts, and this note keeps them apart. In 2016 the US securities regulator, the SEC, **alleged** that after trading losses in late 2014 her firm used month-end trades to delay losses and keep collecting fees. In 2018 she and the firm **settled** that case without admitting or denying the allegations. In 2019 an SEC administrative law judge **barred** her from the securities industry on the basis of the court order entered in that settlement. Before all of this, in 2015, the futures regulator had fined the firm over registration and reporting, in an order the firm consented to without admitting or denying its findings. The web searches made for this note found no criminal charge.
 
-The vocabulary of options (strike, expiry, premium, implied volatility, delta) is explained in the [options primer](/blog/options-primer). The evidence on option selling in general is in the [trading styles primer](/blog/trading-styles-primer). The opposite trade, buying far-off puts and losing a little in calm years, is the subject of the [Mark Spitznagel](/blog/mark-spitznagel) profile. That post owns the numbers on tail hedging; this one owns the numbers on selling.
+The vocabulary of options (strike, expiry, premium, implied volatility, delta) is explained in the [options primer](/research/options-primer). The evidence on option selling in general is in the [trading styles primer](/research/trading-styles-primer). The opposite trade, buying far-off puts and losing a little in calm years, is the subject of the [Mark Spitznagel](/research/mark-spitznagel) profile. That post owns the numbers on tail hedging; this one owns the numbers on selling.
 
 ## At a glance
 
@@ -185,7 +185,7 @@ No win rate, average loss or drawdown of her actual trading has been published. 
 
 **Break-even.** A trade that wins one premium 95 times in 100 breaks even only if the average loss stays under 19 premiums. At the 92% of the worked example the limit is 11 premiums. The table above shows a 7% fall costing almost 10 premiums before expiry, and an expiry 15% under the starting price costing 18.
 
-**A model through real markets.** The next figures use one mechanical rule: sell a put two standard deviations under the index by the VIX (the implied volatility of the S&P 500, see the options primer), about 56 days from expiry, and hold it to expiry. The put is valued each day with the Black-Scholes model from Yahoo Finance closing prices, with an interest rate of 1% and no dividends. The implied volatility of the put is taken as the VIX plus 0.5 points for each 1% that the strike sits under the index, the same allowance as in the [Mark Spitznagel](/blog/mark-spitznagel) profile. That last step is an assumption of this note, because far-off puts trade at a higher implied volatility than the VIX, and the results are sensitive to it: with the VIX alone the premium of the October 2014 put below would be $50 instead of $333. The losses in dollars hardly move with the assumption. The premiums do, and with them every result counted in premiums and the net result over many months. Real option prices differ. It is a model of the trade, not her position or her result.
+**A model through real markets.** The next figures use one mechanical rule: sell a put two standard deviations under the index by the VIX (the implied volatility of the S&P 500, see the options primer), about 56 days from expiry, and hold it to expiry. The put is valued each day with the Black-Scholes model from Yahoo Finance closing prices, with an interest rate of 1% and no dividends. The implied volatility of the put is taken as the VIX plus 0.5 points for each 1% that the strike sits under the index, the same allowance as in the [Mark Spitznagel](/research/mark-spitznagel) profile. That last step is an assumption of this note, because far-off puts trade at a higher implied volatility than the VIX, and the results are sensitive to it: with the VIX alone the premium of the October 2014 put below would be $50 instead of $333. The losses in dollars hardly move with the assumption. The premiums do, and with them every result counted in premiums and the net result over many months. Real option prices differ. It is a model of the trade, not her position or her result.
 
 ```figure
 {
@@ -454,7 +454,7 @@ Three web searches were made for this note on 29 November 2026: two general sear
 
 ## The evidence for the method itself
 
-The general evidence is in the [trading styles primer](/blog/trading-styles-primer). In short: from 1990 to 2018 the VIX averaged 19.3% while the volatility that followed averaged 15.1%, and an index that sells a one-month S&P 500 put each month with cash set aside for the full obligation returned about 9.5% a year from mid-1986 to the end of 2018 with lower volatility than the S&P 500. The primer grades the existence of the premium M1 and the index return M2, because the index and its study were published by the exchange and are before costs.
+The general evidence is in the [trading styles primer](/research/trading-styles-primer). In short: from 1990 to 2018 the VIX averaged 19.3% while the volatility that followed averaged 15.1%, and an index that sells a one-month S&P 500 put each month with cash set aside for the full obligation returned about 9.5% a year from mid-1986 to the end of 2018 with lower volatility than the S&P 500. The primer grades the existence of the premium M1 and the index return M2, because the index and its study were published by the exchange and are before costs.
 
 Her version differs from that index in every respect that matters for risk.
 
@@ -486,7 +486,7 @@ Her version differs from that index in every respect that matters for risk.
 }
 ```
 
-Far-off options are a harder test than near ones. Their price is small, so costs take a larger share, and their value depends almost entirely on rare events that a 30-year sample contains only a few times. Her rule is stated precisely enough to test, and no independent test was found: **M3**. The buyer of the same far-off puts is on the other side of this trade; what that costs in calm years is in the [Mark Spitznagel](/blog/mark-spitznagel) profile. A retail buyer's view of options is in the note on [a widely shared options screenshot](/blog/nvda-options-500-to-1-million).
+Far-off options are a harder test than near ones. Their price is small, so costs take a larger share, and their value depends almost entirely on rare events that a 30-year sample contains only a few times. Her rule is stated precisely enough to test, and no independent test was found: **M3**. The buyer of the same far-off puts is on the other side of this trade; what that costs in calm years is in the [Mark Spitznagel](/research/mark-spitznagel) profile. A retail buyer's view of options is in the note on [a widely shared options screenshot](/research/nvda-options-500-to-1-million).
 
 ## Criticism, mistakes and common misreadings
 
@@ -560,11 +560,11 @@ No journal, review routine or rule for trading smaller after losses was found in
 
 ## Where to study this style further
 
-- The [options primer](/blog/options-primer) for delta, gamma, implied volatility and the VIX, and its pricer for experiments with the worked example above.
+- The [options primer](/research/options-primer) for delta, gamma, implied volatility and the VIX, and its pricer for experiments with the worked example above.
 - Coval and Shumway, "Expected Option Returns", *Journal of Finance*, 2001: the basic evidence that option buyers overpay ([abstract](https://ideas.repec.org/a/bla/jfinan/v56y2001i3p983-1009.html)).
 - The Cboe put-selling index and Bondarenko's study of it, for the unleveraged version of the trade (link under the comparison figure).
 - The SEC complaint in this case, paragraphs 54 to 88, as a rare description, in the form of allegations and not of findings, of a short-option book under stress and of how realised and unrealised results can part (SEC complaint, above).
-- For bet size and ruin, the [Ed Thorp](/blog/ed-thorp) profile, and for luck in a short record, [Making room for luck](/blog/making-room-for-luck).
+- For bet size and ruin, the [Ed Thorp](/research/ed-thorp) profile, and for luck in a short record, [Making room for luck](/research/making-room-for-luck).
 - A data set: daily closes of the S&P 500 and the VIX are enough to rebuild the model in this note; real option quotes are needed to test it properly.
 
 ## Sources
@@ -589,5 +589,5 @@ The interviews and their reception:
 
 Evidence and data:
 
-- The [trading styles primer](/blog/trading-styles-primer) for Coval and Shumway (2001) and the Cboe put-selling study
+- The [trading styles primer](/research/trading-styles-primer) for Coval and Shumway (2001) and the Cboe put-selling study
 - Yahoo Finance daily bars for the S&P 500 and the VIX; all model values were computed for this note with the Black-Scholes formula and are not market quotes

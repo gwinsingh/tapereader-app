@@ -10,7 +10,7 @@ summary: An option is a rented, expiring, leveraged position in a stock; the hug
 
 An option is a rented, expiring, leveraged position in a stock. Its buyer needs to be right about three things at once (direction, the size of the move and the timing) where a shareholder needs only the first. This primer assumes knowledge of stocks (long, short, stops, position size) and none of options. Every term is explained where it first appears, and one interactive figure lets the reader move the three inputs that set an option's price and watch what happens.
 
-It is the background for a worked example on this site: [a Reddit account that went from $2,600 to $1 million in ten trading days of NVDA options](/blog/nvda-options-500-to-1-million).
+It is the background for a worked example on this site: [a Reddit account that went from $2,600 to $1 million in ten trading days of NVDA options](/research/nvda-options-500-to-1-million).
 
 All prices in the worked examples come from one standard pricing model (Black-Scholes) with the inputs stated, so they fit together. Real quotes differ a little.
 
@@ -268,7 +268,7 @@ None of this says options cannot be used well. It says the screenshot is the rig
 > - **The catalyst,** and the implied move before it against the move that happened.
 > - **The other draws:** what the same position was worth if the stock had done nothing.
 
-The [NVDA case study](/blog/nvda-options-500-to-1-million) works through that checklist on a real post.
+The [NVDA case study](/research/nvda-options-500-to-1-million) works through that checklist on a real post.
 
 ## Glossary
 

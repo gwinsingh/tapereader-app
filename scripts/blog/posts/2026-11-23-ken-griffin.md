@@ -10,7 +10,7 @@ vault: Studies/30 Investor Styles/20 Profiles/Ken Griffin
 
 Ken Griffin founded Citadel in 1990 and still runs it. Citadel is a multi-strategy hedge fund (a private fund that splits its money among many specialist teams, bets on falls as well as rises, and uses borrowed money). He also founded and mostly owns Citadel Securities, a separate company that is the largest market maker in US stocks (a firm that buys from sellers and sells to buyers all day and earns the small gap between the two prices). His flagship fund, Wellington, is reported to have returned about 19% a year after costs for 35 years, with one very bad year: it lost about 55% in 2008. The one thing worth taking from him is that he does not rely on being right about markets. He built a system that takes many small hedged bets, cuts the losing ones by rule, and treats financing as the risk that can end everything. Almost none of the edge is available to an individual. The habits are.
 
-The vocabulary used here is explained in the [quant primer](/blog/quant-primer). The profile of [Jim Simons](/blog/jim-simons) covers the other great firm in this group.
+The vocabulary used here is explained in the [quant primer](/research/quant-primer). The profile of [Jim Simons](/research/jim-simons) covers the other great firm in this group.
 
 ## Two businesses, one owner
 
@@ -141,7 +141,7 @@ Nearly all of the edge is structural. Griffin has said that even his best stock 
 
 Sources: Form ADV and brochure, linked above; Institutional Investor 2001; Bloomberg Markets 2005; [Risk.net, 26 Jan 2023](https://www.risk.net/awards/7955800/hedge-fund-of-the-year-citadel); [Fortune, 8 Dec 2008](https://web.archive.org/web/20100314111249/http://money.cnn.com/2008/12/08/news/companies/citadel_vickers.boyd.fortune/index.htm); [Fortune, 31 Mar 2026](https://fortune.com/2026/03/31/ken-griffin-citadel-securities-hedge-fund-miami-wall-street-trump-republican-politics/).
 
-The contrast with [Stan Druckenmiller](/blog/stan-druckenmiller) is the sharpest in this series. Druckenmiller put most of his risk into a few large directional bets and trusted his own judgement. Griffin removed market direction from most of his books and spread the risk over hundreds of people. [Ray Dalio](/blog/ray-dalio) also built a system, but one run from a single set of written rules.
+The contrast with [Stan Druckenmiller](/research/stan-druckenmiller) is the sharpest in this series. Druckenmiller put most of his risk into a few large directional bets and trusted his own judgement. Griffin removed market direction from most of his books and spread the risk over hundreds of people. [Ray Dalio](/research/ray-dalio) also built a system, but one run from a single set of written rules.
 
 ## The process
 
@@ -594,7 +594,7 @@ The returns cannot be copied. Some of the rules can be studied.
 ### Day trading (minutes to hours)
 
 - **Who is on the other side.** A retail market order in a US stock is usually filled by a wholesaler, not on an exchange. In January 2021 about 80% of off-exchange GameStop trades were filled this way (SEC staff report, page 37). The wholesaler's income is the spread. The trader's cost is the spread plus any slippage.
-- **The open is the expensive time.** Spreads are generally widest and quotes thinnest in the first minutes of the session (the evidence is in the [quant primer](/blog/quant-primer)). Strategies that enter on a break of the 5-minute opening range trade exactly then, often with market or stop orders.
+- **The open is the expensive time.** Spreads are generally widest and quotes thinnest in the first minutes of the session (the evidence is in the [quant primer](/research/quant-primer)). Strategies that enter on a break of the 5-minute opening range trade exactly then, often with market or stop orders.
 - **A win rate near 52% works only at very low cost.** The market maker has the cost base and the volume. An individual has neither, so the edge has to come from fewer trades with a larger payoff than loss, as in a fixed risk unit with a target of several units.
 - **Daily limits are the individual's version of a pod's loss limit.** A daily trade limit, a maximum daily loss and smaller size after a losing streak do what the central risk group does for a portfolio manager.
 
@@ -641,7 +641,7 @@ The 19% a year depended on all six. The habits listed above depend on none of th
 - **Lock-up, gate and high-water mark:** limits on withdrawals, and the peak a fund must pass before it earns performance fees again.
 - **Market maker and payment for order flow:** the firm that quotes both sides, and the fee it pays brokers for orders.
 
-All of these are covered in the [quant primer](/blog/quant-primer).
+All of these are covered in the [quant primer](/research/quant-primer).
 
 ## Sources
 

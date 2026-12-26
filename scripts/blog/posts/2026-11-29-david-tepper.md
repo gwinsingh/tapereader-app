@@ -10,7 +10,7 @@ vault: Studies/30 Investor Styles/20 Profiles/David Tepper
 
 David Tepper is a former Goldman Sachs junk-bond trader who has run the hedge fund (a private fund for large investors) Appaloosa Management since 1993. His style is distressed investing: buying the bonds, preferred shares and common shares of companies, banks and countries in trouble, in large positions and with little borrowed money. The trade he is known for came in February and March 2009, when he bought the securities of large American banks after the Treasury had published the terms of its support, and the firm made about $7bn that year. The one thing worth taking from him is the entry signal: he buys after a credible authority has stated in writing what it will do, while prices still assume it will not.
 
-The vocabulary used here (high-yield and distressed debt, default and recovery, the layers of a company's financing, Chapter 11 bankruptcy, the 2008 bank rescue) is explained in the [credit primer](/blog/credit-primer), which also holds the general numbers for this group. How each profile in the series is researched and graded is in the [method post](/blog/investor-styles-method).
+The vocabulary used here (high-yield and distressed debt, default and recovery, the layers of a company's financing, Chapter 11 bankruptcy, the 2008 bank rescue) is explained in the [credit primer](/research/credit-primer), which also holds the general numbers for this group. How each profile in the series is researched and graded is in the [method post](/research/investor-styles-method).
 
 ## At a glance
 
@@ -79,7 +79,7 @@ He left at the end of 1992 and traded his own money from a desk lent by the fund
 
 The first edge is the unusual one. Many investors bought cheap securities in 2009. Tepper's reason was specific: the government had published its terms, and he judged that an authority which states its terms in a public document keeps them. Jonathan Kolatch, who worked with him at Goldman, described the method to New York magazine: a view about the whole economy, expressed through a few particular securities, where a macro trader would use a currency or an interest rate.
 
-Like [Stan Druckenmiller](/blog/stan-druckenmiller) he treats central bank policy as the main input. Unlike him, he acts on it through the bonds and shares of single companies.
+Like [Stan Druckenmiller](/research/stan-druckenmiller) he treats central bank policy as the main input. Unlike him, he acts on it through the bonds and shares of single companies.
 
 ## The process
 
@@ -112,7 +112,7 @@ The thesis is a comparison between a published commitment and a market price. In
 ### Which layer
 
 > [!define] Capital structure
-> A company is financed in layers. Lenders with security are paid first, then other lenders, then holders of preferred shares (shares with a fixed dividend that rank ahead of ordinary shares), then ordinary shareholders, who get what is left. In trouble, the lower layers fall furthest and gain most if the company survives. The [credit primer](/blog/credit-primer) works through an example.
+> A company is financed in layers. Lenders with security are paid first, then other lenders, then holders of preferred shares (shares with a fixed dividend that rank ahead of ordinary shares), then ordinary shareholders, who get what is left. In trouble, the lower layers fall furthest and gain most if the company survives. The [credit primer](/research/credit-primer) works through an example.
 
 Tepper moves between the layers of the same company. In 2009 most of his bank position was in bonds and preferred shares that later converted into ordinary shares, bought at 12 to 20 cents for each dollar of face value (CNBC transcript, above). He also bought the ordinary shares. In a bankruptcy he usually buys the debt, which becomes the shares of the reorganised company.
 
@@ -584,7 +584,7 @@ What remains open to an individual is narrower: reading the terms of a rescue wh
 - **Lock-ups and borrowed money:** why the same loss ends one fund and not another.
 - **Form 13F and Form ADV:** what each shows and leaves out.
 
-These are covered in the [credit primer](/blog/credit-primer) and the [hedge fund equity primer](/blog/hedge-fund-equity-primer). [Michael Burry](/blog/michael-burry) is the contrast: an investor known for betting on the failure itself.
+These are covered in the [credit primer](/research/credit-primer) and the [hedge fund equity primer](/research/hedge-fund-equity-primer). [Michael Burry](/research/michael-burry) is the contrast: an investor known for betting on the failure itself.
 
 ## Sources
 

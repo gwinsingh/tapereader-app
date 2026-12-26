@@ -1,0 +1,362 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TapeReader: read the day</title>
+<meta name="description" content="A library of 45 long notes on markets, the people who trade them, and how falls begin and end.">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#f9f9f7">
+<style>
+:root{color-scheme:light;--page:#f9f9f7;--ink:#171716;--ink2:#52514e;--muted:#6b6963;--line:#dddcd4;--orange:#eb6834;--orange-ink:#b3431a;
+--serif:Charter,"Bitstream Charter","Iowan Old Style","Sitka Text",Cambria,Georgia,serif;
+--sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",sans-serif;--pad:clamp(20px,5vw,72px)}
+*{box-sizing:border-box}
+html{background:var(--page);-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--page);color:var(--ink);font:17px/1.5 var(--sans);overflow-x:hidden;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+:focus-visible{outline:3px solid #2a78d6;outline-offset:4px;border-radius:4px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+
+/* first screen */
+.hero{position:relative;min-height:min(100vh,1040px);min-height:min(100svh,1040px);display:flex;flex-direction:column;max-width:1680px;margin:0 auto;padding:0 var(--pad)}
+.bar{height:76px;flex:none;display:flex;align-items:center;justify-content:space-between}
+.brand{display:flex;align-items:center;gap:11px;text-decoration:none;font-weight:650;font-size:18px;letter-spacing:-.01em;min-height:44px}
+.brand svg{width:30px;height:30px;display:block}
+.doors{display:flex;gap:28px;font-size:16px}
+.doors a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none;font-weight:550}
+.doors a:hover{text-decoration:underline;text-underline-offset:5px}
+.stage{flex:1 1 auto;min-height:380px;position:relative;touch-action:pan-y}
+h1{margin:0;font:800 clamp(44px,8vw,120px)/1 var(--sans);letter-spacing:-.03em;text-transform:uppercase}
+.js h1{position:absolute;inset:0;font-size:clamp(20px,5vw,80px);color:transparent;overflow:hidden;pointer-events:none;user-select:none}
+#c{position:absolute;left:0;top:0;pointer-events:none;z-index:3}
+.foot{flex:none;display:flex;align-items:center;justify-content:space-between;gap:48px;padding:26px 0 40px}
+.say{max-width:640px}
+.what{margin:0 0 8px;font:21px/1.4 var(--serif)}
+.how{margin:0;font-size:15px;line-height:1.5;color:var(--ink2)}
+.how b{font-weight:600;color:var(--ink);font-variant-numeric:tabular-nums}
+.how button{all:unset;cursor:pointer;color:var(--ink);text-decoration:underline;text-decoration-color:#b9b7ad;text-underline-offset:4px;padding:12px 0;margin:-12px 0}
+.how button:hover{text-decoration-color:var(--orange)}
+.how button:focus-visible{outline:3px solid #2a78d6}
+.go{flex:none;display:flex;align-items:center;gap:26px;background:var(--ink);color:#fff;text-decoration:none;border-radius:14px;padding:17px 18px 17px 28px;transition:transform .35s cubic-bezier(.2,.8,.2,1),background .25s}
+.go strong{display:block;font-size:24px;line-height:1.2;font-weight:650;letter-spacing:-.015em}
+.go span span{display:block;font-size:15px;color:#cfcdc5;margin-top:3px}
+.sock{width:58px;height:58px;border-radius:50%;background:var(--orange);display:grid;place-items:center;flex:none}
+.sock svg{width:26px;height:26px;transition:transform .35s cubic-bezier(.2,.8,.2,1)}
+.go:hover{transform:translateY(-3px);background:#000}
+.go:hover .sock svg{transform:translateX(4px)}
+.go:active{transform:translateY(0)}
+
+.key{margin:6px 0 14px;font-size:21px;line-height:1.35;font-weight:500;letter-spacing:-.01em;font-variant-numeric:tabular-nums}
+.key b{font-weight:700}
+
+/* a fall */
+.fall{max-width:1680px;margin:0 auto;padding:clamp(56px,9vh,104px) var(--pad) 0}
+h2{margin:0;font-weight:700;font-size:clamp(28px,3.2vw,42px);line-height:1.12;letter-spacing:-.025em;text-wrap:balance}
+.fallbox{position:relative;height:clamp(190px,24vw,330px);margin:34px 0 0}
+.fallbox canvas{position:absolute;left:0;top:0}
+.under{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px 48px;align-items:start;padding-top:22px}
+.under p{margin:0;max-width:600px;color:var(--ink2)}
+.under p+p{margin-top:10px}
+.years{display:flex;flex-wrap:wrap;gap:4px;margin:0 -10px}
+.years button{all:unset;box-sizing:border-box;cursor:pointer;min-width:58px;min-height:44px;padding:0 10px;display:grid;place-items:center;font-variant-numeric:tabular-nums;color:var(--ink2);border-radius:8px}
+.years button:hover{color:var(--ink);background:#eeeeea}
+.years button[aria-pressed=true]{color:var(--ink);font-weight:650;text-decoration:underline;text-decoration-color:var(--orange);text-decoration-thickness:3px;text-underline-offset:7px}
+.years button:focus-visible{outline:3px solid #2a78d6}
+.more{display:inline-flex;align-items:center;min-height:44px;color:var(--ink);font-weight:600;text-underline-offset:5px;text-decoration-color:var(--orange);text-decoration-thickness:2px}
+
+/* sentences */
+.lines{max-width:1680px;margin:0 auto;padding:clamp(72px,12vh,128px) var(--pad) 0}
+.lines ol{list-style:none;margin:30px 0 0;padding:0}
+.lines li{border-top:1px solid var(--line)}
+.lines li:last-child{border-bottom:1px solid var(--line)}
+.lines li a{display:grid;grid-template-columns:minmax(0,1fr) 230px;gap:8px 56px;align-items:baseline;padding:23px 0 24px;text-decoration:none}
+.q{font:clamp(21px,2.05vw,29px)/1.36 var(--serif);max-width:33em;text-wrap:balance}
+html:not(.js) .q i::after{content:" …"}html:not(.js) .fallbox{display:none}
+.q svg{display:inline-block;height:1.12em;width:auto;vertical-align:-.24em;margin-left:.24em;overflow:visible}
+.nb{white-space:nowrap}
+.src{font-size:15.5px;color:var(--ink2)}
+.lines li a:hover .src,.lines li a:focus-visible .src{color:var(--orange-ink)}
+.q rect,.q line{transform-box:fill-box;transform-origin:center;transition:transform .45s cubic-bezier(.3,1.6,.5,1)}
+.q g{transition:transform .5s cubic-bezier(.3,1.5,.5,1);transition-delay:calc(var(--i)*28ms)}
+.lines li a:hover .q g:nth-child(odd){transform:translateY(-3px)}
+.lines li a:hover .q g:nth-child(even){transform:translateY(3px)}
+.end{display:flex;justify-content:space-between;align-items:center;gap:32px;padding:46px 0 0}
+.end p{margin:0;font:clamp(21px,2.05vw,29px)/1.3 var(--serif)}
+footer{max-width:1680px;margin:0 auto;padding:64px var(--pad) 40px;color:var(--muted);font-size:14.5px}
+
+@media(max-width:760px){
+ .bar{height:60px}.brand svg{width:27px;height:27px}
+ .stage{flex:none;height:388px;min-height:0}
+ .foot{display:block;padding:14px 0 20px}
+ .what{font-size:18px;line-height:1.35;margin-bottom:12px}
+ .how{font-size:14px;line-height:1.45;margin-top:12px}
+ .key{font-size:16.5px;margin:2px 0 10px;min-height:2.7em}
+ .hero{min-height:0}
+ .say{display:contents}
+ .foot{display:flex;flex-direction:column;align-items:stretch;gap:0}
+ .what{order:1}.go{order:2}.how{order:3}
+ .go{padding:13px 12px 13px 20px;justify-content:space-between;border-radius:13px;gap:12px}
+ .go strong{font-size:21px}.go span span{font-size:14px}
+ .sock{width:50px;height:50px}
+ .under{grid-template-columns:1fr}.years{order:-1}
+ .fallbox{height:210px;margin-top:26px}
+ .lines li a{grid-template-columns:1fr;padding:20px 0}
+ .end{display:block}.end .go{margin-top:20px}
+}
+@media(max-width:380px){.stage{height:320px}.go span span{font-size:13px}.go{padding-left:16px}.what{font-size:17px}}
+@media(min-width:761px) and (max-height:760px){.foot{padding:16px 0 22px}.bar{height:62px}.stage{min-height:300px}}
+</style>
+</head>
+<body>
+<script>document.documentElement.className='js'</script>
+<main>
+<section class="hero" id="hero">
+  <header class="bar">
+    <a class="brand" href="/" aria-label="TapeReader home">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M2 27H17A11 11 0 1 0 6 16" fill="none" stroke="currentColor" stroke-width="5"/><circle id="eye" cx="17" cy="16" r="4" fill="#eb6834"/></svg>TapeReader</a>
+    <nav class="doors" aria-label="Main"><a href="/research">Research</a></nav>
+  </header>
+  <p class="key" id="how">Each letter is five minutes of SPY, the S&amp;P 500 fund, on <b id="day">/*FIRST*/</b>.</p>
+  <div class="stage" id="stage"><h1>Everyone hears the close. The market said 77 things before that. Read the day.</h1></div>
+  <canvas id="c" aria-hidden="true"></canvas>
+  <div class="foot">
+    <div class="say">
+      <p class="what">TapeReader is a library of 45 long notes on markets, the people who trade them, and how falls begin and end.</p>
+      <p class="how">Taller when the price moved further, wider when more shares traded. The full stop is the close. <button type="button" id="next">Set it in another day</button></p>
+    </div>
+    <a class="go" id="go" href="/research"><span><strong>Read the research</strong><span>45 notes on traders, investors and falls</span></span>
+      <i class="sock" id="sock"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="square"><path d="M4 12h15M13 5.5 19.5 12 13 18.5"/></svg></i></a>
+  </div>
+</section>
+
+<section class="fall" aria-labelledby="fh">
+  <h2 id="fh">Now read a fall.</h2>
+  <div class="fallbox" id="fbox"><canvas id="f" role="img" aria-label="1929 fell for 678 days."></canvas></div>
+  <div class="under">
+    <div>
+      <p id="fcap">Each letter is as tall as the S&amp;P 500 still was. From the top on 16 September 1929 to the low on 1 June 1932 took 678 trading days, and left 14 cents of every dollar.</p>
+      <p>The S&amp;P 500 fell 10% or more 35 times between 1950 and this autumn. Sixteen of those falls ended before 15%. Eleven went on to 20% or more.</p>
+      <a class="more" href="/studies/market-drops">See how falls end</a>
+    </div>
+    <div class="years" id="years" role="group" aria-label="Choose a fall"></div>
+  </div>
+</section>
+
+<section class="lines" aria-labelledby="lh">
+  <h2 id="lh">Finish one of these</h2>
+  <ol id="ol">
+    <li><a href="/research/nvda-options-500-to-1-million"><span class="q">At 9:32 am the options were worth $740,000. By the close they were <span class="nb">worth<i data-n="7"></i></span></span><span class="src">An NVDA options run</span></a></li>
+    <li><a href="/research/steve-cohen"><span class="q">Steve Cohen kept statistics on each of his traders. The best one made money <span class="nb">only<i data-n="10"></i></span></span><span class="src">Steve Cohen</span></a></li>
+    <li><a href="/research/cathie-wood"><span class="q">From 2014 to 2026 the fund returned about 12% a year. Between them, the people who held it <span class="nb">are<i data-n="11"></i></span></span><span class="src">Cathie Wood</span></a></li>
+    <li><a href="/research/trader-styles-synthesis"><span class="q">On what to buy and when, ten well-known traders disagree almost completely. Most of them agree <span class="nb">on<i data-n="12"></i></span></span><span class="src">Ten traders, one page</span></a></li>
+    <li><a href="/studies/year-2026"><span class="q">In March 2026 oil passed $110 a barrel, and antimatter took its <span class="nb">first<i data-n="9"></i></span></span><span class="src">2026, seen from a distance</span></a></li>
+  </ol>
+  <div class="end"><p>There are 40 more where those came from.</p>
+    <a class="go" href="/research"><span><strong>Open the library</strong><span>All 45 notes, by collection</span></span><i class="sock"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="square"><path d="M4 12h15M13 5.5 19.5 12 13 18.5"/></svg></i></a></div>
+</section>
+</main>
+<footer>Research and education only. Nothing here is investment advice.</footer>
+
+<script>
+(function(){'use strict';
+var DAYS=/*DAYS*/,FALLS=/*FALLS*/;
+var INK='#131722',PAPER='#f9f9f7',ORANGE='#eb6834';
+var q=new URLSearchParams(location.search),FT=q.has('t')?parseFloat(q.get('t'))||0:null;
+var still=matchMedia('(prefers-reduced-motion: reduce)').matches&&FT===null;
+var $=function(i){return document.getElementById(i)};
+function cl(x){return x<0?0:x>1?1:x}
+function sm(x){x=cl(x);return x*x*x*(x*(6*x-15)+10)}
+function mix(a,b,p){return a+(b-a)*p}
+
+/* ---------- the alphabet: every letter is drawn to fill the box it is given ---------- */
+var g; // current context
+function R(x0,y0,x1,y1){g.moveTo(x0,y0);g.lineTo(x1,y0);g.lineTo(x1,y1);g.lineTo(x0,y1);g.closePath()}
+function P(a){var s=0,n=a.length,i;for(i=0;i<n;i+=2)s+=a[i]*a[(i+3)%n]-a[(i+2)%n]*a[i+1];
+ if(s>=0){g.moveTo(a[0],a[1]);for(i=2;i<n;i+=2)g.lineTo(a[i],a[i+1])}else{g.moveTo(a[n-2],a[n-1]);for(i=n-4;i>=0;i-=2)g.lineTo(a[i],a[i+1])}g.closePath()}
+// axis-aligned outline with rounded corners: x,y,rx,ry for each point
+var K=.62;
+function O(a){var n=a.length,i,x,y,rx,ry,px,py,nx,ny,ax,ay,bx,by;for(i=0;i<n;i+=4){x=a[i];y=a[i+1];rx=a[i+2];ry=a[i+3];
+ px=a[(i-4+n)%n];py=a[(i-3+n)%n];nx=a[(i+4)%n];ny=a[(i+5)%n];
+ if(Math.abs(py-y)<1e-6){ax=x+(px<x?-rx:rx);ay=y}else{ax=x;ay=y+(py<y?-ry:ry)}
+ if(Math.abs(ny-y)<1e-6){bx=x+(nx<x?-rx:rx);by=y}else{bx=x;by=y+(ny<y?-ry:ry)}
+ if(i)g.lineTo(ax,ay);else g.moveTo(ax,ay);
+ if(rx>.01)g.bezierCurveTo(ax+(x-ax)*K,ay+(y-ay)*K,bx+(x-bx)*K,by+(y-by)*K,bx,by)}g.closePath()}
+function G(ch,x,y,w,h,k){ // k = weight, about 1
+ var s=Math.min(w*.33*k,h*.3),b=Math.min(h*.155,s*.95),m=h*.5,rx=Math.min(w*.48,h*.4),ry=Math.min(h*.26,rx*1.25),ix=Math.max(0,rx-s),iy=Math.max(0,ry-b),t=.34*h,v,d;
+ g.save();g.translate(x,y);g.beginPath();
+ switch(ch){
+ case'E':R(0,0,s,h);R(0,0,w,b);R(0,h-b,w,h);R(0,m-b/2,w*.88,m+b/2);break;
+ case'F':R(0,0,s,h);R(0,0,w,b);R(0,m-b*.4,w*.88,m+b*.6);break;
+ case'L':R(0,0,s,h);R(0,h-b,w,h);break;
+ case'T':R(0,0,w,b);R((w-s)/2,0,(w+s)/2,h);break;
+ case'I':R(0,0,w,h);break;
+ case'.':v=Math.min(w*.5,h*.13);g.arc(v,h-v,v,0,6.2832);break;
+ case'H':R(0,0,s,h);R(w-s,0,w,h);R(0,m-b/2,w,m+b/2);break;
+ case'O':case'0':O([0,0,rx,ry,w,0,rx,ry,w,h,rx,ry,0,h,rx,ry]);O([s,b,ix,iy,s,h-b,ix,iy,w-s,h-b,ix,iy,w-s,b,ix,iy]);break;
+ case'D':O([0,0,0,0,w,0,rx,ry,w,h,rx,ry,0,h,0,0]);O([s,b,0,0,s,h-b,0,0,w-s,h-b,ix,iy,w-s,b,ix,iy]);break;
+ case'P':case'R':d=h*.56;v=Math.min(ry,d*.45);iy=Math.max(0,v-b);O([0,0,0,0,w,0,rx,v,w,d,rx,v,0,d,0,0]);O([s,b,0,0,s,d-b,0,0,w-s,d-b,ix,iy,w-s,b,ix,iy]);R(0,0,s,h);
+  if(ch=='R')P([w*.4,d-b*.5,w*.4+s*1.02,d-b*.5,w*1.02,h,w*1.02-s*1.08,h]);break;
+ case'B':v=Math.min(ry,h*.23);iy=Math.max(0,v-b);O([0,0,0,0,w*.96,0,rx,v,w*.96,m+b/2,rx,v,0,m+b/2,0,0]);O([s,b,0,0,s,m-b/2,0,0,w*.96-s,m-b/2,ix,iy,w*.96-s,b,ix,iy]);
+  O([0,m-b/2,0,0,w,m-b/2,rx,v,w,h,rx,v,0,h,0,0]);O([s,m+b/2,0,0,s,h-b,0,0,w-s,h-b,ix,iy,w-s,m+b/2,ix,iy]);break;
+ case'C':O([w,t,0,0,w-s,t,0,0,w-s,b,ix,iy,s,b,ix,iy,s,h-b,ix,iy,w-s,h-b,ix,iy,w-s,h-t,0,0,w,h-t,0,0,w,h,rx,ry,0,h,rx,ry,0,0,rx,ry,w,0,rx,ry]);break;
+ case'G':O([w,t,0,0,w-s,t,0,0,w-s,b,ix,iy,s,b,ix,iy,s,h-b,ix,iy,w-s,h-b,ix,iy,w-s,m,0,0,w,m,0,0,w,h,rx,ry,0,h,rx,ry,0,0,rx,ry,w,0,rx,ry]);R(w*.5,m-b*.2,w,m+b*.8);break;
+ case'S':case'5':v=Math.min(ry,h*.24);iy=Math.max(0,v-b);
+  O([w,t*.96,0,0,w-s,t*.96,0,0,w-s,b,ix,iy,s,b,ix,iy,s,m-b/2,ix,iy,w,m-b/2,rx,v,w,h,rx,v,0,h,rx,v,0,h-t*.96,0,0,s,h-t*.96,0,0,s,h-b,ix,iy,w-s,h-b,ix,iy,w-s,m+b/2,ix,iy,0,m+b/2,rx,v,0,0,rx,v,w,0,rx,v]);break;
+ case'2':v=Math.min(ry,h*.24);iy=Math.max(0,v-b);
+  O([0,t,0,0,0,0,rx,v,w,0,rx,v,w,m+b/2,rx,v,s,m+b/2,ix,iy,s,h-b,0,0,w,h-b,0,0,w,h,0,0,0,h,0,0,0,m-b/2,rx,v,w-s,m-b/2,ix,iy,w-s,b,ix,iy,s,b,ix,iy,s,t,0,0]);break;
+ case'3':v=Math.min(ry,h*.23);iy=Math.max(0,v-b);
+  O([0,t*.85,0,0,0,0,rx,v,w,0,rx,v,w,m,rx*.7,v*.6,w,h,rx,v,0,h,rx,v,0,h-t*.85,0,0,s,h-t*.85,0,0,s,h-b,ix,iy,w-s,h-b,ix,iy,w-s,m+b/2,ix*.8,iy*.8,w*.3,m+b/2,0,0,w*.3,m-b/2,0,0,w-s,m-b/2,ix*.8,iy*.8,w-s,b,ix,iy,s,b,ix,iy,s,t*.85,0,0]);break;
+ case'6':case'9':if(ch=='9'){g.translate(w,h);g.rotate(Math.PI)}v=Math.min(ry,h*.24);iy=Math.max(0,v-b);d=h*.43;
+  O([w,t*.86,0,0,w-s,t*.86,0,0,w-s,b,ix,iy,s,b,ix,iy,s,h-b,ix,iy,w-s,h-b,ix,iy,w-s,d+b,ix,iy,s*.9,d+b,0,0,s*.9,d,0,0,w,d,rx,v,w,h,rx,v,0,h,rx,v,0,0,rx,v,w,0,rx,v]);break;
+ case'8':v=Math.min(ry,h*.23);iy=Math.max(0,v-b);O([0,0,rx,v,w,0,rx,v,w,m+b/2,rx,v,0,m+b/2,rx,v]);O([s,b,ix,iy,s,m-b/2,ix,iy,w-s,m-b/2,ix,iy,w-s,b,ix,iy]);
+  O([0,m-b/2,rx,v,w,m-b/2,rx,v,w,h,rx,v,0,h,rx,v]);O([s,m+b/2,ix,iy,s,h-b,ix,iy,w-s,h-b,ix,iy,w-s,m+b/2,ix,iy]);break;
+ case'1':v=Math.min(h*.24,w*.62);R(w-s,0,w,h);P([0,v*.72,w-s*.98,0,w-s*.5,0,w-s*.5,v*.75,0,v*.72+Math.min(b,v*.8)]);break;
+ case'4':R(w*.92-s,0,w*.92,h);P([w*.92-s*1.0,0,w*.92,0,s*.95,h*.66,0,h*.66]);R(0,h*.66,w,h*.66+b);break;
+ case'7':R(0,0,w,b);P([w-s*1.05,b*.6,w,b*.6,w,b,w*.2+s,h,w*.2,h]);break;
+ case'V':v=s*.96;P([0,0,v,0,w/2,h*(w/2-v)/(w/2-v/2)*.98,w-v,0,w,0,w/2+v*.52,h,w/2-v*.52,h]);break;
+ case'A':v=s*.96;d=h-h*(w/2-v)/(w/2-v/2)*.98;P([0,h,v,h,w/2,d,w-v,h,w,h,w/2+v*.52,0,w/2-v*.52,0]);R(w*.22,h*.66,w*.78,h*.66+b*.9);break;
+ case'Y':v=s*.98;d=h*.56;P([0,0,v,0,w/2,d*.8,w-v,0,w,0,w/2+s/2,d,w/2-s/2,d]);R((w-s)/2,d-1,(w+s)/2,h);break;
+ case'K':R(0,0,s,h);P([w-s*1.12,0,w,0,s*1.5,h*.62,s*.8,h*.62,s*.8,h*.5]);P([w*.36,h*.46,w*.36+s*.98,h*.36,w*1.02,h,w*1.02-s*1.12,h]);break;
+ case'M':v=s*.72;R(0,0,v,h);R(w-v,0,w,h);P([0,0,v*1.18,0,w/2,h*.52,w-v*1.18,0,w,0,w/2+v*.5,h*.8,w/2-v*.5,h*.8]);break;
+ case'N':v=s*.88;R(0,0,v,h);R(w-v,0,w,h);P([0,0,v*1.12,0,w,h,w-v*1.12,h]);break;
+ }
+ g.fill();g.restore()}
+var NAT={M:1.42,I:.46,' ':.5,'.':.66,L:.86,F:.9,E:.92,T:.96,N:1.08,V:1.06,A:1.08,Y:1.04,K:1.06,'1':.78};
+function nat(c){return NAT[c]||1}
+
+/* ---------- the headline ---------- */
+var TXT='EVERYONE HEARS THE CLOSE. THE MARKET SAID 77 THINGS BEFORE THAT. READ THE DAY.',N=TXT.length;
+var L3=[26,52,78],L6=[15,26,37,52,65,78];
+// shape of every five-minute bar, for every day: width factor, height, centre, and the candle inside
+var S=DAYS.map(function(d){var b=d.b,vs=[],rs=[],i,lo=1e9,hi=-1e9;for(i=0;i<N;i++){vs.push(b[i*5+4]);rs.push(b[i*5+1]-b[i*5+2]);hi=Math.max(hi,b[i*5+1]);lo=Math.min(lo,b[i*5+2])}
+ var sv=vs.slice().sort(function(a,b){return a-b}),sr=rs.slice().sort(function(a,b){return a-b}),mv=sv[39],lr=sr[4],hr=sr[73],o={w:[],h:[],y:[],o:[],c:[],k:[]};
+ for(i=0;i<N;i++){var H=b[i*5+1],L=b[i*5+2],r=Math.max(1,H-L),wf=Math.max(.8,Math.min(1.5,Math.pow(vs[i]/mv,.27)));
+  o.w.push(wf);o.k.push(.88+.2*(wf-.8));o.h.push(.62+.24*Math.pow(cl((r-lr)/(hr-lr)),.75));o.y.push(((H+L)/2-lo)/(hi-lo));
+  o.o.push((H-b[i*5])/r);o.c.push((H-b[i*5+3])/r)}return o});
+var cv=$('c'),cx=cv.getContext('2d'),hero=$('hero'),stage=$('stage'),VW,VH,X0,Y0,W,HH,lines,sockX,sockY,sockR,eyeX,eyeY,eyeR,dpr,ends;
+var bx=new Float32Array(N),by=new Float32Array(N),bw=new Float32Array(N),bh=new Float32Array(N),bo=new Float32Array(N),bc=new Float32Array(N),bk=new Float32Array(N),hov=new Float32Array(N),lineOf=new Uint8Array(N),hovT=-1;
+function size(){var h=hero.getBoundingClientRect(),s=stage.getBoundingClientRect(),k=$('sock').getBoundingClientRect(),e=$('eye').getBoundingClientRect();
+ dpr=Math.min(2,devicePixelRatio||1);VW=h.width;VH=h.height;cv.width=Math.round(VW*dpr);cv.height=Math.round(VH*dpr);cv.style.width=VW+'px';cv.style.height=VH+'px';
+ X0=s.left-h.left;Y0=s.top-h.top;W=s.width;HH=s.height;sockX=k.left+k.width/2-h.left;sockY=k.top+k.height/2-h.top;sockR=k.width/2;eyeX=e.left+e.width/2-h.left;eyeY=e.top+e.height/2-h.top;eyeR=e.width/2;
+ ends=W<760?L6:L3;for(var i=0,l=0;i<N;i++){if(i>=ends[l])l++;lineOf[i]=l}}
+
+/* time: a dot leaves the mark, reads the day, becomes the full stop, and drops into the button */
+var DROP=.6,STEP=.098,RET=.5,PER=19,LEAD=1.35,FIRST=26,cyc=0;
+function pass(i){return cyc?DROP+i*STEP+lineOf[i]*RET:i<FIRST?-1:DROP+(i-FIRST)*.062+(lineOf[i]-lineOf[FIRST])*.24}
+function shape(k,i,lt,out){var p,a=S[k%S.length];if(k===0){out.w=a.w[i];out.h=a.h[i];out.y=a.y[i];out.o=a.o[i];out.c=a.c[i];out.k=a.k[i];return}
+ var z=S[(k-1)%S.length];p=sm((lt-(pass(i)-LEAD-.25))/.8);out.w=mix(z.w[i],a.w[i],p);out.h=mix(z.h[i],a.h[i],p);out.y=mix(z.y[i],a.y[i],p);out.o=mix(z.o[i],a.o[i],p);out.c=mix(z.c[i],a.c[i],p);out.k=mix(z.k[i],a.k[i],p)}
+// how much of a candle this letter is right now
+function candle(k,i,lt){var out=1-sm((lt-pass(i)+.08)/.36);if(k===0)return out;return Math.min(out,sm((lt-(pass(i)-LEAD))/.4))}
+var tmp={};
+var base0=new Float32Array(8);
+function layout(k,lt,t){var i,l,a=0,s,n=ends.length,ph=W<760,ax=ph?17:30,sp=ph?2.2:4,A=ph?.15:.19,m=0,lo,hi,top,bot;
+ for(l=0;l<n;l++){s=0;for(i=a;i<ends[l];i++){shape(k,i,lt,tmp);bw[i]=tmp.w*nat(TXT[i]);if(TXT[i]===' '&&i===ends[l]-1)bw[i]*=.7;s+=bw[i];bh[i]=tmp.h;by[i]=tmp.y;bo[i]=tmp.o;bc[i]=tmp.c;bk[i]=tmp.k}
+  var f=(W-sp*(ends[l]-a-1))/s,x=X0;lo=9;hi=-9;top=9;bot=-9;for(i=a;i<ends[l];i++){lo=Math.min(lo,by[i]);hi=Math.max(hi,by[i])}
+  for(i=a;i<ends[l];i++){bw[i]*=f;bx[i]=x;x+=bw[i]+sp;by[i]=(1-(by[i]-lo)/Math.max(.12,hi-lo))*A-bh[i]*.5;top=Math.min(top,by[i]);bot=Math.max(bot,by[i]+bh[i])}
+  for(i=a;i<ends[l];i++)by[i]-=bot;m=Math.max(m,bot-top);a=ends[l]}
+ var band=(HH-6)/n,B=(band-ax-(ph?3:8))/m;
+ for(i=0;i<N;i++){l=lineOf[i];var h=bh[i]*B,e=.986+.014*Math.sin(t*1.15-bx[i]*.0075-l*1.1);base0[l]=Y0+band*(l+1)-ax+(ph?4:7);
+  by[i]=Y0+band*(l+1)-ax+by[i]*B+h*(1-e)*.5+B*.008*Math.sin(t*.8-bx[i]*.006);bh[i]=h*e}}
+// New York time under every line
+function axis(){var i,l,m,x,ph=W<760,tk=ph?4:6,y;cx.fillStyle='#c3c2b7';for(l=0;l<ends.length;l++)cx.fillRect(X0,base0[l],W,1);
+ cx.font=(ph?'11px ':'13px ')+'system-ui,-apple-system,"Segoe UI",Roboto,sans-serif';cx.textBaseline='top';cx.textAlign='left';
+ for(i=0;i<N;i++){m=570+i*5;if(m%30)continue;y=base0[lineOf[i]];x=bx[i];cx.fillStyle='#8d8b84';cx.fillRect(x,y,1,tk);if(ph&&m%60&&i)continue;if(!ph&&x>X0+W-44)continue;cx.fillStyle='#5f5d57';cx.fillText(clock(m),x+(ph?3:5),y+(ph?2:4))}
+ y=base0[ends.length-1];cx.fillStyle='#8d8b84';cx.fillRect(X0+W-1,y,1,tk);cx.textAlign='right';cx.fillStyle='#5f5d57';cx.fillText('4:00',X0+W-(ph?3:5),y+(ph?2:4))}
+function clock(m){var h=Math.floor(m/60);return (h>12?h-12:h)+':'+('0'+m%60).slice(-2)}
+var DT={x:0,y:0,r:0};
+function rr(){return Math.max(6.5,Math.min(13,W*.0088))}
+function dot(lt){ // where the reading dot is, lt seconds into this day
+ var R0=rr(),i,p,last=pass(N-1),f0=cyc?0:FIRST;
+ if(lt<DROP){p=cl(lt/DROP);var e=p*p*(2.2-1.2*p);DT.x=mix(eyeX,bx[f0]+bw[f0]*.5,sm(p));DT.y=mix(eyeY,by[f0]+bh[f0]*bc[f0],e);DT.r=mix(eyeR,R0,sm(p));return}
+ if(lt>=last){stopAt(DT);p=1-Math.pow(1-cl((lt-last)/.45),3);DT.r=mix(R0,DT.r,p+.28*Math.sin(p*Math.PI));return}
+ for(i=f0;i<N-1;i++)if(lt<pass(i+1))break;
+ var x0=bx[i]+bw[i]*.5,y0=by[i]+bh[i]*bc[i],j=i+1,x1=bx[j]+bw[j]*.5,y1=by[j]+bh[j]*bc[j];if(j===N-1){stopAt(DT);x1=DT.x;y1=DT.y}
+ p=cl((lt-pass(i))/(pass(j)-pass(i)));
+ if(lineOf[j]!==lineOf[i]){p=sm(p);DT.x=mix(x0,x1,p);DT.y=mix(y0,y1,p*p)}else{DT.x=mix(x0,x1,p);DT.y=mix(y0,y1,p)-Math.sin(p*Math.PI)*Math.min(7,bh[i]*.06)}
+ DT.r=R0}
+function stopAt(o){var i=N-1,r=Math.min(bw[i]*.5,bh[i]*.3);o.x=bx[i]+bw[i]-r;o.y=by[i]+bh[i]-r;o.r=r}
+function disc(x,y,r){cx.beginPath();cx.arc(x,y,r,0,6.2832);cx.fill()}
+var GREYS=[];(function(){for(var i=0;i<=16;i++){var p=i/16;GREYS.push('rgb('+Math.round(mix(208,19,p))+','+Math.round(mix(206,23,p))+','+Math.round(mix(198,34,p))+')')}})();function grey(c){return GREYS[Math.round(cl(c)*16)]}
+function drawCandle(i,sx,col){var w=bw[i],h=bh[i],x=bx[i]+w/2,y=by[i],b0=y+h*Math.min(bo[i],bc[i]),b1=y+h*Math.max(bo[i],bc[i]),up=bc[i]<=bo[i],lw=W<760?1.3:2,cw=Math.max(lw,Math.min(w*.66,54)*sx);
+ if(TXT[i]===' ')cw=Math.min(cw,Math.max(5,w*.62));
+ if(b1-b0<lw)b1=b0+lw;cx.fillStyle=col;cx.fillRect(x-lw/2,y,lw,h);if(cw<=lw*2)return;
+ cx.fillRect(x-cw/2,b0,cw,b1-b0);if(up&&b1-b0>lw*2){cx.fillStyle='#fff';cx.fillRect(x-cw/2+lw,b0+lw,cw-lw*2,b1-b0-lw*2)}}
+function frame(t){
+ var k=Math.floor(t/PER),lt=t-k*PER,i,c,p,sx;cyc=k;layout(k,lt,t);g=cx;
+ cx.setTransform(dpr,0,0,dpr,0,0);cx.clearRect(0,0,VW,VH);axis();
+ var last=pass(N-1);
+ for(i=0;i<N;i++){c=TXT[i]===' '?1:candle(k,i,lt);if(hov[i]>c)c=hov[i];
+  if(i===N-1){if(c>=.5)drawCandle(i,sm((c-.5)*2),INK);else if(lt<pass(i)-.05&&k>0){stopAt(tmp);cx.fillStyle=ORANGE;disc(tmp.x,tmp.y,tmp.r*sm(1-c*2))}continue}
+  if(TXT[i]===' ')drawCandle(i,1,grey(Math.max(hov[i],candle(k,i,lt))));else if(c>=.5)drawCandle(i,sm((c-.5)*2),INK);
+  else{sx=Math.max(.02,sm(1-c*2));cx.fillStyle=INK;p=bw[i]*sx;G(TXT[i],bx[i]+(bw[i]-p)/2,by[i],p,bh[i],bk[i])}}
+ // the dot and its tail
+ cx.fillStyle=ORANGE;
+ if(lt<last+.05&&!still){cx.strokeStyle=ORANGE;cx.lineCap='round';var ox=-1,oy=0;for(i=60;i>0;i--){if(lt-i*.007<0)continue;dot(lt-i*.007);if(ox>=0){cx.lineWidth=Math.max(.4,DT.r*1.15*Math.pow(1-i/61,1.4));cx.beginPath();cx.moveTo(ox,oy);cx.lineTo(DT.x,DT.y);cx.stroke()}ox=DT.x;oy=DT.y}}
+ dot(lt);if(hov[N-1]<.5){if(lt<last){cx.fillStyle=PAPER;disc(DT.x,DT.y,DT.r+2.5);cx.fillStyle=ORANGE}disc(DT.x,DT.y,DT.r)}
+ // a drop falls from the full stop into the button
+ for(var n=0;n<3&&!still&&last+3.1+n*4.2<PER;n++){var d=lt-last-1.05-n*4.2;if(d<0)continue;stopAt(tmp);
+  p=cl(d/.75);if(p<1){var r=rr()*Math.min(1,p*5),fy=p*p;cx.fillStyle=ORANGE;disc(mix(tmp.x,sockX,sm(p)),mix(tmp.y+tmp.r*.6,sockY,fy),r)}
+  else{p=cl((d-.75)/1.3);if(p<1){cx.strokeStyle=ORANGE;cx.globalAlpha=1-p;cx.lineWidth=3*(1-p)+.5;cx.beginPath();cx.arc(sockX,sockY,sockR+34*(1-Math.pow(1-p,3)),0,6.2832);cx.stroke();cx.globalAlpha=1}}}
+ label(k%S.length)}
+var shown=-1,dayEl=$('day'),how=$('how'),howHTML;
+function label(d){if(shown!==d&&hovT<0){shown=d;dayEl.textContent=DAYS[d].n}}
+
+/* ---------- a fall, set in type ---------- */
+var fc=$('f'),fx=fc.getContext('2d'),fbox=$('fbox'),FW,FH,fi=0,fT=-1,fdpr,prev=0;
+function ftxt(f){return f.y+' FELL FOR '+f.d+' DAYS.'}
+function fsize(){var r=fbox.getBoundingClientRect();fdpr=Math.min(2,devicePixelRatio||1);FW=r.width;FH=r.height;fc.width=Math.round(FW*fdpr);fc.height=Math.round(FH*fdpr);fc.style.width=FW+'px';fc.style.height=FH+'px'}
+function lev(f,p){var a=f.p,x=cl(p)*(a.length-1),i=Math.min(a.length-2,Math.floor(x));return mix(a[i],a[i+1],x-i)/100}
+function fdraw(ft,t){var f=FALLS[fi],s=ftxt(f),n=s.length,i,sum=0,w=[],h=[],sp=FW<760?1.8:4,p,l;
+ for(i=0;i<n;i++){l=lev(f,i/(n-1));p=sm((ft-i*.055)/.9);l=mix(1,l,p);h.push(l*FH*.96*(1+.012*Math.sin(t*1.1-i*.4)));w.push(nat(s[i])*mix(1,l,.62));sum+=w[i]}
+ var k=(FW-sp*(n-1))/sum,x=0;fx.setTransform(fdpr,0,0,fdpr,0,0);fx.clearRect(0,0,FW,FH);g=fx;
+ for(i=0;i<n;i++){p=w[i]*k;if(i===n-1){var r=Math.min(p*.5,h[i]*.5);r=Math.max(r,3);fx.fillStyle=ORANGE;fx.beginPath();fx.arc(x+p-r,FH-r,r,0,6.2832);fx.fill()}
+  else if(s[i]!==' '){fx.fillStyle=INK;G(s[i],x,FH-h[i],p,h[i],1)}x+=p+sp}}
+function fset(i){fi=i;fT=now();var f=FALLS[i];fc.setAttribute('aria-label',f.y+' fell for '+f.d+' days.');
+ $('fcap').textContent='Each letter is as tall as the S&P 500 still was. From the top on '+f.a+' to the low on '+f.z+' took '+f.d+' trading days, and left '+Math.round(100+f.l)+' cents of every dollar.';
+ [].forEach.call($('years').children,function(b,j){b.setAttribute('aria-pressed',j===i)})}
+FALLS.forEach(function(f,i){var b=document.createElement('button');b.type='button';b.textContent=f.y;b.onclick=function(){fset(i);if(still||FT!==null){fdraw(99,0)}};$('years').appendChild(b)});
+
+/* ---------- unfinished sentences end in candles ---------- */
+[].forEach.call(document.querySelectorAll('i[data-n]'),function(el,q){var n=+el.dataset.n,a=S[q%S.length],s=8+q*11,i,o='',lo=9,hi=-9;
+ for(i=s;i<s+n;i++){lo=Math.min(lo,a.y[i]);hi=Math.max(hi,a.y[i])}
+ for(i=0;i<n;i++){var j=s+i,h=a.h[j]*30,y=1+(1-(a.y[j]-lo)/(hi-lo))*(30-h),x=i*13+7,up=a.c[j]<=a.o[j],p=y+h*Math.min(a.o[j],a.c[j]),z=y+h*Math.max(a.o[j],a.c[j]);
+  o+='<g style="--i:'+i+'"><path d="M'+x+' '+y.toFixed(1)+'v'+h.toFixed(1)+'" stroke="#131722" stroke-width="1.5"/><rect x="'+(x-4.4)+'" y="'+p.toFixed(1)+'" width="8.8" height="'+Math.max(1.5,z-p).toFixed(1)+'" fill="'+(up?'#fff':'#131722')+'" stroke="#131722" stroke-width="1.5"/></g>'}
+ el.outerHTML='<svg viewBox="0 0 '+n*13+' 32" aria-hidden="true">'+o+'</svg><span class="sr"> … read the rest</span>'});
+
+/* ---------- running ---------- */
+var t0=performance.now(),skip=0;
+function now(){return FT!==null?FT:(performance.now()-t0)/1000+skip}
+var REST=DROP+N*STEP+5*RET+3;
+var hOn=true,fOn=false,raf=0,lp=0;
+function tick(){raf=0;var t=now(),i,mv=false;
+ if(hOn){for(i=0;i<N;i++){var target=hovT>=0&&Math.abs(i-hovT)<=1&&lineOf[i]===lineOf[hovT]?1:0,d=target-hov[i];hov[i]=Math.abs(d)<.004?target:hov[i]+d*.17}frame(t)}
+ if(fOn)fdraw(t-fT,t);
+ if((hOn||fOn)&&!document.hidden)raf=requestAnimationFrame(tick)}
+function kick(){if(!raf&&!still&&FT===null&&!document.hidden)raf=requestAnimationFrame(tick)}
+function paint(){size();fsize();if(still){frame(REST);fdraw(99,0)}else if(FT!==null){frame(FT);fdraw(FT,FT)}else{frame(now());if(fT>=0)fdraw(now()-fT,now());else fdraw(0,0)}}
+paint();fset(0);if(!still&&FT===null)fT=-1;
+if(window.ResizeObserver){var ow=0;new ResizeObserver(function(){var v=hero.offsetWidth+'x'+hero.offsetHeight+'x'+fbox.offsetWidth;if(v!==ow){ow=v;paint()}}).observe(document.body)}
+addEventListener('resize',paint);
+if(document.fonts&&document.fonts.ready)document.fonts.ready.then(paint);
+if(FT===null&&!still){
+ new IntersectionObserver(function(e){hOn=e[0].isIntersecting;kick()}).observe(hero);
+ new IntersectionObserver(function(e){fOn=e[0].isIntersecting;if(fOn&&fT<0)fT=now()+.2;kick()},{threshold:.35}).observe(fbox);
+ var hidAt=0;document.addEventListener('visibilitychange',function(){if(document.hidden)hidAt=performance.now();else{t0+=performance.now()-hidAt;kick()}});kick()}
+$('next').onclick=function(){if(still||FT!==null){base=(base+1)%S.length;frame(base*PER+REST);return}var t=now(),k=Math.floor(t/PER);skip+=(k+1)*PER-t};
+var base=0;
+
+/* point at a letter and it shows the bar it was made from */
+function hit(e){var r=hero.getBoundingClientRect(),x=e.clientX-r.left,y=e.clientY-r.top,i,b=-1;for(i=0;i<N;i++)if(x>=bx[i]-3&&x<=bx[i]+bw[i]+3&&y>=by[i]-12&&y<=by[i]+bh[i]+12){b=i;break}
+ if(b===hovT)return;hovT=b;if(b>=0)tell(b);else untell();if(still||FT!==null){for(i=0;i<N;i++)hov[i]=b>=0&&Math.abs(i-b)<=1&&lineOf[i]===lineOf[b]?1:0;frame(FT!==null?FT:base*PER+REST)}}
+function untell(){if(howHTML){how.style.minHeight='';how.innerHTML='';how.appendChild(howHTML);howHTML=null;shown=-1}}
+function tell(i){if(!howHTML){how.style.minHeight=how.offsetHeight+'px';howHTML=document.createDocumentFragment();while(how.firstChild)howHTML.appendChild(how.firstChild)}
+ var t=now(),k=Math.floor(t/PER),lt=t-k*PER;cyc=k;var d=DAYS[(k>0&&lt<pass(i)-LEAD?k-1:still?base:k)%DAYS.length],b=d.b,j=i*5,m=570+i*5,f=function(v){return (d.z+v/100).toFixed(2)};
+ how.innerHTML='<b>'+clock(m)+'</b> &nbsp;open '+f(b[j])+', high '+f(b[j+1])+', low '+f(b[j+2])+', close '+f(b[j+3])+', '+(b[j+4]/100).toFixed(2)+' million shares'}
+stage.addEventListener('pointermove',hit);stage.addEventListener('pointerdown',hit);
+stage.addEventListener('pointerleave',function(){if(hovT>=0){hovT=-1;untell();if(still){hov.fill(0);frame(base*PER+REST)}}});
+stage.addEventListener('pointercancel',function(){hovT=-1;untell()});
+})();
+</script>
+</body>
+</html>

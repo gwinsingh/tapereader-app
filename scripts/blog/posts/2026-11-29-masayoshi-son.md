@@ -10,7 +10,7 @@ vault: Studies/30 Investor Styles/20 Profiles/Masayoshi Son
 
 Masayoshi Son founded SoftBank in 1981 and still controls it, with 32.67% of the shares at 30 September 2026. He runs it as a holding company (a company whose main assets are stakes in other companies) that makes a few very large bets on whichever technology he believes comes next, and pays for them largely with borrowed money. One of those bets, a $20m round it led in Alibaba in 2000, became one of the most profitable venture investments known. Many of the others did not, and SoftBank's shares have lost more than half their value at least seven times since 2000. The one thing worth taking from him is a warning about arithmetic: a strategy that is concentrated, optimistic and financed with debt needs only one bad stretch to undo many good ones.
 
-The vocabulary of venture capital used here (fund, valuation, mark, multiple of money paid in) is explained in the [venture primer](/blog/venture-primer). Calls, strikes and premiums are explained in the [options primer](/blog/options-primer). How each profile is researched and graded is in the [method post](/blog/investor-styles-method).
+The vocabulary of venture capital used here (fund, valuation, mark, multiple of money paid in) is explained in the [venture primer](/research/venture-primer). Calls, strikes and premiums are explained in the [options primer](/research/options-primer). How each profile is researched and graded is in the [method post](/research/investor-styles-method).
 
 ## At a glance
 
@@ -79,7 +79,7 @@ Sources: the September 2026 financing terms are in SoftBank's finance briefing (
 
 The structural edge is the clearest and the least portable. A fund manager who loses 60% is closed by withdrawals. Son owns a third of the company and controls it, so a fall in the share price, however deep, does not take the assets away from him. Debt can. That is why the rest of this profile spends more time on the borrowing than on the picking.
 
-The comparison with [Warren Buffett](/blog/warren-buffett) is useful because the structure is similar and the use of it is opposite. Both run holding companies with permanent capital. Berkshire is financed mainly by insurance premiums and carries little debt at the parent. SoftBank is financed by bonds, bank loans and loans secured on its own holdings.
+The comparison with [Warren Buffett](/research/warren-buffett) is useful because the structure is similar and the use of it is opposite. Both run holding companies with permanent capital. Berkshire is financed mainly by insurance premiums and carries little debt at the parent. SoftBank is financed by bonds, bank loans and loans secured on its own holdings.
 
 ## The process
 
@@ -356,7 +356,7 @@ Vision Fund 1 stood at 1.27 times paid-in capital after fees, nine years after i
 }
 ```
 
-The general pattern of venture returns, in which a few holdings make most of the money, is covered in the [venture primer](/blog/venture-primer). Son's funds show it at a scale nobody else has tried, with one difference: the cheques were so large that the fund often was the market for its own companies.
+The general pattern of venture returns, in which a few holdings make most of the money, is covered in the [venture primer](/research/venture-primer). Son's funds show it at a scale nobody else has tried, with one difference: the cheques were so large that the fund often was the market for its own companies.
 
 ## Signature trades and episodes
 
@@ -425,7 +425,7 @@ Sources for the bars: Didi ([CNBC, 11 Mar 2022](https://www.cnbc.com/2022/03/11/
 
 In the summer of 2020, with cash coming in from the asset sales, SoftBank opened a unit called SB Northstar to trade listed shares. Son personally owns a third of it. On 4 September 2020 the Financial Times identified SoftBank as the "Nasdaq whale" whose option purchases had been moving the largest US technology shares ([CNBC, 4 Sep 2020](https://www.cnbc.com/2020/09/04/softbank-reportedly-the-nasdaq-whale-that-bought-billions-in-options.html)).
 
-A reader of the [options primer](/blog/options-primer) will recognise the pieces. SoftBank spent about $4bn on call options (the right to buy a share at a set price until a set date), most of them expiring within months. By the Wall Street Journal's account it also sold calls at higher strike prices, which makes each position a call spread: cheaper than a plain call, with the gain capped ([Fortune, 7 Sep 2020](https://fortune.com/2020/09/07/softbank-nasdaq-whale-unmasked-stock/)). The value of the shares those options controlled (the notional exposure) was reported at about $30bn by the Financial Times and about $50bn by the Wall Street Journal (not verified: neither page could be opened). Alongside, the unit bought $16.2bn of shares in one quarter, including $6.3bn of Amazon ([Bloomberg, 2 Dec 2020](https://finance.yahoo.com/news/softbank-winding-down-options-trading-033000810.html)).
+A reader of the [options primer](/research/options-primer) will recognise the pieces. SoftBank spent about $4bn on call options (the right to buy a share at a set price until a set date), most of them expiring within months. By the Wall Street Journal's account it also sold calls at higher strike prices, which makes each position a call spread: cheaper than a plain call, with the gain capped ([Fortune, 7 Sep 2020](https://fortune.com/2020/09/07/softbank-nasdaq-whale-unmasked-stock/)). The value of the shares those options controlled (the notional exposure) was reported at about $30bn by the Financial Times and about $50bn by the Wall Street Journal (not verified: neither page could be opened). Alongside, the unit bought $16.2bn of shares in one quarter, including $6.3bn of Amazon ([Bloomberg, 2 Dec 2020](https://finance.yahoo.com/news/softbank-winding-down-options-trading-033000810.html)).
 
 ```figure
 {
@@ -448,7 +448,7 @@ A reader of the [options primer](/blog/options-primer) will recognise the pieces
 
 Buying on that scale has a side effect. The dealers who sell the calls buy shares to protect themselves, and buy more as prices rise, which can push prices up further for a time (CNBC, above).
 
-The result was poor. A gain in the June quarter was almost exactly cancelled by a ¥292bn ($2.8bn) derivative loss in the September quarter, and SoftBank's market value fell by as much as $17bn when the trade became public. Son called it "a rounding error" beside the company's assets (Bloomberg, 2 Dec 2020, above). By that report SoftBank let the options expire instead of renewing them, and about 90% were due to run out by the end of December 2020. By September 2026 SB Northstar's cumulative loss was ¥703.4bn, about $4.5bn, and it held mainly short-dated bonds (financial report, above). The same instrument, bought by an individual on one stock, is the subject of [a separate note](/blog/nvda-options-500-to-1-million).
+The result was poor. A gain in the June quarter was almost exactly cancelled by a ¥292bn ($2.8bn) derivative loss in the September quarter, and SoftBank's market value fell by as much as $17bn when the trade became public. Son called it "a rounding error" beside the company's assets (Bloomberg, 2 Dec 2020, above). By that report SoftBank let the options expire instead of renewing them, and about 90% were due to run out by the end of December 2020. By September 2026 SB Northstar's cumulative loss was ¥703.4bn, about $4.5bn, and it held mainly short-dated bonds (financial report, above). The same instrument, bought by an individual on one stock, is the subject of [a separate note](/research/nvda-options-500-to-1-million).
 
 ### The AI pivot
 
@@ -482,7 +482,7 @@ The result was poor. A gain in the June quarter was almost exactly cancelled by 
 
 **The rest.** SoftBank bought the chip designer Ampere for $6.5bn in 2025 and the infrastructure manager DigitalBridge for $3.1bn in September 2026. Its $5.375bn purchase of ABB's robotics business, signed in October 2025, needs approval in the EU, the US and China ([SoftBank Group, 8 Oct 2025](https://group.softbank/en/news/press/20251008)). On 5 November 2026 ABB said SoftBank had told it that China's office for security reviews of foreign investment had prohibited the purchase of the robotics business in China, and that the two companies were still working on the transaction ([Robotics 24/7, quoting ABB's statement, 5 Nov 2026](https://www.robotics247.com/article/softbanks-proposed-5.4b-acquisition-of-abb-robotics-blocked-by-china)). No cancellation had been announced when this was written.
 
-One analyst, David Gibson of MST Financial, estimated in late 2025 that SoftBank had committed about $113bn against funding capacity of $58.5bn (Fortune, 11 Nov 2025, above). The September 2026 financing closed that gap with debt. [Michael Burry](/blog/michael-burry), profiled earlier in this series, took the opposite side of the same theme with put options on Nvidia in 2025 and 2026.
+One analyst, David Gibson of MST Financial, estimated in late 2025 that SoftBank had committed about $113bn against funding capacity of $58.5bn (Fortune, 11 Nov 2025, above). The September 2026 financing closed that gap with debt. [Michael Burry](/research/michael-burry), profiled earlier in this series, took the opposite side of the same theme with put options on Nvidia in 2025 and 2026.
 
 ## Criticism and mistakes
 
@@ -562,7 +562,7 @@ Succession has been tried and abandoned more than once. Nikesh Arora, president 
 ### Investing (years)
 
 - **Leverage changes what a fall means.** By its own count SoftBank's assets were worth several times its debts at the lows of 2020 and 2022 and in November 2026. The shares still fell by more than half each time. One reading is that the market was pricing the chance of forced sales. For investors who add to index funds on a schedule, the observation is that an unborrowed position needs no one's permission to wait.
-- **One winner can carry a career, and that is survivorship.** Alibaba turned $20m into tens of billions. The same method produced WeWork. A reader sees the career that survived; the many investors who sized by conviction and met their 2002 without an Alibaba are not profiled. The [note on luck](/blog/making-room-for-luck) covers the general point.
+- **One winner can carry a career, and that is survivorship.** Alibaba turned $20m into tens of billions. The same method produced WeWork. A reader sees the career that survived; the many investors who sized by conviction and met their 2002 without an Alibaba are not profiled. The [note on luck](/research/making-room-for-luck) covers the general point.
 - **A discount to stated value can persist for decades.** SoftBank has traded below its own count of its assets for most of its listed life. The figure is the company's opinion of itself, and the gap narrows mainly when it buys its own shares.
 
 ### Swing trading (days to weeks)
@@ -613,7 +613,7 @@ Nothing in his method is intraday. Two observations transfer.
 - **A cash-producing telecom business** underneath the bets.
 - **The moment.** A third of Alibaba for $20m was on offer once.
 
-The Alibaba result needed the moment and the patience. The survival of 2002, 2008, 2020 and 2022 needed the control and the funding. An individual has access to the patience only. Other large venture investors in this series, [Peter Thiel](/blog/peter-thiel) and [Marc Andreessen](/blog/marc-andreessen), work with smaller funds and without debt at the parent.
+The Alibaba result needed the moment and the patience. The survival of 2002, 2008, 2020 and 2022 needed the control and the funding. An individual has access to the patience only. Other large venture investors in this series, [Peter Thiel](/research/peter-thiel) and [Marc Andreessen](/research/marc-andreessen), work with smaller funds and without debt at the parent.
 
 ## What to learn first
 
@@ -621,8 +621,8 @@ The Alibaba result needed the moment and the patience. The survival of 2002, 200
 - **Loan-to-value and margin loans:** what happens to the borrower when the collateral falls.
 - **Prepaid forwards and collars:** raising cash on a holding without selling it.
 - **Preferred equity and coupon:** a layer paid first, which magnifies the result of the layer below.
-- **Fair value of private companies, and paid-in multiples:** see the [venture primer](/blog/venture-primer).
-- **Call options, strikes, expiry, call spreads and notional exposure:** see the [options primer](/blog/options-primer).
+- **Fair value of private companies, and paid-in multiples:** see the [venture primer](/research/venture-primer).
+- **Call options, strikes, expiry, call spreads and notional exposure:** see the [options primer](/research/options-primer).
 
 ## Sources
 

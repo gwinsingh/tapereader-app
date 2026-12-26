@@ -10,7 +10,7 @@ vault: Studies/30 Investor Styles/20 Profiles/Peter Thiel
 
 Peter Thiel is a co-founder of PayPal and Palantir, the first outside investor in Facebook, and the founding partner of Founders Fund, a venture capital firm (a firm that buys shares in young private companies). From 2002 to 2011 he also ran Clarium Capital, a global macro hedge fund (a private fund that bets with borrowed money on currencies, bonds, commodities and stock indexes). The venture record is among the best reported for any firm, and it rests on a handful of very large winners that he kept adding to. The macro record is the opposite case: assets rose from $10m to about $7bn, and investors who stayed then lost 65%. The thing worth taking is the pair. A few positions make the whole result, and a view that is right in the long run can still lose most of the money when the timing and the size are wrong.
 
-The vocabulary of venture capital (funds, fees, rounds, how returns are measured, the power law of outcomes) is explained in the [venture primer](/blog/venture-primer). Macro trading is explained in the [global macro primer](/blog/global-macro-primer). How each profile in the series is researched and graded is in the [method post](/blog/investor-styles-method).
+The vocabulary of venture capital (funds, fees, rounds, how returns are measured, the power law of outcomes) is explained in the [venture primer](/research/venture-primer). Macro trading is explained in the [global macro primer](/research/global-macro-primer). How each profile in the series is researched and graded is in the [method post](/research/investor-styles-method).
 
 ## At a glance
 
@@ -107,7 +107,7 @@ His book *Zero to One* (2014, with Blake Masters) sets out what he looks for ([b
 - **Monopoly against competition.** A company is worth owning if it can dominate a market, starting with a small one. Competition removes profit. He made the argument in a 2014 essay ([Wall Street Journal, 12 Sep 2014](https://www.wsj.com/articles/peter-thiel-competition-is-for-losers-1410535536)).
 - **Secrets.** A good investment starts from something true that few people believe. His standard interview question asks for exactly that: one true thing on which very few people agree with the person answering ([Conversations with Bill Kristol, taped 29 Jul 2014](https://conversationswithbillkristol.org/transcript/peter-thiel-transcript/)). The question carries a condition that is often dropped when he is quoted: the answer has to be true, not only unpopular. He told Kristol that most answers he hears are either a conventional view stated more strongly, or unusual but unimportant.
 - **Durability.** Most of a technology company's value lies far ahead. He says a 2001 model of PayPal put about 80% of its value in profits from 2011 onward (Kristol conversation, above).
-- **The power law** (a pattern in which a few results are far larger than all the rest together). In the 2012 Stanford class that became the book, he said that the best investment in Founders Fund's 2005 fund ended up worth about as much as all the rest together, and the second best about as much as the third and all below it ([class notes by Blake Masters, 2012, archived copy](https://web.archive.org/web/20191117041355/https://blakemasters.com/post/21869934240/peter-thiels-cs183-startup-class-7-notes-essay)). The book names the two as Facebook and Palantir (book not re-opened for this profile; not verified). His conclusion is to invest only where the stake could come to be worth more than the whole fund. The general numbers behind this pattern are in the [venture primer](/blog/venture-primer).
+- **The power law** (a pattern in which a few results are far larger than all the rest together). In the 2012 Stanford class that became the book, he said that the best investment in Founders Fund's 2005 fund ended up worth about as much as all the rest together, and the second best about as much as the third and all below it ([class notes by Blake Masters, 2012, archived copy](https://web.archive.org/web/20191117041355/https://blakemasters.com/post/21869934240/peter-thiels-cs183-startup-class-7-notes-essay)). The book names the two as Facebook and Palantir (book not re-opened for this profile; not verified). His conclusion is to invest only where the stake could come to be worth more than the whole fund. The general numbers behind this pattern are in the [venture primer](/research/venture-primer).
 
 ### Timing the entry
 
@@ -198,7 +198,7 @@ He is also listed as an early backer of LinkedIn, Yelp, Quora, Stripe and DeepMi
 
 Sizes from The Generalist (above), TechCrunch (2020 and 2022, above), Axios (above), CNBC (above) and [Bloomberg, 1 May 2026](https://news.bgov.com/artificial-intelligence/thiels-founders-fund-raises-6-billion-in-its-largest-ever-haul).
 
-The multiples for 2007, 2010 and 2011 come from one publication, which says it studied the firm for more than a year. They were published on 12 June 2025 as gross multiples (value divided by money invested, before the firm's fees and profit share). The date of measurement is not given, and such figures normally include holdings not yet sold. An older comparison uses a different measure: the 2011 fund had turned each dollar committed into $4.60, against an industry average of $2.11, and the 2010 fund into $3.80, as the Wall Street Journal reported (TechCrunch, 19 Feb 2020, above). An investor quoted without name in 2014 put the funds in the top quarter or top tenth of their years (Fortune 2014, above). Returns after fees for each fund have not been published. How such figures are built, and why gross and net differ, is in the [venture primer](/blog/venture-primer).
+The multiples for 2007, 2010 and 2011 come from one publication, which says it studied the firm for more than a year. They were published on 12 June 2025 as gross multiples (value divided by money invested, before the firm's fees and profit share). The date of measurement is not given, and such figures normally include holdings not yet sold. An older comparison uses a different measure: the 2011 fund had turned each dollar committed into $4.60, against an industry average of $2.11, and the 2010 fund into $3.80, as the Wall Street Journal reported (TechCrunch, 19 Feb 2020, above). An investor quoted without name in 2014 put the funds in the top quarter or top tenth of their years (Fortune 2014, above). Returns after fees for each fund have not been published. How such figures are built, and why gross and net differ, is in the [venture primer](/research/venture-primer).
 
 ```figure
 {
@@ -227,7 +227,7 @@ The misses are documented mostly by the partners themselves. Thiel wrote in a pu
 
 The style is still working. The largest events for the firm's investors all fall in the last six years: the Palantir and Airbnb listings of 2020, the crypto sale of 2022 and the SpaceX flotation of 2026.
 
-[Marc Andreessen](/blog/marc-andreessen), whose firm is the usual comparison, built a different kind of organisation: a large firm with specialist staff who serve founders. Founders Fund has stayed small and concentrated.
+[Marc Andreessen](/research/marc-andreessen), whose firm is the usual comparison, built a different kind of organisation: a large firm with specialist staff who serve founders. Founders Fund has stayed small and concentrated.
 
 ### Clarium Capital
 
@@ -431,7 +431,7 @@ Three facts put the sale in proportion. The position was $85m in a fortune of ab
 }
 ```
 
-Readers of the [Michael Burry profile](/blog/michael-burry) will recognise the pattern: a filing shows a small part of a book, weeks late, and the story built on it is larger than the position.
+Readers of the [Michael Burry profile](/research/michael-burry) will recognise the pattern: a filing shows a small part of a book, weeks late, and the story built on it is larger than the position.
 
 ## Criticism and mistakes
 
@@ -566,7 +566,7 @@ Nothing in his method is intraday, and little transfers. Two points do.
 - **The retirement account.** Founder shares at a tenth of a cent are available only to founders, the contribution limit still applies, and proposals to cap very large accounts return to Congress regularly.
 - **Locked capital and scale.** A fund that investors cannot leave for ten years, and the means to write a $1bn cheque into one company.
 - **Information.** Board seats and decades of acquaintance with the founders.
-- **Angel investing by an individual** looks different: small stakes, no later rounds, and most outcomes at zero. The base rates are in the [venture primer](/blog/venture-primer).
+- **Angel investing by an individual** looks different: small stakes, no later rounds, and most outcomes at zero. The base rates are in the [venture primer](/research/venture-primer).
 
 The ideas about concentration, adding on proof and the cost of early selling do not depend on any of these.
 
@@ -580,7 +580,7 @@ The ideas about concentration, adding on proof and the cost of early selling do 
 - **Form 4 and Form 13F:** what insiders and funds must report, and what the forms leave out.
 - **A preset trading plan:** a schedule of sales fixed in advance, used by insiders.
 
-These are covered in the [venture primer](/blog/venture-primer) and the [global macro primer](/blog/global-macro-primer).
+These are covered in the [venture primer](/research/venture-primer) and the [global macro primer](/research/global-macro-primer).
 
 ## Sources
 

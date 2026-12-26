@@ -8,7 +8,7 @@ short: Trading styles primer
 vault: Studies/35 Trader Styles/10 Primers/Trading Styles — Primer
 ---
 
-A trading method is a short list of rules: what to look for on a chart, where to buy, where to sell if wrong, how much to buy, and when to take the gain. This primer explains those rules from zero, with real charts and worked numbers. It is the background for ten trading reviews: [Jesse Livermore](/blog/jesse-livermore), [William O'Neil](/blog/william-oneil), [Mark Minervini](/blog/mark-minervini), [Paul Tudor Jones](/blog/paul-tudor-jones), [Linda Raschke](/blog/linda-raschke), [Steve Cohen](/blog/steve-cohen), [George Soros](/blog/george-soros), [Ed Thorp](/blog/ed-thorp), [Mark Spitznagel](/blog/mark-spitznagel) and [Karen Bruton](/blog/karen-bruton). The one thing worth taking: the entry matters less than three numbers, which are how often a method wins, how large the average win is against the average loss, and how much is risked each time.
+A trading method is a short list of rules: what to look for on a chart, where to buy, where to sell if wrong, how much to buy, and when to take the gain. This primer explains those rules from zero, with real charts and worked numbers. It is the background for ten trading reviews: [Jesse Livermore](/research/jesse-livermore), [William O'Neil](/research/william-oneil), [Mark Minervini](/research/mark-minervini), [Paul Tudor Jones](/research/paul-tudor-jones), [Linda Raschke](/research/linda-raschke), [Steve Cohen](/research/steve-cohen), [George Soros](/research/george-soros), [Ed Thorp](/research/ed-thorp), [Mark Spitznagel](/research/mark-spitznagel) and [Karen Bruton](/research/karen-bruton). The one thing worth taking: the entry matters less than three numbers, which are how often a method wins, how large the average win is against the average loss, and how much is risked each time.
 
 Every chart below is an example chosen for this primer. None is a recommendation, and none is a trade by any trader in the series. The examples were picked after the fact to show a term clearly, and three of them were picked because the rule failed. This is a study, not advice.
 
@@ -87,7 +87,7 @@ Two more things are read on a breakout day:
   "note": "The lower panel is relative strength: the share divided by the index. It fell and recovered inside the base, and made a new high the day after the breakout." }
 ```
 
-The base was 22.0% deep from its top at $502.66 to its low at $392.30, and the breakout day closed at $522.53 on 1.6 times average volume (Yahoo Finance daily bars). Bases and the pivot are the core of the [William O'Neil](/blog/william-oneil) and [Mark Minervini](/blog/mark-minervini) profiles.
+The base was 22.0% deep from its top at $502.66 to its low at $392.30, and the breakout day closed at $522.53 on 1.6 times average volume (Yahoo Finance daily bars). Bases and the pivot are the core of the [William O'Neil](/research/william-oneil) and [Mark Minervini](/research/mark-minervini) profiles.
 
 ### A pullback
 
@@ -148,7 +148,7 @@ A **gap** is an open far from the previous close, with no trading in between. Co
 
 ### The stop and R
 
-A **stop** (stop-loss order) is an order to sell if the price falls to a set level. It is placed where the reason for the trade would be wrong: under the low of the breakout day, under the dip, under the opening range. Some traders use a fixed percent under the entry instead; the [William O'Neil](/blog/william-oneil) profile covers the best-known one.
+A **stop** (stop-loss order) is an order to sell if the price falls to a set level. It is placed where the reason for the trade would be wrong: under the low of the breakout day, under the dip, under the opening range. Some traders use a fixed percent under the entry instead; the [William O'Neil](/research/william-oneil) profile covers the best-known one.
 
 > [!define] R, the unit of the whole series
 > - **R** is the amount lost if the stop is hit: entry price minus stop price, times the number of shares. It is fixed before the trade.
@@ -305,7 +305,7 @@ A trailing stop never sells the high. The slower the line, the more is given bac
 
 ### The market filter
 
-Most shares move with the market. A **market filter** is a rule that switches a method to smaller size, or off, when the index itself is weak. The best known is the 200-day average: hold when the S&P 500 closes above it, step aside when it closes below. The rule is older than any trader in this series and has no single author. Among them it is tied most often to [Paul Tudor Jones](/blog/paul-tudor-jones), and his profile takes up the source.
+Most shares move with the market. A **market filter** is a rule that switches a method to smaller size, or off, when the index itself is weak. The best known is the 200-day average: hold when the S&P 500 closes above it, step aside when it closes below. The rule is older than any trader in this series and has no single author. Among them it is tied most often to [Paul Tudor Jones](/research/paul-tudor-jones), and his profile takes up the source.
 
 Where it helped: the bear market of 2007 to 2009.
 
@@ -356,11 +356,11 @@ So the filter is insurance, not a source of return. It loses a little, often. It
 
 ### Long, short and options
 
-To be **long** is to own a share and gain when it rises. To **sell short** is to borrow a share, sell it, and buy it back later, gaining when it falls. The loss on a long is capped at the price paid. The loss on a short has no cap, borrowed shares carry a fee, and the long-run drift of the market is up. Short setups are often the long setups turned upside down. The [hedge fund primer](/blog/hedge-fund-equity-primer) covers the mechanics.
+To be **long** is to own a share and gain when it rises. To **sell short** is to borrow a share, sell it, and buy it back later, gaining when it falls. The loss on a long is capped at the price paid. The loss on a short has no cap, borrowed shares carry a fee, and the long-run drift of the market is up. Short setups are often the long setups turned upside down. The [hedge fund primer](/research/hedge-fund-equity-primer) covers the mechanics.
 
-An **option** is a contract that gives the right to buy (a call) or sell (a put) at a fixed price until a fixed date. The buyer pays a price called the premium and can lose no more than that. The seller collects the premium and carries the risk. The [options primer](/blog/options-primer) explains pricing, and one [worked case](/blog/nvda-options-500-to-1-million) shows the leverage.
+An **option** is a contract that gives the right to buy (a call) or sell (a put) at a fixed price until a fixed date. The buyer pays a price called the premium and can lose no more than that. The seller collects the premium and carries the risk. The [options primer](/research/options-primer) explains pricing, and one [worked case](/research/nvda-options-500-to-1-million) shows the leverage.
 
-Two profiles are about options from opposite sides. [Karen Bruton](/blog/karen-bruton) sold them and collected premium month after month. [Mark Spitznagel](/blog/mark-spitznagel) buys far-out puts as crash insurance and pays premium month after month. Part 3 has the evidence on both.
+Two profiles are about options from opposite sides. [Karen Bruton](/research/karen-bruton) sold them and collected premium month after month. [Mark Spitznagel](/research/mark-spitznagel) buys far-out puts as crash insurance and pays premium month after month. Part 3 has the evidence on both.
 
 ## Part 2: The arithmetic every profile uses
 
@@ -440,7 +440,7 @@ A method that wins 45% of the time at 2R earns 0.35R per trade before costs. Wit
 
 ### How much to risk: the Kelly fraction
 
-John Kelly showed in 1956 that a bettor with a known edge makes capital grow fastest by staking a fixed fraction of it each time ([Kelly, 1956](https://www.princeton.edu/~wbialek/rome/refs/kelly_56.pdf)). For a trade with win rate *w* and payoff *b* the fraction is *w* − (1 − *w*) ÷ *b*. At a 50% win rate and a 2-to-1 payoff that is 25% of capital at risk per trade. Ten straight losses at that size would cost 94% of the account (calculated here). The formula assumes the edge is known exactly; a trader only has an estimate, and betting more than the true Kelly fraction lowers growth and raises the chance of ruin. Practitioners therefore risk a small part of it. The 0.5% to 1% of the earlier sections is far below the Kelly fraction of the examples here, which is 16% for the breakout trader who wins 40% of the time at 2.5-to-1. Only for a very thin edge do the two come close: at a 34% win rate and a 2-to-1 payoff the Kelly fraction is 1% (calculated here). The [Ed Thorp](/blog/ed-thorp) profile owns the detail.
+John Kelly showed in 1956 that a bettor with a known edge makes capital grow fastest by staking a fixed fraction of it each time ([Kelly, 1956](https://www.princeton.edu/~wbialek/rome/refs/kelly_56.pdf)). For a trade with win rate *w* and payoff *b* the fraction is *w* − (1 − *w*) ÷ *b*. At a 50% win rate and a 2-to-1 payoff that is 25% of capital at risk per trade. Ten straight losses at that size would cost 94% of the account (calculated here). The formula assumes the edge is known exactly; a trader only has an estimate, and betting more than the true Kelly fraction lowers growth and raises the chance of ruin. Practitioners therefore risk a small part of it. The 0.5% to 1% of the earlier sections is far below the Kelly fraction of the examples here, which is 16% for the breakout trader who wins 40% of the time at 2.5-to-1. Only for a very thin edge do the two come close: at a 34% win rate and a 2-to-1 payoff the Kelly fraction is 1% (calculated here). The [Ed Thorp](/research/ed-thorp) profile owns the detail.
 
 > [!take] What to take from the arithmetic
 > - A method is three numbers: win rate, payoff ratio and risk per trade. The first two set the expectancy in R. The third sets the size of every drawdown.
@@ -524,11 +524,11 @@ The other half of the finding is that skill exists and persists: the top Taiwane
 
 Options have cost more than the moves that followed. From 1990 to 2018 the VIX index, the market's forecast of S&P 500 volatility built from option prices, averaged 19.3% while the volatility that then occurred averaged 15.1% ([Bondarenko for Cboe, 2019](https://www.cboe.com/insights/posts/white-paper-shows-volatility-risk-premium-facilitated-higher-risk-adjusted-returns-for-put-index)). Sellers are paid that gap for carrying crash risk. A market-neutral straddle (a call and a put bought together) on the S&P 500 lost its buyers about 3% a week on average ([Coval and Shumway, 2001](https://ideas.repec.org/a/bla/jfinan/v56y2001i3p983-1009.html)).
 
-An index that sells a one-month put on the S&P 500 every month, with cash set aside for the full obligation, rose 1,835% from mid-1986 to the end of 2018, about 9.5% a year, with volatility of 9.95% against 14.93% for the S&P 500 (same Cboe summary; yearly rate calculated here). The limit: that index uses no borrowed money, the study was published by the exchange, and the returns are lopsided, with rare large losses. A seller who uses leverage owns a different and more dangerous thing, which is the subject of the [Karen Bruton](/blog/karen-bruton) profile.
+An index that sells a one-month put on the S&P 500 every month, with cash set aside for the full obligation, rose 1,835% from mid-1986 to the end of 2018, about 9.5% a year, with volatility of 9.95% against 14.93% for the S&P 500 (same Cboe summary; yearly rate calculated here). The limit: that index uses no borrowed money, the study was published by the exchange, and the returns are lopsided, with rare large losses. A seller who uses leverage owns a different and more dangerous thing, which is the subject of the [Karen Bruton](/research/karen-bruton) profile.
 
 ### Tail hedging
 
-The mirror image costs money. Buying a one-month put 5% below the market every month from 1985 to March 2020 lost persistently. It gained in sharp falls and then spent the gains on the next, dearer puts. An index of specialist tail-hedge funds lost about 2% a year from 2008 and about 8% a year in the 2010s, and the authors note that its early years may be flattered because the index was created in 2015 ([Ilmanen, Thapar, Tummala and Villalon, 2021](https://www.aqr.com/-/media/AQR/Documents/Journal-Articles/Journal-of-Systematic-Investing-Vol-1-Issue-1--Tail-Risk-Hedging-AQR.pdf?sc_lang=en)). The authors work for AQR, which sells trend following as the alternative, and a mechanical monthly put is not how a specialist hedges. The [Mark Spitznagel](/blog/mark-spitznagel) profile takes up his reply.
+The mirror image costs money. Buying a one-month put 5% below the market every month from 1985 to March 2020 lost persistently. It gained in sharp falls and then spent the gains on the next, dearer puts. An index of specialist tail-hedge funds lost about 2% a year from 2008 and about 8% a year in the 2010s, and the authors note that its early years may be flattered because the index was created in 2015 ([Ilmanen, Thapar, Tummala and Villalon, 2021](https://www.aqr.com/-/media/AQR/Documents/Journal-Articles/Journal-of-Systematic-Investing-Vol-1-Issue-1--Tail-Risk-Hedging-AQR.pdf?sc_lang=en)). The authors work for AQR, which sells trend following as the alternative, and a mechanical monthly put is not how a specialist hedges. The [Mark Spitznagel](/research/mark-spitznagel) profile takes up his reply.
 
 ### Earnings drift and trading costs
 
@@ -590,7 +590,7 @@ Three habits appear in several of the profiles, though not in all of them, and e
 2. **Survivorship.** The traders who are interviewed are the ones who lasted. The Brazilian and Taiwanese studies count everyone who started.
 3. **Who sells what.** Courses, software, newsletters, funds and exchanges all publish research. The work may be sound; the selection of what gets published is not neutral.
 4. **Costs.** A result without commission, spread and slippage is not a result for anything faster than a swing trade. The cost is best restated in R.
-5. **Sample size.** At a 40% win rate, eight straight losses are normal. So are eight straight wins at 60%. Thirty trades show almost nothing; the [quant primer](/blog/quant-primer) has the arithmetic.
+5. **Sample size.** At a 40% win rate, eight straight losses are normal. So are eight straight wins at 60%. Thirty trades show almost nothing; the [quant primer](/research/quant-primer) has the arithmetic.
 6. **In sample against out of sample.** A rule fitted to the past always looks good on that past. The test is a period, a market or a trade log that the rule's author never saw.
 7. **The exit, not the entry.** Two traders with the same entries can have opposite results. The stop, the size and the exit rule say more about a method than the setup does.
 

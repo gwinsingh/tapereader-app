@@ -10,7 +10,7 @@ vault: Studies/30 Investor Styles/20 Profiles/Tim Draper
 
 Tim Draper is a third-generation venture capitalist (an investor in young private companies) who founded the firm that became Draper Fisher Jurvetson in 1985 and now runs Draper Associates. His style is to write small cheques very early, to back founders and technologies that governments resist, and to hold for decades. No return has ever been published for any of his funds, so the record is a set of individual stakes, some documented in company filings and some only claimed. The one thing worth taking from him is a pair: a single purchase of bitcoin that he says he has kept through falls of 72%, 83% and 77%, and a public price target that has missed four deadlines without being changed.
 
-The vocabulary (funds and their investors, funding rounds, the power law, how venture returns are measured) is explained in the [venture capital primer](/blog/venture-primer). How each profile is researched and graded is in the [method post](/blog/investor-styles-method).
+The vocabulary (funds and their investors, funding rounds, the power law, how venture returns are measured) is explained in the [venture capital primer](/research/venture-primer). How each profile is researched and graded is in the [method post](/research/investor-styles-method).
 
 ## At a glance
 
@@ -367,11 +367,11 @@ Nothing in his method is intraday. One point transfers: his losses were survivab
 - **The name and the platform.** A family name in venture capital since 1959, a school, a network and a channel.
 - **The ability to lose $19m.**
 
-For other ways of running the same business, see the profiles of [Peter Thiel](/blog/peter-thiel), [Marc Andreessen](/blog/marc-andreessen) and [Masayoshi Son](/blog/masayoshi-son).
+For other ways of running the same business, see the profiles of [Peter Thiel](/research/peter-thiel), [Marc Andreessen](/research/marc-andreessen) and [Masayoshi Son](/research/masayoshi-son).
 
 ## What to learn first
 
-- **Venture funds, funding rounds and the power law:** all in the [venture capital primer](/blog/venture-primer).
+- **Venture funds, funding rounds and the power law:** all in the [venture capital primer](/research/venture-primer).
 - **Listing prospectus:** where holders of 5% or more are named.
 - **Custody:** the difference between owning a coin and owning a claim on an exchange.
 

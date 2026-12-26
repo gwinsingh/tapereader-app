@@ -9,7 +9,7 @@ summary: Quantitative investing turns a small tested edge into a return by repea
 vault: Studies/30 Investor Styles/10 Primers/Quant and Multi-Strategy — Primer
 ---
 
-Quantitative investing means writing trading rules down, testing them on past prices and letting computers apply them to thousands of small bets. Multi-strategy firms run many such books side by side, with borrowed money, under one central risk desk that cuts any team that loses a few percent. [Jim Simons](/blog/jim-simons) of Renaissance Technologies and [Ken Griffin](/blog/ken-griffin) of Citadel, both profiled in this series, built the two best-known firms of this kind. The one thing worth taking from the style: a small edge is worth something only when it is repeated many times and measured honestly, and both the counting and the measuring can be done with a spreadsheet.
+Quantitative investing means writing trading rules down, testing them on past prices and letting computers apply them to thousands of small bets. Multi-strategy firms run many such books side by side, with borrowed money, under one central risk desk that cuts any team that loses a few percent. [Jim Simons](/research/jim-simons) of Renaissance Technologies and [Ken Griffin](/research/ken-griffin) of Citadel, both profiled in this series, built the two best-known firms of this kind. The one thing worth taking from the style: a small edge is worth something only when it is repeated many times and measured honestly, and both the counting and the measuring can be done with a spreadsheet.
 
 This primer is the background for those two profiles. It is a study, not advice.
 
@@ -17,7 +17,7 @@ This primer is the background for those two profiles. It is a study, not advice.
 
 A quantitative investor (a "quant") follows three steps. A rule is written down exactly. The rule is tested on past data. A computer then applies it to every case that fits, without a person deciding trade by trade.
 
-The earlier primers covered discretionary styles (a person makes each decision). A value investor studies one business for weeks and may own twenty shares for years (see the [value investing primer](/blog/value-investing-primer)). A macro trader backs a view on interest rates or a currency with a few large positions (see the [global macro primer](/blog/global-macro-primer)). A quant holds no strong view on any single position. The view is on the rule, and the rule is expected to be right only slightly more often than it is wrong.
+The earlier primers covered discretionary styles (a person makes each decision). A value investor studies one business for weeks and may own twenty shares for years (see the [value investing primer](/research/value-investing-primer)). A macro trader backs a view on interest rates or a currency with a few large positions (see the [global macro primer](/research/global-macro-primer)). A quant holds no strong view on any single position. The view is on the rule, and the rule is expected to be right only slightly more often than it is wrong.
 
 ```figure
 {
@@ -463,7 +463,7 @@ A multi-strategy firm, also called a pod shop, divides its money among many smal
 **Tight loss limits.** The best-known rules are those reported for Millennium. A manager who loses about 5% of the allocation has the capital cut, often by half. At about 7.5% the manager is usually out. The Wall Street Journal's reporting, as relayed by a trade publication, is that managers down more than 7.5% are almost certainly dismissed and that 15% to 20% of staff leave each year ([eFinancialCareers, 30 Sep 2024](https://www.efinancialcareers.com/news/millennium-hedge-fund-jobs)). Other accounts give 7.5% to 10% across firms, and Citadel is described as less mechanical.
 
 > [!warn] Reported, not published
-> No firm publishes these limits. The 5% step was not found in a primary report (not verified). Confidence: C on the scale in the [method post](/blog/investor-styles-method).
+> No firm publishes these limits. The 5% step was not found in a primary report (not verified). Confidence: C on the scale in the [method post](/research/investor-styles-method).
 
 The arithmetic of the cut: a manager with $1,000 million who loses 5% is down $50 million. With capital halved to $500 million, earning it back takes a 10% gain. Bets shrink exactly when the manager is trading worst.
 
@@ -494,7 +494,7 @@ The real figure is lower. At multi-strategy funds that pass on all costs, invest
 | Point72 | about $46 billion (not verified) | early 2026 |
 | Balyasny | about $31 billion | Jan 2026 |
 
-Sources: a Bloomberg figure for [Millennium](https://en.wikipedia.org/wiki/Millennium_Management,_LLC) as cited by Wikipedia; Citadel's own regulatory brochure, which gives $65.0 billion at 31 December 2025 (linked in the [Ken Griffin profile](/blog/ken-griffin)); [Business Insider, Jan 2026](https://finance.yahoo.com/news/2025-returns-hedge-funds-rolling-234728986.html) for the rest. Press reports of Citadel's assets during 2026 run from $67 billion to $77 billion. Multi-strategy funds as a group were put at a record $428 billion by a Goldman Sachs report in 2026 (not verified at the source).
+Sources: a Bloomberg figure for [Millennium](https://en.wikipedia.org/wiki/Millennium_Management,_LLC) as cited by Wikipedia; Citadel's own regulatory brochure, which gives $65.0 billion at 31 December 2025 (linked in the [Ken Griffin profile](/research/ken-griffin)); [Business Insider, Jan 2026](https://finance.yahoo.com/news/2025-returns-hedge-funds-rolling-234728986.html) for the rest. Press reports of Citadel's assets during 2026 run from $67 billion to $77 billion. Multi-strategy funds as a group were put at a record $428 billion by a Goldman Sachs report in 2026 (not verified at the source).
 
 LCH Investments, a firm that invests in hedge funds, estimated that Citadel made $16 billion for its clients in 2022, the largest yearly gain by any hedge fund firm ([Fortune, 23 Jan 2023](https://fortune.com/2023/01/23/how-ken-griffins-citadel-beat-the-rest-of-the-hedge-fund-industry-and-soared-to-a-16-billion-return-in-2022/)).
 
@@ -598,7 +598,7 @@ Knight was a large US market maker. A fault in software installed in late July 2
 
 French's value factor lost 9.63% in 2018, 10.36% in 2019 and 46.94% in 2020. In March 2020 alone it lost 13.83% while the market fell 13.37%, so a hedged book of cheap shares lost as much as the market it was hedged against. The AQR Equity Market Neutral fund, which is open to the public, lost 11.7%, 11.3% and 19.6% in those three years, 37% in all ([fund returns](https://totalrealreturns.com/n/SPY,AQMIX,PQTIX,QMNIX,BTAL,DBMF); total calculated here).
 
-In 2020 Renaissance's main fund for outside investors lost about 19%, while Medallion, its fund for staff, is reported to have gained about 76% (sources in the [Jim Simons profile](/blog/jim-simons)). The lesson: a factor with a 90-year record can fail for longer than most clients will wait. The AQR fund then returned 17% to 27% a year from 2021 to 2025.
+In 2020 Renaissance's main fund for outside investors lost about 19%, while Medallion, its fund for staff, is reported to have gained about 76% (sources in the [Jim Simons profile](/research/jim-simons)). The lesson: a factor with a 90-year record can fail for longer than most clients will wait. The AQR fund then returned 17% to 27% a year from 2021 to 2025.
 
 ### Summer 2025 and July 2026
 

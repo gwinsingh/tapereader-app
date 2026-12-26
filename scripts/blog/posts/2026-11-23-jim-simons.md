@@ -10,7 +10,7 @@ vault: Studies/30 Investor Styles/20 Profiles/Jim Simons
 
 Jim Simons (1938–2024) was a mathematician who founded Renaissance Technologies, a hedge fund firm (a private investment firm for wealthy and institutional clients) on Long Island, New York. Its Medallion fund is reported to have made about 66% a year before fees and 39% after fees from 1988 to 2018, with one losing year. It did so with a computer model that was right only slightly more often than wrong, applied to millions of small, short trades, with borrowed money and very low trading costs. The one thing worth taking from him is that arithmetic: a small tested edge, many independent repetitions, and costs counted as carefully as signals. Most of the rest cannot be copied, and the firm itself could not repeat it in the larger funds it sold to outside investors.
 
-The vocabulary for this profile (Sharpe ratio, statistical arbitrage, leverage, backtests, overfitting, market making) is explained in the [quantitative investing primer](/blog/quant-primer). Each term is still defined briefly here the first time it appears.
+The vocabulary for this profile (Sharpe ratio, statistical arbitrage, leverage, backtests, overfitting, market making) is explained in the [quantitative investing primer](/research/quant-primer). Each term is still defined briefly here the first time it appears.
 
 ## At a glance
 
@@ -361,7 +361,7 @@ The firm told the Labor Department that capacity limits (the amount a strategy c
 }
 ```
 
-The contrast with [Peter Lynch](/blog/peter-lynch) holds only because the fund refused to grow. The dollar size of the stock book seems hardly to have changed when capital doubled in 2010: over $60bn of positions on about $5bn in 2002, by the biography's account (Acquired, above), and 4 to 5 times $10bn in 2011. That reading is an inference from two sources, not a statement by the firm.
+The contrast with [Peter Lynch](/research/peter-lynch) holds only because the fund refused to grow. The dollar size of the stock book seems hardly to have changed when capital doubled in 2010: over $60bn of positions on about $5bn in 2002, by the biography's account (Acquired, above), and 4 to 5 times $10bn in 2011. That reading is an inference from two sources, not a statement by the firm.
 
 ### The compounding caveat
 
@@ -667,7 +667,7 @@ Medallion is closer to day trading than any other name in this series: short hol
 - **The tax treatment.** Ended by the banks in 2010–12, challenged by the tax authority, and paid back in 2021.
 - **The right to stay small.** A fund owned by its staff can refuse money and pay out profits. A fund that lives on fees from outsiders cannot.
 
-The next profile in this group, [Ken Griffin](/blog/ken-griffin), covers a quantitative firm built the other way, on outside money. The method behind the series is in the [method post](/blog/investor-styles-method).
+The next profile in this group, [Ken Griffin](/research/ken-griffin), covers a quantitative firm built the other way, on outside money. The method behind the series is in the [method post](/research/investor-styles-method).
 
 ## What to learn first
 

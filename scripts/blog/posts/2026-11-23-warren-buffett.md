@@ -2,7 +2,7 @@
 title: "Warren Buffett (1930–2026): patience, float and a record that changed after 1998"
 date: 2026-11-23
 updated: 2026-12-02
-image: /blog/img/og-warren-buffett.png
+image: /research/img/og-warren-buffett.png
 short: Warren Buffett
 order: 6
 tags: [research, profile, investor-styles, value-investing]
@@ -20,7 +20,7 @@ vault: Studies/30 Investor Styles/20 Profiles/Warren Buffett
 
 Warren Buffett was a value investor (someone who buys a business, or shares in one, for less than his estimate of what it is worth). He ran the Buffett Partnership from 1956 to 1969 and led Berkshire Hathaway from 1965. He handed the chief executive's job to Greg Abel at the end of 2025 and the chairman's seat to his son Howard in September 2026, at 96. His method was to buy a few durable businesses at sensible prices, hold them for decades, and pay for them with money that cost almost nothing: retained profits and the premiums that insurance customers pay in advance. The record is the best documented of any investor: 19.7% a year for 61 years against 10.5% for the S&P 500 index. The part worth taking is behaviour: long stretches of doing nothing, holding through falls of half the share price, and admitting errors in writing. The structure cannot be taken, and the lead over the index was built before 1999.
 
-The background for this profile (financial statements, valuation, margin of safety, compounding) is in the [value investing primer](/blog/value-investing-primer).
+The background for this profile (financial statements, valuation, margin of safety, compounding) is in the [value investing primer](/research/value-investing-primer).
 
 ## At a glance
 
@@ -217,11 +217,11 @@ Positions were large from the start, and he added when the price fell.
 
 Sources: 2014 letter; [1994 letter](https://www.berkshirehathaway.com/letters/1994.html); 1989 letter; [2023 annual report](https://www.berkshirehathaway.com/2023ar/2023ar.pdf). From November 1965 the partnership's rules allowed up to 40% in one security when the facts were near certain.
 
-He added to losers, provided the business was intact. The Washington Post, bought for $10.6m in 1973, was worth $8m at the end of 1974 and he kept it ([1985 letter](https://www.berkshirehathaway.com/letters/1985.html)). He bought Wells Fargo in 1990 in a chaotic market for bank shares ([1990 letter](https://www.berkshirehathaway.com/letters/1990.html)). After buying IBM he wrote that he hoped the price would languish (2011 letter). This is the opposite of [Stan Druckenmiller](/blog/stan-druckenmiller), who adds only after the price confirms the idea.
+He added to losers, provided the business was intact. The Washington Post, bought for $10.6m in 1973, was worth $8m at the end of 1974 and he kept it ([1985 letter](https://www.berkshirehathaway.com/letters/1985.html)). He bought Wells Fargo in 1990 in a chaotic market for bank shares ([1990 letter](https://www.berkshirehathaway.com/letters/1990.html)). After buying IBM he wrote that he hoped the price would languish (2011 letter). This is the opposite of [Stan Druckenmiller](/research/stan-druckenmiller), who adds only after the price confirms the idea.
 
 ### Managing and exiting
 
-There are no stops and no hedges. For the best businesses "our favorite holding period is forever" ([1988 letter](https://www.berkshirehathaway.com/letters/1988.html)). The same letter borrows a phrase from [Peter Lynch](/blog/peter-lynch) for the opposite habit: selling winners and keeping losers is like cutting the flowers and watering the weeds.
+There are no stops and no hedges. For the best businesses "our favorite holding period is forever" ([1988 letter](https://www.berkshirehathaway.com/letters/1988.html)). The same letter borrows a phrase from [Peter Lynch](/research/peter-lynch) for the opposite habit: selling winners and keeping losers is like cutting the flowers and watering the weeds.
 
 The record of sales is longer than the saying suggests.
 
@@ -573,7 +573,7 @@ He lived in the same house from 1958 and worked in the same building for 64 year
 
 His review habit was the annual letter, where he named his errors and their cost. He counted the words "mistake" or "error" 16 times in his letters for 2019 to 2023 (2024 letter), and in 1989 he listed the mistakes of his first 25 years. No private journal is documented. Munger was for 60 years the partner who corrected him.
 
-Compared with [Ray Dalio](/blog/ray-dalio), who wrote his rules into computer programs and spread risk across many unrelated bets, Buffett kept the rules few and the bets concentrated.
+Compared with [Ray Dalio](/research/ray-dalio), who wrote his rules into computer programs and spread risk across many unrelated bets, Buffett kept the rules few and the bets concentrated.
 
 ## What carries over
 

@@ -16,6 +16,8 @@ node scripts/blog/serve.js                         # look at it: http://localhos
 | `data/market.json` | S&P 500 and Brent daily closes, S&P 500 monthly candles, SpaceX closes (Yahoo Finance, to 24 December 2026) |
 | `data/map.json` | Land outlines (Natural Earth 1:110m, public domain) and the earthquakes of magnitude 7 or more (USGS) |
 | `build.js`, `assets/` | The page, its styles and its script. No libraries |
+| `FACTS.md` | Doubts, corrections, numbers that will move, rejected sources, rights. Read it before changing or reusing a fact |
+| `tools/` | Print the page's text, test the links |
 
 ## Publishing
 

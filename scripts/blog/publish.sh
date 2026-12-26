@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
 # Blog: copy the generator, the posts and the built pages into the deployment worktree (branch blog, which tracks
 # origin/main) and show what changed. It does NOT commit or push; do that by hand after looking at the diff:
-#   node scripts/blog/build.js && bash scripts/blog/publish.sh
-#   cd ~/tapereader-worktrees/blog && git add -A scripts/blog web/public/blog web/lib/blog-latest.json \
+#   node scripts/blog/build.js && node scripts/home/build.js && bash scripts/blog/publish.sh
+#   cd ~/tapereader-worktrees/blog && git add -A scripts/blog scripts/home web/public/research web/public/home web/lib/blog-latest.json \
 #     && git commit -m "Blog: <what changed>" && git push origin blog:main
 # The main checkout stays on its own branch; nothing there is staged, stashed or switched.
 set -euo pipefail
@@ -36,8 +36,12 @@ for f in "$WT"/scripts/blog/research/trader-styles/*.facts.md "$WT"/scripts/blog
   ls "$WT"/scripts/blog/posts/*-"$slug".md >/dev/null 2>&1 || rm -f "$f"
 done
 # built pages and the file the home page reads
-rm -rf "$WT/web/public/blog"; cp -r "$SRC/web/public/blog" "$WT/web/public/blog"
+rm -rf "$WT/web/public/research"; cp -r "$SRC/web/public/research" "$WT/web/public/research"
 cp "$SRC/web/lib/blog-latest.json" "$WT/web/lib/blog-latest.json"
+# the home page: six views of one front door (scripts/home), built after the posts because it shows their number
+rm -rf "$WT/scripts/home" "$WT/web/public/home"; mkdir -p "$WT/scripts/home"
+( cd "$SRC/scripts/home" && tar cf - --exclude=preview --exclude=shots --exclude='*.md' . ) | ( cd "$WT/scripts/home" && tar xf - )
+cp -r "$SRC/web/public/home" "$WT/web/public/home"
 # studies that are linked from the blog and live outside it (copied only when asked: bash publish.sh --studies)
 if [ "${1:-}" = "--studies" ]; then
   mkdir -p "$WT/web/public/studies"
@@ -46,4 +50,4 @@ if [ "${1:-}" = "--studies" ]; then
   rm -rf "$WT/web/public/studies/year-2026" "$WT/scripts/yearreview"; cp -r "$SRC/web/public/studies/year-2026" "$WT/web/public/studies/year-2026"; cp -r "$SRC/scripts/yearreview" "$WT/scripts/yearreview"
 fi
 git -C "$WT" status --short | sed -n '1,30p'
-echo "files changed: $(git -C "$WT" status --short | wc -l) | blog size: $(du -sh "$WT/web/public/blog" | cut -f1)"
+echo "files changed: $(git -C "$WT" status --short | wc -l) | blog size: $(du -sh "$WT/web/public/research" | cut -f1)"

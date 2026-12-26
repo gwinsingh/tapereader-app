@@ -62,7 +62,7 @@ const scores = [
   ["6 Oscars", "One Battle After Another took Best Picture and the first award ever given for casting."],
 ].map((s) => `<li><b>${s[0]}</b><p>${esc(s[1])}</p></li>`).join("");
 const bye = [["Catherine O'Hara", 71, "30 January", "Home Alone, Schitt's Creek"], ["James Van Der Beek", 48, "11 February", "Dawson's Creek"], ["Jesse Jackson", 84, "17 February", "Civil rights leader"], ["Chuck Norris", 86, "19 March", "Walker, Texas Ranger"], ["Oliver Tree", 32, "14 June", "Life Goes On"], ["Dolly Parton", 80, "25 August", "Jolene, I Will Always Love You"], ["Patrick Stewart", 86, "28 October", "Star Trek, X-Men"], ["Warren Buffett", 96, "1 December", "Berkshire Hathaway"]]
-  .map((p) => `<li><b>${p[0] === "Warren Buffett" ? link("/blog/warren-buffett", p[0]) : esc(p[0])}</b><span>${esc(p[3])}</span><time>${p[2]}, aged ${p[1]}</time></li>`).join("");
+  .map((p) => `<li><b>${p[0] === "Warren Buffett" ? link("/research/warren-buffett", p[0]) : esc(p[0])}</b><span>${esc(p[3])}</span><time>${p[2]}, aged ${p[1]}</time></li>`).join("");
 const good = [
   ["He fell 71 times and finished anyway.", "Dale Sanders, 91, known on the trail as Grey Beard, took back his record as the oldest person to complete the Appalachian Trail.", "PBS News", "https://www.pbs.org/newshour/nation/at-91-dale-grey-beard-sanders-reclaims-record-as-oldest-hiker-to-complete-the-appalachian-trail"],
   ["The screams on the Upper West Side were owls.", "A barn owl family was living in a rooftop water tower near Central Park, the first nest of the species documented in Manhattan in modern history.", "PBS News", "https://www.pbs.org/newshour/nation/a-rare-family-of-barn-owls-moved-into-manhattans-upper-west-side-captivating-new-yorkers"],
@@ -76,16 +76,16 @@ const quakeTable = table(["Date", "Magnitude", "Place"], map.quakes.map((q) => [
 const deep = [["The Moon, on average", 238855, "a"], ["Artemis II", 252756, "b"], ["Roman Space Telescope", 930000, "c"]];
 
 const more = [
-  ["/blog/warren-buffett", "Warren Buffett died this month. What did his record really show?", "Where 61 years of returns came from, and what an ordinary investor can take from them."],
+  ["/research/warren-buffett", "Warren Buffett died this month. What did his record really show?", "Where 61 years of returns came from, and what an ordinary investor can take from them."],
   ["/studies/market-drops", "Anatomy of a drop", "How market drops unfold and end, from 1950 to this November."],
-  ["/blog/nvda-options-500-to-1-million", "$2,600 to $1 million in ten trading days, and what it risked", "A Reddit account's run in Nvidia options, rebuilt trade by trade."],
+  ["/research/nvda-options-500-to-1-million", "$2,600 to $1 million in ten trading days, and what it risked", "A Reddit account's run in Nvidia options, rebuilt trade by trade."],
 ].map((m) => `<li><a href="${single ? SITE : ""}${m[0]}"><b>${esc(m[1])}</b><span>${esc(m[2])}</span></a></li>`).join("");
 
 const title = "2026, seen from a distance";
 const desc = "The whole year in one minute, and how the biggest stories turned out.";
 const data = JSON.stringify({ days: market.days, spcx: market.spcx, map }).replace(/</g, "\\u003c");
 const band = (file, line, credit, tall, pos) => `<figure class="band${tall ? " tall" : ""}" style="background-image:url('${img(file)}')${pos ? ";background-position:" + pos : ""}"><figcaption><p>${line}</p><small>${credit}</small></figcaption></figure>`;
-const card = SITE + "/blog/img/og-year-2026.png";
+const card = SITE + "/research/img/og-year-2026.png";
 const headSite = `<link rel="canonical" href="${SITE}${PATHN}">
 <meta property="og:title" content="${title}">
 <meta property="og:description" content="${esc(desc)}">
@@ -97,11 +97,11 @@ const headSite = `<link rel="canonical" href="${SITE}${PATHN}">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="${card}">
-<link rel="icon" href="/blog/assets/icon.svg" type="image/svg+xml">
-<link rel="apple-touch-icon" href="/blog/assets/icon-180.png">
+<link rel="icon" href="/research/assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/research/assets/icon-180.png">
 <script>(function(){try{var t=localStorage.getItem("blog-theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)}catch(e){}})()</script>
 <link rel="stylesheet" href="${PATHN}/style.css?v=${hash}">`;
-const home = (single ? SITE : "") + "/blog";
+const home = (single ? SITE : "") + "/research";
 
 // American dates in the text: "6 April 2026" is written "April 6, 2026", "3–9 Jul" becomes "Jul 3–9"
 const MN = "January|February|March|April|May|June|July|August|September|October|November|December|Jan|Feb|Mar|Apr|Jun|Jul|Aug|Sep|Oct|Nov|Dec";

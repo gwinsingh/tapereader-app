@@ -10,7 +10,7 @@ vault: Studies/30 Investor Styles/20 Profiles/Marc Andreessen
 
 Marc Andreessen co-wrote the first popular web browser at 21, co-founded Netscape at 22, and since 2009 has run the venture capital firm (a firm that buys stakes in young private companies with money from outside investors) Andreessen Horowitz, known as a16z, with Ben Horowitz. The style is to own stakes in hundreds of technology companies, accept that most will return little, and make sure the firm holds the few that grow a thousandfold. The firm managed $106bn at the end of 2025 by its regulatory filing. Its returns are not published: what is known comes from leaked investor documents, one pension fund and figures the firm gave to a writer with disclosed ties to it. The one thing worth taking from him is the arithmetic: when a few outcomes decide the result, the costly error is to miss or cut a winner, and the price paid for it matters far less.
 
-The vocabulary used here (fund structure, fees, carried interest, multiples, the power law of outcomes) is explained in the [venture primer](/blog/venture-primer). How each profile in the series is researched and graded is in the [method post](/blog/investor-styles-method).
+The vocabulary used here (fund structure, fees, carried interest, multiples, the power law of outcomes) is explained in the [venture primer](/research/venture-primer). How each profile in the series is researched and graded is in the [method post](/research/investor-styles-method).
 
 ## At a glance
 
@@ -167,7 +167,7 @@ Crypto has its own line of funds: $350m in 2018, $515m in 2020, $2.2bn in 2021 a
 
 The thesis is the founder and the size of the prize. He looks for unusual strength and tolerates flaws: "We look for courage, and we look for genius" (Stanford GSB, above). Within a year of opening, Horowitz wrote that the firm prefers companies whose founder stays on as chief executive, against the common practice of bringing in a hired manager once a product has found its market. His reason: founders are better at finding the next product, hired managers at getting the most from the current one ([a16z, 28 Apr 2010](https://a16z.com/why-we-prefer-founding-ceos/)).
 
-Behind this sits the arithmetic he repeats in almost every talk. Of the roughly 200 startups that top firms fund each year, "about 15 of those will generate 95% of all the economic returns" ([a16z, 21 Jul 2014](https://a16z.com/12-things-i-learned-from-marc-andreessen/)). The figures are his own telling from 2014. The New Yorker traced the fifteen to his friend Andy Rachleff, a former venture investor, who had counted about fifteen technology companies a year that reach $100m of revenue and credited them with 98% of the market value of the companies that go public (New Yorker, above). He adds that even the best firms write off about half of their deals. The measured evidence for this pattern is in the [venture primer](/blog/venture-primer), which rests on studies of actual outcomes and does not use these round numbers.
+Behind this sits the arithmetic he repeats in almost every talk. Of the roughly 200 startups that top firms fund each year, "about 15 of those will generate 95% of all the economic returns" ([a16z, 21 Jul 2014](https://a16z.com/12-things-i-learned-from-marc-andreessen/)). The figures are his own telling from 2014. The New Yorker traced the fifteen to his friend Andy Rachleff, a former venture investor, who had counted about fifteen technology companies a year that reach $100m of revenue and credited them with 98% of the market value of the companies that go public (New Yorker, above). He adds that even the best firms write off about half of their deals. The measured evidence for this pattern is in the [venture primer](/research/venture-primer), which rests on studies of actual outcomes and does not use these round numbers.
 
 Two consequences follow. A deal that everyone already likes cannot pay much, because the price reflects the agreement. And the mistake that costs most is the winner left out, not the loser put in.
 
@@ -278,7 +278,7 @@ Concentration is the risk that remains. One company, Databricks, is about 23% of
 
 In September 2016 the Wall Street Journal published figures from investor documents. To the end of 2015 the first fund (2009, $300m) stood at 2.6 times invested capital, the second (2010, $650m) at 2.3 times and the third (2012, $1.5bn) at 1.7 times. The first ranked in the top 5% of funds of its year, the third in the top quarter, the second only in the top half. Most of the value was still on paper: about $1.2bn in cash had been returned by all three ([WSJ, 1 Sep 2016, repost](https://www.thelowdownblog.com/2016/09/andreesen-horowitzs-returns-trail-those.html); [Fortune, 2 Sep 2016](https://fortune.com/2016/09/02/diving-into-the-andreessen-horowitz-disclosure-debate/)).
 
-The Journal's point was the comparison. The firm's public standing was that of the best in the business, and the best had done far better. One of the rivals was Founders Fund, the firm of [Peter Thiel](/blog/peter-thiel).
+The Journal's point was the comparison. The firm's public standing was that of the best in the business, and the best had done far better. One of the rivals was Founders Fund, the firm of [Peter Thiel](/research/peter-thiel).
 
 ```figure
 {
@@ -456,7 +456,7 @@ The arithmetic can be laid out as an illustration. Take the $7.2bn raised in 202
 }
 ```
 
-This is the same force that [Warren Buffett](/blog/warren-buffett) describes at Berkshire Hathaway: size lowers the percentage return that is possible. The firm's answer is that the largest companies have grown faster than the funds. Whether that holds will show only in cash over the next ten years.
+This is the same force that [Warren Buffett](/research/warren-buffett) describes at Berkshire Hathaway: size lowers the percentage return that is possible. The firm's answer is that the largest companies have grown faster than the funds. Whether that holds will show only in cash over the next ten years.
 
 **"The crypto funds were raised and spent at the top."** The Journal's 2022 report and the filings above support the timing. Chris Dixon, who leads the crypto funds, has replied that finance was always part of the thesis, not a retreat from it (Fortune, 4 Mar 2026, above). The fifth crypto fund is half the size of the fourth.
 
@@ -544,7 +544,7 @@ Almost nothing in his method is intraday, and the difference is one of kind. A v
 
 ## What cannot be copied
 
-- **Access.** Founders choose their investors. An individual cannot buy into the first round of the next Databricks at any price. What angel investing by individuals looks like in practice is covered in the [venture primer](/blog/venture-primer).
+- **Access.** Founders choose their investors. An individual cannot buy into the first round of the next Databricks at any price. What angel investing by individuals looks like in practice is covered in the [venture primer](/research/venture-primer).
 - **The right to add.** Early investors are usually allowed to keep buying in later rounds. That is where the firm's largest positions came from.
 - **The platform.** 650 non-investment staff, a media arm and a political budget.
 - **Locked capital.** Investors who cannot withdraw for ten years, which let the firm sit through 2022.
@@ -561,7 +561,7 @@ The 2012 result depended on the first two. The arithmetic of outliers did not.
 - **Rounds:** seed, Series A, growth; dilution (a stake shrinks as new shares are issued).
 - **The power law:** a few outcomes supply most of the total.
 
-These are covered in the [venture primer](/blog/venture-primer).
+These are covered in the [venture primer](/research/venture-primer).
 
 ## Sources
 

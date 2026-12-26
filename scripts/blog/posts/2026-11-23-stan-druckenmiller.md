@@ -10,7 +10,7 @@ vault: Studies/30 Investor Styles/20 Profiles/Stan Druckenmiller
 
 Stan Druckenmiller is a global macro trader (someone who bets on whole markets: interest rates, currencies, stock indexes) who ran Duquesne Capital, a hedge fund (a private fund that can bet on falls as well as rises and use borrowed money), from 1981 to 2010 and George Soros's Quantum Fund from 1989 to 2000. He now invests only his own money through a family office (a private firm that manages one family's wealth). His method is to read central bank policy first, picture the world 18 months ahead, use price charts for timing, and put a very large share of capital into the few ideas he trusts most. The one thing worth taking from him is the sizing habit: start small, add only when price agrees, press hard only when already ahead, and get out quickly when the reason is gone. The record behind the legend is strong but thinner in public evidence than most retellings admit.
 
-The background for this profile (bonds, interest rates, currencies, leverage, how a macro fund is built) is in the [global macro primer](/blog/global-macro-primer).
+The background for this profile (bonds, interest rates, currencies, leverage, how a macro fund is built) is in the [global macro primer](/research/global-macro-primer).
 
 ## At a glance
 
@@ -80,7 +80,7 @@ The returns came mainly from behaviour and analysis, helped by structure and by 
 
 He names the behavioural part himself. In 2026 he said his advantage was "trigger pulling", not intelligence ([Morgan Stanley, 27 Feb 2026, transcript copy](https://sozai.app/transcript/hard-lessons-stan-druckenmiller-invest-then-investig-transcript/)). The era point is also his: he said in 2018 that near-zero interest rates had turned bonds and currencies, the source of most of his earlier profits, into weak profit centres ([notes on the Real Vision interview, Sept 2018](https://hedgefundalpha.com/strategies/my-notes-on-the-druckenmiller-real-vision-interview/)).
 
-The contrast with [Ray Dalio](/blog/ray-dalio) is direct. Dalio spread risk over many unrelated bets run by written rules. Druckenmiller put most of his risk into a few positions and relied on judgement.
+The contrast with [Ray Dalio](/research/ray-dalio) is direct. Dalio spread risk over many unrelated bets run by written rules. Druckenmiller put most of his risk into a few positions and relied on judgement.
 
 ## The process
 

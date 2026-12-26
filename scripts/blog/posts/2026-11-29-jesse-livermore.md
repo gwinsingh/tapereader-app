@@ -9,7 +9,7 @@ vault: Studies/35 Trader Styles/20 Profiles/Jesse Livermore
 
 Jesse Livermore (1877 to 1940) was an American speculator who traded his own money in stocks, cotton and grain for about 48 years and filed for bankruptcy in 1915 and again in 1934. His method in one line: wait for a price where a move should begin, take a small first position there, add only while every earlier piece shows a profit, never add to a loser, and hold the whole position until the market itself gives a warning. The sums attached to his name (a million dollars in a day in 1907, a hundred million in 1929) come from a novelised memoir, press talk and later biographies. None has a statement or an audit behind it, and for the largest the papers of the time point the other way. The one thing worth taking is the structure of the bet: a small test first, and the large position only after the market has agreed.
 
-The vocabulary used here (R, stop, pyramiding, pivot, trailing stop, expectancy) is explained in the [trading styles primer](/blog/trading-styles-primer), which also holds the general evidence on momentum, trend following and stops. How a record is graded from A to D is in the [method post](/blog/investor-styles-method).
+The vocabulary used here (R, stop, pyramiding, pivot, trailing stop, expectancy) is explained in the [trading styles primer](/research/trading-styles-primer), which also holds the general evidence on momentum, trend following and stops. How a record is graded from A to D is in the [method post](/research/investor-styles-method).
 
 ## At a glance
 
@@ -212,7 +212,7 @@ A contemporary gives the practice. Richard Wyckoff, a market publisher who knew 
 
 **The nearest testable version** (an interpretation): buy at the first close three points, or about 3%, through the level; stop three points under the level; close the trade if it shows no profit after three sessions.
 
-**One position size worked out.** On the Apple chart the first lot is bought at $103.92, the close of 7 May 2007, with the stop at $97. The risk is $6.92 a share, 6.7% of the price. With $1,000 set as the sum that may be lost, the lot is 1,000 ÷ 6.92 = 144 shares, costing $14,964 (Yahoo Finance daily bars; calculated here). The size follows from the stop, as in the [primer](/blog/trading-styles-primer). Livermore states the principle and never a percentage.
+**One position size worked out.** On the Apple chart the first lot is bought at $103.92, the close of 7 May 2007, with the stop at $97. The risk is $6.92 a share, 6.7% of the price. With $1,000 set as the sum that may be lost, the lot is 1,000 ÷ 6.92 = 144 shares, costing $14,964 (Yahoo Finance daily bars; calculated here). The size follows from the stop, as in the [primer](/research/trading-styles-primer). Livermore states the principle and never a percentage.
 
 ## Adding, reducing and getting out
 
@@ -346,7 +346,7 @@ A method with a payoff of 33 to 1 breaks even with one win in 34 (calculated her
 
 Calculated here. Livermore traded on margin with no stated limit of this kind, and was wiped out at least four times.
 
-**Costs.** In the bucket shop costs took a quarter of each stake. On the exchange his cost was market impact: an order for 20,000 bales moved a quiet cotton market 15 points, and each of three sales of 200,000 bushels of rye moved that market about three cents (1940 book, ch. VI and VII). A small account today pays far less: on the illustrative cost assumption of the [primer](/blog/trading-styles-primer), about 0.9% of R on a swing trade in a $100 share with a stop 5% away.
+**Costs.** In the bucket shop costs took a quarter of each stake. On the exchange his cost was market impact: an order for 20,000 bales moved a quiet cotton market 15 points, and each of three sales of 200,000 bushels of rye moved that market about three cents (1940 book, ch. VI and VII). A small account today pays far less: on the illustrative cost assumption of the [primer](/research/trading-styles-primer), about 0.9% of R on a swing trade in a $100 share with a stop 5% away.
 
 **Capacity and decay.** He wrote in 1940 that the large speculator of the old kind had little chance left: markets were too narrow to move 5,000 or 10,000 shares without loss, grain positions were limited to two million bushels, and the rules on short selling ruled out a large short position (ch. III and VII).
 
@@ -481,7 +481,7 @@ Part of his income did not come from the method. He ran pools (groups that trade
 
 The method has parts, and they have different standing.
 
-**Trading with the trend and buying strength: M1 as a direction.** Published studies find that shares which have risen keep outperforming for some months, and that nearness to the 52-week high carries much of that effect. On the Dow from 1897 to 1986, a sample that covers his whole career, simple moving-average and range-break rules were followed by better returns after buy signals than after sell signals, before costs; a later study found that the best of those rules earned no reliable extra return in the ten years after the sample. The numbers, sources and limits are in the [primer](/blog/trading-styles-primer), which grades the momentum and 52-week-high results M1 and the index rules as M1 evidence that there is no reliable extra return. The limit that matters here: these are portfolios of many shares, mostly before costs. They do not test a pivotal point.
+**Trading with the trend and buying strength: M1 as a direction.** Published studies find that shares which have risen keep outperforming for some months, and that nearness to the 52-week high carries much of that effect. On the Dow from 1897 to 1986, a sample that covers his whole career, simple moving-average and range-break rules were followed by better returns after buy signals than after sell signals, before costs; a later study found that the best of those rules earned no reliable extra return in the ten years after the sample. The numbers, sources and limits are in the [primer](/research/trading-styles-primer), which grades the momentum and 52-week-high results M1 and the index rules as M1 evidence that there is no reliable extra return. The limit that matters here: these are portfolios of many shares, mostly before costs. They do not test a pivotal point.
 
 **Leaders of leading groups: M1 as a direction.** A study of US shares found that much of the momentum of single stocks comes from their industries, and that buying the industries that had risen most stayed profitable after the usual controls ([Moskowitz and Grinblatt, *Journal of Finance*, 1999](https://ideas.repec.org/a/bla/jfinan/v54y1999i4p1249-1290.html)). The limit is the same: monthly long-short portfolios, not two hand-picked leaders.
 
@@ -521,7 +521,7 @@ The method has parts, and they have different standing.
 
 **The largest criticism is the record itself.** A trader who is ruined four times had no working limit on total risk. The rules cover one trade. Nothing in either book limits the whole account, the use of margin, or a string of probes.
 
-Two modern traders are linked to him by documents. Two former portfolio managers of William O'Neil's firm write that much of [O'Neil's](/blog/william-oneil) method derives from Livermore's rules, and that O'Neil's pivot point is a narrower form of the pivotal point (Morales and Kacher, above). [Paul Tudor Jones](/blog/paul-tudor-jones) wrote the foreword to the 2009 annotated edition of Reminiscences (Wiley listing, above).
+Two modern traders are linked to him by documents. Two former portfolio managers of William O'Neil's firm write that much of [O'Neil's](/research/william-oneil) method derives from Livermore's rules, and that O'Neil's pivot point is a narrower form of the pivotal point (Morales and Kacher, above). [Paul Tudor Jones](/research/paul-tudor-jones) wrote the foreword to the 2009 annotated edition of Reminiscences (Wiley listing, above).
 
 ## Routine, review and mind
 
@@ -594,8 +594,8 @@ Two modern traders are linked to him by documents. Two former portfolio managers
 1. *How to Trade in Stocks* (1940), chapters V to VII: the pivotal point, the cotton blunder and the wheat trade. Short, and his own.
 2. *Reminiscences of a Stock Operator* (1923), chapters 5, 7, 10 and 12: sitting, building a position, the line of least resistance and the cotton loss. Read as a journalist's novel, not as a ledger.
 3. Wyckoff, *How I Trade and Invest in Stocks and Bonds* (1922), chapter VIII: his rules as a contemporary outsider recorded them.
-4. The evidence part of the [trading styles primer](/blog/trading-styles-primer), then the papers on the 52-week high and on industry momentum.
-5. The profiles of [William O'Neil](/blog/william-oneil) and [Mark Minervini](/blog/mark-minervini), who turned the same ideas into rules with numbers.
+4. The evidence part of the [trading styles primer](/research/trading-styles-primer), then the papers on the 52-week high and on industry momentum.
+5. The profiles of [William O'Neil](/research/william-oneil) and [Mark Minervini](/research/mark-minervini), who turned the same ideas into rules with numbers.
 6. A test: program the Market Key in percent for two leaders of one modern group and compare its signals with a 200-day average.
 
 ## Sources
@@ -622,7 +622,7 @@ Two modern traders are linked to him by documents. Two former portfolio managers
 
 **Research and data**
 
-- [Moskowitz and Grinblatt, *Journal of Finance* 54(4), 1999](https://ideas.repec.org/a/bla/jfinan/v54y1999i4p1249-1290.html); [Odean, *Journal of Finance* 53(5), 1998](https://doi.org/10.1111/0022-1082.00072); the other studies are cited in the [trading styles primer](/blog/trading-styles-primer).
+- [Moskowitz and Grinblatt, *Journal of Finance* 54(4), 1999](https://ideas.repec.org/a/bla/jfinan/v54y1999i4p1249-1290.html); [Odean, *Journal of Finance* 53(5), 1998](https://doi.org/10.1111/0022-1082.00072); the other studies are cited in the [trading styles primer](/research/trading-styles-primer).
 - Prices: Yahoo Finance daily bars for the S&P 500 (closing prices only before 1962; a 90-share composite before March 1957, per a [Reuters timeline of 2013](https://www.foxbusiness.com/markets/timeline-key-dates-and-milestones-in-the-sp-500s-history)) and for Apple, as traded at the time.
 
 Not opened: the biographies by Sarnoff (1967), Smitten (2001) and Rubython (2014), the New York Times archive, and Wyckoff's interviews of 1921 to 1922. Claims resting on them alone are marked or omitted.

@@ -10,7 +10,7 @@ vault: Studies/30 Investor Styles/20 Profiles/Alexis Ohanian
 
 Alexis Ohanian co-founded the website Reddit in 2005, sold it sixteen months later, and since 2011 has been a venture capitalist (an investor in young private companies): first at Initialized Capital, and from 2020 at his own firm, Seven Seven Six. His method is to write the first cheque at the seed stage (the first outside money a company takes), for founders who are building a community in a field other investors ignore. The best outcomes tied to his name came from entries that were early and cheap. The worst came from the same kind of idea bought at a high price. The one thing worth taking: a category can be right and the purchase can still lose, because the result depends on the price paid.
 
-The vocabulary used here (seed rounds, fund commitments, fees, marks, multiples, the power law) is explained in the [venture capital primer](/blog/venture-primer). How each profile is researched and graded is in the [method post](/blog/investor-styles-method).
+The vocabulary used here (seed rounds, fund commitments, fees, marks, multiples, the power law) is explained in the [venture capital primer](/research/venture-primer). How each profile is researched and graded is in the [method post](/research/investor-styles-method).
 
 ## At a glance
 
@@ -163,7 +163,7 @@ The first fund made three seed investments in the crypto exchange Coinbase: $50,
 }
 ```
 
-The multiple is the firm's own figure. Fortune wrote that the first fund paid its investors "a nearly 60x return" and that Tan gave the number on his YouTube channel ([Fortune, 31 Aug 2022](https://fortune.com/2022/08/31/early-stage-vc-firm-initialized-capital-loses-last-co-founder-as-y-combinator-gets-a-new-ceo/)). It is not audited in public, though Forbes's count at the first-day price (seed cheques worth more than 80 times the fund, before fees) makes it plausible. No number has been reported for the four larger funds. Why one cheque can carry a whole fund is explained under the power law in the [primer](/blog/venture-primer). The same pattern runs through the profiles of [Peter Thiel](/blog/peter-thiel) and [Marc Andreessen](/blog/marc-andreessen).
+The multiple is the firm's own figure. Fortune wrote that the first fund paid its investors "a nearly 60x return" and that Tan gave the number on his YouTube channel ([Fortune, 31 Aug 2022](https://fortune.com/2022/08/31/early-stage-vc-firm-initialized-capital-loses-last-co-founder-as-y-combinator-gets-a-new-ceo/)). It is not audited in public, though Forbes's count at the first-day price (seed cheques worth more than 80 times the fund, before fees) makes it plausible. No number has been reported for the four larger funds. Why one cheque can carry a whole fund is explained under the power law in the [primer](/research/venture-primer). The same pattern runs through the profiles of [Peter Thiel](/research/peter-thiel) and [Marc Andreessen](/research/marc-andreessen).
 
 Ohanian gave up his managing role in June 2020 to invest even earlier than the seed stage (Fortune, 15 Jul 2021, above).
 
@@ -344,7 +344,7 @@ Nothing in his method is intraday. One point transfers honestly: where a few tra
 
 An individual does not see seed rounds of Y Combinator companies, cannot lead a round, and cannot buy 10% of a football club. His name opens doors: a broadcaster said its relationship with him was a factor in carrying Athlos (Front Office Sports, 25 Sep 2024, above). The fund structure let him hold illiquid stakes for a decade with other people's money. What an individual can copy is narrower: keep part of a winner, and separate the idea from its price.
 
-Before reading further in this group: seed round, commitment, management fee and carried interest, mark, dilution, multiple against yearly rate, and the power law. All are in the [venture capital primer](/blog/venture-primer).
+Before reading further in this group: seed round, commitment, management fee and carried interest, mark, dilution, multiple against yearly rate, and the power law. All are in the [venture capital primer](/research/venture-primer).
 
 ## Sources
 

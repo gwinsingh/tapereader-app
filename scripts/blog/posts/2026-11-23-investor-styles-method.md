@@ -148,7 +148,7 @@ The fraud cases and several of the personalities will rank at the bottom by cons
 
 ## Order of publication
 
-The series is published one style group at a time, and each group starts with its primer. Global macro comes first: the primer, then Stan Druckenmiller, then Ray Dalio. The [series page](/blog/series/investor-styles) shows the map of all 30 names and what has been published.
+The series is published one style group at a time, and each group starts with its primer. Global macro comes first: the primer, then Stan Druckenmiller, then Ray Dalio. The [series page](/research/series/investor-styles) shows the map of all 30 names and what has been published.
 
 <!-- /planned -->
 

@@ -10,7 +10,7 @@ vault: Studies/30 Investor Styles/20 Profiles/Ashton Kutcher
 
 Ashton Kutcher is an American actor who has put money into young technology companies since about 2009. He did it first with his own and friends' money through A-Grade Investments, and from 2015 with outside money through Sound Ventures, which he left as a partner in July 2026. The style is venture capital (buying stakes in private start-ups, most of which return little while a few pay for the rest). His published record is one mostly paper figure from 2016 and a set of regulatory filings. Both show that a handful of companies made nearly all the gain, and that he was in them because founders wanted him there. The one thing worth taking is the question to ask of any famous investor: whether the edge is analysis, which others can repeat, or access, which they cannot.
 
-The vocabulary used here is explained in the [venture primer](/blog/venture-primer). How profiles are researched and graded is in the [method post](/blog/investor-styles-method).
+The vocabulary used here is explained in the [venture primer](/research/venture-primer). How profiles are researched and graded is in the [method post](/research/investor-styles-method).
 
 ## At a glance
 
@@ -49,7 +49,7 @@ Sources: the Forbes cover story of March 2016 ([Forbes, 23 Mar 2016](https://www
 
 ## How he got started
 
-Kutcher studied biochemical engineering at the University of Iowa before acting ([Milken Institute biography, 2024](https://milkeninstitute.org/events/global-conference-2024/speakers/ashton-kutcher)). His first technology ventures did not work out: a spell at an internet telephone company, Ooma, which he left in 2008, and a web show, Blah Girls ([CBS News](https://www.cbsnews.com/news/celebrity-tech-investors-ashton-kutcher/)), and he later called such failures "expensive educations" ([TechCrunch, 24 May 2011](https://techcrunch.com/2011/05/24/what-investor-ashton-kutcher-looks-for-in-tech-companies/)). In the same interview he named the people he had learned to listen to: the angel investor Ron Conway (an angel is an individual who backs companies at the very start), Paul Graham and [Marc Andreessen](/blog/marc-andreessen).
+Kutcher studied biochemical engineering at the University of Iowa before acting ([Milken Institute biography, 2024](https://milkeninstitute.org/events/global-conference-2024/speakers/ashton-kutcher)). His first technology ventures did not work out: a spell at an internet telephone company, Ooma, which he left in 2008, and a web show, Blah Girls ([CBS News](https://www.cbsnews.com/news/celebrity-tech-investors-ashton-kutcher/)), and he later called such failures "expensive educations" ([TechCrunch, 24 May 2011](https://techcrunch.com/2011/05/24/what-investor-ashton-kutcher-looks-for-in-tech-companies/)). In the same interview he named the people he had learned to listen to: the angel investor Ron Conway (an angel is an individual who backs companies at the very start), Paul Graham and [Marc Andreessen](/research/marc-andreessen).
 
 His digital director, a former TechCrunch employee, introduced him to Conway, and by his own account he spent nine-tenths of his time in those years listening (Forbes 2016, above). In 2009 Andreessen invited him into the investor group that bought control of Skype. He put in about $1m. Microsoft agreed to buy Skype for $8.5bn in May 2011 ([Microsoft, 10 May 2011](https://news.microsoft.com/2011/05/10/microsoft-to-acquire-skype/)). Forbes says his stake quadrupled; CBS News says the group made about three times its cost.
 
@@ -160,7 +160,7 @@ The named positions show where it came from.
 }
 ```
 
-This is the usual shape of venture returns. In one large data set, 6% of deals made about 60% of all the gains ([Benedict Evans on Horsley Bridge data, 2016](https://www.ben-evans.com/benedictevans/2016/4/28/winning-and-losing)). The [venture primer](/blog/venture-primer) has the base rates for whole funds and for angels; a multiple above eight would sit at the top of them if it were cash. Had all $30m gone in on the first day, it would equal about 42% a year for six years; the money went in gradually, so the rate on money at work was higher.
+This is the usual shape of venture returns. In one large data set, 6% of deals made about 60% of all the gains ([Benedict Evans on Horsley Bridge data, 2016](https://www.ben-evans.com/benedictevans/2016/4/28/winning-and-losing)). The [venture primer](/research/venture-primer) has the base rates for whole funds and for angels; a multiple above eight would sit at the top of them if it were cash. Had all $30m gone in on the first day, it would equal about 42% a year for six years; the money went in gradually, so the rate on money at work was higher.
 
 ### Since 2016
 
@@ -283,7 +283,7 @@ Stanford's Ilya Strebulaev wrote in July 2026 that Kutcher and his fund consiste
 ### Investing (years)
 
 - **An edge can be access.** His two best A-Grade stakes and the AI positions were allocations. That is the first thing to establish about any well-known investor.
-- **Being a user is a source of ideas, with limits.** He reads products as a user, as [Peter Lynch](/blog/peter-lynch) advised. But a user's judgement says nothing about price. Kutcher bought Uber at early private prices; a buyer at the 2019 listing bought the same product at a very different one.
+- **Being a user is a source of ideas, with limits.** He reads products as a user, as [Peter Lynch](/research/peter-lynch) advised. But a user's judgement says nothing about price. Kutcher bought Uber at early private prices; a buyer at the 2019 listing bought the same product at a very different one.
 - **Paper is not cash.** The $250m was mostly a mark. Ten years on, the cash result is unpublished and the fund reports $68m of gross assets.
 
 ### Swing trading (days to weeks)
@@ -331,7 +331,7 @@ Reading a product as a user can be copied. It made none of the record on its own
 - **Marks and multiples:** paper value against cash returned.
 - **Single-purpose vehicles and lock-ups.**
 
-All are in the [venture primer](/blog/venture-primer). [Peter Thiel](/blog/peter-thiel) and [Marc Andreessen](/blog/marc-andreessen) are professional versions of the style.
+All are in the [venture primer](/research/venture-primer). [Peter Thiel](/research/peter-thiel) and [Marc Andreessen](/research/marc-andreessen) are professional versions of the style.
 
 ## Sources
 

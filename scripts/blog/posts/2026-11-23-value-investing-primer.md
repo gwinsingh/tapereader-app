@@ -9,7 +9,7 @@ summary: Value investing means buying a share of a business for well below a car
 vault: Studies/30 Investor Styles/10 Primers/Value Investing — Primer
 ---
 
-Value investing is the style of buying shares as part-ownership of a business, at a price well below what the business is worth, and holding them for years. [Warren Buffett](/blog/warren-buffett) and [Peter Lynch](/blog/peter-lynch), both profiled in this series, built their records this way. The one thing worth taking from the style: over long periods a share returns what the business earns, and the price paid decides how much of that the buyer keeps. Everything needed to check both is free and public.
+Value investing is the style of buying shares as part-ownership of a business, at a price well below what the business is worth, and holding them for years. [Warren Buffett](/research/warren-buffett) and [Peter Lynch](/research/peter-lynch), both profiled in this series, built their records this way. The one thing worth taking from the style: over long periods a share returns what the business earns, and the price paid decides how much of that the buyer keeps. Everything needed to check both is free and public.
 
 This primer is the background for those two profiles. It is a study of a style, not advice.
 
@@ -17,7 +17,7 @@ This primer is the background for those two profiles. It is a study of a style, 
 
 A share is a piece of a business. The price of that piece and its value are different things. The value investor buys only when the price is well below the value.
 
-A trader working from price movement asks where the price is likely to go next. A macro trader asks whether a whole market is priced for the wrong economy (see the [global macro primer](/blog/global-macro-primer)). A value investor asks what one business will earn over the next ten years and what that is worth today.
+A trader working from price movement asks where the price is likely to go next. A macro trader asks whether a whole market is priced for the wrong economy (see the [global macro primer](/research/global-macro-primer)). A value investor asks what one business will earn over the next ten years and what that is worth today.
 
 ```figure
 {

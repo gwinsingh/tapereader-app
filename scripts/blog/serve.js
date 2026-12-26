@@ -1,6 +1,6 @@
 #!/usr/bin/env node
-// Local preview of the built blog (and the static studies next to it): http://localhost:4174/blog
-// Serves web/public the way the live site does: /blog → index.html, /blog/some-post → some-post.html.
+// Local preview of the built blog (and the static studies next to it): http://localhost:4174/
+// Serves web/public the way the live site does: / → the home page, /research/some-post → some-post.html.
 const http = require("http");
 const fs = require("fs");
 const path = require("path");
@@ -11,7 +11,7 @@ const TYPES = { ".html": "text/html; charset=utf-8", ".css": "text/css; charset=
 
 http.createServer((req, res) => {
   let p = decodeURIComponent(req.url.split("?")[0]);
-  if (p === "/") { res.writeHead(302, { Location: "/blog" }); return res.end(); }
+  if (p === "/") p = "/home/longtape";
   if (p.length > 1 && p.endsWith("/")) p = p.slice(0, -1);
   const candidates = [p, p + ".html", p + "/index.html"].map((c) => path.join(PUB, c));
   const file = candidates.find((f) => f.startsWith(PUB) && fs.existsSync(f) && fs.statSync(f).isFile());
@@ -19,4 +19,4 @@ http.createServer((req, res) => {
   res.writeHead(200, { "Content-Type": TYPES[path.extname(file)] || "application/octet-stream", "Cache-Control": "no-store" });
   fs.createReadStream(file).pipe(res);
 // bound to this laptop only: no firewall prompt, nothing exposed to the network
-}).listen(PORT, "127.0.0.1", () => console.log(`Blog preview: http://localhost:${PORT}/blog`));
+}).listen(PORT, "127.0.0.1", () => console.log(`Blog preview: http://localhost:${PORT}/`));

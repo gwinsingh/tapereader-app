@@ -9,7 +9,7 @@ summary: Global macro traders bet on whole economies with borrowed money, and th
 vault: Studies/30 Investor Styles/10 Primers/Global Macro — Primer
 ---
 
-Global macro is the style of investing that bets on whole economies instead of single companies. A macro trader forms a view on interest rates, currencies, stock markets and commodities, and backs it with borrowed money through futures and similar contracts. [Stan Druckenmiller](/blog/stan-druckenmiller) and [Ray Dalio](/blog/ray-dalio), both profiled in this series, built their records this way. The one thing worth taking from the style: its best practitioners read the central bank, credit and the market's trend to decide how much risk to carry, and those readings come from data that is free and public.
+Global macro is the style of investing that bets on whole economies instead of single companies. A macro trader forms a view on interest rates, currencies, stock markets and commodities, and backs it with borrowed money through futures and similar contracts. [Stan Druckenmiller](/research/stan-druckenmiller) and [Ray Dalio](/research/ray-dalio), both profiled in this series, built their records this way. The one thing worth taking from the style: its best practitioners read the central bank, credit and the market's trend to decide how much risk to carry, and those readings come from data that is free and public.
 
 This primer is the background for those two profiles. It is a study of a style, not advice.
 

@@ -9,7 +9,7 @@ vault: Studies/35 Trader Styles/20 Profiles/William O'Neil
 
 William O'Neil (1933 to 2023) was a Los Angeles stockbroker who studied the charts and accounts of past winning stocks, wrote down what they had in common, and sold the result for sixty years as a newspaper, chart books, institutional research and one very successful book. His method in one line: buy a fast-growing company as its share price breaks out of a base to a new high, in a rising market, and sell at once if it falls 7 to 8%. His own returns rest on his word, and the funds built on his rules have trailed the index. The thing worth taking is the design: every part of a trade has a number attached, so the whole method can be written down and tested.
 
-The vocabulary used here (base, pivot, breakout, relative strength, stop, R, expectancy) is explained in the [trading styles primer](/blog/trading-styles-primer), which also holds the general evidence on momentum and on stops.
+The vocabulary used here (base, pivot, breakout, relative strength, stop, R, expectancy) is explained in the [trading styles primer](/research/trading-styles-primer), which also holds the general evidence on momentum and on stops.
 
 ## At a glance
 
@@ -45,7 +45,7 @@ Grades follow the series: A to D for how well a record is verified; M1 to M4 for
 
 O'Neil was born in Oklahoma on 25 March 1933 and raised in Texas. He took a business degree at Southern Methodist University in 1955, served in the Air Force, and in 1958 became a stockbroker at Hayden, Stone & Co. in Los Angeles ([Bloomberg obituary, 30 May 2023](https://www.wealthmanagement.com/ria-news/william-j-o-neil-investor-s-business-daily-founder-dies-at-90)). He died on 28 May 2023, aged 90; the date follows from his newspaper's own obituary, which was republished on the first anniversary, 28 May 2024, and which also mentions the Air Force service ([Investor's Business Daily](https://www.investors.com/news/william-oneil-legendary-investor-and-founder-of-investors-business-daily-dies-at-90/)).
 
-He had no teacher in person. By the usual account he learned from books by Gerald Loeb, [Jesse Livermore](/blog/jesse-livermore) and Nicolas Darvas, and from charting what the best mutual fund of the day was buying; the account goes back to his interview with Jack Schwager ([Market Wizards, 1989](https://archive.org/details/marketwizardsint0000schw)) and was not checked at the page for this note (not verified).
+He had no teacher in person. By the usual account he learned from books by Gerald Loeb, [Jesse Livermore](/research/jesse-livermore) and Nicolas Darvas, and from charting what the best mutual fund of the day was buying; the account goes back to his interview with Jack Schwager ([Market Wizards, 1989](https://archive.org/details/marketwizardsint0000schw)) and was not checked at the page for this note (not verified).
 
 The formative failure came in 1961. By his own account his stock picks rose, he held on, they fell back, and more than a year's work ended about even. He then took a red pen and marked on charts every purchase and sale he had made. The finding was that he knew when to buy and had no rule for selling ([O'Neil, 1988](https://archive.org/details/howtomakemoneyin0000onei)). A journalist who interviewed him a few years later quotes him: "I was able to select stocks well ... but I didn't handle them well" ([Mayer, 1969](https://archive.org/details/newbreedonwallst00maye)). The sum lost is not on record.
 
@@ -445,7 +445,7 @@ His second fund, New USA, opened in 1992, drew $170m, gained 67% through 1996, a
 
 ## The evidence for the method itself
 
-- **Strength near new highs** has support in journal studies of momentum and of the 52-week high. The [primer](/blog/trading-styles-primer) holds the numbers. Those are portfolios of hundreds of shares, not bases and pivots.
+- **Strength near new highs** has support in journal studies of momentum and of the 52-week high. The [primer](/research/trading-styles-primer) holds the numbers. Those are portfolios of hundreds of shares, not bases and pivots.
 - **The newspaper's ratings.** One journal test found that the best rule built on the paper's stock rankings earned 1.81% a month above the market on S&P 500 shares. The shares chosen were more volatile than average, and the excess was lower in the second half of the sample ([Olson and others, 1998](https://doi.org/10.1111/j.1540-6288.1998.tb01375.x)).
 - **CAN SLIM as a screen.** The AAII screen and a 32-month paper test are in the primer. Both are screens without charts, stops or market timing. Grade M2.
 - **The patterns and the market rules.** No journal test of the cup with handle, the 7 to 8% stop as he applies it, the eight-week rule, or the distribution count was found. The follow-through day has one outside test, Hanna's, and it found a coin toss. These rules are precise enough to test. Grade M3.
@@ -476,7 +476,7 @@ His second fund, New USA, opened in 1992, drew $170m, gained 67% through 1996, a
 
 **Post-analysis.** The habit that began with the red pen in 1961 stayed. Each year he marked on a daily chart where every share had been bought and sold, sorted the good decisions from the bad, and wrote new rules from the errors (24 Essential Lessons, above). A 1969 profile shows the same practice inside the firm, where he says of the yearly post-mortem: "It helps us to avoid repeating mistakes" (Kaplan and Welles, above).
 
-**The model book.** Charts of past winners, annotated, kept as precedents. A new setup is compared with the old ones before money goes in. The best-known trader to build on this habit is [Mark Minervini](/blog/mark-minervini), whose profile covers his own tighter versions of the base, the volatility contraction pattern and the trend template.
+**The model book.** Charts of past winners, annotated, kept as precedents. A new setup is compared with the old ones before money goes in. The best-known trader to build on this habit is [Mark Minervini](/research/mark-minervini), whose profile covers his own tighter versions of the base, the volatility contraction pattern and the trend template.
 
 **Preparation against execution.** He describes no daily schedule. Inferred from the books: selection is done away from market hours, from weekly charts and earnings tables, and during the day only two things matter, a share crossing its pivot on volume and a holding reaching its stop.
 
@@ -544,7 +544,7 @@ His second fund, New USA, opened in 1992, drew $170m, gained 67% through 1996, a
 3. Morales and Kacher, *Trade Like an O'Neil Disciple* (2010): two former portfolio managers on how the rules were applied in-house, including in the bear market of 2001 and 2002.
 4. Olson, Nelson, Witt and Mossman (1998), the one journal test of the newspaper's ratings, and Hanna's 2008 series on follow-through days.
 5. A data set: daily bars of the Nasdaq Composite with volume. The distribution count and the follow-through rule can be coded in an afternoon, in each of their published versions.
-6. The [Peter Lynch](/blog/peter-lynch) profile, for a growth investor who used almost none of this: no charts, no stops, no market timing, and an audited fund record.
+6. The [Peter Lynch](/research/peter-lynch) profile, for a growth investor who used almost none of this: no charts, no stops, no market timing, and an audited fund record.
 
 ## Sources
 

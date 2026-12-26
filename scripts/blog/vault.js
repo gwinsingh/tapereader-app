@@ -28,12 +28,12 @@ function convert(p) {
   // callouts: the blog's own types → Obsidian's built-in ones
   md = md.replace(/^> \[!(\w+)\][ \t]*(.*)$/gm, (m, type, title) => `> [!${CALLOUT[type] || "note"}] ${title.trim() || DEFAULT_TITLE[type] || ""}`.trimEnd());
   // links: another post that is also in the vault becomes a wikilink; everything else on the site becomes a full address
-  md = md.replace(/\[([^\]]+)\]\((\/blog\/([a-z0-9-]+))(#[^)]*)?\)/g, (m, text, href, slug) => {
+  md = md.replace(/\[([^\]]+)\]\((\/research\/([a-z0-9-]+))(#[^)]*)?\)/g, (m, text, href, slug) => {
     const t = bySlug[slug];
     // a post that is not published yet (a planned part of a series) stays plain text, as on the site
     return t && t.vault ? `[[${noteName(t)}|${text}]]` : t ? `[${text}](${site.url}${href})` : text;
   });
-  md = md.replace(/\]\((\/(?:blog|studies)[^)]*)\)/g, (m, href) => `](${site.url}${href})`);
+  md = md.replace(/\]\((\/(?:research|studies)[^)]*)\)/g, (m, href) => `](${site.url}${href})`);
   const s = p.series && site.series[p.series];
   const tags = ["study"].concat(p.tags.filter((t) => t !== "study" && t !== "research"));
   const head = `---\ntags: [${tags.join(", ")}]\ndate: ${p.date}\nsource: ${site.url}${site.base}/${p.slug}\n---\n\n# ${p.title}\n\n> ${p.summary}\n\n`;

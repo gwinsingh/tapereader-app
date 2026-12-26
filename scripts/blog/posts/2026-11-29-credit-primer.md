@@ -11,7 +11,7 @@ vault: Studies/30 Investor Styles/10 Primers/Credit and Distressed Debt — Prim
 
 Credit is the business of lending to companies. A lender's gain is capped at the interest and the return of the loan, and the loss can be everything, so the craft lies in judging whether the money comes back and what is left if it does not. Distressed investors work at the far end of that craft: they buy the bonds and loans of companies in trouble for a fraction of the amount owed, and take part in the bankruptcy that decides who gets what. The one thing worth taking from the style: in every company the lenders stand in a queue ahead of the owners, and the price of the debt shows how far down the queue the money is expected to reach.
 
-This primer is the background for the profile of [David Tepper](/blog/david-tepper). It is a study, not advice.
+This primer is the background for the profile of [David Tepper](/research/david-tepper). It is a study, not advice.
 
 ## A bond is a loan that trades
 
@@ -24,7 +24,7 @@ A **bond** is a loan cut into pieces that investors can buy and sell. Four terms
 
 Bond prices are quoted as a percent of face value. A bond "at 60", or "60 cents on the dollar", costs $600 for $1,000 of face value.
 
-Price and yield move in opposite directions. The [global macro primer](/blog/global-macro-primer) showed this for government bonds. A company's bond works the same way, with one more risk added.
+Price and yield move in opposite directions. The [global macro primer](/research/global-macro-primer) showed this for government bonds. A company's bond works the same way, with one more risk added.
 
 **A worked example.** A company sells a 10-year bond with a 6% coupon for $1,000. The buyer receives $60 a year and $1,000 at the end. Later, buyers of similar bonds demand 8%. Nobody will pay $1,000 for payments that return 6%. The price falls until the same payments return 8%. That price is $865.80, a loss of 13.4%. If buyers accept 4%, the price rises to $1,162.22 (calculated here).
 
@@ -401,7 +401,7 @@ Distressed debt is one branch of **event-driven** investing: buying a security b
 
 A study of 4,750 mergers from 1963 to 1998 found that the strategy earned about 4% a year above what its risk explains. It also found the weak point: the returns ignore the stock market in normal times and fall with it in sharp declines, like the returns from selling insurance against a crash ([Mitchell and Pulvino, 2001](https://ideas.repec.org/a/bla/jfinan/v56y2001i6p2135-2175.html)). HFR's index of merger arbitrage funds had no losing year from 2013 to 2023 and returned 4.7% a year. It lost 9.6% in March 2020 alone ([HFR, Sep 2024](https://mondovisione.com/_assets/files/HFR-Media-Reference-Guide-2024.09.09.pdf); average calculated here).
 
-**Spin-offs** (a division made into a separate listed company) are covered in the [hedge fund primer](/blog/hedge-fund-equity-primer), with the activists who cause them.
+**Spin-offs** (a division made into a separate listed company) are covered in the [hedge fund primer](/research/hedge-fund-equity-primer), with the activists who cause them.
 
 **Bailouts.** When a government rescues a company, it decides who in the queue is saved. The rescue of the US banks in 2008 and 2009 is the case that matters for this series.
 
@@ -483,11 +483,11 @@ A buyer of bank shares, preferred shares or subordinated bonds at those prices w
 }
 ```
 
-The [Tepper profile](/blog/david-tepper) covers the best-known trade made on this ground.
+The [Tepper profile](/research/david-tepper) covers the best-known trade made on this ground.
 
 ### Credit default swaps in one paragraph
 
-A **credit default swap (CDS)** is insurance on a bond: the buyer pays a yearly premium, and the seller pays the bond's lost value if the borrower defaults. The [hedge fund primer](/blog/hedge-fund-equity-primer) explains it with a worked example. Two points matter here. The premium is a credit spread under another name, so CDS prices show the same fear that bond prices show. And after a default an auction sets what the bonds are worth, which fixes the payout. For Lehman Brothers the auction of 10 October 2008 produced 8.625 cents on the dollar ([New York Fed staff report, May 2009](https://www.newyorkfed.org/medialibrary/media/research/staff_reports/sr372.pdf)), so sellers of protection paid 91.375 cents (calculated here).
+A **credit default swap (CDS)** is insurance on a bond: the buyer pays a yearly premium, and the seller pays the bond's lost value if the borrower defaults. The [hedge fund primer](/research/hedge-fund-equity-primer) explains it with a worked example. Two points matter here. The premium is a credit spread under another name, so CDS prices show the same fear that bond prices show. And after a default an auction sets what the bonds are worth, which fixes the payout. For Lehman Brothers the auction of 10 October 2008 produced 8.625 cents on the dollar ([New York Fed staff report, May 2009](https://www.newyorkfed.org/medialibrary/media/research/staff_reports/sr372.pdf)), so sellers of protection paid 91.375 cents (calculated here).
 
 ## How distressed funds have done as a group
 

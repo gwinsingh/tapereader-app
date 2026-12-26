@@ -10,7 +10,7 @@ vault: Studies/30 Investor Styles/20 Profiles/Peter Lynch
 
 Peter Lynch ran the Fidelity Magellan Fund, a US mutual fund (a pooled fund that anyone can buy, priced once a day), from 31 May 1977 to 31 May 1990. The fund returned 29.2% a year over those 13 years, while the S&P 500 index of large US companies returned about 16%, and it grew from about $20m to about $14bn. His method was to sort every company into one of six types, to be able to say in two minutes why it should do well, to start small and add as the facts came in, and to sell by a rule that depended on the type. The one thing worth taking from him is that habit of naming the kind of position before buying it. The record is real, but most of its margin over the index was earned early, on very little money, and several popular claims about him do not survive a check.
 
-The background for this profile (financial statements, valuation, the price-to-earnings ratio, compounding) is in the [value investing primer](/blog/value-investing-primer).
+The background for this profile (financial statements, valuation, the price-to-earnings ratio, compounding) is in the [value investing primer](/research/value-investing-primer).
 
 ## At a glance
 
@@ -79,7 +79,7 @@ Sources: [AAII Journal, Jan 1997](https://www.aaii.com/journal/article/the-peter
 > [!define] Regulation FD
 > A US rule, in force since 23 October 2000, that bars a company from giving important information to selected analysts or fund managers before the public ([SEC](https://www.sec.gov/rule-release/33-7881)). Before it, a manager who visited hundreds of companies could legally learn things the market did not yet know.
 
-The contrast with [Warren Buffett](/blog/warren-buffett) is one of breadth: a few businesses held for decades, against more than a thousand stocks traded far more often.
+The contrast with [Warren Buffett](/research/warren-buffett) is one of breadth: a few businesses held for decades, against more than a thousand stocks traded far more often.
 
 ## The process
 
@@ -455,7 +455,7 @@ Lynch is the nearest of the value names to a trader of leading growth stocks. Fi
 
 - **Name the category before entry.** A fast grower, a cyclical recovery and a turnaround had different expected moves and exits. A swing trader's equivalents might be a breakout from a base, a pullback in a leader and an earnings gap, each with its own exit rule.
 - **Know the story in two minutes.** A position without a stated reason is harder to hold through a normal shake-out.
-- **Start small, add to what works.** Fannie Mae was built in several rounds as profits confirmed the case. He also added on price falls when the story held, unlike [Stan Druckenmiller](/blog/stan-druckenmiller), who added only after price agreed.
+- **Start small, add to what works.** Fannie Mae was built in several rounds as profits confirmed the case. He also added on price falls when the story held, unlike [Stan Druckenmiller](/research/stan-druckenmiller), who added only after price agreed.
 - **Sell rule by category.** He took 30–50% on steady companies and rotated, and held fast growers until growth itself slowed. His answer to giving back gains was a different rule for each kind of position.
 - **No market filter.** He never reduced exposure on a market view, and the fund fell more than the market each time. For a trader who wants to keep gains when the market turns, his record shows the cost of that choice, not a solution.
 

@@ -10,7 +10,7 @@ vault: Studies/30 Investor Styles/20 Profiles/Cathie Wood
 
 Cathie Wood is the founder, chief executive and chief investment officer of ARK Invest, a Florida firm that runs exchange-traded funds (funds whose shares trade on a stock exchange like a stock). Every fund follows one theme: companies she expects to change an industry through new technology. Her main fund, the ARK Innovation ETF (ticker ARKK), returned 153% in 2020, fell 81% between February 2021 and December 2022, and has returned about 11.6% a year since its launch in 2014, a little less than the S&P 500. The record is public to the day and audited. The one thing worth taking from it is the gap between two results: the fund made money over twelve years, and the people who owned it lost about $4.9bn between them, because most of their money arrived in the months before the peak.
 
-How ETFs work, how often active funds beat an index, and the general research on funds bought after a strong run are in the [funds and ETFs primer](/blog/funds-and-etfs-primer). How each profile in the series is researched and graded is in the [method post](/blog/investor-styles-method).
+How ETFs work, how often active funds beat an index, and the general research on funds bought after a strong run are in the [funds and ETFs primer](/research/funds-and-etfs-primer). How each profile in the series is researched and graded is in the [method post](/research/investor-styles-method).
 
 ## At a glance
 
@@ -81,7 +81,7 @@ The evidence for a lasting stock-picking edge is weak. Over twelve years the mai
 
 The evidence for spotting some technologies early is better. It is clearest where the public cannot easily follow: ARK's venture fund, which holds private companies, returned 30.3% a year from September 2022 to July 2026 against 19.4% for the S&P 500 ([ARK Venture Fund annual report, 31 Jul 2026](https://www.sec.gov/Archives/edgar/data/1905088/000121390026107607/ea0304362-01_ncsr.htm)). That is four years, and private holdings are valued by the manager, not by a market.
 
-Like [Peter Lynch](/blog/peter-lynch) she buys companies early in a long expansion. Lynch spread his fund across more than a thousand stocks; Wood holds a few dozen and buys more of what falls.
+Like [Peter Lynch](/research/peter-lynch) she buys companies early in a long expansion. Lynch spread his fund across more than a thousand stocks; Wood holds a few dozen and buys more of what falls.
 
 ## The process
 
@@ -507,7 +507,7 @@ The firm has also widened its range. In September 2023 it bought Rize, a Europea
 
 **Morningstar on risk.** Robby Greengold rated the fund Neutral in April 2021, citing a single manager, an inexperienced team and loose risk controls. In April 2022 he cut the rating to Negative, the lowest. He pointed to a loss of 45.5% in the twelve months to February 2022, the cut from 60 holdings to 35, and the lack of a successor with experience of running money (Morningstar, both above). ARKK fell a further 58% from the day of the downgrade to its low. No direct reply from Wood to the downgrade was found in a source that could be opened. The same note called her reliance on instinct in building the portfolio a liability, a line that Fortune quoted again two years later (Fortune, 24 Apr 2024, above).
 
-**Michael Burry.** In August 2021 a filing showed that [Michael Burry](/blog/michael-burry)'s firm held put options (the right to sell at a set price) on ARKK at the end of June. Wood replied in public that he had made a great call on mortgages but, on innovation, "I do not believe that he understands the fundamentals" (CNBC, 17 Aug 2021, above). The fund fell 56.6% in the following twelve months. Whether he held the puts long enough to profit is not known.
+**Michael Burry.** In August 2021 a filing showed that [Michael Burry](/research/michael-burry)'s firm held put options (the right to sell at a set price) on ARKK at the end of June. Wood replied in public that he had made a great call on mortgages but, on innovation, "I do not believe that he understands the fundamentals" (CNBC, 17 Aug 2021, above). The fund fell 56.6% in the following twelve months. Whether he held the puts long enough to profit is not known.
 
 **A fund built to bet against her.** A fund designed to return the opposite of ARKK each day began trading on 9 November 2021 under the ticker SARK (its history beyond the price record was not verified). From its first close to 27 November 2026 it lost 46.8% with its distributions reinvested, while ARKK lost 41.9% on the same basis (Yahoo Finance, own calculation). The inverse fund's share price fell 68.4%, but part of that fall is cash paid out to holders, most of it one large distribution in December 2022. Both lost. A fund that resets its bet every day is worn down when prices swing widely in both directions. Being right about the direction of a volatile fund was not enough.
 
@@ -643,7 +643,7 @@ The early research cannot be reproduced after the fact. The averaging down can b
 - **Cost curves:** Wright's law and what it can and cannot forecast.
 - **Share splits:** reading old price targets in today's shares.
 
-These are covered in the [funds and ETFs primer](/blog/funds-and-etfs-primer).
+These are covered in the [funds and ETFs primer](/research/funds-and-etfs-primer).
 
 ## Sources
 

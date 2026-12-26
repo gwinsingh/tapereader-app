@@ -1,8 +1,10 @@
 User-agent: *
 Allow: /$
+Allow: /home/
+Allow: /research
 Allow: /blog
 Allow: /studies/
 Allow: /favicon.svg
 Disallow: /
 
-Sitemap: https://tapereader.us/blog/sitemap.xml
+Sitemap: https://tapereader.us/research/sitemap.xml

@@ -10,7 +10,7 @@ vault: Studies/30 Investor Styles/20 Profiles/Michael Burry
 
 Michael Burry is a former doctor who ran the hedge fund (a private fund that can bet on falls as well as rises) Scion Capital from 2000 to 2008, a second firm, Scion Asset Management, from 2013 to 2025, and since November 2025 a paid newsletter. He is known for one trade: from 2005 he bought insurance against the failure of subprime mortgage bonds (bonds backed by home loans to weak borrowers), paid for it while the fund fell behind a rising market for two years, and was proved right in 2007. The first fund's record is strong and reasonably well documented. Nothing after 2008 can be measured, and his many public warnings since 2019 were mostly followed by rising prices. The one thing worth taking from him is the design of the bet: a thesis with a mechanism and a date, held through an instrument that could lose only a known amount.
 
-The vocabulary used here (fund fees, lock-ups, side pockets, 13F filings, short selling, put options, credit default swaps) is explained in the [hedge fund equity primer](/blog/hedge-fund-equity-primer). How each profile in the series is researched and graded is in the [method post](/blog/investor-styles-method).
+The vocabulary used here (fund fees, lock-ups, side pockets, 13F filings, short selling, put options, credit default swaps) is explained in the [hedge fund equity primer](/research/hedge-fund-equity-primer). How each profile in the series is researched and graded is in the [method post](/research/investor-styles-method).
 
 ## At a glance
 
@@ -75,7 +75,7 @@ The analytical edge is the clearest. The mortgage bonds were sold with prospectu
 
 The second edge was structural. A credit default swap (a contract that pays out if a bond fails, in return for a yearly premium) had a known maximum cost. In Lewis's account he says of the swaps: "my downside was defined and certain." A plain short sale (selling borrowed shares to buy them back cheaper) has no such limit.
 
-Like [Bill Ackman](/blog/bill-ackman), he runs a concentrated book and once made a very large credit bet with swaps. Ackman campaigns in public to change companies. Burry reads, waits and writes.
+Like [Bill Ackman](/research/bill-ackman), he runs a concentrated book and once made a very large credit bet with swaps. Ackman campaigns in public to change companies. Burry reads, waits and writes.
 
 ## The process
 
@@ -99,13 +99,13 @@ Like [Bill Ackman](/blog/bill-ackman), he runs a concentrated book and once made
 
 ### Finding ideas
 
-The MSN strategy page sets it out ([MSN strategy page, archived 2001](https://web.archive.org/web/20010614173649/http://moneycentral.msn.com/articles/invest/stratlab/strat2.asp?Strategy=2)). He screened large numbers of companies on enterprise value (the market value of the shares plus debt, less cash) divided by EBITDA (profit before interest, tax, depreciation and amortisation). He ignored price-to-earnings ratios, preferred companies with little debt, and looked mainly in industries that the market had abandoned. A second group, which he called rare birds, covered companies priced below the value of their assets and durable businesses of the kind [Warren Buffett](/blog/warren-buffett) favours, when they were cheap.
+The MSN strategy page sets it out ([MSN strategy page, archived 2001](https://web.archive.org/web/20010614173649/http://moneycentral.msn.com/articles/invest/stratlab/strat2.asp?Strategy=2)). He screened large numbers of companies on enterprise value (the market value of the shares plus debt, less cash) divided by EBITDA (profit before interest, tax, depreciation and amortisation). He ignored price-to-earnings ratios, preferred companies with little debt, and looked mainly in industries that the market had abandoned. A second group, which he called rare birds, covered companies priced below the value of their assets and durable businesses of the kind [Warren Buffett](/research/warren-buffett) favours, when they were cheap.
 
 Lewis gives an example from 2001. Avanti, a software company, had executives facing prison for stealing a rival's code. It also had $100m in cash, about $100m a year of free cash flow (cash left after running and maintaining the business) and a market value of only $250m. Burry judged it worth more than its price even after the fines (Vanity Fair, above).
 
 ### Forming a thesis
 
-For stocks the thesis was value with a margin of safety (a price far enough below estimated worth to absorb mistakes). He wrote that the level of the general market mattered little to him and that he needed no known catalyst (MSN strategy page, above). The background is in the [value investing primer](/blog/value-investing-primer).
+For stocks the thesis was value with a margin of safety (a price far enough below estimated worth to absorb mistakes). He wrote that the level of the general market mattered little to him and that he needed no known catalyst (MSN strategy page, above). The background is in the [value investing primer](/research/value-investing-primer).
 
 The mortgage thesis was different in kind. It had a mechanism and a date. Loans made in early 2005 carried a low fixed rate for two years and then reset, in Lewis's example from 6% to 11%. Borrowers who could barely pay the first rate would default at the second. Losses would start in 2007, and he expected the trade to take about three years (Vanity Fair, above).
 
@@ -617,7 +617,7 @@ The 2007 result depended on all four. The reading habit and the early rules did 
 - **Negative carry:** a position that costs money to hold.
 - **Form 13F:** what it shows and what it leaves out.
 
-These are covered in the [hedge fund equity primer](/blog/hedge-fund-equity-primer) and the [value investing primer](/blog/value-investing-primer).
+These are covered in the [hedge fund equity primer](/research/hedge-fund-equity-primer) and the [value investing primer](/research/value-investing-primer).
 
 ## Sources
 

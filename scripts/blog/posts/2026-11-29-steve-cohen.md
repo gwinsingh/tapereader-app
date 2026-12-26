@@ -9,7 +9,7 @@ vault: Studies/35 Trader Styles/20 Profiles/Steve Cohen
 
 Steve Cohen is an American trader who ran the hedge fund (a private fund that can bet on falls as well as rises) SAC Capital from 1992 to 2013 and has run its successor, Point72, since 2014. His method in one line: trade liquid shares around news and scheduled events, be right only a little more than half the time, cut a position that goes wrong at once, and let a small number of large winners pay for everything. The one thing worth taking is the loss rule he gave in 1999, which costs nothing to copy. Two things must be said beside it. Much of the edge he described rested on information flow and scale that no individual has. And in 2013 his firm pleaded guilty to securities fraud and wire fraud over insider trading by its employees. Cohen himself was not criminally charged; the regulator's one finding against him, which he neither admitted nor denied, is that he failed to supervise an employee.
 
-The vocabulary used here (R, stop, expectancy, payoff ratio, drawdown, slippage) is explained in the [trading styles primer](/blog/trading-styles-primer). The multi-manager model is described in the [Ken Griffin profile](/blog/ken-griffin) and the [quant primer](/blog/quant-primer).
+The vocabulary used here (R, stop, expectancy, payoff ratio, drawdown, slippage) is explained in the [trading styles primer](/research/trading-styles-primer). The multi-manager model is described in the [Ken Griffin profile](/research/ken-griffin) and the [quant primer](/research/quant-primer).
 
 ## At a glance
 
@@ -171,7 +171,7 @@ By 1999 the firm had added other strategies. Over the next decade it became a mu
 A drawdown is a fall from a book's highest value. The platform does to a manager what the halving rule does to a position: it reduces first and asks questions afterwards.
 
 > [!warn] What is not known about the levels
-> SAC had a clause, known as the down-and-out, that forced out a trader who lost too much. Point72 told Fortune in 2016 that it had dropped the clause, along with the tagging bonus (Fortune 2016, above). No reliable source gives the percentages at which capital was halved or withdrawn at either firm. The figures that circulate online, such as half the capital gone after a 5% fall, are reported for a rival firm or carry no source, as the [Ken Griffin profile](/blog/ken-griffin) also found. They are not used here.
+> SAC had a clause, known as the down-and-out, that forced out a trader who lost too much. Point72 told Fortune in 2016 that it had dropped the clause, along with the tagging bonus (Fortune 2016, above). No reliable source gives the percentages at which capital was halved or withdrawn at either firm. The figures that circulate online, such as half the capital gone after a 5% fall, are reported for a rival firm or carry no source, as the [Ken Griffin profile](/research/ken-griffin) also found. They are not used here.
 
 Point72 today has more than 200 investing teams, more than 3,500 employees and about $55.5bn of assets ([Point72, 1 Oct 2026](https://point72.com/)). Its quant unit (trading by computer models), Cubist, has more than 600 staff ([Point72 Cubist page](https://point72.com/cubist/)). Since 2015 the firm has also trained its own analysts in a ten-month paid programme, the Point72 Academy; about 12,000 people applied in 2018 ([eFinancialCareers, 14 Aug 2018](https://www.efinancialcareers.com/news/2018/08/point72academy)). By 2016 Cohen's own trading produced at most 5% of the firm's profit, against about 15% a decade earlier (Fortune 2016, above).
 
@@ -218,7 +218,7 @@ Every number in this section is either Cohen's own statement or arithmetic done 
 }
 ```
 
-**Streaks.** At a 55% win rate the chance that the next five trades all lose is 1.8%. The chance of meeting six or more straight losses somewhere in 250 trades is 69%, and eight or more 20% (calculated here by the method of the [primer](/blog/trading-styles-primer), which has the general table). A trader who is right 55% of the time spends a good part of every year in a losing run.
+**Streaks.** At a 55% win rate the chance that the next five trades all lose is 1.8%. The chance of meeting six or more straight losses somewhere in 250 trades is 69%, and eight or more 20% (calculated here by the method of the [primer](/research/trading-styles-primer), which has the general table). A trader who is right 55% of the time spends a good part of every year in a losing run.
 
 **Size after losses.** The platform's answer is to cut capital. For one account the arithmetic is simple. An account 5% below its high that then loses ten more trades falls to 14.1% below the high at 1% risk a trade, and to 9.6% below at 0.5% (calculated here). The cost is on the way back: regaining the 5% takes about three and a half winning trades of 1.5R at full size and about seven at half size.
 
@@ -406,15 +406,15 @@ The earlier $616m came from two civil settlements with the regulator, both annou
 
 ## The evidence for the method itself
 
-**The discretionary trading: M4.** Trading on feel, tape and information flow cannot be written as a rule, so it cannot be tested. A strong record does not validate it; it leaves open that the skill sat in the person and in the information. For individuals who trade short term the base rate is poor: in the largest study, of every day trader in Taiwan over 15 years, fewer than 1% were reliably profitable after fees ([Barber, Lee, Liu and Odean, 2014](https://ideas.repec.org/a/eee/finmar/v18y2014icp1-24.html)). The [primer](/blog/trading-styles-primer) has the other studies.
+**The discretionary trading: M4.** Trading on feel, tape and information flow cannot be written as a rule, so it cannot be tested. A strong record does not validate it; it leaves open that the skill sat in the person and in the information. For individuals who trade short term the base rate is poor: in the largest study, of every day trader in Taiwan over 15 years, fewer than 1% were reliably profitable after fees ([Barber, Lee, Liu and Odean, 2014](https://ideas.repec.org/a/eee/finmar/v18y2014icp1-24.html)). The [primer](/research/trading-styles-primer) has the other studies.
 
 **Cutting losers: M3, with support.** The halving rule is precise enough to test and no published test of it was found. Two bodies of work bear on it. Records of 10,000 accounts at a US discount broker showed that individuals strongly prefer to sell winners and keep losers, and that later performance did not justify it ([Odean, 1998](https://doi.org/10.1111/0022-1082.00072)). Cohen's rule is the reverse of the documented habit. The studies of stop-loss rules are thin and about portfolios, not setups; the primer grades them M2.
 
-**A few trades making the year.** The claim about his own distribution is unverified, but the pattern is found elsewhere. A study of US fund managers found that each manager's highest-conviction holding beat the rest of the portfolio by 2.8 to 4.5 percentage points a year; the [hedge fund equity primer](/blog/hedge-fund-equity-primer) has the detail.
+**A few trades making the year.** The claim about his own distribution is unverified, but the pattern is found elsewhere. A study of US fund managers found that each manager's highest-conviction holding beat the rest of the portfolio by 2.8 to 4.5 percentage points a year; the [hedge fund equity primer](/research/hedge-fund-equity-primer) has the detail.
 
-**Loss limits on managers.** No published test of drawdown limits on a platform was found. The known side effect is crowding, covered in the [Ken Griffin profile](/blog/ken-griffin).
+**Loss limits on managers.** No published test of drawdown limits on a platform was found. The known side effect is crowding, covered in the [Ken Griffin profile](/research/ken-griffin).
 
-**What has changed.** In 1999 a trader could gain from being the first call of a broker with news. A US rule of 2000 barred companies from giving important news to selected investors first ([SEC, Regulation FD, 2000](https://www.sec.gov/rules/final/33-7881.htm)). The 2008 case turned on a paid expert, and Point72 has since spent about $100m on compliance and screens its staff's messages by machine (Fortune 2016, above). Very short-term dealing is now the business of market-making firms and computer models, as the [quant primer](/blog/quant-primer) describes. The part of the method that rested on speed and on being told first is the part that has aged worst.
+**What has changed.** In 1999 a trader could gain from being the first call of a broker with news. A US rule of 2000 barred companies from giving important news to selected investors first ([SEC, Regulation FD, 2000](https://www.sec.gov/rules/final/33-7881.htm)). The 2008 case turned on a paid expert, and Point72 has since spent about $100m on compliance and screens its staff's messages by machine (Fortune 2016, above). Very short-term dealing is now the business of market-making firms and computer models, as the [quant primer](/research/quant-primer) describes. The part of the method that rested on speed and on being told first is the part that has aged worst.
 
 ## Criticism, mistakes and common misreadings
 

@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Builds the blog: scripts/blog/posts/*.md → static pages in web/public/blog/ (served at tapereader.us/blog).
+// Builds the blog: scripts/blog/posts/*.md → static pages in web/public/research/ (served at tapereader.us/research).
 //   node scripts/blog/build.js            build (drafts left out)
 //   node scripts/blog/build.js --drafts   include posts marked draft: true (for local preview only)
 // Plain Node, no install step: the Markdown parser is vendored in vendor/marked.min.js.
@@ -10,7 +10,7 @@ const { marked } = require("./vendor/marked.min.js");
 const fig = require("./lib/figures");
 const { ROOT, loadSite, loadPosts, seriesOrder, fmtDate, collectionId, shortTitle } = require("./lib/posts");
 
-const OUT = path.join(ROOT, "..", "..", "web", "public", "blog");
+const OUT = path.join(ROOT, "..", "..", "web", "public", "research");
 const args = process.argv.slice(2);
 const site = loadSite();
 const BASE = site.base;
@@ -155,7 +155,7 @@ ${o.image ? `<meta property="og:image" content="${esc(site.url + o.image)}">
 <body class="${o.cls || ""}">
 <a class="skip" href="#main">Skip to the text</a>
 <header class="top"><div class="wrap">
-  <a class="brand" href="${url("")}">${MARK}<b>${esc(site.wordmark)}</b><span>${esc(site.section)}</span></a>
+  <div class="brand"><a href="/" aria-label="${esc(site.wordmark)} home page">${MARK}<b>${esc(site.wordmark)}</b></a><a class="sec" href="${url("")}">${esc(site.section)}</a></div>
   <nav aria-label="Sections">${nav}</nav>
   <button class="theme" type="button" aria-label="Switch between light and dark" title="Light / dark"><span></span></button>
 </div></header>
@@ -164,7 +164,7 @@ ${o.body}
 </main>
 <footer class="foot"><div class="wrap">
   <p>${esc(site.disclaimer)}</p>
-  <p><a href="${url("")}">Collections</a> · <a href="${url("archive")}">All notes</a> · <a href="${url("tags")}">Tags</a> · <a href="${url("feed.xml")}">RSS</a></p>
+  <p><a href="/">Home</a> · <a href="${url("")}">Collections</a> · <a href="${url("archive")}">All notes</a> · <a href="${url("tags")}">Tags</a> · <a href="${url("feed.xml")}">RSS</a></p>
 </div></footer>
 <div id="tip" role="tooltip" hidden></div>
 <script src="${url("assets/blog.js")}?v=${assetHash}" defer></script>

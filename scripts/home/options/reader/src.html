@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en" class="nojs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>TapeReader: a century of price, read slowly</title>
+<meta name="description" content="A free library of 45 long notes on market falls, famous investors and traders, and what their records really show.">
+<meta name="theme-color" content="#f9f9f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0d0d0d" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cstyle%3Epath%7Bstroke:%23171716%7D@media(prefers-color-scheme:dark)%7Bpath%7Bstroke:%23f0efec%7D%7D%3C/style%3E%3Cpath d='M2 27H17A11 11 0 1 0 6 16' fill='none' stroke-width='5'/%3E%3Ccircle cx='17' cy='16' r='4' fill='%23eb6834'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap">
+<script>
+document.documentElement.className="js";
+(function(){var q=new URLSearchParams(location.search).get("theme");if(q)document.documentElement.dataset.theme=q})();
+</script>
+<style>
+:root{color-scheme:light;--page:#f9f9f7;--ink:#171716;--ink2:#52514e;--muted:#6f6d67;--line:#e1e0d9;--tape:#1c1c1b;--dot:#eb6834;--spot:#f5a078;--btn:#171716;--btnink:#f9f9f7;--btnsub:#c3c2b7;--ember:#b8451a;
+--serif:"Newsreader",Charter,"Bitstream Charter","Iowan Old Style","Sitka Text",Cambria,Georgia,serif;
+--sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",sans-serif}
+@media (prefers-color-scheme:dark){:root:where(:not([data-theme="light"])){color-scheme:dark;--page:#0d0d0d;--ink:#f0efec;--ink2:#c3c2b7;--muted:#98968f;--line:#2c2c2a;--tape:#d9d7d0;--spot:#ffb692;--btn:#f0efec;--btnink:#171716;--btnsub:#52514e;--ember:#f08a5d}}
+:root[data-theme="dark"]{color-scheme:dark;--page:#0d0d0d;--ink:#f0efec;--ink2:#c3c2b7;--muted:#98968f;--line:#2c2c2a;--tape:#d9d7d0;--spot:#ffb692;--btn:#f0efec;--btnink:#171716;--btnsub:#52514e;--ember:#f08a5d}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--page);color:var(--ink);font:16px/1.5 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}
+:focus-visible{outline:2px solid #2a78d6;outline-offset:4px;border-radius:4px}
+h1,h2,p,ol,ul{margin:0;padding:0}ol,ul{list-style:none}
+
+/* hero */
+.hero{position:relative;height:100svh;min-height:640px;max-height:1040px;overflow:hidden;--pad:clamp(20px,6.2vw,112px)}
+#tape{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:pan-y}
+.top{position:absolute;z-index:2;left:var(--pad);right:var(--pad);top:0;height:76px;display:flex;align-items:center;justify-content:space-between;pointer-events:none}
+.top a{pointer-events:auto;text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
+.brand{gap:10px;font-weight:700;font-size:18px;letter-spacing:-.02em}
+.brand svg{width:26px;height:26px}
+.top nav a{font-size:15px;color:var(--ink2);padding:0 4px}
+.top nav a:hover{color:var(--ink);text-decoration:underline;text-underline-offset:5px}
+.say{position:absolute;z-index:2;left:var(--pad);top:0;height:73.5%;width:min(41vw,620px);display:flex;flex-direction:column;justify-content:flex-end;pointer-events:none}
+h1{font:400 clamp(48px,6.1vw,104px)/.98 var(--serif);letter-spacing:-.032em;text-wrap:balance}
+.sub{text-wrap:pretty;font-size:clamp(17px,1.32vw,20px);line-height:1.5;color:var(--ink2);max-width:min(27em,37vw);margin-top:26px}
+.go{pointer-events:auto;align-self:flex-start;margin-top:36px;display:flex;align-items:center;gap:26px;background:var(--btn);color:var(--btnink);text-decoration:none;border-radius:14px;padding:15px 24px 16px 26px;min-height:76px;transition:transform .35s cubic-bezier(.2,.8,.2,1);position:relative}
+.go b{display:block;font-weight:600;font-size:20px;line-height:1.25;letter-spacing:-.012em}
+.go small{display:block;font-size:14.5px;line-height:1.4;color:var(--btnsub)}
+.go svg{width:24px;height:24px;flex:none;transition:transform .35s cubic-bezier(.2,.8,.2,1)}
+.go i{position:absolute;inset:-5px;border-radius:18px;border:2px solid var(--dot);opacity:var(--ring,0);pointer-events:none}
+.go:hover{transform:translateY(-2px)}.go:hover svg{transform:translateX(5px)}.go:active{transform:translateY(0) scale(.985)}
+.seen{position:absolute;z-index:2;left:74%;top:77%;width:min(23.5vw,380px);pointer-events:none}
+.seen li{position:absolute;left:0;top:0;right:0;visibility:hidden;opacity:0}
+.seen li.on{visibility:visible}
+.seen li a{pointer-events:auto;display:block;text-decoration:none}
+.seen time{display:block;font-weight:600;font-size:15px;color:var(--ember)}
+.seen p{font:400 clamp(18px,1.46vw,21px)/1.32 var(--serif);letter-spacing:-.008em;margin:3px 0 5px;text-wrap:pretty}
+.seen span{font-size:14.5px;color:var(--ink2);text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:4px;text-decoration-thickness:1px}
+.seen a:hover span{color:var(--ink);text-decoration-color:currentColor}
+.key{position:absolute;z-index:2;left:82%;top:92px;width:12%;display:flex;flex-direction:column;align-items:flex-start;gap:2px;font-size:clamp(15px,1.12vw,17px);line-height:1.42;color:var(--ink2);pointer-events:none}
+.key span{order:-1;min-height:7.1em}
+.key button{pointer-events:auto;width:44px;height:44px;margin-left:-14px;border:0;background:none;color:inherit;cursor:pointer;display:grid;place-items:center;padding:0}
+.key button:hover{color:var(--ink)}.key svg{width:14px;height:14px;fill:currentColor}
+.key .pl{display:none}.paused .key .pl{display:block}.paused .key .pa{display:none}
+.nojs #tape,.nojs .key{display:none}.nojs .hero{height:auto;max-height:none;padding:110px var(--pad) 40px}.nojs .say,.nojs .seen{position:static;height:auto;width:auto;max-width:640px}.nojs .seen{margin-top:48px}.nojs .seen li{position:static;visibility:visible;opacity:1;margin-bottom:22px}
+
+/* questions */
+.ask{border-top:1px solid var(--line);padding:clamp(64px,9vw,120px) clamp(20px,6.2vw,112px) clamp(56px,7vw,96px);display:grid;grid-template-columns:minmax(180px,25%) 1fr;column-gap:4%}
+.side{position:sticky;top:64px;align-self:start}
+.side svg{width:112px;height:112px;display:block;margin-left:-7px}
+.side h2{font:400 30px/1.15 var(--serif);letter-spacing:-.015em;margin-top:26px;max-width:9em}
+.q li{border-bottom:1px solid var(--line)}.q li:first-child a{padding-top:0}
+.q a{display:block;text-decoration:none;padding:28px 0 30px}
+.q strong{display:block;font:400 clamp(27px,3vw,46px)/1.1 var(--serif);letter-spacing:-.022em;text-wrap:balance;transition:transform .45s cubic-bezier(.2,.8,.2,1)}
+.q p{color:var(--ink2);font-size:17px;margin-top:10px;max-width:40em}
+@media(hover:hover){.q a:hover strong{transform:translateX(10px);color:var(--ember)}}
+.all{display:inline-flex;align-items:center;gap:14px;margin-top:40px;font-size:19px;font-weight:600;min-height:44px;text-decoration:none;border-bottom:2px solid var(--dot)}
+.all svg{width:20px;height:20px;transition:transform .35s}.all:hover svg{transform:translateX(4px)}
+footer{padding:26px clamp(20px,6.2vw,112px) 34px;border-top:1px solid var(--line);font-size:14.5px;color:var(--muted)}
+
+@media (max-width:820px){
+ .hero{display:flex;flex-direction:column;padding:62px 20px 0;min-height:600px;max-height:900px;--pad:20px}
+ .top{height:60px}
+ .say{display:contents}
+ h1{order:1;font-size:clamp(40px,11.6vw,60px);line-height:1;position:relative;z-index:2;pointer-events:none}
+ .sub{order:2;margin-top:12px;max-width:none;font-size:16.5px;line-height:1.45;position:relative;z-index:2;pointer-events:none}
+ .stage{order:4;flex:1 1 0;min-height:200px}
+ .seen{order:5;position:relative;left:auto;top:auto;width:auto;height:122px;margin:14px 0 0 38px;flex:none}
+ .seen p{font-size:18.5px;line-height:1.28}
+ .go{order:6;align-self:stretch;justify-content:space-between;margin:30px 0 22px;z-index:2;flex:none;min-height:72px}
+ .key{order:3;position:relative;left:auto;top:auto;width:auto;flex:none;flex-direction:row;align-items:center;justify-content:space-between;gap:8px;font-size:14px;line-height:1.38;min-height:44px;margin-top:10px}.key span{min-height:0}.key button{margin:0 -14px 0 0;flex:none}
+ .ask{display:block;padding:52px 20px 48px}footer{padding-left:20px;padding-right:20px}
+ .side{position:static;display:flex;align-items:center;gap:16px;margin-bottom:34px}
+ .side svg{width:56px;height:56px;margin:0}.side h2{margin:0;font-size:24px;max-width:none}
+ .q a{padding:22px 0 24px}.q p{font-size:16px;margin-top:8px}
+}
+@media (max-width:820px) and (max-height:780px){.sub{font-size:15.5px;line-height:1.4}.stage{min-height:176px}.go{margin:24px 0 16px}}
+</style>
+</head>
+<body>
+<main>
+<section class="hero" id="hero" aria-label="Welcome">
+  <canvas id="tape" aria-hidden="true"></canvas>
+  <header class="top">
+    <a class="brand" href="/"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M2 27H17A11 11 0 1 0 6 16" fill="none" stroke="currentColor" stroke-width="5"/><circle cx="17" cy="16" r="4" fill="#eb6834"/></svg>TapeReader</a>
+    <nav aria-label="Main"><a href="/research">Research</a></nav>
+  </header>
+  <div class="say">
+    <h1>A century of price, read slowly.</h1>
+    <p class="sub">Long research notes on how market falls end, what Warren Buffett’s record really shows, and how one Reddit account went from $2,600 to $1&nbsp;million in ten trading days.</p>
+    <a class="go" id="go" href="/research"><i></i><span><b>Open the research</b><small>45 notes, free to read</small></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a>
+  </div>
+  <div class="stage" id="stage"></div>
+  <ol class="seen" id="seen">
+    <li data-at="1929-10" data-a="1929-10" data-b="1929-11" class="on"><a href="/research/jesse-livermore"><time datetime="1929-10-24">24 October 1929</time><p>Jesse Livermore tells reporters he has been buying all morning. Legend says he was short.</p><span>What the papers recorded</span></a></li>
+    <li data-at="1934-03" data-a="1934-03" data-b="1934-03"><a href="/research/jesse-livermore"><time datetime="1934-03-05">5 March 1934</time><p>Livermore files for bankruptcy for the second time. He owes $2,259,212 and has $184,900.</p><span>How a fortune was lost</span></a></li>
+    <li data-at="1954-09" data-a="1954-09" data-b="1954-09"><a href="/research/value-investing-primer"><time datetime="1954-09">September 1954</time><p>The index is back above its 1929 peak. With dividends counted, it had been since January 1945.</p><span>What sitting through a fall costs</span></a></li>
+    <li data-at="1969-05" data-a="1969-05" data-b="1969-05"><a href="/research/warren-buffett"><time datetime="1969-05-29">29 May 1969</time><p>Warren Buffett tells his partners he will stop. Cheap stocks have almost gone.</p><span>What he did next</span></a></li>
+    <li data-at="1974-08" data-a="1973-03" data-b="1975-01"><a href="/research/warren-buffett"><time datetime="1973-03">March 1973 to January 1975</time><p>Berkshire Hathaway shares go from $93 to $38. Warren Buffett is buying the Washington Post.</p><span>What his record shows</span></a></li>
+    <li data-at="1987-10" data-a="1987-10" data-b="1987-10"><a href="/research/ed-thorp"><time datetime="1987-10-19">19 October 1987</time><p>The index falls 20.5% in one day. Ed Thorp’s fund ends it flat, by his own account.</p><span>How the fund was hedged</span></a></li>
+    <li data-at="2000-04" data-a="2000-03" data-b="2000-04"><a href="/research/stan-druckenmiller"><time datetime="2000-03">March and April 2000</time><p>Stan Druckenmiller loses about $3 billion on technology stocks in six weeks, and leaves the fund.</p><span>The round trip, step by step</span></a></li>
+    <li data-at="2009-03" data-a="2009-02" data-b="2009-03"><a href="/research/david-tepper"><time datetime="2009-02">February and March 2009</time><p>David Tepper buys American banks while they are still falling. His firm makes about $7 billion that year.</p><span>What he had read first</span></a></li>
+    <li data-at="2020-03" data-a="2020-03" data-b="2020-03"><a href="/research/mark-spitznagel"><time datetime="2020-03">March 2020</time><p>A crash fund reports +3,612% for the month. On a client’s whole portfolio, one estimate is about +12.8%.</p><span>Two ways to count one gain</span></a></li>
+    <li data-at="2026-11" data-a="2026-11" data-b="2026-11"><a href="/studies/market-drops"><time datetime="2026-11-20">20 November 2026</time><p>The index closes 11.6% below its October record. Of 35 earlier falls of 10%, 16 ended before 15%.</p><span>How market falls end</span></a></li>
+  </ol>
+  <div class="key"><button type="button" id="pause" aria-label="Pause the tape"><svg class="pa" viewBox="0 0 14 14"><path d="M2 1h3.4v12H2zM8.6 1H12v12H8.600z"/></svg><svg class="pl" viewBox="0 0 14 14"><path d="M3 1l10 6-10 6z"/></svg></button><span id="key">This is the S&amp;P 500 since 1927, one bar a month. Full height is a record. A bite is a fall.</span></div>
+</section>
+
+<section class="ask" id="ask" aria-labelledby="askh">
+  <div class="side"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M2 27H17A11 11 0 1 0 6 16" fill="none" stroke="currentColor" stroke-width="5"/><circle id="mini" cx="17" cy="16" r="4" fill="#eb6834"/></svg><h2 id="askh">Start with a question.</h2></div>
+  <div>
+  <ul class="q" id="q">
+    <li><a href="/studies/market-drops"><strong>How does a market fall end?</strong><p>Between 1950 and this autumn the S&amp;P 500 fell 10% 35 times. 16 of those falls stopped before 15%, and 11 reached 20%.</p></a></li>
+    <li><a href="/research/nvda-options-500-to-1-million"><strong>How did $2,600 become $1&nbsp;million in ten trading days?</strong><p>Every trade from one Reddit post, rebuilt on Nvidia’s chart. Four overnight gaps made 81% of the profit shown.</p></a></li>
+    <li><a href="/research/trader-styles-synthesis"><strong>What do ten famous traders agree on?</strong><p>Almost nothing about what to buy. Nine of the ten limit the loss with a rule that exists before the trade.</p></a></li>
+    <li><a href="/research/warren-buffett"><strong>Where did Warren Buffett’s returns come from?</strong><p>19.7% a year for 61 years, with nearly all of the lead over the index built before 1999.</p></a></li>
+    <li><a href="/studies/year-2026"><strong>What just happened in 2026?</strong><p>78 events on one page, and how the biggest stories turned out.</p></a></li>
+  </ul>
+  <a class="all" href="/research">See all 45 notes<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a>
+  </div>
+</section>
+</main>
+<footer>Research and education only. Nothing here is investment advice.</footer>
+<script>
+/*DATA*/
+/*APP*/
+</script>
+</body>
+</html>

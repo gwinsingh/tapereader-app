@@ -47,9 +47,11 @@ a:hover { color: var(--link-h); }
 /* ---------- top bar */
 .top { border-bottom: 1px solid var(--line); background: var(--page); }
 .top .wrap { display: flex; align-items: center; gap: 22px; min-height: 58px; }
-.brand { display: flex; align-items: center; gap: 9px; text-decoration: none; color: var(--ink); margin-right: auto; }
+.brand { display: flex; align-items: center; gap: 8px; margin-right: auto; }
+.brand a { display: flex; align-items: center; gap: 9px; min-height: 44px; text-decoration: none; color: var(--ink); }
+.brand a:hover b, .brand a.sec:hover { text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 1px; }
 .brand b { font: 700 17px/1 var(--sans); letter-spacing: -0.02em; }
-.brand span { font: 400 17px/1 var(--sans); letter-spacing: -0.01em; color: var(--muted); }
+.brand a.sec { font: 400 17px/1 var(--sans); letter-spacing: -0.01em; color: var(--ink2); }
 .top nav { display: flex; gap: 20px; font-size: 14px; }
 .top nav a { color: var(--ink2); text-decoration: none; padding: 19px 0 17px; border-bottom: 2px solid transparent; }
 .top nav a:hover { color: var(--ink); }
@@ -483,7 +485,6 @@ table.t th:last-child, table.t td:last-child { padding-right: 0; }
 @media (max-width: 680px) {
   .wrap { padding: 0 18px; }
   .top .wrap { gap: 14px; flex-wrap: wrap; padding-top: 10px; }
-  .brand span { display: none; }
   .top nav { order: 3; width: 100%; gap: 18px; overflow-x: auto; }
   .top nav a { padding: 8px 0 10px; white-space: nowrap; }
   .hero { padding: 34px 0 22px; }
@@ -528,8 +529,8 @@ table.t th:last-child, table.t td:last-child { padding-right: 0; }
 /* ---------- home page: the lead story, the second one, then the library */
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); margin: 0; }
 .has-lead .top { position: absolute; inset: 0 0 auto; z-index: 3; background: none; border: 0; }
-.has-lead .top .brand, .has-lead .top nav a:hover { color: #fff; }
-.has-lead .top .brand span, .has-lead .top nav a { color: #cfcfc9; }
+.has-lead .top .brand a, .has-lead .top nav a:hover { color: #fff; }
+.has-lead .top .brand a.sec, .has-lead .top nav a { color: #cfcfc9; }
 .has-lead .theme { border-color: #5b5b56; }
 .has-lead .theme span { border-color: #dcdcd6; background: linear-gradient(90deg, #dcdcd6 50%, transparent 50%); }
 .lead { position: relative; display: flex; align-items: center; min-height: min(82vh, 740px); padding: 92px 0 64px; color: #fff; background: #000 no-repeat left 0.5vw bottom calc(460px - 60vw) / 155% auto; overflow: hidden; }

@@ -9,7 +9,7 @@ vault: Studies/35 Trader Styles/20 Profiles/Linda Raschke
 
 Linda Bradford Raschke began in 1981 as a market maker (a trader who quotes both a buying and a selling price) in stock options on two American exchange floors, moved to a screen in 1986, managed client money from the early 1990s to 2015, and still trades her own account. Her method is a small set of chart patterns held for minutes to days, mostly in futures on the S&P 500 index, with a fixed small stop on every trade and a plan written the night before. Her results cannot be checked: no yearly returns were ever published, and the one ranking she cites comes without a document. The thing worth taking is the working routine around the trades, which is public, cheap to copy and independent of whether her patterns still pay.
 
-The vocabulary used here (R, expectancy, stops, moving averages, opening range, costs) is explained in the [trading styles primer](/blog/trading-styles-primer), which also holds the general evidence on day trading. How records are graded is in the [method post](/blog/investor-styles-method).
+The vocabulary used here (R, expectancy, stops, moving averages, opening range, costs) is explained in the [trading styles primer](/research/trading-styles-primer), which also holds the general evidence on day trading. How records are graded is in the [method post](/research/investor-styles-method).
 
 ## At a glance
 
@@ -496,7 +496,7 @@ No named critic of Raschke was found. The record itself raises three fair object
 3. **The two Active Trader interviews of 2004:** a full day beside her, with the indicator settings.
 4. **Wilder, *New Concepts in Technical Trading Systems* (1978)**, for the ADX, and **Taylor, *The Taylor Trading Technique* (1950)**, for the rhythm behind her swing trades. Neither was opened for this note.
 5. **A test.** The two price-history hypotheses above, on a few years of intraday data for one index future.
-6. **The [trading styles primer](/blog/trading-styles-primer)** for the cost and streak arithmetic and the day-trading studies. In this series, [Jesse Livermore](/blog/jesse-livermore) is on her reading list; [Paul Tudor Jones](/blog/paul-tudor-jones) and [Steve Cohen](/blog/steve-cohen) show short-term trading at fund scale.
+6. **The [trading styles primer](/research/trading-styles-primer)** for the cost and streak arithmetic and the day-trading studies. In this series, [Jesse Livermore](/research/jesse-livermore) is on her reading list; [Paul Tudor Jones](/research/paul-tudor-jones) and [Steve Cohen](/research/steve-cohen) show short-term trading at fund scale.
 
 ## Sources
 

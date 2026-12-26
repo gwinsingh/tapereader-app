@@ -9,7 +9,7 @@ summary: A fund's published return is not what its investors earned and a list o
 vault: Studies/30 Investor Styles/10 Primers/Funds and ETFs — Primer
 ---
 
-A fund pools the money of many investors and buys one portfolio for all of them. A mutual fund is priced once a day. An exchange-traded fund (ETF) trades all day like a share. Managers such as [Cathie Wood](/blog/cathie-wood) run funds built around a theme, and stock pickers on television and social media publish picks without running a fund at all. The one thing worth taking: the return printed for a fund is not what its investors earned, and the return of a list of picks is not what a follower could have earned, so both must be checked before either is compared with a cheap index fund.
+A fund pools the money of many investors and buys one portfolio for all of them. A mutual fund is priced once a day. An exchange-traded fund (ETF) trades all day like a share. Managers such as [Cathie Wood](/research/cathie-wood) run funds built around a theme, and stock pickers on television and social media publish picks without running a fund at all. The one thing worth taking: the return printed for a fund is not what its investors earned, and the return of a list of picks is not what a follower could have earned, so both must be checked before either is compared with a cheap index fund.
 
 This primer is the background for the profiles of thematic fund managers and of media personalities. It is a study, not advice.
 
@@ -21,7 +21,7 @@ A **mutual fund** is a company whose only business is owning securities. Investo
 
 US funds must price their shares every business day, and normally do so after the stock exchanges close. An order placed at 11:00 gets that evening's price, which nobody knows yet. A fund must pay a seller within seven days ([SEC guide to mutual funds and ETFs](https://www.sec.gov/investor/pubs/sec-guide-to-mutual-funds.pdf)).
 
-The first US mutual funds opened in Boston in 1924. The law that still governs them, the Investment Company Act, dates from 1940 ([ICI Fact Book 2026, appendix B](https://www.icifactbook.org/pdf/2026-factbook.pdf)). [Peter Lynch](/blog/peter-lynch) ran one.
+The first US mutual funds opened in Boston in 1924. The law that still governs them, the Investment Company Act, dates from 1940 ([ICI Fact Book 2026, appendix B](https://www.icifactbook.org/pdf/2026-factbook.pdf)). [Peter Lynch](/research/peter-lynch) ran one.
 
 ### An index fund
 
@@ -110,7 +110,7 @@ A US mutual fund that sells holdings at a profit must pay the net gain out to it
 
 ### Closed-end funds
 
-A **closed-end fund** raises a fixed sum once and lists its shares. An investor who wants out sells to another investor, and nobody can swap shares for the holdings, so nothing pulls the price to the NAV. At the end of 2025 the average US closed-end share fund traded 5.6% below its NAV, and the average bond fund 4.9% below. There were 364 such funds with $257 billion, down from 493 funds in 2018 ([ICI Fact Book 2026, chapter 5](https://www.icifactbook.org/pdf/2026-factbook.pdf)). The [Bill Ackman profile](/blog/bill-ackman) follows one fund whose discount has been far wider, and the [hedge fund primer](/blog/hedge-fund-equity-primer) gives the long history of discounts.
+A **closed-end fund** raises a fixed sum once and lists its shares. An investor who wants out sells to another investor, and nobody can swap shares for the holdings, so nothing pulls the price to the NAV. At the end of 2025 the average US closed-end share fund traded 5.6% below its NAV, and the average bond fund 4.9% below. There were 364 such funds with $257 billion, down from 493 funds in 2018 ([ICI Fact Book 2026, chapter 5](https://www.icifactbook.org/pdf/2026-factbook.pdf)). The [Bill Ackman profile](/research/bill-ackman) follows one fund whose discount has been far wider, and the [hedge fund primer](/research/hedge-fund-equity-primer) gives the long history of discounts.
 
 ## How big the industry is
 
@@ -382,7 +382,7 @@ The gap exists because money arrives after good results.
 - Shares held by funds with heavy inflows went on to do poorly. By moving between funds, individual investors reduced their wealth over time ([Frazzini and Lamont, 2008](https://ideas.repec.org/a/eee/jfinec/v88y2008i2p299-322.html)).
 - The same holds for whole stock markets: in nearly all major markets, investors' money-weighted returns were below the market's published return ([Dichev, 2007](https://ideas.repec.org/a/aea/aecrev/v97y2007i1p386-401.html)).
 
-The best-known story of this kind is that the average investor in Lynch's Magellan Fund lost money. No source for it has been found, and Fidelity said in 1996 that it had made no such study. The one estimate with a method gives the typical investor 13.4% a year from 1981 to 1990, against 21.8% for the fund and 16.2% for the index (see the [Lynch profile](/blog/peter-lynch)). That is a gap of about 8 points a year in a fund that had no losing calendar year from 1978 to 1989.
+The best-known story of this kind is that the average investor in Lynch's Magellan Fund lost money. No source for it has been found, and Fidelity said in 1996 that it had made no such study. The one estimate with a method gives the typical investor 13.4% a year from 1981 to 1990, against 21.8% for the fund and 16.2% for the index (see the [Lynch profile](/research/peter-lynch)). That is a gap of about 8 points a year in a fund that had no losing calendar year from 1978 to 1989.
 
 ## Thematic funds and ETFs
 
@@ -405,7 +405,7 @@ A **thematic fund** buys companies tied to one idea, such as artificial intellig
 }
 ```
 
-In the United States most thematic money is in ETFs, and 73% of it was in index-tracking funds in September 2025. Actively managed thematic ETFs, led by the ARK funds, reached a market share of roughly one third in 2021 and stood at about 20% in 2025 (Morningstar, 2025 edition; its wording leaves open whether the share is of ARK alone or of all active thematic ETFs). The [Cathie Wood profile](/blog/cathie-wood) covers those funds.
+In the United States most thematic money is in ETFs, and 73% of it was in index-tracking funds in September 2025. Actively managed thematic ETFs, led by the ARK funds, reached a market share of roughly one third in 2021 and stood at about 20% in 2025 (Morningstar, 2025 edition; its wording leaves open whether the share is of ARK alone or of all active thematic ETFs). The [Cathie Wood profile](/research/cathie-wood) covers those funds.
 
 ### What happens after a thematic ETF is launched
 
@@ -468,7 +468,7 @@ The evidence:
 
 - **Size hurts.** Fund returns fall as the fund grows, before and after fees, and most of all for funds that buy small, thinly traded shares ([Chen, Hong, Huang and Kubik, 2004](https://ideas.repec.org/a/aea/aecrev/v94y2004i5p1276-1302.html)).
 - **Forced sales move prices, and others trade ahead of them.** Funds with large outflows cut positions and push down the shares they hold in common. Because such selling is predictable, other traders sell first ([Coval and Stafford, 2007](https://ideas.repec.org/a/eee/jfinec/v86y2007i2p479-512.html)).
-- **A US example of the worry.** In February 2021 ARK's funds, with $58 billion, owned 10% or more of at least 24 companies. Asked about it, Cathie Wood said the companies could scale quickly and that new listings would add choices ([Bloomberg, 16 Feb 2021, reprint](https://www.wealthmanagement.com/etfs/cathie-wood-risks-having-too-much-money-and-not-enough-stocks)). Her [profile](/blog/cathie-wood) covers what followed.
+- **A US example of the worry.** In February 2021 ARK's funds, with $58 billion, owned 10% or more of at least 24 companies. Asked about it, Cathie Wood said the companies could scale quickly and that new listings would add choices ([Bloomberg, 16 Feb 2021, reprint](https://www.wealthmanagement.com/etfs/cathie-wood-risks-having-too-much-money-and-not-enough-stocks)). Her [profile](/research/cathie-wood) covers what followed.
 - **A UK example of the outcome.** The Woodford Equity Income Fund stopped paying out in June 2019. Its value had fallen from more than £10.1 billion in May 2017 to £3.6 billion. According to the UK regulator, the Financial Conduct Authority (FCA), from July 2018 to June 2019 the fund sold mostly its easier-to-sell holdings and bought harder-to-sell ones, and at the suspension only 8% of its holdings could be sold within seven days. On 5 August 2025 the FCA published its decision to fine the manager, Neil Woodford, £5,888,800 and to ban him from senior management roles and from managing funds for retail investors, and to fine his firm £40 million. Woodford and the firm have referred the decision to the Upper Tribunal, which hears challenges to the regulator's decisions, where each will present a case. The FCA states that its findings are therefore provisional ([FCA, 5 Aug 2025](https://www.fca.org.uk/news/press-releases/fca-fines-over-woodford-equity-income-fund)). No tribunal decision in the case had been published by 28 November 2026, so the fines and the ban are not final.
 
 ## Leveraged and inverse ETFs
@@ -589,7 +589,7 @@ The fund industry closes its failures: two thirds of large-company funds did not
 
 **Streaks.** Suppose a picker has no skill and a 50% chance of beating the market in any year. The chance of beating it five years running is 0.5 to the power of 5, which is 3.1%. Among 1,000 such pickers, 31 are expected to have a five-year streak and about 1 a ten-year streak. Among 10,000 social media accounts the figures are 313 and 10. The chance that at least one of 1,000 skill-less pickers shows ten winning years in a row is 62% (calculated here).
 
-**Years needed.** How far a portfolio strays from its benchmark from year to year is its **tracking error**. Average outperformance divided by tracking error is the **information ratio**. The t-statistic, the usual test of whether a result is more than luck (explained in the [quant primer](/blog/quant-primer)), is the information ratio times the square root of the number of years. Reaching the usual pass mark of 2 therefore takes (2 ÷ information ratio) squared years.
+**Years needed.** How far a portfolio strays from its benchmark from year to year is its **tracking error**. Average outperformance divided by tracking error is the **information ratio**. The t-statistic, the usual test of whether a result is more than luck (explained in the [quant primer](/research/quant-primer)), is the information ratio times the square root of the number of years. Reaching the usual pass mark of 2 therefore takes (2 ÷ information ratio) squared years.
 
 ```figure
 {
@@ -626,7 +626,7 @@ Some detail on the television study. The authors' final version, dated October 2
 
 On the social media study: negative skill means that doing the opposite of the advice made money, 1.2% a month in the authors' test. It is one working paper on one network.
 
-Market forecasts fare no better than stock picks. One long-running tally graded 6,582 public forecasts by 68 commentators and found 47.4% correct (see the [hedge fund primer](/blog/hedge-fund-equity-primer)).
+Market forecasts fare no better than stock picks. One long-running tally graded 6,582 public forecasts by 68 commentators and found 47.4% correct (see the [hedge fund primer](/research/hedge-fund-equity-primer)).
 
 > [!warn] What the studies do and do not say
 > They do not say that nobody on television or online can pick shares. They say that the average public pick has not beaten the market after costs, that the price reaction to a popular pick has tended to reverse, and that popularity has not been a sign of skill.
@@ -658,7 +658,7 @@ Market forecasts fare no better than stock picks. One long-running tally graded 
 - **A gap caused by attention is a different gap.** The television study found a large overnight rise after a buy recommendation and a reversal afterwards. The buyers at the next open were the audience, and the app study found the most-bought shares down 4.7% against the market 20 days later. This fits 5-minute opening range breakout strategies as a filter question: whether the reason for the gap is new information about the company, such as earnings, or only a mention.
 - **Leveraged funds trade with the day's move near the close.** A 3x fund with $100 of assets holds $300 of exposure. If the index rises 5%, exposure becomes $315 and assets $115, and the fund needs $345: it must buy $30 more before the next day (calculated here). After a fall it must sell. The trades are mechanical and their direction is known in advance.
 - **ETF prices can leave their value at the open.** On 24 August 2015 a large S&P 500 fund traded more than 20% below its previous close. A stop order that becomes a market order fills at whatever price is there.
-- **The sample-size arithmetic applies to a trader's own record.** Telling a 55% win rate from 50% takes about 400 trades. The table of required trades in the [quant primer](/blog/quant-primer) gives the figures for other win rates and pay-offs in R (multiples of the amount risked on a trade).
+- **The sample-size arithmetic applies to a trader's own record.** Telling a 55% win rate from 50% takes about 400 trades. The table of required trades in the [quant primer](/research/quant-primer) gives the figures for other win rates and pay-offs in R (multiples of the amount risked on a trade).
 
 > [!test] Two hypotheses to check
 > - Among shares that gap up more than 3% at the open, 5-minute opening range breakouts to the upside reach a fixed target in R less often when the only identifiable cause is a media or social media mention than when the cause is an earnings report.
@@ -684,6 +684,6 @@ Sources are linked after each claim.
 - **Primary:** the Investment Company Institute's 2026 Fact Book, its data tables, its fee report of March 2026 and its reports on ETFs; S&P Dow Jones Indices' SPIVA U.S. Scorecard and U.S. Persistence Scorecard, both the Year-End 2025 editions; SEC rules, press releases, investor guides and staff papers; FINRA Regulatory Notice 09-31; the Financial Conduct Authority's press release of 5 August 2025; Morningstar's Mind the Gap 2026 and its thematic fund reports of 2024 and 2025; the Supreme Court's opinion in Lowe v. SEC; the academic papers named in the text, read in the abstract or in the authors' working-paper version; Yahoo Finance prices.
 - **Secondary:** InvestmentNews, The Idea Farm and a newsletter (Genuine Impact) on S&P's scorecards; State Street for capital gains distributions; reprints of Bloomberg reports on ARK and on the SEC's letters; a Reuters report for the count of leveraged single-stock ETFs.
 - **Calculated for this primer:** the fee table and chart; the index share by year; the creation, capacity and time-weighted examples; the dollar values of the gap; all leveraged-fund examples and the returns of the three Nasdaq-100 funds; the streak, years-needed and picks-needed arithmetic.
-- **Limits of this research.** S&P's website refused automated access, so its two Year-End 2025 scorecards were read in copies of the documents posted by an advisory firm; the links point to S&P's own pages. The Mid-Year 2026 figure is second-hand. The same headline figures appear in the [value investing primer](/blog/value-investing-primer). The success rates for thematic funds are from Morningstar's 2024 edition, because the 2025 edition gives them only in a chart. The television study was read in the authors' final working-paper version of October 2010, not in the journal's typeset article. The social media study is a working paper that has not been through a journal's review. The count of leveraged single-stock ETFs is from a press report of Morningstar's data, as of February 2026. In the Woodford matter no hearing date and no ruling were found: a search of the tribunal decisions published on gov.uk on 28 November 2026 returned nothing, and the regulator's page had no update after August 2025. The year index funds passed half of fund assets, 2024, is on the institute's definition; other data providers draw the total differently.
+- **Limits of this research.** S&P's website refused automated access, so its two Year-End 2025 scorecards were read in copies of the documents posted by an advisory firm; the links point to S&P's own pages. The Mid-Year 2026 figure is second-hand. The same headline figures appear in the [value investing primer](/research/value-investing-primer). The success rates for thematic funds are from Morningstar's 2024 edition, because the 2025 edition gives them only in a chart. The television study was read in the authors' final working-paper version of October 2010, not in the journal's typeset article. The social media study is a working paper that has not been through a journal's review. The count of leveraged single-stock ETFs is from a press report of Morningstar's data, as of February 2026. In the Woodford matter no hearing date and no ruling were found: a search of the tribunal decisions published on gov.uk on 28 November 2026 returned nothing, and the regulator's page had no update after August 2025. The year index funds passed half of fund assets, 2024, is on the institute's definition; other data providers draw the total differently.
 
 This is a study of how funds and public stock picks work. It is not advice to buy or sell anything.

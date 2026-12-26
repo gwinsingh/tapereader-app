@@ -12,9 +12,9 @@ type Collection = {
   latest: { title: string; slug: string; dateText: string }[];
 };
 
-// The research blog lives at /blog as static pages (built by scripts/blog/build.js, which also writes
+// The research blog lives at /research as static pages (built by scripts/blog/build.js, which also writes
 // lib/blog-latest.json). This block puts it at the top of the home page while the scanner is being rebuilt.
-// It shows the blog's collections (the same shelf as /blog), one card each, so a series reads as one item.
+// It shows the blog's collections (the same shelf as /research), one card each, so a series reads as one item.
 export default function BlogSection() {
   const collections = latest.collections as Collection[];
   return (
@@ -28,7 +28,7 @@ export default function BlogSection() {
           </p>
         </div>
         <a
-          href="/blog"
+          href="/research"
           className="rounded bg-accent px-3 py-1.5 text-sm font-semibold text-bg hover:opacity-90"
         >
           Open the blog →
@@ -67,7 +67,7 @@ export default function BlogSection() {
             <ul className="mb-3 mt-3 divide-y divide-border border-y border-border">
               {c.latest.map((n) => (
                 <li key={n.slug} className="flex items-baseline justify-between gap-3 py-2 text-sm">
-                  <a href={`/blog/${n.slug}`} className="font-medium text-text hover:text-accent">
+                  <a href={`/research/${n.slug}`} className="font-medium text-text hover:text-accent">
                     {n.title}
                   </a>
                   <span className="shrink-0 font-mono text-xs text-muted">{n.dateText}</span>

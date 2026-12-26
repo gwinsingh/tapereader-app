@@ -165,15 +165,15 @@ So "take more shots" is good advice only for a certain kind of shot.
 }
 ```
 
-One more condition is missing from the guide. More attempts help only when each attempt has a positive expected result. In a game with a negative expectation, such as a casino bet or a trading rule with no edge after costs, more attempts make a loss more certain, not less. The [quant primer](/blog/quant-primer) shows the arithmetic and how many trades it takes to tell an edge from chance.
+One more condition is missing from the guide. More attempts help only when each attempt has a positive expected result. In a game with a negative expectation, such as a casino bet or a trading rule with no edge after costs, more attempts make a loss more certain, not less. The [quant primer](/research/quant-primer) shows the arithmetic and how many trades it takes to tell an edge from chance.
 
 ## What carries over
 
 ### Investing (years)
 
-- **Survival comes first.** [Warren Buffett](/blog/warren-buffett) keeps large cash reserves for the same reason the guide gives for keeping slack: the best opportunities appear when others are forced to sell. [Ken Griffin's](/blog/ken-griffin) firm bought distressed trading books in 2006 and 2007 because it had spare capacity, and nearly failed in 2008 when it did not.
-- **Being early needs staying power.** [Michael Burry](/blog/michael-burry) was right about mortgages two years before it paid. He survived the wait because the bet could lose only a known amount.
-- **A watch list is a prepared mind.** [Bill Ackman's](/blog/bill-ackman) firm follows several hundred businesses for years and buys when a specific event makes one cheap. That is Austin's third kind of chance in practice.
+- **Survival comes first.** [Warren Buffett](/research/warren-buffett) keeps large cash reserves for the same reason the guide gives for keeping slack: the best opportunities appear when others are forced to sell. [Ken Griffin's](/research/ken-griffin) firm bought distressed trading books in 2006 and 2007 because it had spare capacity, and nearly failed in 2008 when it did not.
+- **Being early needs staying power.** [Michael Burry](/research/michael-burry) was right about mortgages two years before it paid. He survived the wait because the bet could lose only a known amount.
+- **A watch list is a prepared mind.** [Bill Ackman's](/research/bill-ackman) firm follows several hundred businesses for years and buys when a specific event makes one cheap. That is Austin's third kind of chance in practice.
 
 ### Swing trading (days to weeks)
 

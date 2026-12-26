@@ -1,0 +1,3 @@
+// Look at the options locally: node scripts/home/serve.js  ->  http://localhost:4175/
+const http=require("http"),fs=require("fs"),path=require("path"),R=path.join(__dirname,"preview"),T={".html":"text/html; charset=utf-8",".jpg":"image/jpeg",".png":"image/png",".js":"text/javascript"};
+http.createServer((q,s)=>{let p=decodeURIComponent(q.url.split("?")[0]);if(p==="/")p="/index.html";const f=path.join(R,path.normalize(p));if(!f.startsWith(R)||!fs.existsSync(f)||!fs.statSync(f).isFile()){s.writeHead(404);return s.end("no")}s.writeHead(200,{"Content-Type":T[path.extname(f)]||"application/octet-stream","Cache-Control":"no-store"});fs.createReadStream(f).pipe(s)}).listen(4175,"127.0.0.1",()=>console.log("http://localhost:4175/"));

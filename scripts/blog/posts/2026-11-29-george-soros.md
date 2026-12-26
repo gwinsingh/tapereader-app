@@ -9,7 +9,7 @@ vault: Studies/35 Trader Styles/20 Profiles/George Soros
 
 George Soros ran the Quantum Fund, a hedge fund (a private fund that can borrow and can bet on falls as well as rises), from 1969, and stepped back from daily trading in 1989. His method in one line: form a thesis about a process in which prices and fundamentals feed each other, look for the flaw in it, take a position, add when the market confirms, and leave fast when it does not. The fund's own published record shows about 35% a year after fees from 1969 to 1986. The one thing worth taking is the habit that came before every position: writing down the thesis and what would prove it wrong.
 
-The style is global macro (trading currencies, bonds, stock indexes and commodities on views about economies and policy). Its vocabulary is in the [global macro primer](/blog/global-macro-primer). Stops, R, pyramiding and the general evidence on trend and momentum are in the [trading styles primer](/blog/trading-styles-primer). This is a trading review. Soros is also the founder of the Open Society Foundations, a network of charities. Control of them passed to his son Alex, a change made public in June 2023 ([NBC News, 12 Jun 2023](https://www.nbcnews.com/business/business-news/george-soros-hands-control-25-billion-empire-son-alex-rcna88806)).
+The style is global macro (trading currencies, bonds, stock indexes and commodities on views about economies and policy). Its vocabulary is in the [global macro primer](/research/global-macro-primer). Stops, R, pyramiding and the general evidence on trend and momentum are in the [trading styles primer](/research/trading-styles-primer). This is a trading review. Soros is also the founder of the Open Society Foundations, a network of charities. Control of them passed to his son Alex, a change made public in June 2023 ([NBC News, 12 Jun 2023](https://www.nbcnews.com/business/business-news/george-soros-hands-control-25-billion-empire-son-alex-rcna88806)).
 
 ## At a glance
 
@@ -152,7 +152,7 @@ His thesis was that the strong dollar of the early 1980s was a reflexive loop. A
 }
 ```
 
-The first three weeks went against him. By 6 September the mark had lost 6.0% and the yen 2.3% against the dollar, and the fund was down 3.2%. His entry of 9 September says the experiment had started badly and that he was keeping the currency positions (book, page 159). On Sunday 22 September the finance ministers and central bank heads of five countries met at the Plaza Hotel in New York and agreed to push the dollar down. He bought more yen that night as Asian markets opened, and held through the move. On Monday 23 September, the first trading day after the announcement, the dollar index fell 3.5% (Yahoo Finance daily bars, corrected for a date stamp that is one day early; the [global macro primer](/blog/global-macro-primer) quotes about 4% from a history of the accord, which uses its own average of currencies). *Time* put the gain on the yen at about $150m and reported that he called it the "killing of a lifetime" ([Time, 4 May 1987](https://time.com/archive/6709115/george-soros-worlds-champion-bull-rider)).
+The first three weeks went against him. By 6 September the mark had lost 6.0% and the yen 2.3% against the dollar, and the fund was down 3.2%. His entry of 9 September says the experiment had started badly and that he was keeping the currency positions (book, page 159). On Sunday 22 September the finance ministers and central bank heads of five countries met at the Plaza Hotel in New York and agreed to push the dollar down. He bought more yen that night as Asian markets opened, and held through the move. On Monday 23 September, the first trading day after the announcement, the dollar index fell 3.5% (Yahoo Finance daily bars, corrected for a date stamp that is one day early; the [global macro primer](/research/global-macro-primer) quotes about 4% from a history of the accord, which uses its own average of currencies). *Time* put the gain on the yen at about $150m and reported that he called it the "killing of a lifetime" ([Time, 4 May 1987](https://time.com/archive/6709115/george-soros-worlds-champion-bull-rider)).
 
 ## Entry, stop and size
 
@@ -190,7 +190,7 @@ The third is his own description and cannot be turned into a rule. The first two
 }
 ```
 
-**One position worked out in numbers.** On 16 August the two currency positions were $711m against $647m of equity. A 5% fall in both currencies would cost $35.6m, 5.5% of the fund. The actual move to 6 September (mark down 6.0%, yen down 2.3%) cost about $33.6m, 5.2% of the fund, before gains elsewhere reduced the fund's loss to 3.2%. From 6 to 27 September the mark rose 8.3% and the yen 10.3%; on the positions held on 6 September that is about $72.5m, 11.6% of the fund (all computed from the diary tables). In the language of the [trading styles primer](/blog/trading-styles-primer), the first adverse swing of one idea cost roughly 5% of capital, and no price had been set at which he would leave. That is five times the 1% unit common among stock traders.
+**One position worked out in numbers.** On 16 August the two currency positions were $711m against $647m of equity. A 5% fall in both currencies would cost $35.6m, 5.5% of the fund. The actual move to 6 September (mark down 6.0%, yen down 2.3%) cost about $33.6m, 5.2% of the fund, before gains elsewhere reduced the fund's loss to 3.2%. From 6 to 27 September the mark rose 8.3% and the yen 10.3%; on the positions held on 6 September that is about $72.5m, 11.6% of the fund (all computed from the diary tables). In the language of the [trading styles primer](/research/trading-styles-primer), the first adverse swing of one idea cost roughly 5% of capital, and no price had been set at which he would leave. That is five times the 1% unit common among stock traders.
 
 ## Adding, reducing and getting out
 
@@ -316,13 +316,13 @@ The fund has published no figure of its own for October 1987, so none of the thr
 
 ### Sterling, September 1992
 
-The trade for which he is best known was conceived by Druckenmiller. The fund was about $7bn; the position against the pound reached about $10bn; the profit on sterling was at least $1bn. Soros's part was to insist on the size. The full account, with the day's timeline, is in the [Stan Druckenmiller post](/blog/stan-druckenmiller).
+The trade for which he is best known was conceived by Druckenmiller. The fund was about $7bn; the position against the pound reached about $10bn; the profit on sterling was at least $1bn. Soros's part was to insist on the size. The full account, with the day's timeline, is in the [Stan Druckenmiller post](/research/stan-druckenmiller).
 
 ### Three losses under his name, 1994 to 2000
 
 On 14 February 1994 the funds lost $600m in one day on a bet that the yen would keep falling; it rose 5% when trade talks failed. The firm managed about $12bn, so the day cost about 5% ([Los Angeles Times, 7 Mar 1994](https://www.latimes.com/archives/la-xpm-1994-03-07-fi-31188-story.html)). In August 1998 the firm said it had lost up to $2bn in Russia, its largest loss to that date. Druckenmiller's comment was "We took a risk and we were wrong" ([Irish Times, 27 Aug 1998](https://www.irishtimes.com/business/soros-funds-face-2bn-loss-on-russian-bonds-1.187055)). Part of the Russian exposure was Soros's own decision: by Bloomberg's account he had taken a $1bn stake in the state telephone company in 1997 (Bloomberg 2011, above).
 
-The third was the technology boom. In spring 1999 the firm bet against internet shares, too early, and lost (see the [Druckenmiller post](/blog/stan-druckenmiller)). Its filings then show technology rising from under 20% to about 60% of its US stock holdings in the third quarter of 1999 ([Brunnermeier and Nagel, 2004](https://www.princeton.edu/~markus/research/papers/hedgefunds_bubble.pdf)). The fund gained 35% in 1999.
+The third was the technology boom. In spring 1999 the firm bet against internet shares, too early, and lost (see the [Druckenmiller post](/research/stan-druckenmiller)). Its filings then show technology rising from under 20% to about 60% of its US stock holdings in the third quarter of 1999 ([Brunnermeier and Nagel, 2004](https://www.princeton.edu/~markus/research/papers/hedgefunds_bubble.pdf)). The fund gained 35% in 1999.
 
 ```figure
 {
@@ -374,7 +374,7 @@ Two later bets were reported, neither with a named source. *Fortune* wrote in 20
 
 > [!take] The record, graded
 > - 1969 to 1986: grade B. Per-share values printed by the manager, after fees, year by year, with the figures for 1986 and early 1987 marked unaudited; the company history gives the same loss for 1981 and almost the same gain for 1985. About 35% a year. Not grade A, because no audit report or filing is public.
-> - 1987 to 2000: grade B. Calendar-year results reported in the press at the time; Druckenmiller traded the fund from 1989. The years 1993 to 2000 are charted in the [Druckenmiller post](/blog/stan-druckenmiller).
+> - 1987 to 2000: grade B. Calendar-year results reported in the press at the time; Druckenmiller traded the fund from 1989. The years 1993 to 2000 are charted in the [Druckenmiller post](/research/stan-druckenmiller).
 > - 2001 to 2011: grade C. Single figures from unnamed people.
 > - Since 2011: nothing published. A family office reports no returns.
 
@@ -390,7 +390,7 @@ Reflexivity is an argument about how markets work. It is not a rule with an entr
 - **Riding a boom.** Brunnermeier and Nagel studied hedge funds' holdings from 1998 to 2000. The funds were heavily invested in technology shares and cut individual holdings before those shares fell, so as a group they captured the rise and avoided much of the fall (2004, above). Soros Fund Management is one of their two case studies, and it stayed in too long, though it fared better than the large fund that refused to join the boom and closed in March 2000. Limit: one episode, quarterly filings, long positions only.
 - **Do run-ups end in crashes?** Greenwood, Shleifer and You examined US industries from 1926 to 2014. A sharp price rise did not, on average, predict low returns afterwards. It did raise the probability of a crash, and features of the rise (volatility, turnover, new share issues, the shape of the path) helped to forecast one ([Journal of Financial Economics, 2019](https://ideas.repec.org/a/eee/jfinec/v131y2019i1p20-43.html)). This is the nearest thing to a test of the boom-bust model, and it supports half of it: the bust becomes more likely, but selling a boom early does not pay on average.
 
-The habit of adding once a move is confirmed leans on a different body of work: the evidence that trends persist over months, graded M1 for diversified portfolios in the [trading styles primer](/blog/trading-styles-primer). That evidence says nothing about the thesis that picks the market.
+The habit of adding once a move is confirmed leans on a different body of work: the evidence that trends persist over months, graded M1 for diversified portfolios in the [trading styles primer](/research/trading-styles-primer). That evidence says nothing about the thesis that picks the market.
 
 A proper test of reflexivity would need a written definition of the feedback (for example, share issues above book value, or credit growing faster than income), a dated entry rule, an exit rule, and enough cases to count. Nobody has published one under his name.
 
@@ -539,10 +539,10 @@ His answer to giving back gains was asymmetric. Capital was protected; the year'
 
 1. **The diary:** *The Alchemy of Finance*, part three. Read the entries of August to December 1985 beside a chart of the dollar, then the autumn of 1986.
 2. **The model:** the same book, chapter 2, on conglomerates and mortgage trusts. The arithmetic is short and can be checked.
-3. **The trader who used it longest:** the Druckenmiller chapter of Jack Schwager's *The New Market Wizards* (1992), and the [Stan Druckenmiller post](/blog/stan-druckenmiller).
+3. **The trader who used it longest:** the Druckenmiller chapter of Jack Schwager's *The New Market Wizards* (1992), and the [Stan Druckenmiller post](/research/stan-druckenmiller).
 4. **A paper:** Brunnermeier and Nagel, "Hedge Funds and the Technology Bubble" (2004), for what riding a boom looked like in filings.
 5. **A second paper:** Greenwood, Shleifer and You, "Bubbles for Fama" (2019), for how often run-ups end in crashes.
-6. **A data exercise:** the US dollar index from 1985 (Yahoo Finance symbol DX-Y.NYB), marked with the diary's dates, as in the chart above. [Paul Tudor Jones](/blog/paul-tudor-jones), another trend trader of the period, has his own profile in this series.
+6. **A data exercise:** the US dollar index from 1985 (Yahoo Finance symbol DX-Y.NYB), marked with the diary's dates, as in the chart above. [Paul Tudor Jones](/research/paul-tudor-jones), another trend trader of the period, has his own profile in this series.
 
 ## Sources
 
@@ -552,4 +552,4 @@ Studies: [Kyle and Obizhaeva, *Review of Finance*, 2023](https://doi.org/10.1093
 
 Histories and press, each linked where used: the International Directory of Company Histories and of Business Biographies; *Time* (1987, 1993); the Los Angeles Times (1994); the Irish Times (1998); Bloomberg (2000, 2009, 2011); The Independent (2002); PBS (2003); CNBC (2015); Fortune (2017, 2024); NBC News (2023). Prices: Yahoo Finance daily bars.
 
-Limits. The per-share record to 1986 is the manager's own table; the figures for 1986 and early 1987 are marked unaudited. Results after 2000 come from unnamed people, and none exist after 2011. Three sizes are in print for the 1987 loss: about $60m on the one sale in the regulator's report, and at least $350m or about $800m for the whole episode; the fund has published none. Sebastian Mallaby's account of that episode in *More Money Than God*, and Schwager's interview with Druckenmiller, were read only through other sources. The reports of the 2013 and 2016 trades could not be confirmed (not verified). The dollar index data for 1985 has closing values only, stamped one day early before 28 October 1985. How this series grades a record and a method is explained in the [trading styles primer](/blog/trading-styles-primer) and the [method post](/blog/investor-styles-method).
+Limits. The per-share record to 1986 is the manager's own table; the figures for 1986 and early 1987 are marked unaudited. Results after 2000 come from unnamed people, and none exist after 2011. Three sizes are in print for the 1987 loss: about $60m on the one sale in the regulator's report, and at least $350m or about $800m for the whole episode; the fund has published none. Sebastian Mallaby's account of that episode in *More Money Than God*, and Schwager's interview with Druckenmiller, were read only through other sources. The reports of the 2013 and 2016 trades could not be confirmed (not verified). The dollar index data for 1985 has closing values only, stamped one day early before 28 October 1985. How this series grades a record and a method is explained in the [trading styles primer](/research/trading-styles-primer) and the [method post](/research/investor-styles-method).

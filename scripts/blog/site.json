@@ -3,13 +3,13 @@
   "wordmark": "TapeReader",
   "section": "Research",
   "url": "https://tapereader.us",
-  "base": "/blog",
+  "base": "/research",
   "description": "Original research on markets, the people who move them and the events that shape them, checked against filings, prices and data.",
   "disclaimer": "Research and education only. Nothing here is investment advice or a recommendation to buy or sell anything.",
   "index": true,
   "showPlanned": false,
   "hidden": [],
-  "image": "/blog/img/og-default.png",
+  "image": "/research/img/og-default.png",
   "front": {
     "lead": {
       "slug": "year-2026",
@@ -17,7 +17,7 @@
       "title": "2026, seen from a distance",
       "text": "The whole year in one minute, and how the biggest stories turned out.",
       "cta": "See the year",
-      "image": "/blog/img/lead-earthset.webp",
+      "image": "/research/img/lead-earthset.webp",
       "credit": "Earth setting behind the Moon, photographed from Artemis II on 6 April 2026. NASA"
     },
     "second": {

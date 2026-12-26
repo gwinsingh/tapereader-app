@@ -10,7 +10,7 @@ vault: Studies/30 Investor Styles/20 Profiles/Chamath Palihapitiya
 
 Chamath Palihapitiya is a former Facebook executive who founded the venture firm Social Capital in 2011 and, from 2017, sponsored eleven blank-cheque companies (SPACs: listed shells that raise cash first and merge with a private company later). His venture funds report good results, in letters written by the firm. His SPACs can be checked against public prices, and there the result is poor: $10 put into each of the six that completed a merger was worth $3.35 on average on 27 November 2026. The one thing worth taking from him is the difference between a record that is stated and one that can be checked, and the pay structure behind it: a sponsor can break even at a share price that leaves the public buyer with a loss of more than 60%.
 
-How a SPAC works (the trust account, redemptions, the sponsor's "promote", warrants, PIPE investors) and how venture returns are measured (IRR, TVPI, DPI) are explained in the [venture primer](/blog/venture-primer), which also holds the average results for the whole SPAC market. How each profile is researched and graded is in the [method post](/blog/investor-styles-method).
+How a SPAC works (the trust account, redemptions, the sponsor's "promote", warrants, PIPE investors) and how venture returns are measured (IRR, TVPI, DPI) are explained in the [venture primer](/research/venture-primer), which also holds the average results for the whole SPAC market. How each profile is researched and graded is in the [method post](/research/investor-styles-method).
 
 ## At a glance
 
@@ -55,7 +55,7 @@ Sources: the firm's letter for 2025 ([Social Capital, 22 Apr 2026](https://resea
 
 His family came to Canada with refugee status and lived on welfare for a time. He studied electrical engineering at Waterloo ([Institutional Investor, 31 May 2020](https://www.institutionalinvestor.com/article/b1lw211ts92n62/The-Unusual-Ambitions-of-Chamath-Palihapitiya)). He ran AOL's instant-messaging unit, worked at the venture firm Mayfield, and joined Facebook in 2007. There he led the growth team while users rose from about 50 million to about 700 million ([Fortune, 18 May 2015](https://fortune.com/2015/05/18/is-socialcapitals-chamath-palihapitiya-the-future-of-venture-capital/)).
 
-Facebook's listing brought him hundreds of millions of dollars ([New Yorker, 31 May 2021](https://www.newyorker.com/magazine/2021/06/07/the-pied-piper-of-spacs)). By his own account he paid $25m for 10% of the Golden State Warriors basketball team in 2010 and put $60m into his first fund ([Business of Business, 19 Jan 2021](https://www.businessofbusiness.com/articles/chamath-warriors-nba-investment-social-capital-vc/)). He said in July 2022 that he had sold the Warriors stake in two parts, the last of it in late June 2022; no price was given ([Sportico, 5 Jul 2022](https://sports.yahoo.com/vc-chamath-palihapitiya-sells-remaining-194443308.html)). In 2011 he founded Social+Capital with Ted Maidenberg and Mamoon Hamid. Early backers included John Doerr, Reid Hoffman and [Peter Thiel](/blog/peter-thiel) (Fortune and Institutional Investor, above).
+Facebook's listing brought him hundreds of millions of dollars ([New Yorker, 31 May 2021](https://www.newyorker.com/magazine/2021/06/07/the-pied-piper-of-spacs)). By his own account he paid $25m for 10% of the Golden State Warriors basketball team in 2010 and put $60m into his first fund ([Business of Business, 19 Jan 2021](https://www.businessofbusiness.com/articles/chamath-warriors-nba-investment-social-capital-vc/)). He said in July 2022 that he had sold the Warriors stake in two parts, the last of it in late June 2022; no price was given ([Sportico, 5 Jul 2022](https://sports.yahoo.com/vc-chamath-palihapitiya-sells-remaining-194443308.html)). In 2011 he founded Social+Capital with Ted Maidenberg and Mamoon Hamid. Early backers included John Doerr, Reid Hoffman and [Peter Thiel](/research/peter-thiel) (Fortune and Institutional Investor, above).
 
 ## Where the returns came from
 
@@ -314,7 +314,7 @@ In February 2026 he also joined the board of Colombier Acquisition Corp. III, a 
 | 9 Apr 2020 | The government should let failing companies and their investors fail: "On Main Street today, people are getting wiped out" ([CNBC](https://www.cnbc.com/2020/04/09/chamath-palihapitiya-us-needs-to-let-hedge-funds-billionaires-fail.html)) | An opinion, not a forecast. Within three weeks he listed two new SPACs |
 | 15 Sep 2020 | Opendoor: "These guys are my next 10x idea" ([CNBC](https://www.cnbc.com/2020/09/15/palihapitiya-finds-next-10x-idea-with-4point8-billion-spac-deal-for-real-estate-start-up-opendoor.html)) | Peak 3.6 times $10 in February 2021; 0.13 times in November 2026 |
 | 2019–2021 | SPACs give ordinary investors the returns that rules reserve for the rich (New Yorker, above) | Five of six below $10 |
-| Late Jan 2021 | Said he had bought GameStop call options (rights to buy at a set price, see the [options primer](/blog/options-primer)); the stock jumped ([Institutional Investor, 4 Feb 2021](https://www.institutionalinvestor.com/article/b1qf5t2ymwfcl5/Hindenburg-Research-Goes-After-Wall-Street-Celebrity-Promoter-Chamath-Palihapitiya)) | The stock jumped after his statement (same source). Nothing else about the trade was confirmed |
+| Late Jan 2021 | Said he had bought GameStop call options (rights to buy at a set price, see the [options primer](/research/options-primer)); the stock jumped ([Institutional Investor, 4 Feb 2021](https://www.institutionalinvestor.com/article/b1qf5t2ymwfcl5/Hindenburg-Research-Goes-After-Wall-Street-Celebrity-Promoter-Chamath-Palihapitiya)) | The stock jumped after his statement (same source). Nothing else about the trade was confirmed |
 | Sep 2025 | Small investors should be wary of AEXA, or stay out (prospectus, above) | Open |
 
 The firm's letters say it invested in bitcoin in the early 2010s, without amounts ([2022 letter](https://research.socialcapital.com/p/2022-annual-letter)). His bitcoin price forecasts are left out because no source for them was opened.
@@ -378,7 +378,7 @@ The venture record rests on the first; the SPAC income on the other two.
 
 ## What to learn first
 
-SPAC mechanics, the fund measures (IRR, TVPI, DPI) and the power law are covered in the [venture primer](/blog/venture-primer). For another venture investor with a large public voice, see [Marc Andreessen](/blog/marc-andreessen).
+SPAC mechanics, the fund measures (IRR, TVPI, DPI) and the power law are covered in the [venture primer](/research/venture-primer). For another venture investor with a large public voice, see [Marc Andreessen](/research/marc-andreessen).
 
 ## Sources
 

@@ -9,7 +9,7 @@ summary: In venture capital about two thirds of investments lose money and a few
 vault: Studies/30 Investor Styles/10 Primers/Venture Capital — Primer
 ---
 
-Venture capital is money invested in young private companies in exchange for shares. Most of those investments lose money. A few grow a hundredfold, and those few produce nearly all the profit. Investors such as [Peter Thiel](/blog/peter-thiel) and [Marc Andreessen](/blog/marc-andreessen) built their records on a handful of such companies. The one thing worth taking from the style: results are set by the size of the few winners, not by how often an investor is right, and almost every published venture record is a mix of cash received and unsold holdings valued by their owner.
+Venture capital is money invested in young private companies in exchange for shares. Most of those investments lose money. A few grow a hundredfold, and those few produce nearly all the profit. Investors such as [Peter Thiel](/research/peter-thiel) and [Marc Andreessen](/research/marc-andreessen) built their records on a handful of such companies. The one thing worth taking from the style: results are set by the size of the few winners, not by how often an investor is right, and almost every published venture record is a mix of cash received and unsold holdings valued by their owner.
 
 This primer is the background for the venture, angel and television investors in the series. It is a study, not advice.
 
@@ -17,7 +17,7 @@ This primer is the background for the venture, angel and television investors in
 
 ### Partners, commitments and capital calls
 
-A venture fund is a **limited partnership**, the same legal form as the hedge fund in the [hedge fund primer](/blog/hedge-fund-equity-primer). The **general partner (GP)** is the venture firm, which picks the companies. The **limited partners (LPs)** are the investors: pension funds, university endowments, foundations and wealthy families.
+A venture fund is a **limited partnership**, the same legal form as the hedge fund in the [hedge fund primer](/research/hedge-fund-equity-primer). The **general partner (GP)** is the venture firm, which picks the companies. The **limited partners (LPs)** are the investors: pension funds, university endowments, foundations and wealthy families.
 
 Three things differ from a hedge fund:
 
@@ -69,7 +69,7 @@ A company raises money in **rounds**. Each round sells new shares at a higher pr
 
 Seed to Series D: US medians for the first nine months of 2026, read from the charts in the [PitchBook-NVCA Venture Monitor, Q3 2026](https://nvca.org/wp-content/uploads/2026/10/Q3-2026-PitchBook-NVCA-Venture-Monitor.pdf). The figures are read from the labels on two charts. The seed valuation is the least certain: the chart labels $16.0 million and $18.3 million for 2025 and 2026, and the order is taken from where the labels sit. The last column is the round divided by the round plus the valuation (calculated here; the two medians do not come from the same deals, so it is rough). The pre-seed row is for 2025, from [Carta's pre-seed review](https://carta.com/data/state-of-pre-seed-2025/): the median SAFE cap was about $10 million for rounds of $250,000 to $1 million and about $15 million for rounds up to $2.5 million.
 
-Funds differ as much as rounds. The median US venture fund closed in the first nine months of 2026 held $10 million and the average $165.4 million. Funds of $500 million or more were 6% of the funds and took 78.1% of the money (same Venture Monitor). A $10 million fund that spreads its money over 25 companies puts about $340,000 into each after fees (calculated here). Andreessen Horowitz closed $23.8 billion of funds in the first nine months of 2026, more than a fifth of all US venture money raised (same report). The [Andreessen profile](/blog/marc-andreessen) covers what that scale changes.
+Funds differ as much as rounds. The median US venture fund closed in the first nine months of 2026 held $10 million and the average $165.4 million. Funds of $500 million or more were 6% of the funds and took 78.1% of the money (same Venture Monitor). A $10 million fund that spreads its money over 25 companies puts about $340,000 into each after fees (calculated here). Andreessen Horowitz closed $23.8 billion of funds in the first nine months of 2026, more than a fifth of all US venture money raised (same report). The [Andreessen profile](/research/marc-andreessen) covers what that scale changes.
 
 ## Valuation mechanics
 
@@ -201,7 +201,7 @@ Three consequences:
 }
 ```
 
-AngelList, a platform for startup investing, found the same in its own data. Across 1,808 early-stage investments, a portfolio holding every deal would have beaten 74% of hypothetical managers who each picked ten of the same deals at random, with fees counted on both sides. The ten-company portfolios usually missed the outlier ([AngelList, 17 Jun 2020](https://www.angellist.com/blog/what-angellist-data-says-about-power-law-returns-in-venture-capital)). Public shares show a milder version of the pattern: see the study of lifetime share returns in the [hedge fund primer](/blog/hedge-fund-equity-primer).
+AngelList, a platform for startup investing, found the same in its own data. Across 1,808 early-stage investments, a portfolio holding every deal would have beaten 74% of hypothetical managers who each picked ten of the same deals at random, with fees counted on both sides. The ten-company portfolios usually missed the outlier ([AngelList, 17 Jun 2020](https://www.angellist.com/blog/what-angellist-data-says-about-power-law-returns-in-venture-capital)). Public shares show a milder version of the pattern: see the study of lifetime share returns in the [hedge fund primer](/research/hedge-fund-equity-primer).
 
 ## How returns are measured, and why they are hard to check
 
@@ -305,7 +305,7 @@ A venture firm reports to its LPs in private. An individual angel reports to no 
 }
 ```
 
-The [method post](/blog/investor-styles-method) explains the grades.
+The [method post](/research/investor-styles-method) explains the grades.
 
 ## Venture against public shares
 
@@ -595,7 +595,7 @@ Several funds now hold private companies and sell their own shares to the public
 - **Listed closed-end funds.** Destiny Tech100 began trading in March 2024 at a reference price of $4.84 and closed its first day at $9.00. On 6 March 2026 it closed at $26.61, a 33% premium to the stated value of its holdings. Robinhood Ventures Fund I listed that day at $25, raised $658 million against a target of $1 billion, and closed at $21 ([TechCrunch, 6 Mar 2026](https://techcrunch.com/2026/03/06/robinhoods-startup-fund-stumbles-in-nyse-debut/)). It later touched $77.39 and fell back to the mid-$20s ([Wealth Management, 25 Aug 2026](https://www.wealthmanagement.com/investing-strategies/retail-venture-capital-funds-face-volatility)).
 - **Interval funds** are not listed. They buy back a limited number of shares at set dates. One example has a $500 minimum and a 2.75% yearly fee (same article).
 
-Two costs come with these. The buyer pays a market price that can sit far above or below the holdings' value, as with the listed funds in the [hedge fund primer](/blog/hedge-fund-equity-primer). And the holdings' value is itself a mark. Yearly fees of 1.85% to 2.75% compare with a few hundredths of a percent for an index fund.
+Two costs come with these. The buyer pays a market price that can sit far above or below the holdings' value, as with the listed funds in the [hedge fund primer](/research/hedge-fund-equity-primer). And the holdings' value is itself a mark. Yearly fees of 1.85% to 2.75% compare with a few hundredths of a percent for an index fund.
 
 ### Employee equity
 

@@ -10,7 +10,7 @@ vault: Studies/30 Investor Styles/20 Profiles/Kevin O'Leary
 
 Kevin O'Leary is a Canadian businessman, born in 1954, who has played the blunt investor "Mr. Wonderful" on television since 2006: first on Dragons' Den in Canada, and since 2009 on Shark Tank in the United States. His public message is simple: own stocks that pay dividends, keep any position under 5% and any sector under 20%, and prefer deals that pay cash from the first sale. The parts of his record that can be checked are modest. His dividend fund has trailed a plain S&P 500 fund since 2015, and his largest paydays came from being paid first, whatever happened to the investment later. The one thing worth taking is the habit of asking how a person is paid before weighing what the person says.
 
-Fund vocabulary (expense ratio, total return, how to check a stock picker's record) is in the [funds and ETFs primer](/blog/funds-and-etfs-primer). Television deals and venture terms are in the [venture primer](/blog/venture-primer). The grading is explained in the [method post](/blog/investor-styles-method).
+Fund vocabulary (expense ratio, total return, how to check a stock picker's record) is in the [funds and ETFs primer](/research/funds-and-etfs-primer). Television deals and venture terms are in the [venture primer](/research/venture-primer). The grading is explained in the [method post](/research/investor-styles-method).
 
 ## At a glance
 
@@ -190,9 +190,9 @@ A fund built to be defensive did its job in 2022 and gave up 2.7 points a year o
 
 ### Television deals
 
-One report puts his Shark Tank total at about 40 companies and at least $8.5m over 16 years (not verified) ([GOBankingRates, 21 Jul 2025](https://www.aol.com/finance/kevin-o-leary-put-8-180215657.html)). He told the Globe in 2012 that about a third of his Dragons' Den deals closed after filming and about one in 17 made money. General numbers on such shows are in the [venture primer](/blog/venture-primer).
+One report puts his Shark Tank total at about 40 companies and at least $8.5m over 16 years (not verified) ([GOBankingRates, 21 Jul 2025](https://www.aol.com/finance/kevin-o-leary-put-8-180215657.html)). He told the Globe in 2012 that about a third of his Dragons' Den deals closed after filming and about one in 17 made money. General numbers on such shows are in the [venture primer](/research/venture-primer).
 
-- **Groovebook, 2014.** He and [Mark Cuban](/blog/mark-cuban) paid $150,000 for 80% of the licensing rights. Shutterfly bought the company for $14.5m ten months later ([TechCrunch, 17 Nov 2014](https://techcrunch.com/2014/11/17/shark-tank-backed-groovebook-acquired-by-shutterfly-for-14-5-million/)).
+- **Groovebook, 2014.** He and [Mark Cuban](/research/mark-cuban) paid $150,000 for 80% of the licensing rights. Shutterfly bought the company for $14.5m ten months later ([TechCrunch, 17 Nov 2014](https://techcrunch.com/2014/11/17/shark-tank-backed-groovebook-acquired-by-shutterfly-for-14-5-million/)).
 - **Basepaws.** Zoetis bought the pet-genetics company in June 2022 for an undisclosed price ([Zoetis release, 22 Jun 2022](https://www.businesswire.com/news/home/20220621006057/en/Zoetis-Completes-Acquisition-of-Basepaws-an-Innovative-Leader-in-Petcare-Genetics-to-Strengthen-its-Portfolio-of-Precision-Animal-Health-Solutions)). Proceeds of about $2.5m on a $125,000 stake are an outside estimate (GOBankingRates, above; not verified).
 - **Breathometer, 2013: a failure.** The five panel members together put in $1m for 30% ([CNBC, 22 Jul 2022](https://www.cnbc.com/2022/07/22/mark-cuban-worst-shark-tank-investment-ever-was-breathometer.html)). In 2017 the Federal Trade Commission alleged that the product's accuracy claims were unsupported, and the company agreed to refund buyers ([FTC, 23 Jan 2017](https://www.ftc.gov/news-events/news/press-releases/2017/01/breathometer-marketers-settle-ftc-charges-misrepresenting-ability-accurately-measure-users-blood)). The investors were not defendants.
 
@@ -358,7 +358,7 @@ The audience. It brings founders to the table, sells the funds, lowers the compa
 
 ## What to learn first
 
-Expense ratio and total return; dividend yield and return of capital; index funds against stock picking; royalty against equity; what a class action, a settlement and a default judgment are. The first three are in the [funds and ETFs primer](/blog/funds-and-etfs-primer), the fourth in the [venture primer](/blog/venture-primer).
+Expense ratio and total return; dividend yield and return of capital; index funds against stock picking; royalty against equity; what a class action, a settlement and a default judgment are. The first three are in the [funds and ETFs primer](/research/funds-and-etfs-primer), the fourth in the [venture primer](/research/venture-primer).
 
 ## Sources
 

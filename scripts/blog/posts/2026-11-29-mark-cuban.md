@@ -10,7 +10,7 @@ vault: Studies/30 Investor Styles/20 Profiles/Mark Cuban
 
 Mark Cuban is an American entrepreneur who became a billionaire in 1999, when he sold the internet broadcaster Broadcast.com to Yahoo for shares. Since then he has invested his own money in a basketball team, in many small private companies (a large part of them on the television show Shark Tank), in a few large technology stocks and in crypto tokens. He runs no fund and publishes no returns, so there is no investment record to grade in the usual sense. What can be documented is how the fortune was made, by building and selling businesses, and how it was kept: he fenced in his Yahoo shares with options before the price fell by more than 90%. The one thing worth taking from him is that order: protect a large gain first, look for return second.
 
-Calls, puts and strike prices are explained in the [options primer](/blog/options-primer). Angel investing, and how television deals work, is in the [venture primer](/blog/venture-primer). How each profile is researched and graded is in the [method post](/blog/investor-styles-method).
+Calls, puts and strike prices are explained in the [options primer](/research/options-primer). Angel investing, and how television deals work, is in the [venture primer](/research/venture-primer). How each profile is researched and graded is in the [method post](/research/investor-styles-method).
 
 ## At a glance
 
@@ -69,7 +69,7 @@ In 1995 he and Todd Wagner joined AudioNet, which sent radio and sports broadcas
 | Access | Deals brought to him by television and by fame | No |
 | Luck or era | In 1999 the market paid $5.7bn for a company with 1998 revenue of $22.4m and a loss of $16.4m (10-K, above) | No |
 
-His wealth came from the first two rows. [Peter Thiel](/blog/peter-thiel) and [Marc Andreessen](/blog/marc-andreessen) invest through funds whose sizes are reported. Cuban invests alone and reports nothing.
+His wealth came from the first two rows. [Peter Thiel](/research/peter-thiel) and [Marc Andreessen](/research/marc-andreessen) invest through funds whose sizes are reported. Cuban invests alone and reports nothing.
 
 ```figure
 {
@@ -261,7 +261,7 @@ Landmark Theatres, bought in 2003, was sold to Cohen Media Group in December 201
 
 Asked on a podcast in July 2022 whether he was ahead on his Shark Tank investments, he answered: "Oh no, I've gotten beat" ([TechCrunch, 22 Jul 2022](https://techcrunch.com/2022/07/22/mark-cuban-hasnt-profited-from-his-shark-tank-investments/)). He later explained the gap. On a cash basis (money returned against money paid in) he was behind. Marked to market (stakes valued at current estimates) he was well ahead ([Fortune, 8 Jan 2025](https://fortune.com/2025/01/08/mark-cuban-shuts-down-the-narrative-that-hes-lost-big-after-betting-29-million-on-shark-tank-by-explaining-how-hes-crushing-it-in-the-market/)). Both can be true. A private stake pays nothing until the company is sold or pays out, and its value in between is its owner's estimate. His two accounts of May 2025 do not quite agree on cash: up to $35m back on about $33m paid in (CNBC, above), and "down a little bit" ([TheWrap, May 2025](https://www.thewrap.com/mark-cuban-says-goodbye-shark-tank-exit/)).
 
-The best reported outcome is BeatBox Beverages: $1m for a third of a company whose sales reached about $100m in 2023 ([Fortune, 1 Feb 2024](https://fortune.com/2024/02/01/mark-cuban-leaving-shark-tank-investments/)). The worst, by his account, is Breathometer. He put his loss at about $1m (Fortune, 8 Jan 2025, above). The on-air deal was $1m from the five panel members together, of which $500,000 was his, according to the founder ([CNBC, 22 Jul 2022](https://www.cnbc.com/2022/07/22/mark-cuban-worst-shark-tank-investment-ever-was-breathometer.html)). How many on-air deals close after filming is covered in the [venture primer](/blog/venture-primer).
+The best reported outcome is BeatBox Beverages: $1m for a third of a company whose sales reached about $100m in 2023 ([Fortune, 1 Feb 2024](https://fortune.com/2024/02/01/mark-cuban-leaving-shark-tank-investments/)). The worst, by his account, is Breathometer. He put his loss at about $1m (Fortune, 8 Jan 2025, above). The on-air deal was $1m from the five panel members together, of which $500,000 was his, according to the founder ([CNBC, 22 Jul 2022](https://www.cnbc.com/2022/07/22/mark-cuban-worst-shark-tank-investment-ever-was-breathometer.html)). How many on-air deals close after filming is covered in the [venture primer](/research/venture-primer).
 
 ### The two stocks he named
 
@@ -372,9 +372,9 @@ Nothing in his method is intraday. One idea transfers. A collar is a bracket (a 
 
 ## What to learn first
 
-- **Put, call, strike, premium and collar:** in the [options primer](/blog/options-primer).
+- **Put, call, strike, premium and collar:** in the [options primer](/research/options-primer).
 - **Sale restrictions:** why a seller paid in shares cannot always sell them.
-- **Cash basis and mark to market:** money returned, against an estimate of what is still held. See the [venture primer](/blog/venture-primer).
+- **Cash basis and mark to market:** money returned, against an estimate of what is still held. See the [venture primer](/research/venture-primer).
 
 ## Sources
 

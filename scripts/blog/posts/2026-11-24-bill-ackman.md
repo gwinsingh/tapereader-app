@@ -10,7 +10,7 @@ vault: Studies/30 Investor Styles/20 Profiles/Bill Ackman
 
 Bill Ackman runs Pershing Square, which puts almost all of its money into eight to twelve large companies and sometimes presses their managements to change course. His main fund is a listed company with audited accounts, so the record can be checked: about 16% a year after fees from 2004 to 2025, against about 11% for the S&P 500. Inside that record are a 34% fall over four years, one stock that lost about $4bn, and two hedges that turned $446m into about $5.3bn. The one thing worth taking from him is that with ten positions the size of each position is the risk control, and that he survived his worst years because most of his capital could not be withdrawn.
 
-The vocabulary used here is explained in the [hedge fund equity primer](/blog/hedge-fund-equity-primer). The profile of [Michael Burry](/blog/michael-burry) covers the other name in this group, and the [method post](/blog/investor-styles-method) explains how records are graded.
+The vocabulary used here is explained in the [hedge fund equity primer](/research/hedge-fund-equity-primer). The profile of [Michael Burry](/research/michael-burry) covers the other name in this group, and the [method post](/research/investor-styles-method) explains how records are graded.
 
 ## At a glance
 
@@ -107,7 +107,7 @@ The edge is mostly behaviour and structure. The analysis uses public information
 
 Sources: the 2025 annual report (above); the half-year report ([June 2026 Interim Report, 13 Aug 2026](https://assets.pershingsquareholdings.com/wp-content/uploads/2026/08/13002306/Pershing-Square-Holdings-Ltd.-June-2026-Interim.pdf)); the management company's prospectus ([Pershing Square Inc., Form 424B4, 30 Apr 2026](https://www.sec.gov/Archives/edgar/data/2026053/000114036126018103/ny20040230x30_424b4.htm)); the 2022 annual report ([2022 Annual Report](https://pershingsquareholdings.com/wp-content/uploads/2025/02/Pershing-Square-Holdings-Ltd.-2022-Annual-Report.pdf)).
 
-[Ken Griffin](/blog/ken-griffin) spreads risk over hundreds of hedged books. Ackman has nine investment professionals and about ten positions that all rise and fall with the stock market. The nearest relative in this series is [Warren Buffett](/blog/warren-buffett), whom he cites as the model.
+[Ken Griffin](/research/ken-griffin) spreads risk over hundreds of hedged books. Ackman has nine investment professionals and about ten positions that all rise and fall with the stock market. The nearest relative in this series is [Warren Buffett](/research/warren-buffett), whom he cites as the model.
 
 ## The process
 
@@ -645,7 +645,7 @@ The 16% a year depended on several of these, most of all the first. The habits i
 - **Credit default swap, swaption and negative carry:** the tools of the hedges, and the cost of waiting.
 - **Fees and the high-water mark:** what a fund charges and when.
 
-All of these are covered in the [hedge fund equity primer](/blog/hedge-fund-equity-primer). The [value investing primer](/blog/value-investing-primer) covers intrinsic value and free cash flow.
+All of these are covered in the [hedge fund equity primer](/research/hedge-fund-equity-primer). The [value investing primer](/research/value-investing-primer) covers intrinsic value and free cash flow.
 
 ## Sources
 

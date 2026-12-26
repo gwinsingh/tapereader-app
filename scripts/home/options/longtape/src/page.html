@@ -1,0 +1,334 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TapeReader: one line, ninety-nine years, and the people who tried to read it</title>
+<meta name="description" content="The S&amp;P 500 from December 1927 to this week, and the traders and investors met along the way. Research notes checked against filings, prices and data.">
+<meta name="theme-color" content="#92d8bf">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M2 27H17A11 11 0 1 0 6 16' fill='none' stroke='%23171716' stroke-width='5'/%3E%3Ccircle cx='17' cy='16' r='4' fill='%23eb6834'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=League+Gothic&display=swap">
+<style>
+:root{color-scheme:light;--paper:#92d8bf;--ink:#092822;--page:#f9f9f7;--text:#171716;--text2:#52514e;--rule:#d5d4cc;--orange:#eb6834;
+  --gothic:"League Gothic","Haettenschweiler","Arial Narrow","Roboto Condensed",Impact,sans-serif;
+  --sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",sans-serif}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--page);color:var(--text);font:17px/1.5 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:inherit;text-underline-offset:4px;text-decoration-thickness:1px}
+:focus-visible{outline:3px solid #1c5cab;outline-offset:3px;border-radius:4px}
+.skip{position:absolute;left:-999px;z-index:9}.skip:focus{left:12px;top:12px;background:#fff;padding:10px 14px}
+
+/* ---------- the instrument */
+.hero{--px:67%;--edge:48px;--hl:2;position:relative;height:100vh;height:100svh;min-height:660px;max-height:1040px;background:var(--paper);color:var(--ink);overflow:hidden;
+  touch-action:pan-y;user-select:none;-webkit-user-select:none;cursor:grab}
+.hero.dragging{cursor:grabbing}
+.hero canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.top{position:absolute;left:var(--edge);right:var(--edge);top:0;height:76px;display:flex;align-items:center;justify-content:space-between;z-index:3}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:19px;letter-spacing:-.02em;text-decoration:none;min-height:44px}
+.brand svg{width:28px;height:28px}
+.top nav a{display:inline-flex;align-items:center;min-height:44px;padding:0 4px;font-weight:600;font-size:16px;text-decoration:none}
+.top nav a:hover{text-decoration:underline}
+h1{position:absolute;z-index:2;left:var(--edge);top:84px;margin:0;max-width:calc(var(--px) - 20px);font:400 clamp(44px,8.2vh,76px)/.98 var(--gothic);letter-spacing:.002em;pointer-events:none;text-wrap:balance}
+.sub{position:absolute;z-index:2;left:var(--edge);right:var(--edge);top:calc(94px + var(--hl)*min(76px,8.2vh)*.98);margin:0;font-size:18px;line-height:1.4;pointer-events:none;text-wrap:balance}
+#band{position:absolute;left:var(--edge);right:calc(100% - var(--px) + 6px);top:calc(98px + var(--hl)*min(76px,8.2vh) + 44px);bottom:232px;pointer-events:none}
+.people{list-style:none;margin:0;padding:0;position:absolute;z-index:2;left:calc(var(--px) + 48px);right:var(--edge);top:calc(98px + var(--hl)*min(76px,8.2vh) + 44px);max-width:350px}
+.people li{position:absolute;left:0;top:0;width:100%;opacity:0;visibility:hidden;will-change:transform,opacity}
+.people li:first-child{opacity:1;visibility:visible}
+.people .d{font-size:15px;font-weight:600;margin:0 0 6px}
+.people h2{font:400 clamp(34px,5.4vh,50px)/1 var(--gothic);margin:0 0 10px;letter-spacing:.004em}
+.people p{margin:0;font-size:18px;line-height:1.42;text-wrap:pretty}
+.people a{display:inline-flex;align-items:center;min-height:44px;font-size:16px;font-weight:600}
+.go{position:absolute;z-index:4;left:calc(var(--px) - 176px);width:352px;bottom:124px;height:72px;display:flex;align-items:center;gap:16px;padding:0 24px 0 22px;border-radius:36px;background:var(--orange);color:#171716;
+  text-decoration:none;font-weight:700;font-size:19px;letter-spacing:-.01em;line-height:1.2;box-shadow:inset 0 0 0 2px rgba(23,23,22,.92);cursor:pointer;transition:background .2s}
+.go small{display:block;font-weight:500;font-size:14.5px;letter-spacing:0;margin-top:2px}
+.go svg{flex:none;width:26px;height:26px;margin-left:auto;transition:transform .25s cubic-bezier(.2,.8,.2,1)}
+.go:hover{background:#f47a47}.go:hover svg{transform:translateX(5px)}.go:active{background:#dd5c29}
+.ruler{position:absolute;z-index:3;left:var(--edge);right:var(--edge);bottom:12px;height:92px;display:flex;align-items:flex-start;gap:22px}
+.cent{position:relative;flex:1;height:92px;min-width:0}
+.cent svg{position:absolute;left:0;top:0;width:100%;height:64px;overflow:visible}
+.cent .ln{fill:none;stroke:currentColor;stroke-width:1.75;vector-effect:non-scaling-stroke;stroke-linejoin:round}
+.cent .ar{fill:currentColor;opacity:.12}.cent #past{fill:currentColor;opacity:.62}
+.cent .dec{position:absolute;bottom:0;transform:translateX(-50%);font-size:13px;line-height:1;pointer-events:none}
+.cent .dec:first-of-type{transform:none}
+.cent .who{position:absolute;bottom:20px;width:2px;height:6px;margin-left:-1px;background:currentColor;pointer-events:none;transition:height .3s}
+.cent .who.on{height:8px;width:4px;margin-left:-2px}
+.cent .pin{position:absolute;left:0;top:0;width:12px;height:12px;margin:-6px 0 0 -6px;border-radius:50%;background:var(--orange);box-shadow:0 0 0 2px var(--ink);pointer-events:none;will-change:transform}
+.cent input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize;touch-action:pan-y}
+.cent:focus-within{outline:3px solid #1c5cab;outline-offset:4px;border-radius:4px}.cent:has(input:not(:focus-visible)){outline:0}
+.keys{display:flex;margin-top:12px}
+.keys button{width:44px;height:48px;border:0;background:none;color:inherit;padding:0;cursor:pointer;display:grid;place-items:center;border-radius:8px}
+.keys button:hover{background:rgba(0,0,0,.08)}
+.keys svg{width:19px;height:19px;opacity:.72;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.keys .run .b{display:none}.keys .run[aria-pressed=true] .a{display:none}.keys .run[aria-pressed=true] .b{display:block}
+
+@media (min-width:1340px) and (max-height:750px){.hero{--hl:1}h1{white-space:nowrap}}
+@media (max-width:820px){
+  .hero{--px:87%;--edge:20px;min-height:640px;max-height:920px}
+  .top{height:60px}.brand{font-size:18px}
+  h1{top:62px;font-size:clamp(35px,10.6vw,46px);max-width:none;line-height:1}
+  .sub{top:calc(66px + 2*clamp(35px,10.6vw,46px));font-size:15px;line-height:1.35}
+  #band{left:var(--edge);right:var(--edge);top:calc(122px + 2*clamp(35px,10.6vw,46px));bottom:378px}
+  .people{left:var(--edge);right:calc(100% - var(--px) + 14px);top:auto;bottom:336px;height:0;max-width:none}
+  .people .d{display:inline;font-size:15px;margin:0}
+  .people h2{font-size:32px;margin:0 0 4px}
+  .people p{font-size:16px;line-height:1.38}.people a{font-size:15px;min-height:40px}
+  .go{left:var(--edge);right:var(--edge);width:auto;bottom:98px;height:66px;border-radius:33px}
+  .ruler{bottom:8px;height:78px;gap:8px}.cent{height:78px}.cent svg{height:50px}.keys{margin-top:4px}#prev,#next{display:none}.cent .dec.s{display:none}
+}
+@media (max-width:820px) and (max-height:760px){.people h2{font-size:28px}.people p{font-size:15px}#band{bottom:344px}.people{bottom:306px}.go{bottom:88px;height:60px}.ruler{bottom:4px}}
+@media (max-width:820px) and (max-height:700px){.sub{display:none}#band{top:calc(78px + 2*clamp(35px,10.6vw,46px))}}
+
+/* ---------- below the line */
+.wrap{max-width:1240px;margin:0 auto;padding:0 48px}
+.after{padding:88px 0 0}
+.after>.wrap>h2{font:400 60px/1 var(--gothic);margin:0 0 10px}
+.after .lead{margin:0 0 34px;max-width:66ch;color:var(--text2);font-size:18px}
+.turn{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;column-gap:64px}
+.turn a{display:grid;grid-template-columns:104px 1fr 20px;gap:18px;align-items:center;min-height:104px;padding:14px 0;border-top:1px solid var(--rule);text-decoration:none}
+.turn .y{font:400 62px/.9 var(--gothic);transition:color .2s}
+.turn strong{display:block;color:var(--text);font-size:17px;font-weight:650}
+.turn span.t{color:var(--text2);font-size:16.5px;line-height:1.42}
+.turn svg,.study svg.arr{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;transition:transform .2s}
+.turn a:hover .y{color:#b8441a}.turn a:hover svg{transform:translateX(4px)}
+.study{display:grid;grid-template-columns:1.25fr 1fr;gap:64px;align-items:center;padding:84px 0 76px}
+.study .fig{display:block}.study .fig svg{border-top:1px solid var(--text);margin-top:44px}
+.study .fig svg{display:block;width:100%;height:auto;overflow:visible}
+.study .fig path{fill:none;stroke:#171716;stroke-width:1.3;opacity:.34;stroke-linejoin:round}
+.study .fig path.this{stroke:var(--orange);stroke-width:4;opacity:1}.study .fig circle{fill:var(--orange);stroke:var(--page);stroke-width:2.5}
+.study .cap{display:flex;justify-content:space-between;font-size:15px;color:var(--text2);margin-top:12px}.study .fig,.study .fig:hover{text-decoration:none}
+.study h2{font:400 46px/1.02 var(--gothic);margin:0 0 12px}
+.study p{margin:0 0 6px;color:var(--text2);max-width:42ch}
+.study a.k{display:inline-flex;align-items:center;gap:8px;min-height:44px;font-weight:650}
+.study .two{margin-top:30px;padding-top:26px;border-top:1px solid var(--rule)}
+.study .two h2{font-size:36px}
+footer{border-top:1px solid var(--rule);padding:26px 0 34px;font-size:15px;color:var(--text2)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 40px;justify-content:space-between}
+footer p{margin:0;max-width:76ch}
+footer a{font-weight:600;color:var(--text)}
+@media (max-width:820px){
+  .wrap{padding:0 20px}.after{padding-top:56px}.after>.wrap>h2{font-size:46px}.after .lead{margin-bottom:22px;font-size:17px}
+  .turn{grid-template-columns:1fr}.turn a{grid-template-columns:78px 1fr 18px;gap:14px;min-height:92px;padding:12px 0}.turn .y{font-size:48px}.turn span.t{font-size:16px}
+  .study{grid-template-columns:1fr;gap:30px;padding:56px 0 48px}.study h2{font-size:40px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}#prev,#next{display:grid}}
+</style>
+</head>
+<body>
+<a class="skip" href="/research">Go to the research</a>
+<main>
+<section class="hero" id="hero" aria-label="The S&amp;P 500 from 1927 to today">
+  <canvas id="c" aria-hidden="true"></canvas>
+  <header class="top">
+    <a class="brand" href="/" aria-label="TapeReader, home"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M2 27H17A11 11 0 1 0 6 16" fill="none" stroke="currentColor" stroke-width="5"/><circle cx="17" cy="16" r="4" fill="#eb6834"/></svg>TapeReader</a>
+    <nav aria-label="Site"><a href="/research">Research</a></nav>
+  </header>
+  <h1>One line, ninety-nine years, and the people who tried to read it</h1>
+  <p class="sub">The S&amp;P 500 since 1927, with research on 29 investors and traders, checked against the records.</p>
+  <div id="band"><noscript><svg viewBox="0 0 1000 100" preserveAspectRatio="none" style="width:100%;height:100%;overflow:visible" aria-hidden="true"><use href="#mini" fill="none" stroke="currentColor" vector-effect="non-scaling-stroke"/></svg></noscript></div>
+  <ol class="people" id="people">
+    <li data-a="1929.8192" data-b="1929.875" data-s="1.86" data-n="Jesse Livermore"><p class="d">24 October 1929</p><h2>Jesse Livermore</h2><p>The first day of the panic. He tells reporters he has been buying stocks all morning.</p><a href="/research/jesse-livermore">Read the Livermore note</a></li>
+    <li data-a="1965.36" data-b="1965.52" data-s="7" data-n="Warren Buffett"><p class="d">1965</p><h2>Warren Buffett</h2><p>Takes control of a failing textile mill called Berkshire Hathaway.</p><a href="/research/warren-buffett">Read the Buffett note</a></li>
+    <li data-a="1969.85" data-b="1969.93" data-s="4.6" data-n="Ed Thorp"><p class="d">November 1969</p><h2>Ed Thorp</h2><p>The professor who beat blackjack by counting cards opens his first fund.</p><a href="/research/ed-thorp">Read the Thorp note</a></li>
+    <li data-a="1977.41" data-b="1977.50" data-s="5" data-n="Peter Lynch"><p class="d">31 May 1977</p><h2>Peter Lynch</h2><p>Takes over a fund of about $20 million. When he leaves in 1990 it holds about $14 billion.</p><a href="/research/peter-lynch">Read the Lynch note</a></li>
+    <li data-a="1982.60" data-b="1982.72" data-s="2.6" data-n="Ray Dalio"><p class="d">August 1982</p><h2>Ray Dalio</h2><p>Mexico defaults. He has predicted a depression as bad as the 1930s.</p><a href="/research/ray-dalio">Read the Dalio note</a></li>
+    <li data-a="1987.785" data-b="1987.835" data-s="1.7" data-n="Paul Tudor Jones"><p class="d">19 October 1987</p><h2>Paul Tudor Jones</h2><p>He is short into Monday. His fund is reported to have gained 62% that month.</p><a href="/research/paul-tudor-jones">Read the Jones note</a></li>
+    <li data-a="1989.40" data-b="1989.50" data-s="2.6" data-n="Jim Simons"><p class="d">1989</p><h2>Jim Simons</h2><p>Down about 30%, his fund stops trading for some six months while the system is rebuilt.</p><a href="/research/jim-simons">Read the Simons note</a></li>
+    <li data-a="1992.705" data-b="1992.78" data-s="2.8" data-n="George Soros"><p class="d">16 September 1992</p><h2>George Soros</h2><p>About $10 billion against the pound. The idea was Druckenmiller’s. The push for size was his.</p><a href="/research/george-soros">Read the Soros note</a></li>
+    <li data-a="1999.765" data-b="1999.86" data-s="3" data-n="Mark Cuban"><p class="d">October 1999</p><h2>Mark Cuban</h2><p>Paid in Yahoo shares, he is at last free to hedge them. They go on to fall by more than 90%.</p><a href="/research/mark-cuban">Read the Cuban note</a></li>
+    <li data-a="2007.62" data-b="2007.80" data-s="3" data-n="Michael Burry"><p class="d">2007</p><h2>Michael Burry</h2><p>He has paid for insurance on mortgage bonds since 2005. This year the fund gains 138%.</p><a href="/research/michael-burry">Read the Burry note</a></li>
+    <li data-a="2009.175" data-b="2009.26" data-s="2.2" data-n="David Tepper"><p class="d">March 2009</p><h2>David Tepper</h2><p>Buys the banks the Treasury has just backed. His firm makes about $7 billion this year.</p><a href="/research/david-tepper">Read the Tepper note</a></li>
+    <li data-a="2020.215" data-b="2020.26" data-s="1.5" data-n="Bill Ackman"><p class="d">23 March 2020</p><h2>Bill Ackman</h2><p>Sells the last of a hedge that cost $27 million. It has brought in $2.6 billion.</p><a href="/research/bill-ackman">Read the Ackman note</a></li>
+    <li data-a="2021.115" data-b="2021.18" data-s="1.6" data-n="Cathie Wood"><p class="d">12 February 2021</p><h2>Cathie Wood</h2><p>Her main fund stands at its peak. By the end of 2022 it is down 81%.</p><a href="/research/cathie-wood">Read the Wood note</a></li>
+    <li data-a="2026.93" data-b="2026.9808" data-s="1.4" data-n="Now"><p class="d">24 December 2026</p><h2>Now</h2><p>The line is drawn up to here. The next point is as unknown as it was to each of them.</p><a href="/studies/year-2026">See the year 2026</a></li>
+  </ol>
+  <a class="go" id="go" href="/research"><span>Read what they did next<small>45 research notes, open to all</small></span><svg viewBox="0 0 26 26" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 13H22M14.5 5.5 22 13l-7.5 7.5"/></svg></a>
+  <div class="ruler">
+    <div class="cent" id="cent"><svg viewBox="0 0 1000 100" preserveAspectRatio="none" aria-hidden="true"><path class="ar" d="/*MINI*/V100H0Z"/><path id="past" d="/*MINI*/V100H0Z"/><path id="mini" class="ln" d="/*MINI*/"/></svg><span class="pin" id="pin"></span><input type="range" id="range" min="0" max="1000" step="1" value="19" aria-label="Travel along the line, 1927 to 2026"></div>
+    <div class="keys"><button type="button" id="prev" aria-label="Previous person"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" id="run" class="run" aria-label="Pause the journey" aria-pressed="false"><svg class="a" viewBox="0 0 24 24"><path d="M9 6v12M15 6v12"/></svg><svg class="b" viewBox="0 0 24 24"><path d="M8 5.5 18 12 8 18.5z"/></svg></button><button type="button" id="next" aria-label="Next person"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button></div>
+  </div>
+</section>
+
+<section class="after"><div class="wrap">
+  <h2>How it turned out</h2>
+  <p class="lead">The line kept going after each of those days. So did the records.</p>
+  <ol class="turn">
+    <li><a href="/research/jesse-livermore"><span class="y">1929</span><span class="t"><strong>Jesse Livermore</strong>A second bankruptcy petition in 1934: debts of $2,259,212, assets of $184,900.</span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 5l5 5-5 5"/></svg></a></li>
+    <li><a href="/research/warren-buffett"><span class="y">1965</span><span class="t"><strong>Warren Buffett</strong>19.7% a year for 61 years. Nearly all of the lead over the index was built before 1999.</span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 5l5 5-5 5"/></svg></a></li>
+    <li><a href="/research/ray-dalio"><span class="y">1982</span><span class="t"><strong>Ray Dalio</strong>“I was dead wrong.” He went on to build the largest hedge fund firm in the world.</span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 5l5 5-5 5"/></svg></a></li>
+    <li><a href="/research/paul-tudor-jones"><span class="y">1987</span><span class="t"><strong>Paul Tudor Jones</strong>The 200-day average he follows has made falls smaller, without adding return.</span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 5l5 5-5 5"/></svg></a></li>
+    <li><a href="/research/michael-burry"><span class="y">2007</span><span class="t"><strong>Michael Burry</strong>His public warnings since 2019 were mostly followed by rising prices.</span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 5l5 5-5 5"/></svg></a></li>
+    <li><a href="/research/cathie-wood"><span class="y">2021</span><span class="t"><strong>Cathie Wood</strong>The fund made about 12% a year from 2014 to 2026. Its holders are about $4.9 billion down between them.</span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 5l5 5-5 5"/></svg></a></li>
+  </ol>
+  <div class="study">
+    <a class="fig" href="/studies/market-drops" aria-label="Anatomy of a drop: eleven falls of the S&amp;P 500 from the same starting point"><svg viewBox="0 0 600 190" aria-hidden="true">/*FALLS*/</svg><span class="cap"><span>Record close</span><span>One year later</span></span></a>
+    <div>
+      <h2>Eleven falls, one starting point</h2>
+      <p>The orange line began in October 2026. Of 35 earlier falls of 10% since 1950, 16 ended before 15% and 11 went to 20% or more.</p>
+      <a class="k" href="/studies/market-drops">Anatomy of a drop</a>
+      <div class="two"><h2>2026, seen from a distance</h2><p>The year in twelve lines, 78 events, and how the biggest stories turned out.</p><a class="k" href="/studies/year-2026">See the whole year</a></div>
+    </div>
+  </div>
+</div></section>
+</main>
+<footer><div class="wrap"><p>Research and education only. Nothing here is investment advice.<br>S&amp;P 500 weekly closes, price only, from Yahoo Finance. Before 1957 the index held 90 stocks.</p><a href="/research">All 45 notes</a></div></footer>
+
+<script>
+(function(){
+"use strict";
+// ---------- data: every weekly close since 30 December 1927
+var P="/*CLOSES*/".split(" "),V="/*DEV*/",N=P.length,T0=Date.UTC(1927,11,30),DAY=864e5,i,X=new Float64Array(N),Y=new Float64Array(N),M=new Float64Array(N);
+function yr(ms){var y=new Date(ms).getUTCFullYear(),a=Date.UTC(y,0,1);return y+(ms-a)/(Date.UTC(y+1,0,1)-a)}
+for(i=0;i<N;i++){M[i]=T0+(i*7+V.charCodeAt(i)-103)*DAY;X[i]=yr(M[i]);Y[i]=Math.log(+P[i])}
+var U0=X[0],U1=X[N-1];
+function idx(u){var lo=0,hi=N-1,m;if(u>=X[hi])return hi;while(hi-lo>1){m=(lo+hi)>>1;if(X[m]<=u)lo=m;else hi=m}return lo}
+function val(u){var k=idx(u);if(k>=N-1)return Y[N-1];var f=(u-X[k])/(X[k+1]-X[k]);if(f<0)f=0;return Y[k]+(Y[k+1]-Y[k])*f}
+
+// ---------- the century changes its paper: [year, paper, ink]
+var ERA=[[1928,146,216,191,9,40,34],[1931,146,216,191,9,40,34],[1938,190,201,204,20,28,33],[1948,208,211,200,26,29,24],[1958,239,220,160,40,31,12],[1968,236,201,142,44,27,10],[1977,222,190,142,40,24,10],[1985,240,196,181,50,18,22],[1989,238,200,192,46,18,26],[1995,186,216,220,10,34,42],[2000,196,203,236,18,22,54],[2006,206,209,226,20,24,44],[2009,187,197,205,16,24,32],[2016,214,222,220,20,28,28],[2020,212,217,222,18,24,30],[2024,234,237,233,22,24,23],[2026.4,249,249,247,23,23,22]];
+var col=[0,0,0,0,0,0],lastCol="";
+function era(u){var k=0;while(k<ERA.length-2&&ERA[k+1][0]<=u)k++;var a=ERA[k],b=ERA[k+1],f=(u-a[0])/(b[0]-a[0]);f=f<0?0:f>1?1:f;for(var j=0;j<6;j++)col[j]=Math.round(a[j+1]+(b[j+1]-a[j+1])*f)}
+
+// ---------- the people are the detents
+var $=function(q){return document.getElementById(q)},hero=$("hero"),cv=$("c"),g=cv.getContext("2d"),li=[].slice.call($("people").children);
+var S=li.map(function(e){return{a:+e.dataset.a,b:Math.min(+e.dataset.b,U1),s:Math.log(+e.dataset.s),n:e.dataset.n,e:e,o:-1,x:1e9}}),NOW=S.length-1;
+var theme=document.querySelector('meta[name="theme-color"]'),cent=$("cent"),pin=$("pin"),past=$("past"),cW=0,cH=0,range=$("range"),frac=function(u){return(u-U0)/(U1-U0)};
+S.forEach(function(s){var d=document.createElement("span");d.className="who";d.style.left=frac(s.a)*100+"%";cent.insertBefore(d,range);s.k=d});
+[1930,1940,1950,1960,1970,1980,1990,2000,2010,2020].forEach(function(y,j){var d=document.createElement("span");d.className="dec"+(j%2?" s":"");d.textContent=y;d.style.left=frac(y)*100+"%";cent.insertBefore(d,range)});
+
+// ---------- the journey, a pure function of time
+function sm(x){x=x<0?0:x>1?1:x;return x*x*(3-2*x)}
+function sm5(x){x=x<0?0:x>1?1:x;return x*x*x*(x*(6*x-15)+10)}
+var CENT=Math.log((U1-U0)*1.0),legs=[],TT=0,DW=[];
+function leg(u0,z0,u1,z1,d,flat){legs.push({u0:u0,z0:z0,u1:u1,z1:z1,d:d,t:TT,flat:flat});TT+=d}
+function gd(dist){return 1.7+.85*Math.log(1+Math.abs(dist)/2)}
+S.forEach(function(s,k){DW[k]=TT;leg(s.a,s.s,s.b,s.s,k===0?6:k===NOW?5:4.6,1);if(k<NOW)leg(s.b,s.s,S[k+1].a,S[k+1].s,gd(S[k+1].a-s.b),0)});
+var TNOW=TT;leg(U1,S[NOW].s,U1,CENT,4,0);leg(U1,CENT,U1,CENT,8,1);leg(U1,CENT,S[0].a,S[0].s,6.5,0);
+var st={u:0,z:0};
+function along(l,s,out){
+  if(l.flat){out.u=l.u0+(l.u1-l.u0)*s;out.z=l.z0;return}
+  var dist=Math.abs(l.u1-l.u0),top=Math.max(l.z0,l.z1),bump=dist>0?Math.max(0,Math.log(Math.max(dist*.85,.1))-top):0;
+  out.u=l.u0+(l.u1-l.u0)*sm5(s);out.z=l.z0+(l.z1-l.z0)*sm(s)+bump*sm(s/.42)*sm((1-s)/.42)}
+function journey(t,out){t=((t%TT)+TT)%TT;for(var k=0;k<legs.length-1&&t>=legs[k].t+legs[k].d;k++);along(legs[k],(t-legs[k].t)/legs[k].d,out);return k}
+function base(u){if(u<=S[0].a)return S[0].s;for(var k=0;k<NOW;k++){if(u<S[k+1].a){var f=(u-S[k].a)/(S[k+1].a-S[k].a);return S[k].s+(S[k+1].s-S[k].s)*f}}return S[NOW].s}
+
+// ---------- layout
+var W=0,H=0,dpr=1,px=0,bL=0,bR=0,bT=0,bB=0,goT=0,small=false,F=100,cw=0,capH=0,sy=1,R=17,GF='"League Gothic","Haettenschweiler","Arial Narrow","Roboto Condensed",Impact,sans-serif',wd=[];
+function layout(){
+  W=hero.clientWidth;H=hero.clientHeight;dpr=Math.min(window.devicePixelRatio||1,2);cv.width=Math.round(W*dpr);cv.height=Math.round(H*dpr);
+  small=W<=820;px=W*(small?.87:.67);var h=hero.getBoundingClientRect(),b=$("band").getBoundingClientRect(),q=$("go").getBoundingClientRect();
+  bL=b.left-h.left;bR=b.right-h.left;bT=b.top-h.top;bB=b.bottom-h.top;goT=q.top-h.top;cW=cent.clientWidth;cH=cent.querySelector("svg").getBoundingClientRect().height;R=small?13:18;
+  g.font="400 200px "+GF;var m=0;for(var d=0;d<10;d++){wd[d]=g.measureText(d).width/200;if(wd[d]>m)m=wd[d]}
+  var mt=g.measureText("0"),ch=(mt.actualBoundingBoxAscent||146)/200;cw=m;
+  var byW=(bR-bL)/(m*4),byH=(bB-bT)/ch;F=byW;sy=byH/byW;if(sy>1.42)sy=1.42;else if(sy<.74){F=byH/.74;sy=.74}
+  capH=F*ch*sy}
+
+// ---------- drawing
+var lo=0,hi=1;
+function fit(u,span){lo=0;hi=0;for(var w=0;w<4;w++){var a=u-span*(.78+w*.16),k1=idx(u),k0=idx(Math.max(a,U0)),mn=val(u),mx=mn,v=val(Math.max(a,U0));if(v<mn)mn=v;if(v>mx)mx=v;for(var k=k0+1;k<=k1;k++){v=Y[k];if(v<mn)mn=v;if(v>mx)mx=v}lo+=mn/4;hi+=mx/4}
+  var r=hi-lo,m=.16;if(r<m){var c=(lo+hi)/2;lo=c-m/2;hi=c+m/2}}
+function yOf(v){var f=(v-lo)/(hi-lo);return bB-capH*(.32+.56*f)}
+function trace(u,ppy,step,k0,k1,hy){ // the line, left to right, ending at the head
+  var k=k0;g.moveTo(px-(u-X[k0])*ppy,yOf(Y[k0]));
+  for(k=k0+1;k<=k1;k++){if(k%step)continue;g.lineTo(px-(u-X[k])*ppy,yOf(Y[k]))}g.lineTo(px,hy)}
+function digits(u,span,edge){
+  var y=Math.min(Math.floor(u),2026),f=y>=2026?0:u-y,w=Math.max(.02,Math.min(.85,(span-8)/22)),r=sm((f-(1-w))/w),q=y,carry=true,x=bR,k,d,rr,c;
+  g.textAlign="center";g.textBaseline="alphabetic";g.font="400 "+F+"px "+GF;
+  for(k=0;k<4;k++){d=q%10;q=(q-d)/10;rr=carry?r:0;if(d!==9)carry=false;c=(bR-bL)/4;if(F*cw<c*.999)c=F*cw;
+    g.save();g.translate(x-c/2,bB);g.scale(1,sy);var h=capH/sy*1.14;
+    if(rr<.999)g.fillText(d,0,-rr*h);if(rr>.001)g.fillText((d+1)%10,0,(1-rr)*h);g.restore();x-=c}}
+var look={x:0,y:0,tx:0,ty:0};
+function draw(u,z,t){
+  var span=Math.exp(z),ppy=(px-bL)/span,ink,k;era(u);
+  var pc="rgb("+col[0]+","+col[1]+","+col[2]+")";ink="rgb("+col[3]+","+col[4]+","+col[5]+")";
+  if(pc+ink!==lastCol){lastCol=pc+ink;hero.style.setProperty("--paper",pc);hero.style.setProperty("--ink",ink)}
+  g.setTransform(dpr,0,0,dpr,0,0);g.clearRect(0,0,W,H);
+  fit(u,span);var k1=idx(u),k0=idx(Math.max(U0,u-(px+20)/ppy)),wk=ppy/52,step=wk>1.4?1:wk>.7?2:wk>.35?4:wk>.2?8:13,hv=val(u),hy=yOf(hv);
+  // year, above the line: a ghost
+  g.save();g.beginPath();g.rect(0,bB-capH-2,W,capH+3);g.clip();g.fillStyle=ink;g.globalAlpha=small?.25:.22;digits(u,span);
+  // year, under the line: solid
+  g.globalAlpha=1;g.beginPath();trace(u,ppy,step,k0,k1,hy);var xl=px-(u-X[k0])*ppy;g.lineTo(px,bB+2);g.lineTo(xl,bB+2);g.closePath();g.save();g.clip();g.globalAlpha=.07;g.fillRect(0,0,W,H);g.globalAlpha=1;digits(u,span);g.restore();g.restore();
+  // hairline axis with its ticks
+  g.strokeStyle=ink;g.fillStyle=ink;g.lineWidth=1;g.beginPath();var by=Math.round(bB)+.5;g.moveTo(0,by);g.lineTo(px,by);
+  var q=1,y0=Math.max(1928,Math.floor(u-px/ppy)),y1=Math.floor(u),x,s;
+  for(var y=y0;y<=y1;y++)for(s=0;s<q;s++){x=y+s/q;if(x>u)break;if(s===0&&ppy<10&&y%5)continue;x=Math.round(px-(u-x)*ppy)+.5;g.moveTo(x,by);g.lineTo(x,by+(s===0?10:q===12&&s%3===0?6:4))}
+  g.stroke();
+  g.font="500 13px system-ui,-apple-system,'Segoe UI',Roboto,sans-serif";g.textAlign="center";g.textBaseline="alphabetic";
+  for(y=y0;y<=y1;y++){if(ppy<60&&y%(ppy<10?20:ppy<26?10:5))continue;x=px-(u-y)*ppy;if(x<20||x>px-26)continue;g.fillText(y,x,by+25)}
+  // the plumb line from the head to the way in
+  x=Math.round(px)+.5;g.beginPath();g.moveTo(x,hy);g.lineTo(x,goT);g.lineWidth=1.5;g.stroke();
+  // the tape itself: an even line that thickens as it reaches the reel
+  var lw=small?2.6:3.4,rw=R*5/11;g.lineJoin="round";g.lineCap="butt";g.lineWidth=lw;g.beginPath();trace(u,ppy,step,k0,k1,hy);g.stroke();
+  g.lineCap="round";var L=small?70:120,xa,ya,xb,yb,j,n,ua=Math.max(U0,u-L/ppy),kk=idx(ua)+1;xa=px-(u-ua)*ppy;ya=yOf(val(ua));if(step>1){while(kk%step)kk++;xa=px-(u-X[Math.max(0,kk-step)])*ppy;ya=yOf(Y[Math.max(0,kk-step)])}
+  for(;;kk+=step){if(kk>k1){xb=px;yb=hy}else{xb=px-(u-X[kk])*ppy;yb=yOf(Y[kk])}
+    n=Math.max(1,Math.ceil((xb-xa)/8));for(j=0;j<n;j++){s=Math.max(0,1-(px-(xa+(xb-xa)*(j+1)/n))/L);g.lineWidth=lw+(rw-lw)*s*s;g.beginPath();g.moveTo(xa+(xb-xa)*j/n,ya+(yb-ya)*j/n);g.lineTo(xa+(xb-xa)*(j+1)/n,ya+(yb-ya)*(j+1)/n);g.stroke()}
+    xa=xb;ya=yb;if(kk>k1)break}
+  // the reel, and the point that reads
+  var cy=hy-R,bl=t%6.1,sq=bl<.2?Math.abs(bl-.1)/.1:1,br=1+.05*Math.sin(t*1.7);
+  g.fillStyle=pc;g.beginPath();g.arc(px,cy,R,0,6.2832);g.fill();
+  g.lineWidth=rw;g.lineCap="butt";g.beginPath();g.arc(px,cy,R,Math.PI/2,Math.PI,true);g.stroke();
+  g.fillStyle="#eb6834";g.beginPath();g.ellipse(px+look.x,cy+look.y,R*.43*br,Math.max(1.4,R*.43*br*(.12+.88*sq)),0,0,6.2832);g.fill();
+  // drops fall from the point to the way in
+  for(k=0;k<2;k++){s=((t+1.0+k*1.5)%3)/3;var y2=hy+(goT-hy)*s*s;if(s<.97){g.globalAlpha=Math.min(1,s*8);g.beginPath();g.ellipse(x,y2,4.2,4.2+5*s,0,0,6.2832);g.fill();g.globalAlpha=1}}
+  // html that follows the head
+  for(k=0;k<S.length;k++){var o=S[k],d=u<o.a?o.a-u:u>o.b?u-o.b:0,op=1-sm(d*ppy/(W*.09)),dx=u<o.a?d*ppy*.5:u>o.b?-d*ppy*.25:0;if(z>S[k].s+1.6)op*=1-sm((z-S[k].s-1.6)/.8)*(k===NOW&&d===0?0:1);op=Math.round(op*100)/100;
+    if(op!==o.o){if((op>.5)!==(o.o>.5)){o.k.className=op>.5?"who on":"who";if(op>.5){theme.content=pc;if(document.activeElement===range)range.setAttribute("aria-valuetext",o.n+", "+o.e.querySelector(".d").textContent)}}o.e.style.visibility=op>0.01?"visible":"hidden";o.e.style.opacity=op;o.o=op}if(op>0&&Math.abs(dx-o.x)>.2){o.e.style.transform="translate3d("+dx.toFixed(1)+"px,0,0)";o.x=dx}}
+  past.style.clipPath="inset(0 "+((1-frac(u))*100).toFixed(2)+"% 0 0)";pin.style.transform="translate3d("+(frac(u)*cW).toFixed(1)+"px,"+(cH*(.96-.92*(hv-LO)/(HI-LO))).toFixed(1)+"px,0)"}
+var LO=1e9,HI=-1e9;for(i=0;i<N;i++){if(Y[i]<LO)LO=Y[i];if(Y[i]>HI)HI=Y[i]}
+
+var MO="January February March April May June July August September October November December".split(" ");
+// ---------- modes: frozen (?t=), still (reduced motion), live
+var qs=/[?&]t=([\d.]+)/.exec(location.search),still=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches,frozen=qs?+qs[1]:null;
+var tau=0,clock=0,mode="auto",paused=false,rate=1,br=null,bt=0,vx=0,idle=0,target=0,on=true,raf=0,last=0;
+function render(){draw(st.u,st.z,frozen!==null?frozen:still?1:clock)}
+function goTo(k,slow){ // glide to a person, then the journey carries on from there
+  k=(k+S.length)%S.length;br={u0:st.u,z0:st.z,u1:S[k].a,z1:S[k].s,d:Math.min(3.2,.75+.55*Math.log(1+Math.abs(S[k].a-st.u))),flat:0};bt=0;tau=DW[k];mode="bridge";rate=slow?.4:1;
+  if(still){st.u=S[k].b;st.z=k===NOW?CENT:S[k].s;br=null;mode="hold";render()}}
+function near(u){var b=0;for(var k=1;k<S.length;k++)if(Math.abs((S[k].a+S[k].b)/2-u)<Math.abs((S[b].a+S[b].b)/2-u))b=k;return b}
+function resume(){for(var k=0;k<S.length;k++)if(st.u<=S[k].a+1e-6||(st.u<S[k].b))break;goTo(k%S.length,false)}
+function clampU(){if(st.u<U0+.06){st.u=U0+.06;vx=0}if(st.u>U1){st.u=U1;vx=0}}
+function step(dt){
+  if(!paused||mode!=="auto")clock+=dt;look.x+=(look.tx-look.x)*Math.min(1,dt*7);look.y+=(look.ty-look.y)*Math.min(1,dt*7);
+  if(mode==="auto"){if(!paused){var k=journey(tau+dt*rate,st);tau+=dt*rate;if(rate<1&&!legs[k].flat)rate=1}}
+  else if(mode==="bridge"){bt+=dt;along(br,Math.min(1,bt/br.d),st);if(bt>=br.d){mode="auto"}}
+  else{var ppy=(px-bL)/Math.exp(st.z),zt=base(st.u)+Math.min(3,Math.log(1+Math.abs(vx)/380));
+    if(mode==="coast"){st.u+=vx/ppy*dt;vx*=Math.exp(-dt*1.9);clampU();if(Math.abs(vx)<150){var n=near(st.u),far=Math.abs((S[n].a+S[n].b)/2-st.u)*ppy;if(far<W*.5){if(!paused&&navigator.vibrate)try{navigator.vibrate(6)}catch(e){}goTo(n,true)}else{mode="hold";idle=0;vx=0}}}
+    else if(mode==="scrub"){var du=(target-st.u)*(1-Math.exp(-dt*9));st.u+=du;vx=du/dt*ppy*.5;clampU();if(Math.abs(target-st.u)<.004){idle+=dt;if(idle>3.5&&!paused)resume()}}
+    else if(mode==="drag"){vx*=Math.exp(-dt*6)}
+    else{vx=0;idle+=dt;if(idle>3.5&&!paused)resume()}
+    if(mode!=="bridge")st.z+=(zt-st.z)*(1-Math.exp(-dt*3.2))}
+}
+function frame(now){raf=0;var dt=Math.min(.05,(now-last)/1000||.016);last=now;step(dt);render();if(document.activeElement!==range||mode!=="scrub")range.value=Math.round(frac(st.u)*1000);kick()}
+function kick(){if(!raf&&on&&!document.hidden&&frozen===null&&!still)raf=requestAnimationFrame(frame)}
+function wake(){last=performance.now();kick()}
+
+// ---------- hands
+var id=null,lx=0,sx=0,lt=0,moved=false;
+hero.addEventListener("pointerdown",function(e){if(e.button||e.target.closest("a,button,input"))return;id=e.pointerId;lx=sx=e.clientX;lt=e.timeStamp;moved=false});
+window.addEventListener("pointermove",function(e){
+  if(e.pointerType==="mouse"&&frozen===null){var h=hero.getBoundingClientRect(),dx=e.clientX-h.left-px,dy=e.clientY-h.top-H*.45,l=Math.hypot(dx,dy)||1,m=R*.26*Math.min(1,l/160);look.tx=dx/l*m;look.ty=dy/l*m}
+  if(e.pointerId!==id)return;var d=e.clientX-lx;if(!moved){if(Math.abs(e.clientX-sx)<6)return;moved=true;mode="drag";vx=0;hero.classList.add("dragging");try{hero.setPointerCapture(id)}catch(_){}}
+  var dt=Math.max(4,e.timeStamp-lt)/1000;lt=e.timeStamp;lx=e.clientX;st.u-=d/((px-bL)/Math.exp(st.z));vx+=(-d/dt-vx)*.45;clampU();if(still||frozen!==null){st.z=base(st.u);render()}});
+function up(e){if(e.pointerId!==id)return;id=null;hero.classList.remove("dragging");if(!moved)return;if(e.timeStamp-lt>90)vx=0;vx=Math.max(-9000,Math.min(9000,vx*1.25));mode="coast"}
+window.addEventListener("pointerup",up);window.addEventListener("pointercancel",up);
+hero.addEventListener("wheel",function(e){if(Math.abs(e.deltaX)<=Math.abs(e.deltaY))return;e.preventDefault();mode="coast";vx=Math.max(-6000,Math.min(6000,vx+e.deltaX*9))},{passive:false});
+function hop(d){var n=mode==="bridge"?near(br.u1):near(st.u),c=(S[n].a+S[n].b)/2,in_=st.u>=S[n].a-.02&&st.u<=S[n].b+.02;if(mode==="bridge"||in_)n+=d;else if(d>0&&c<st.u)n++;else if(d<0&&c>st.u)n--;goTo(n,true)}
+$("prev").onclick=function(){hop(-1)};$("next").onclick=function(){hop(1)};
+$("run").onclick=function(){paused=!paused;this.setAttribute("aria-pressed",paused);this.setAttribute("aria-label",paused?"Continue the journey":"Pause the journey");if(!paused){rate=1;if(mode!=="auto")resume()}};
+document.addEventListener("keydown",function(e){if(e.altKey||e.ctrlKey||e.metaKey||!on)return;var d=e.key==="ArrowRight"?1:e.key==="ArrowLeft"?-1:0;if(!d)return;e.preventDefault();if(e.shiftKey){if(mode!=="scrub")target=st.u;mode="scrub";idle=0;target=Math.max(U0,Math.min(U1,target+d/12));if(still){st.u=target;st.z=base(target);render()}}else hop(d)});
+range.addEventListener("input",function(){target=U0+(U1-U0)*range.value/1000;mode="scrub";idle=0;range.setAttribute("aria-valuetext",MO[Math.floor((target%1)*12)]+" "+Math.floor(target));if(still){st.u=Math.max(target,U0+.06);st.z=base(st.u);render()}});
+
+// ---------- start
+function init(){layout();if(frozen!==null)journey(frozen,st);else if(still&&mode==="auto"){st.u=U1;st.z=CENT}else if(!st.u)journey(0,st);render()}
+init();if(still)$("run").style.display="none";
+if(document.fonts&&document.fonts.load)document.fonts.load('200px "League Gothic"',"0123456789").then(init);
+window.addEventListener("resize",init);
+document.addEventListener("visibilitychange",function(){if(!document.hidden)wake()});
+if("IntersectionObserver" in window)new IntersectionObserver(function(e){on=e[0].isIntersecting;if(on)wake()},{threshold:.05}).observe(hero);
+wake();
+window.__tape={journey:journey,legs:legs,TT:TT,DW:DW};
+})();
+</script>
+</body>
+</html>

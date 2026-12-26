@@ -10,7 +10,7 @@ summary: A hedge fund is a private partnership that may borrow, sell short and p
 vault: Studies/30 Investor Styles/10 Primers/Hedge Funds, Activism and Short Selling — Primer
 ---
 
-A hedge fund is a private investment partnership for wealthy investors and institutions. It may do three things an ordinary fund mostly may not: borrow, sell shares short (bet on a fall), and put most of its money into a handful of positions. Activists such as [Bill Ackman](/blog/bill-ackman) use those freedoms to buy large stakes and press companies to change. Contrarians such as [Michael Burry](/blog/michael-burry) use them to bet against prices that the crowd believes in. The one thing worth taking from the style: being right is not enough, because a concentrated or short position must also survive the time before it pays, and both the fees and the fund's own investors work against that.
+A hedge fund is a private investment partnership for wealthy investors and institutions. It may do three things an ordinary fund mostly may not: borrow, sell shares short (bet on a fall), and put most of its money into a handful of positions. Activists such as [Bill Ackman](/research/bill-ackman) use those freedoms to buy large stakes and press companies to change. Contrarians such as [Michael Burry](/research/michael-burry) use them to bet against prices that the crowd believes in. The one thing worth taking from the style: being right is not enough, because a concentrated or short position must also survive the time before it pays, and both the fees and the fund's own investors work against that.
 
 This primer is the background for those two profiles. It is a study, not advice.
 
@@ -151,7 +151,7 @@ The price for this is the discount. **Net asset value (NAV)** is what the fund's
 }
 ```
 
-Pershing Square Holdings, the London-listed fund managed by Bill Ackman, is the example in his profile ([overview](https://en.wikipedia.org/wiki/Pershing_Square_Holdings)). Its investors cannot redeem. The [profile](/blog/bill-ackman) gives its size and its discount to NAV over the years.
+Pershing Square Holdings, the London-listed fund managed by Bill Ackman, is the example in his profile ([overview](https://en.wikipedia.org/wiki/Pershing_Square_Holdings)). Its investors cannot redeem. The [profile](/research/bill-ackman) gives its size and its discount to NAV over the years.
 
 > [!take] What to take from it
 > - Under 2 and 20, fees took 36% of a 10% year, and turned a 4% gain over a good and a bad year into a 4.5% loss.
@@ -159,7 +159,7 @@ Pershing Square Holdings, the London-listed fund managed by Bill Ackman, is the 
 
 ## Long/short equity
 
-Most hedge fund money in shares is run **long/short**. A **long** position is shares owned. A **short** position is shares borrowed and sold, to be bought back later. Leverage, market-neutral books and the Sharpe ratio are covered in the [quant primer](/blog/quant-primer).
+Most hedge fund money in shares is run **long/short**. A **long** position is shares owned. A **short** position is shares borrowed and sold, to be bought back later. Leverage, market-neutral books and the Sharpe ratio are covered in the [quant primer](/research/quant-primer).
 
 Two numbers describe the book, both as a percent of the fund's own capital:
 
@@ -219,7 +219,7 @@ The older view was that about 10 shares were enough. Meir Statman argued in 1987
 
 ### The case for concentration
 
-- **Buffett.** In his 1993 letter Warren Buffett argued that concentration can lower risk if it makes the investor study each business harder. An investor who cannot judge businesses should own an index fund. One who can needs five to ten sensibly priced companies ([Berkshire Hathaway letter, 1993](https://www.berkshirehathaway.com/letters/1993.html)). See the [Buffett profile](/blog/warren-buffett) and the [value investing primer](/blog/value-investing-primer).
+- **Buffett.** In his 1993 letter Warren Buffett argued that concentration can lower risk if it makes the investor study each business harder. An investor who cannot judge businesses should own an index fund. One who can needs five to ten sensibly priced companies ([Berkshire Hathaway letter, 1993](https://www.berkshirehathaway.com/letters/1993.html)). See the [Buffett profile](/research/warren-buffett) and the [value investing primer](/research/value-investing-primer).
 - **Kelly.** The Kelly criterion is a formula for bet size: the bigger the edge, the bigger the stake. For an even-money bet that wins 60% of the time it says 20% of capital ([overview](https://en.wikipedia.org/wiki/Kelly_criterion)). At 55% it says 10%, and at 50% nothing (calculated here). The catch: the formula needs the true odds, and an investor has only an estimate, so practitioners often stake half.
 - **Best ideas.** A study of US fund managers found that each manager's highest-conviction holding beat the market, and the rest of that manager's portfolio, by 2.8 to 4.5 percentage points a year. Most other holdings showed no outperformance ([Antón, Cohen and Polk, 2021](https://personal.lse.ac.uk/polk/research/bestideas.pdf); earlier with Bernhard Silli).
 
@@ -466,7 +466,7 @@ An invented example. A fund with $500 million of capital buys protection on $1,0
 > [!define] Negative carry
 > **Carry** is what a position earns or costs while it is simply held. A share that pays a dividend has positive carry. A put option, a CDS and a short in a hard-to-borrow share have **negative carry**: they cost money every day until the event arrives. Negative carry is the price of being early.
 
-**The two trades in the profiles.** From 2005 Michael Burry's fund bought credit default swaps on bonds backed by risky US home loans. It paid premiums for about two years while those bonds held their value, and investors asked for their money back before the bonds failed ([account of Scion](https://en.wikipedia.org/wiki/Scion_Asset_Management)). In late February 2020 Bill Ackman's funds bought credit default swaps on indexes of company debt as the pandemic spread, and sold them by 23 March, after the price of such insurance had jumped ([account of the hedge](https://en.wikipedia.org/wiki/Bill_Ackman)). The [Burry](/blog/michael-burry) and [Ackman](/blog/bill-ackman) profiles give the sizes and results.
+**The two trades in the profiles.** From 2005 Michael Burry's fund bought credit default swaps on bonds backed by risky US home loans. It paid premiums for about two years while those bonds held their value, and investors asked for their money back before the bonds failed ([account of Scion](https://en.wikipedia.org/wiki/Scion_Asset_Management)). In late February 2020 Bill Ackman's funds bought credit default swaps on indexes of company debt as the pandemic spread, and sold them by 23 March, after the price of such insurance had jumped ([account of the hedge](https://en.wikipedia.org/wiki/Bill_Ackman)). The [Burry](/research/michael-burry) and [Ackman](/research/bill-ackman) profiles give the sizes and results.
 
 ## Reading headlines about filings
 
@@ -489,7 +489,7 @@ Take the put above. A fund buys 20,000 contracts, covering 2 million shares, for
 }
 ```
 
-This is what happened in August 2023, when a 13F from Michael Burry's firm listing puts on two index funds was reported as a $1.6 billion bet on a crash. The [profile](/blog/michael-burry) covers it.
+This is what happened in August 2023, when a 13F from Michael Burry's firm listing puts on two index funds was reported as a $1.6 billion bet on a crash. The [profile](/research/michael-burry) covers it.
 
 ### Does copying 13F filings work?
 
@@ -525,7 +525,7 @@ A **contrarian** buys what the crowd has abandoned and sells what it loves.
 - **De Bondt and Thaler (1985)** formed portfolios of the 35 worst and 35 best performing New York shares of the previous three years. Over the next three years the losers beat the market by about 19.6% and the winners trailed it by about 5.0% ([Journal of Finance](https://ideas.repec.org/a/bla/jfinan/v40y1985i3p793-805.html); figures as widely quoted from the abstract, not verified on the page).
 - **Lakonishok, Shleifer and Vishny (1994)** found that shares cheap against earnings, dividends or assets beat expensive "glamour" shares, and argued that this came from investors projecting recent trends too far and not from extra risk ([NBER working paper 4360](https://www.nber.org/papers/w4360)).
 
-Both effects work over years. Over months the opposite holds: winners keep winning (the momentum effect in the [quant primer](/blog/quant-primer)).
+Both effects work over years. Over months the opposite holds: winners keep winning (the momentum effect in the [quant primer](/research/quant-primer)).
 
 ### The limits of being right early
 
@@ -569,7 +569,7 @@ The firm's current tally, which starts in 2022, shows 1,206 graded predictions, 
 }
 ```
 
-**Valeant, 2015–2016.** Valeant was a drug company that grew by buying other drug makers and raising prices. Several concentrated funds held large stakes, Pershing Square among them (see the [Ackman profile](/blog/bill-ackman)). In October 2015 the short seller Citron accused it of booking false sales through a pharmacy tied to it ([overview](https://en.wikipedia.org/wiki/Bausch_Health)). The shares fell 87%, from a high of $265.52 in August 2015 to $33.43 in March 2016 ([account of Sequoia Fund](https://en.wikipedia.org/wiki/Sequoia_Fund), citing Bloomberg).
+**Valeant, 2015–2016.** Valeant was a drug company that grew by buying other drug makers and raising prices. Several concentrated funds held large stakes, Pershing Square among them (see the [Ackman profile](/research/bill-ackman)). In October 2015 the short seller Citron accused it of booking false sales through a pharmacy tied to it ([overview](https://en.wikipedia.org/wiki/Bausch_Health)). The shares fell 87%, from a high of $265.52 in August 2015 to $33.43 in March 2016 ([account of Sequoia Fund](https://en.wikipedia.org/wiki/Sequoia_Fund), citing Bloomberg).
 
 Valeant had grown to more than 30% of the assets of Sequoia Fund, a respected US mutual fund. The fund fell 22% over those months, worse than 99% of its rivals. Two of its five independent directors resigned, and its long-time manager retired in March 2016. The last shares were sold by mid-June 2016. For the first half of 2016 the fund returned −13.2% against +3.8% for the S&P 500; without Valeant it would have returned +2.3% ([Fortune, 13 Jul 2016](https://fortune.com/2016/07/13/valeant-sequoia-fund/)). The lesson: a position can become 30% of a fund by rising.
 
@@ -694,7 +694,7 @@ Sources: HFRI yearly returns to 2023 from the [HFR Media Reference Guide](https:
 
 > [!test] Two hypotheses to check
 > - In a trade history of intraday shorts, the average slippage on stops, in R, is larger than on long trades, and largest in shares with a float under 20 million.
-> - Fades of a first 5-minute range breakout have a lower win rate and a higher average win, in R, than trades taken with the breakout, and the gap in expectancy is within what chance would produce at the sample size (see the table of required trades in the [quant primer](/blog/quant-primer)).
+> - Fades of a first 5-minute range breakout have a lower win rate and a higher average win, in R, than trades taken with the breakout, and the gap in expectancy is within what chance would produce at the sample size (see the table of required trades in the [quant primer](/research/quant-primer)).
 
 ## What to learn first
 
@@ -708,7 +708,7 @@ A reading list:
 4. **David Einhorn, *Fooling Some of the People All of the Time*** (2008). One short campaign and the cost of waiting. [Author](https://en.wikipedia.org/wiki/David_Einhorn_(hedge_fund_manager))
 5. **Joel Greenblatt, *You Can Be a Stock Market Genius*** (1997). Spin-offs and the other events activists create. [Author](https://en.wikipedia.org/wiki/Joel_Greenblatt)
 
-Free primary sources: the SEC's bulletin on [hedge funds](https://www.sec.gov/files/ib_hedgefunds.pdf), FINRA's page on [short interest](https://www.finra.org/investors/insights/short-interest), and every 13D and 13F on the SEC's EDGAR system. The [method post](/blog/investor-styles-method) explains the confidence grades, and the [global macro primer](/blog/global-macro-primer) covers bonds and currencies.
+Free primary sources: the SEC's bulletin on [hedge funds](https://www.sec.gov/files/ib_hedgefunds.pdf), FINRA's page on [short interest](https://www.finra.org/investors/insights/short-interest), and every 13D and 13F on the SEC's EDGAR system. The [method post](/research/investor-styles-method) explains the confidence grades, and the [global macro primer](/research/global-macro-primer) covers bonds and currencies.
 
 ## Sources
 
