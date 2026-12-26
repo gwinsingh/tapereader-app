@@ -1,0 +1,16 @@
+// Does a small test tell a swing trader that this is a time for size?  node test-swing.js <trades.json of ../steve-cohen/halving.js>
+// 72,947 closing highs of 60 days, bought at the next open, stop 2 ATR, sold after 20 sessions, costs 0.05% each way ("f"; "q" = the result so far at each close).
+// Fixed before the first run: the test is the average open result, at yesterday's close, of all breakouts bought in the last five sessions (at least 10 of them).
+const T=JSON.parse(require("fs").readFileSync(process.argv[2]));const days=[...new Set(T.map(t=>t.y))].sort(),ix=new Map(days.map((d,i)=>[d,i])),by=days.map(()=>[]);T.forEach(t=>by[ix.get(t.y)].push(t));
+const mean=a=>a.reduce((x,y)=>x+y,0)/a.length;console.log(T.length,days.length,days[0],days[days.length-1],"mean",mean(T.map(t=>t.f)).toFixed(4));
+let seed=11;const rnd=()=>(seed=(seed*16807)%2147483647)/2147483647;
+const D=[];for(let i=5;i<days.length;i++){const m=[];for(let b=1;b<=5;b++)for(const t of by[i-b])m.push(t.q[Math.min(b-1,t.q.length-1)]);if(m.length<10||!by[i].length)continue;const one=[];for(let k=0;k<3;k++)one.push(m[Math.floor(rnd()*m.length)]);D.push({d:days[i],s:mean(m),o:mean(one),r:by[i].map(t=>t.f)});}
+// averages with a margin that allows for good and bad stretches: blocks of 20 sessions drawn again 2,000 times
+const boot=(A,B)=>{const blocks=[];for(let i=0;i<D.length;i+=20)blocks.push(D.slice(i,i+20));const out=[];for(let q=0;q<2000;q++){let a=0,na=0,b=0,nb=0;for(let k=0;k<blocks.length;k++)for(const x of blocks[Math.floor(rnd()*blocks.length)]){const S=x.r.reduce((p,c)=>p+c,0);if(A(x)){a+=S;na+=x.r.length}if(B(x)){b+=S;nb+=x.r.length}}out.push(a/na-b/nb);}out.sort((x,y)=>x-y);return[out[50],out[1949]];};
+const g=(n,A)=>{const v=D.filter(A).flatMap(x=>x.r);console.log(n.padEnd(34),"days",D.filter(A).length,"trades",v.length,"mean",mean(v).toFixed(3),"win",(100*v.filter(x=>x>0).length/v.length).toFixed(1));return mean(v);};
+const a=g("tests ahead",x=>x.s>0),b=g("tests behind",x=>x.s<=0);console.log("difference",(a-b).toFixed(3),"95% range",boot(x=>x.s>0,x=>x.s<=0).map(x=>x.toFixed(3)).join(" to "));
+const a3=g("three random tests ahead",x=>x.o>0),b3=g("three random tests behind",x=>x.o<=0);console.log("difference",(a3-b3).toFixed(3),boot(x=>x.o>0,x=>x.o<=0).map(x=>x.toFixed(3)).join(" to "));
+const q=[...D].sort((x,y)=>x.s-y.s);for(let k=0;k<5;k++){const z=q.slice(Math.floor(k*q.length/5),Math.floor((k+1)*q.length/5)),v=z.flatMap(x=>x.r);console.log("fifth",k+1,z[0].s.toFixed(2),z[z.length-1].s.toFixed(2),v.length,mean(v).toFixed(3));}
+for(const y of [...new Set(D.map(x=>x.d.slice(0,4)))]){const Z=D.filter(x=>x.d.startsWith(y)),A=Z.filter(x=>x.s>0).flatMap(x=>x.r),B=Z.filter(x=>x.s<=0).flatMap(x=>x.r);console.log(y,A.length,A.length?mean(A).toFixed(3):"-",B.length,B.length?mean(B).toFixed(3):"-");}
+// size: 1 unit always, or 2 when tests are ahead and a half when behind, scaled to the same average risk
+const eq=(w)=>{let sw=0,n=0;D.forEach(x=>{sw+=w(x)*x.r.length;n+=x.r.length});const k=n/sw;const v=D.flatMap(x=>x.r.map(r=>r*w(x)*k));const m=mean(v),sd=Math.sqrt(mean(v.map(x=>(x-m)**2)));return `mean ${m.toFixed(4)} sd ${sd.toFixed(3)}`;};console.log("same size:",eq(()=>1),"| size after tests:",eq(x=>x.s>0?2:.5));

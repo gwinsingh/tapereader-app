@@ -1,0 +1,5 @@
+// Packs the downloaded rate pages into one small file: node slim.js <folder with h10_<cc>_89.htm, h10_<cc>_96.htm (https://www.federalreserve.gov/releases/h10/hist/dat89_ge.htm …), jp.csv, uk.csv from FRED (DEXJPUS, DEXUSUK)>
+const fs=require("fs"),D=process.argv[2],M={Jan:"01",Feb:"02",Mar:"03",Apr:"04",May:"05",Jun:"06",Jul:"07",Aug:"08",Sep:"09",Oct:"10",Nov:"11",Dec:"12"},O={};
+for(const c of ["ge","it","sp","po","ir","fr","dn","be","ne","sd","fn","no"]){const o=O[c]={};for(const y of [89,96]){const t=fs.readFileSync(`${D}/h10_${c}_${y}.htm`,"utf8").replace(/<[^>]*>/g," ").replace(/&nbsp;/g," ");for(const m of t.matchAll(/(\d{1,2})-\s*([A-Z][a-z]{2})-\s*(\d{2})\s+([\d.]+)/g)){const d=`19${m[3]}-${M[m[2]]}-${m[1].padStart(2,"0")}`;if(+m[4]&&d>="1984"&&d<"1995")o[d]=+m[4];}}}
+for(const c of ["jp","uk"]){O[c]={};fs.readFileSync(`${D}/${c}.csv`,"utf8").trim().split(/\r?\n/).slice(1).forEach(l=>{const [d,v]=l.split(",");if(+v&&d>="1984"&&d<"1995")O[c][d]=+v;});}
+fs.writeFileSync(__dirname+"/data/h10.json",JSON.stringify(O));

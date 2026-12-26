@@ -1,0 +1,30 @@
+// The dollar bet of 16 August to 9 December 1985 in percent of the fund of 16 August (47m). B = result of the two currencies in percent, in his mix of that day
+// (marks 467, yen 244; Federal Reserve noon rates; research/edition2/george-soros/diary.js). "As he did it" uses the position tables of The Alchemy of Finance, carried forward.
+TR.custom("george-soros-size", function (el, data, api) {
+  var B = [0,-0.14,-0.56,-0.24,0.52,0.17,-0.35,-0.88,-0.35,-0.52,-1.55,-2.59,-2.54,-2.83,-4.84,-5.07,-4.91,-5.44,-5.05,-3.95,-3.47,-3.73,-4.12,-3.97,-2.53,1.36,2.07,3.42,4.96,4.57,5.16,6.1,6.35,7.34,6.84,6.07,6.07,6.25,5.93,6.02,5.76,4.87,6.18,6.46,6.35,6.11,6.32,5.86,6.09,6.62,7.35,7.48,7.59,8.51,8.84,8.38,9.27,8.47,8.54,8.54,9.13,9.22,8.84,9.24,9.75,9.29,10.05,10.64,11.07,11.45,11.66,12.32,11.68,11.2,12.01,11.97,11.69,11.4], D = ["08-16","08-19","08-20","08-21","08-22","08-23","08-26","08-27","08-28","08-29","08-30","09-03","09-04","09-05","09-06","09-09","09-10","09-11","09-12","09-13","09-16","09-17","09-18","09-19","09-20","09-23","09-24","09-25","09-26","09-27","09-30","10-01","10-02","10-03","10-04","10-07","10-08","10-09","10-10","10-11","10-15","10-16","10-17","10-18","10-21","10-22","10-23","10-24","10-25","10-28","10-29","10-30","10-31","11-01","11-04","11-05","11-06","11-07","11-08","11-12","11-13","11-14","11-15","11-18","11-19","11-20","11-21","11-22","11-25","11-26","11-27","11-29","12-02","12-03","12-04","12-05","12-06","12-09"];
+  var N = B.length, F = 190, A = 110, K = 25, mode = 0, REAL = data.real, NAME = ["As he did it", "Full size on day one", "Never add", "Pick the day"], MON = { "08": "August", "09": "September", "10": "October", "11": "November", "12": "December" };
+  function day(i) { return +D[i].slice(3) + " " + MON[D[i].slice(0, 2)]; }
+  var steps = data.steps.map(function (s) { return [D.indexOf(s[0]), s[1]]; });
+  function size(m, i) { if (m === 1) return F; if (m === 2) return A; if (m === 3) return i >= K ? F : A; var v = A; steps.forEach(function (s) { if (i >= s[0]) v = s[1]; }); return v; } // the bet held from the close of day i
+  function path(m) { if (m === 0) return REAL; var o = [0]; for (var i = 1; i < N; i++) o.push(o[i - 1] + size(m, i - 1) * (B[i] - B[i - 1]) / 100); return o; }
+  el.innerHTML = '<div class="gss-btn" role="group" aria-label="When to take the full size"></div><label class="gss-dial"><span>Or pick the day for full size: <b></b></span><input type="range" min="0" max="' + (N - 1) + '" step="1" value="' + K + '"></label><div class="gss-read" aria-live="polite"></div><div class="gss-pic" aria-hidden="true"></div>';
+  var $ = function (s) { return el.querySelector(s); }, btn = $(".gss-btn"), inp = $("input");
+  NAME.forEach(function (n, k) { var b = document.createElement("button"); b.type = "button"; b.className = "ibtn"; b.textContent = n; b.onclick = function () { mode = k; show(); }; btn.appendChild(b); });
+  inp.oninput = function () { K = +this.value; mode = 3; show(); };
+  function pct(v) { return (v < -0.05 ? "−" : v > 0.05 ? "+" : "") + Math.abs(v).toFixed(1) + "%"; }
+  function show() {
+    var P = path(mode), W = Math.max(280, el.clientWidth), m = W < 600, H = m ? 270 : 330, L = 44, R = W - 14, T = 12, Q = H - 76, HI = 25, LO = -12, i, s = "";
+    function X(k) { return (L + (R - L) * k / (N - 1)).toFixed(1); } function Y(v) { return (T + (Q - T) * (HI - v) / (HI - LO)).toFixed(1); }
+    function line(p) { return p.map(function (v, k) { return (k ? "L" : "M") + X(k) + " " + Y(v); }).join(""); }
+    [-10, 0, 10, 20].forEach(function (v) { s += '<line x1="' + L + '" x2="' + R + '" y1="' + Y(v) + '" y2="' + Y(v) + '" class="' + (v ? "gss-g" : "gss-z") + '"/><text x="' + (L - 8) + '" y="' + Y(v) + '" dy="4.5" text-anchor="end">' + (v < 0 ? "−" + -v : v) + "%</text>"; });
+    var pz = D.indexOf("09-23"); s += '<line class="gss-p" x1="' + X(pz) + '" x2="' + X(pz) + '" y1="' + T + '" y2="' + (H - 22) + '"/><text x="' + (+X(pz) + 7) + '" y="' + (T + 10) + '">Plaza, 23 Sept</text>';
+    [0, 1, 2].forEach(function (k) { if (k !== mode) s += '<path class="gss-o" d="' + line(path(k)) + '"/>'; }); s += '<path class="gss-l" d="' + line(P) + '"/>';
+    for (i = 0; i < N; i++) { var z = size(mode, i) / 240 * 42, w = (R - L) / N; s += '<rect class="gss-s" x="' + (+X(i) - w / 2 + 0.5).toFixed(1) + '" width="' + Math.max(1, w - 1).toFixed(1) + '" y="' + (H - 22 - z).toFixed(1) + '" height="' + z.toFixed(1) + '"/>'; }
+    s += '<text x="' + (L - 8) + '" y="' + (H - 34) + '" text-anchor="end">Bet</text>'; [["09-03", "Sept"], ["10-01", "Oct"], ["11-01", "Nov"], ["12-02", "Dec"]].forEach(function (a) { var k = D.indexOf(a[0]); if (k > 0) s += '<text x="' + X(k) + '" y="' + (H - 5) + '">' + a[1] + "</text>"; });
+    $(".gss-pic").innerHTML = '<svg viewBox="0 0 ' + W + " " + H + '" width="' + W + '" height="' + H + '">' + s + "</svg>";
+    var lo = Math.min.apply(null, P), li = P.indexOf(lo), end = P[N - 1], what = mode === 0 ? "He began at 110% of the fund and added in steps. The largest additions came after the dollar had broken." : mode === 1 ? "The most profit, after the deepest hole: a tenth of the fund gone in under four weeks, before any proof." : mode === 2 ? "The same hole as his, and a third less profit." : K < 17 ? "Adding before the low deepens the hole: the earlier, the deeper." : K <= 24 ? "Adding between the low and the Plaza weekend beats what he did. Nobody could know which days those were." : K <= 40 ? "Adding only after the break: no deeper hole than the small bet, and close to what he really made." : "The longer the wait, the closer to never adding at all.";
+    $(".gss-read").innerHTML = '<p class="gss-two"><span><b>' + pct(end) + "</b> by 9 December</span><span><b class=\"gss-n\">" + pct(lo) + "</b> at the worst, " + day(li) + "</span></p><p>" + what + "</p>";
+    $(".gss-dial b").textContent = day(K); [].forEach.call(btn.children, function (b, k) { b.setAttribute("aria-pressed", String(k === mode)); });
+  }
+  api.size(show); show();
+});

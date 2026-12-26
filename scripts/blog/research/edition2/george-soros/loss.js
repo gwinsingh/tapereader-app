@@ -1,0 +1,4 @@
+const F=require("./fx"),jp=F.fred("jp"),b=F.boe();console.log("yen 11 to 14 Feb 1994",((jp["1994-02-11"]/jp["1994-02-14"]-1)*100).toFixed(2)+"%","implied position $bn at that move",(0.6/(1-jp["1994-02-14"]/jp["1994-02-11"])).toFixed(1),"at 5%",12);
+const E=2.7812;for(const d of ["1992-09-17","1992-09-30","1992-10-05"]){const x=b.find(y=>y.d===d);console.log(d,"gain on $10bn $m",((1-x.dm/E)*1e4).toFixed(0));}for(const v of [2.8131,2.8464,2.95,3.132])console.log("loss at",v,((v/E-1)*1e4).toFixed(0),((v/E-1)*1e4/70).toFixed(1)+"% of $7bn");
+const i=b.findIndex(x=>x.d>="1990-10-08");console.log("first fixing within 2% of the floor",b.slice(i).find(x=>x.dm<=2.778*1.02),"lowest before Aug 1992",Math.min(...b.slice(i).filter(x=>x.d<"1992-08-01").map(x=>x.dm)));
+console.log("Japan bonds 8 Sep 1986 / equity",(2360/1592*100).toFixed(0),"NAV 5 Sep to 24 Oct",((9214/10606-1)*100).toFixed(1),"Russia 2/21.5",(2/21.5*100).toFixed(1));
