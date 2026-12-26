@@ -1,0 +1,2 @@
+25 shares 1.0 1.8 18.4 low -14.8 | bonds -0.2 2.5 17.3 low -8.0 | 12m negative: shares 9 bonds 4 worst 12m -45.4 -28.1
+financials 25 -0.9 -3.0 19.1 low -24.9

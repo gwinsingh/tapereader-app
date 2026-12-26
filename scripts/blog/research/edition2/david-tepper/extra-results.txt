@@ -1,0 +1,41 @@
+listed 43 +0.9 +4.7 +19.5 low -12.0 floors 16
+  2008-09-15 -16.3 -26.2 -11.7 -36.9
+  2008-09-18 -22.0 -25.0 -11.5 -37.6
+  2008-09-29 -15.0 -21.4 -4.1 -32.0
+  2008-10-21 -15.5 -13.4 +13.2 -21.2
+  2008-11-10 -2.2 -9.3 +18.9 -18.1
+  2009-03-02 +13.8 +34.5 +59.6 -3.5
+listed+enlargements 49 -0.4 +2.9 +18.4 low -13.6 floors 17
+without 1998 42 +0.7 +3.8 +17.9 low -12.3 floors 15
+without 2001 42 +0.8 +4.6 +20.4 low -12.2 floors 16
+without 2007-09 25 +4.9 +13.9 +30.3 low -6.9 floors 12
+without 2010-12 34 +1.9 +4.6 +22.4 low -12.9 floors 12
+without 2020 35 -2.2 -0.5 +10.4 low -13.6 floors 13
+without 2023 42 +0.7 +4.5 +19.2 low -12.3 floors 15
+without China 2008 42 +1.3 +5.0 +19.2 low -11.9 floors 16
+without China 2015 42 +0.9 +5.1 +20.4 low -11.8 floors 16
+without China 2024-25 40 +0.2 +3.9 +18.9 low -12.9 floors 13
+wait test, events
+  after 10 sessions higher 22 +3.8 +3.8 +23.3 low -8.2 floors 13
+  after 10 sessions lower  21 -1.6 +4.3 +18.1 low -11.1 floors 8
+wait test, strong days without a step 450
+  after 10 sessions higher 260 +2.1 +3.5 +12.3 low -7.9 floors 125
+  after 10 sessions lower  186 +1.2 +2.1 +15.4 low -10.9 floors 64
+1 2007-12-12 M -13.3 -14.3 Fed auctions and dollar swap lines
+2 2008-03-11 M +2.9 -3.3 Fed lends $200bn of Treasuries
+3 2008-03-17 M +6.5 +0.0 Bear Stearns, loans to brokers
+4 2008-07-14 O -26.8 -26.8 Plan for Fannie Mae and Freddie Mac
+5 2008-09-08 M -30.9 -40.6 Fannie Mae and Freddie Mac taken over
+6 2008-09-17 M -21.0 -34.9 AIG, $85bn
+7 2008-09-19 O -29.5 -40.0 The $700bn fund is proposed
+8 2008-10-03 M -15.6 -31.5 The $700bn fund becomes law
+9 2008-10-07 M -9.0 -24.5 Fed to buy commercial paper
+10 2008-10-14 M -15.6 -24.6 $250bn for banks, debt guarantee
+11 2008-11-24 M -11.6 -12.7 Citigroup's second rescue
+12 2008-11-25 M -14.3 -14.3 Fed: $800bn for mortgages and credit
+13 2009-01-16 M -2.1 -20.4 Bank of America, $20bn and guarantee
+14 2009-02-10 O +9.8 -18.2 Financial Stability Plan, no details
+15 2009-02-25 M +16.8 -11.6 The bank terms Tepper read
+16 2009-03-18 M +14.6 -3.2 Fed buys $1.15tn more bonds
+17 2009-03-23 M +8.5 -4.3 Fund for bad bank assets
+sessions to the lowest close of the next year: median 27 zero: 6 0,0,0,0,0,0,2,2,4,4,5,5,7,7,8,9,10,11,17,18,25,27,34,35,69,70,99,99,104,106,116,118,118,124,125,140,146,147,164,213,238,246,250

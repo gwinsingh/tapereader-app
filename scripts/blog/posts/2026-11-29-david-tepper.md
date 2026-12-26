@@ -1,597 +1,498 @@
 ---
-title: "David Tepper: buying what the government has just backed"
+title: "David Tepper: he bought banks on a rescue plan nobody ever used"
 date: 2026-11-29
+updated: 2026-12-26
+edition: 2
 order: 15
+short: David Tepper
 tags: [research, profile, investor-styles, credit]
 series: investor-styles
-summary: Tepper's record of roughly 25% a year after fees from 1993 to 2018 (known from investor letters, never audited in public) came from buying the debt, preferred shares and stock of banks, companies and countries in trouble at moments when a government or central bank had just made failure less likely, in sizes large enough to lose a quarter of the fund in three separate years.
+summary: In February 2009 the US Treasury published the terms of a bank rescue, Bank of America fell another 39%, and David Tepper bought. His firm made about $7bn that year. This note replays the days, counts what followed 43 official rescues since 1998, and asks when a policy step is a floor and when it is only a headline.
+hook: The government named a price for bank shares. The market fell to half of it. When is a rescue a floor, and when is it a headline?
+accent: "#1f6b4a"
+accentDark: "#7fcfa4"
+cover: david-tepper-cover
+coverAlt: Bank of America's share price through 2009 as one line. A second, level line at $6.24 starts on 25 February, the day the Treasury published its terms. The coloured area between them is the three weeks in which the share stood below the price in the paper.
 vault: Studies/30 Investor Styles/20 Profiles/David Tepper
 ---
 
-David Tepper is a former Goldman Sachs junk-bond trader who has run the hedge fund (a private fund for large investors) Appaloosa Management since 1993. His style is distressed investing: buying the bonds, preferred shares and common shares of companies, banks and countries in trouble, in large positions and with little borrowed money. The trade he is known for came in February and March 2009, when he bought the securities of large American banks after the Treasury had published the terms of its support, and the firm made about $7bn that year. The one thing worth taking from him is the entry signal: he buys after a credible authority has stated in writing what it will do, while prices still assume it will not.
+> [!short]
+> - On 25 February 2009 the US Treasury published terms that worked out at **$6.24 a share** for Bank of America. The share closed at $5.16, and seven sessions later at **$3.14**. David Tepper was buying.
+> - His hedge fund returned about **132%** that year, by press reports. The programme he relied on closed in November 2009 **without having paid out a dollar**.
+> - His worst trade also had a published rescue behind it. The International Monetary Fund approved money for Russia in July 1998. Russia defaulted four weeks later.
+> - This note lists 43 official rescues since 1998. After **27 of them** the share index closed more than 5% lower within three months. Buying a strong day with a rescue behind it did not clearly beat buying any other strong day after a fall.
+> - His firm, Appaloosa, lost a quarter or more in three separate years. It had borrowed little, and it was still there for the year after.
+> - What carries over is the question he asks of a rescue: **who is saved, with what money, at what price, and can I sit through being early?**
 
-The vocabulary used here (high-yield and distressed debt, default and recovery, the layers of a company's financing, Chapter 11 bankruptcy, the 2008 bank rescue) is explained in the [credit primer](/research/credit-primer), which also holds the general numbers for this group. How each profile in the series is researched and graded is in the [method post](/research/investor-styles-method).
+## The government put a price on paper, and the shares fell another 39%
 
-## At a glance
+In the last week of February 2009 the talk was of taking over America's largest banks. On the 23rd the economist Paul Krugman called for it in his newspaper column, and he could cite Alan Greenspan, the former head of the central bank, on his side ([Newser's summary, 23 Feb 2009](https://www.newser.com/story/51559/stop-stalling-and-nationalize-bailout-banks-krugman.html)). A takeover would normally leave the old shareholders with nothing.
 
-| What | Detail |
-|---|---|
-| Style | Distressed debt and concentrated stock positions, timed by what governments and central banks do |
-| Instruments | High-yield bonds, bank loans, government debt, preferred shares, common shares, index futures and options |
-| Holding period | Months to a few years |
-| Borrowed money | About 1.4 times capital in 1998; none in 2009 and 2010 by his own account |
-| Assets | $57m at the start in 1993; $19.3bn in May 2014; $20.4bn of gross assets reported in March 2026 |
-| Whose money | About 94% belongs to the firm and people related to it, Tepper above all (own calculation from the March 2026 adviser form; inputs under "Whose money it is") |
-| Headline record | More than 25% a year after fees from 1993 to 2018, from investor letters; not audited in public |
-| Worst years | Three losses of 25% or more: 29.2% in 1998, 25% in 2002 and 26.7% in 2008 |
-| Status, November 2026 | Age 69. Still president of Appaloosa, whose main office is in Short Hills, New Jersey; his own business address is in West Palm Beach, Florida. Owns the Carolina Panthers and Charlotte FC |
+Two days later the Treasury published the terms on which it would put new capital into the banks. It would receive preferred shares, which rank ahead of ordinary ones. The bank could turn them into ordinary shares "at a 10 percent discount to the price prevailing prior to February 9th" ([US Treasury, 25 Feb 2009](https://home.treasury.gov/news/press-releases/tg40)). The [term sheet](https://home.treasury.gov/system/files/136/archive-documents/tg40_captermsheet.pdf) gave the arithmetic: 90% of the average close over the 20 trading days to 9 February. For Bank of America that is $6.24.
 
-Sources for the table: the firm's adviser form ([Form ADV, 25 Mar 2026](https://reports.adviserinfo.sec.gov/reports/ADV/281909/PDF/281909.pdf)), a filing with his address ([Schedule 13D, 3 Mar 2026](https://www.sec.gov/Archives/edgar/data/1656456/000149315226008749/primary_doc.xml)), a feature based on interviews with him ([Bloomberg Markets, February 2010, archived](https://web.archive.org/web/20111004165025/http://www.opalesque.com/files/BloombergRichestHedgeFunds.pdf)), a profile ([New York magazine, 26 Sep 2010](https://nymag.com/news/features/establishments/68513/)), his own account ([CNBC transcript, 24 Sep 2010](https://aletteraday.substack.com/p/letter-101-david-tepper-2010)) and the trade press ([Institutional Investor, 15 May 2014](https://inv.institutionalinvestor.com/article/2bsunjgzc86lyaiv9w3r4/portfolio/appaloosas-david-tepper-is-getting-nervous-about-the-market); [Institutional Investor, 23 May 2019](https://institutionalinvestor.com/article/b1fjmvdjs7c2q1/David-Tepper-Will-Convert-Appaloosa-to-a-Family-Office-Eventually)).
+David Tepper, a former junk-bond trader who had run his own fund since 1993, read this as a statement of intent. A government that plans to wipe out shareholders does not publish a price for their shares. Here are the days as they came.
 
 ```figure
 {
- "kind": "timeline",
- "title": "Tepper's career, 1957–2026",
- "note": "One firm for 33 years. Each of the three worst years (1998, 2002, 2008) was followed by a gain of 60% or more.",
- "events": [
-  ["1957", "Born in Pittsburgh", "Grew up in Stanton Heights; his father was an accountant."],
-  ["1978–1982", "University of Pittsburgh, then an MBA at Carnegie Mellon"],
-  ["1982–1984", "Republic Steel, Ohio", "The treasury department of a struggling steelmaker: his first contact with junk bonds."],
-  ["1984", "Keystone Mutual Funds, Boston", "Analyst for junk bond funds."],
-  ["1985–1986", "Goldman Sachs", "Credit analyst on the new high-yield desk, then its head trader."],
-  ["December 1992", "Leaves Goldman after being passed over for partner"],
-  ["1993", "Appaloosa Management", "Founded with Jack Walton with $57m. The fund starts in July."],
-  ["1998", "Russia defaults", "The fund loses 29.2%. He buys more of the debt and makes 60.9% in 1999."],
-  ["2002–2003", "Down 25%, then up 148.8%", "Debt of bankrupt Enron, WorldCom and Conseco."],
-  ["2008", "Down 26.7%", "Walks away from the Delphi rescue in April; Delphi sues."],
-  ["February–March 2009", "Buys bank debt, preferred shares and stock", "About $7bn of profit for the firm that year."],
-  ["24 September 2010", "The television interview", "Stocks gain if the economy mends and also if the central bank has to act."],
-  ["2018", "Buys the Carolina Panthers for $2.275bn"],
-  ["May 2019", "Says the firm will return outside money", "By October the plan is to keep about 15 investors."],
-  ["26 September 2024", "Buying \"everything\" in China", "Two days after Beijing's support package."],
-  ["November 2026", "Still running the firm", "$7.6bn of US-listed stocks in the latest filing; Micron is the largest."]
- ]
-}
-```
-
-## How he got started
-
-Tepper grew up in Stanton Heights, a middle-income part of Pittsburgh, the second of three children of an accountant and a teacher. He studied economics at the University of Pittsburgh and took an MBA at Carnegie Mellon from 1980 to 1982 ([Tepper magazine, Carnegie Mellon, fall 2004](https://web.archive.org/web/20060628201750/http://wpweb2.tepper.cmu.edu/magazine/pdfs/fall04.pdf)).
-
-His first job after the MBA was in the treasury of Republic Steel in Ohio, a company in trouble that was raising money constantly. In 1984 he moved to Keystone Mutual Funds in Boston as an analyst for junk bond funds (funds holding the higher-interest bonds of weaker companies). Goldman Sachs hired him as a credit analyst for its new high-yield desk (in 1985 or 1986; the sources differ), and by the end of 1986 he was its head trader, working mainly on bankruptcies (Tepper magazine and Bloomberg Markets, above).
-
-One Goldman episode points ahead. After the junk bond market collapsed in 1989 he bought bonds of financial institutions that had been hit, and they rose sharply when those institutions came out of bankruptcy (New York magazine, above).
-
-He expected to be made a partner and was not. The accounts differ, and none comes from Goldman. Two rest on interviews with him: his business school's magazine says he was passed over three times in eight years and blamed his age, then turf wars, then politics, and Bloomberg Markets dates the occasions to 1988, 1990 and 1992. New York magazine, citing former colleagues, says he was close to Robert Rubin, the head of fixed income, but had not won over Jon Corzine, who ran his division and made the decision; in its version he quit after a second refusal.
-
-He left at the end of 1992 and traded his own money from a desk lent by the fund manager Michael Price. In 1993 he opened Appaloosa with Jack Walton, another Goldman junk-bond trader, who later retired. The firm started with $57m (New York magazine, above).
-
-## Where the edge came from
-
-| Edge | Evidence | Open to an individual? |
-|---|---|---|
-| Analysis: reading what a government has published and pricing securities against it | In 2009 the Treasury's terms implied a share price near $6 for Bank of America while the stock traded at $3 to $5 | Yes. The documents are public and free |
-| Analysis: valuing every layer of a company's financing | Bankruptcy trading at Goldman; in 2009 he bought bank bonds and preferred shares as well as common shares | Partly. These securities trade, but mostly in institutional size |
-| Behaviour: buying in a panic and adding after a loss | Kept buying Russian debt after the 1998 default; bought banks while they fell a further 40% in 2009 | In principle |
-| Structure: capital that cannot leave, little borrowing | About 94% of the money is insiders' (own calculation, below); no borrowing in 2009 and 2010 | The absence of borrowing, yes. The rest, no |
-| Structure: a seat at the table in bankruptcies | Lead investor in Delphi's exit plan; member of a noteholder group in the Washington Mutual case | No |
-| Luck or era | 33 years in which American authorities rescued markets several times. Where the authority chose default (Russia, 1998) he lost | No |
-
-The first edge is the unusual one. Many investors bought cheap securities in 2009. Tepper's reason was specific: the government had published its terms, and he judged that an authority which states its terms in a public document keeps them. Jonathan Kolatch, who worked with him at Goldman, described the method to New York magazine: a view about the whole economy, expressed through a few particular securities, where a macro trader would use a currency or an interest rate.
-
-Like [Stan Druckenmiller](/research/stan-druckenmiller) he treats central bank policy as the main input. Unlike him, he acts on it through the bonds and shares of single companies.
-
-## The process
-
-```figure
-{
- "kind": "flow",
- "title": "The method, as his trades show it",
- "note": "Built from the 1998, 2009, 2010 and 2024 episodes and his own descriptions. He has never published a written method.",
+ "kind": "replay",
+ "title": "Bank of America from 10 February 2009",
+ "sub": "Daily bars. The marked trade is the rule run by itself: buy on the day of the paper. His own fills are not public.",
+ "symbol": "BAC", "name": "Bank of America", "from": "2009-01-15", "to": "2009-05-15", "interval": "1d", "start": "2009-02-10",
+ "ma": ["ema9", "ema20"],
+ "levels": [[6.24, "Price implied by the paper", "2009-02-25", "2009-05-15"]],
+ "trade": {"side": "long", "entry": "c@2009-02-25", "stop": "l@2009-02-20"},
  "steps": [
-  ["Wait for a policy trigger", "A government or central bank states what it will do: the terms of a rescue, new bond purchases, a support package."],
-  ["Compare the promise with the price", "If prices still assume failure, the gap is the trade."],
-  ["Find the hardest-hit securities", "The banks in 2009. Chinese internet shares in 2024."],
-  ["Choose the layer", "Debt, preferred shares or common shares of the same company, whichever pays most for the risk."],
-  ["Buy large, without borrowing", "A fifth of the fund or more in one theme."],
-  ["Add if prices fall and the promise stands", "Russia in 1998, banks in March 2009."],
-  ["Sell into the recovery", "Cut the banks by mid-2010. Sold 84% of the Alibaba shares by September 2026."],
-  ["Hold cash when there is no trigger", "By his own account, the hardest part."]
- ]
-}
-```
-
-### Finding ideas
-
-He starts from the top. In the 2010 interview he listed what he watches: claims for unemployment benefit, the money supply, what the central bank says ([same-day summary, Market Folly, 24 Sep 2010](https://www.marketfolly.com/2010/09/david-tepper-likes-equities-hedge-fund.html)). The question is what the authorities will do next and which securities are priced as if they will not.
-
-### Forming a thesis
-
-The thesis is a comparison between a published commitment and a market price. In 2009 the commitment was the Treasury's capital plan. In September 2010 it was the central bank's signal that it would buy more bonds if the economy weakened. In September 2024 it was Beijing's package of rate cuts and market support. What would prove him wrong is the authority failing to do what it said. That happened once, in Russia in 1998, where no promise had been made at all: he had assumed that a state does not default on debt in its own currency.
-
-### Which layer
-
-> [!define] Capital structure
-> A company is financed in layers. Lenders with security are paid first, then other lenders, then holders of preferred shares (shares with a fixed dividend that rank ahead of ordinary shares), then ordinary shareholders, who get what is left. In trouble, the lower layers fall furthest and gain most if the company survives. The [credit primer](/research/credit-primer) works through an example.
-
-Tepper moves between the layers of the same company. In 2009 most of his bank position was in bonds and preferred shares that later converted into ordinary shares, bought at 12 to 20 cents for each dollar of face value (CNBC transcript, above). He also bought the ordinary shares. In a bankruptcy he usually buys the debt, which becomes the shares of the reorganised company.
-
-### Timing the entry
-
-The trigger is a policy event. Nothing found in any source suggests that he uses price charts. He accepts being early: Bank of America fell a further 39% in the seven trading days after the Treasury's terms appeared, and he kept buying.
-
-### Sizing
-
-Positions are large. At the peak in 2009, the shares of financial companies were perhaps 20% of the fund or more, by his own estimate a year later (CNBC transcript, above). Bloomberg Markets put the whole bank position, debt and preferred shares included, at a peak of 30% of the firm's assets (above). In the quarterly filings of US-listed stocks from 2016 to 2026 the largest position was between 8.0% and 28.6% of the reported stocks, and the five largest between 36% and 67%. Micron was 28.6% on 30 September 2018. Chinese companies and China funds were 38.2% on 30 September 2024 and 45.2% on 31 March 2025 ([SEC EDGAR, Form 13F filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001656456&type=13F-HR&dateb=&owner=include&count=40), computed). These shares are of the reported stocks only, not of the whole firm.
-
-He adds to losing positions when the policy case still holds, as in 1998 and 2009. He also adds to winners. The filings show his Micron stake rising from 500,000 shares in September 2025 to 1,665,000 in March 2026 while the price doubled from $167 to $338.
-
-### Managing and exiting
-
-He sells as prices recover and hands money back. Investors received capital in eight of the nine years to 2018 (Institutional Investor, 2019, above). Cash is a position for him: in August 2010 he told New York magazine that doing nothing can be the hardest thing to do. He sometimes uses index options. The filing for 31 March 2025 listed put options (the right to sell at a set price) on 4,500,000 shares of an S&P 500 fund, reported at $2.5bn. That figure is the value of the shares covered, not the cost, which is unknown. The puts were gone a quarter later. The S&P 500 fell 11.2% between that date and 8 April 2025.
-
-## Risk and drawdowns
-
-No written risk rules were found. A former employee, Alan Fournier, gave him a pair of brass testicles after the 2003 result, and in 2010 they sat on his desk. His comment: "We're not afraid to lose money" (New York magazine, above).
-
-The fund has lost more than 25% in three separate years, by Institutional Investor's count (2019, above). Bloomberg Markets names the years in which losses exceeded 20%: 1998, 2002 and 2008. Each was followed by a gain of 60% or more.
-
-```figure
-{
- "kind": "tiles",
- "title": "The three worst years and the year after each",
- "tiles": [
-  ["−29.2%, then +60.9%", "1998 and 1999", "Two years together: +13.9%"],
-  ["−25%, then +148.8%", "2002 and 2003", "Two years together: +86.6%"],
-  ["−26.7%, then +132%", "2008 and 2009", "Two years together: +70.1%"],
-  ["+33% to +41%", "Gain needed to get back to level", "After a loss of 25% to 29.2%"]
+  {"at": "2009-02-10", "act": "note", "say": "The new Treasury secretary presents a bank plan without details. The share closes at **{c}**, {chg}."},
+  {"at": "2009-02-20", "act": "note", "ring": "l", "say": "A leading senator says some banks may have to be nationalised for a while. The White House denies it. The share trades at **{l}** and closes at {c}."},
+  {"at": "2009-02-25", "act": "buy", "ring": "c", "say": "The terms are out: about $6.24 for this bank. The share closes at **{c}**. Under the low of 20 February, a stop is 51% away.", "ask": {"q": "The paper says $6.24, the market says $5.16. What now?", "options": ["Buy, with that stop", "Buy a little", "Wait for proof"], "best": null, "after": "Two days later the share lost a quarter of its price in one session. With so wide a stop, a trader who risks 1% of an account could own shares worth only 2% of it."}},
+  {"at": "2009-02-27", "act": "note", "say": "The Treasury agrees to swap its Citigroup preferred shares for ordinary ones. Citigroup's owners could be left with 26%. Bank of America: {c}, **{chg}**. Investors complain that the rules keep changing."},
+  {"at": "2009-03-06", "act": "note", "ring": "c", "say": "**{c}**, the lowest close, {move:2009-02-25,2009-03-06} since the paper. The document has not changed by a word.", "ask": {"q": "Half the price in the paper. Add, hold or sell?", "options": ["Add", "Hold", "Sell"], "best": null, "after": "By his own account he was buying at two and three dollars. Nothing on this chart said that the next close would be 19% higher."}},
+  {"at": "2009-03-10", "act": "note", "say": "Citigroup says it made money in January and February. Bank of America: {c}, **{chg}**."},
+  {"at": "2009-03-17", "act": "note", "ring": "c", "say": "{c}. The first close above the price in the paper, 14 sessions after it appeared."},
+  {"at": "2009-05-07", "act": "sell", "ring": "c", "say": "The share closes at **{c}**. That evening the bank tests are published: ten of 19 banks must raise $74.6bn. The fear has become a number."}
  ],
- "note": "The two-year results are own arithmetic from the yearly figures. 1998, 1999, 2003 and 2008 are the flagship fund's results after fees as given by Bloomberg Markets in February 2010, whose stated source is fund investors. 2002 is New York magazine's figure and 2009 Institutional Investor's. Tepper himself has put 1998 at twenty-something percent. None of these is audited.",
- "source": "Bloomberg Markets, February 2010; New York magazine, 26 Sep 2010; Institutional Investor, 23 May 2019; own calculation",
- "sourceUrl": "https://web.archive.org/web/20111004165025/http://www.opalesque.com/files/BloombergRichestHedgeFunds.pdf"
-}
-```
-
-The arithmetic deserves a look. A fund that loses 29.2% and then makes 60.9% is 13.9% ahead after two years, which is ordinary. The long-run figure rests on the gains after the other two losses being several times the size of the losses, and on still being invested when they came.
-
-The best evidence of how he handles a loss is 1998. By his own account he was too heavily invested in Russian debt and could not sell because there were no buyers. He sold other emerging-market and junk bond positions to raise cash, and was in cash by September. Then he bought more Russian debt at lower prices (CNBC transcript and New York magazine, above). He told a Pittsburgh newspaper in 2009: "We don't freeze" ([Pittsburgh Tribune-Review, 22 Dec 2009](https://archive.triblive.com/news/investor-david-tepper-goes-where-others-dont-dare)).
-
-Three things kept losses of this size from ending the firm. He used little borrowed money: about 1.4 times capital in 1998 and none in 2009 and 2010 (CNBC transcript, above). A CNBC writer pointed out in 2010 that the same wrong bet on Russia destroyed Long-Term Capital Management, a fund that ran with many times more borrowing ([CNBC, 27 Sep 2010](https://www.cnbc.com/2010/09/27/the-incredible-robustness-of-david-tepper.html)). The investors could not leave quickly: in 2010 all of them had agreed to three-year lock-ups, and the firm could limit a withdrawal to 25% of the amount requested (Bloomberg Markets, above). And much of the money was his own.
-
-Of 2008 he told Bloomberg Markets that the firm had been badly positioned and had traded badly, starting with an early bet on large-company shares and index futures.
-
-The latest filing shows the risk is still taken. On 30 September 2026 the five largest positions were 55.9% of the reported stocks. Between that date and 17 November 2026, Micron fell 33.1% and Nvidia 31.9%. Ten of the largest lines, 76% of the filing, fell 17.1% on a weighted basis against 4.1% for the S&P 500, if nothing was sold in between (SEC EDGAR, above; [Yahoo Finance](https://finance.yahoo.com/quote/MU/history/) daily closes; own calculation). Whether he still held them is not known.
-
-## The record
-
-### What is reported
-
-The long-run figure has been stated many times, and it falls as the fund ages.
-
-| As of | Figure | Source |
-|---|---|---|
-| 2004 | Above 30% a year after all fees over 11 years, main fund | Tepper magazine, above |
-| September 2009 | 30.7% a year after fees, about 38% before, from 1 July 1993, flagship fund | Bloomberg Markets, above |
-| 2010 | 30% a year after fees over 17 years | New York magazine; Tepper on CNBC |
-| May 2014 | $1m at the start had become $181m: 28.3% a year (own arithmetic) | Institutional Investor, 2014, above |
-| End of 2018 | More than 25% a year after all fees | Institutional Investor, 2019, above |
-| January 2024 | About 28% a year before fees | Bloomberg via Wealth Management, 5 Jan 2024, below |
-
-Every version traces back to the firm's letters to its investors or to people who receive them. Taken together, the 2014 and 2018 figures imply about 11% a year between mid-2014 and the end of 2018 (own arithmetic, taking "more than 25%" as 25%). The early years, on far less capital, carried the average.
-
-An exact calendar-year figure was found for 14 of the 32 full years from 1994 to 2025.
-
-```figure
-{
- "kind": "bar",
- "title": "Appaloosa against the S&P 500, the 14 years for which a figure was found",
- "sub": "Fund: the return as reported in the press, after fees where the source says so. Index: an S&P 500 fund with dividends. The other 18 full years from 1994 to 2025 are missing and are not drawn.",
- "unit": "%",
- "x": ["95", "97", "98", "99", "02", "03", "08", "09", "12", "13", "22", "23", "24", "25"],
- "xName": "Year",
- "series": [
-  {"name": "Appaloosa, as reported", "values": [42, 29.5, -29.2, 60.9, -25, 148.8, -26.7, 132, 30, 42, 12.5, 18.5, 8.25, 23.3]},
-  {"name": "S&P 500 with dividends", "values": [38.0, 33.5, 28.7, 20.4, -21.6, 28.2, -36.8, 26.4, 16.0, 32.3, -18.2, 26.2, 24.9, 17.7]}
- ],
- "note": "Sourced years: 1995, 1997, 1998, 1999, 2003 and 2008 from Bloomberg Markets (February 2010, flagship fund); 2002 from New York magazine; 2009 from Institutional Investor (2019); 2012 from CNBC; 2013 from Institutional Investor (2014); 2022 from Bloomberg; 2023 is the middle of the 18% to 19% an investor gave Institutional Investor (Bloomberg: roughly 20%); 2024 and 2025 from Institutional Investor's pay rankings, which do not say whether the figure is after fees. Missing years: 1994, 1996, 2000, 2001, 2004–07, 2010–11 and 2014–21. Of these, 2001 appears only in secondary accounts that disagree (61% or 67%; not verified), 2004 to 2006 were each above 20% by Bloomberg Markets' account, and 2018 was a slight loss. The years that reach the press are the dramatic ones, so the chart overstates how wild a typical year is. Not audited.",
- "source": "Bloomberg Markets; New York magazine; Institutional Investor; Bloomberg; CNBC; Yahoo Finance for the index",
- "sourceUrl": "https://web.archive.org/web/20111004165025/http://www.opalesque.com/files/BloombergRichestHedgeFunds.pdf"
-}
-```
-
-The recent years are best documented: +12.5% in 2022, a year in which the index fund lost 18.2% ([Bloomberg via Wealth Management, 5 Jan 2024](https://www.wealthmanagement.com/alternative-investments/tepper-s-2-billion-hedge-fund-payday-marred-by-nfl-meltdown)); 18% to 19% in 2023 ([Institutional Investor, 4 Jan 2024](https://www.institutionalinvestor.com/index%2Ephp/article/2co6wewgebmswefl8nzls/premium/teppers-two-year-feat)); +8.25% in 2024 ([Institutional Investor, 21 Mar 2025](https://institutionalinvestor.com/article/2ekchq8rll8mbbn2glq80/hedge-funds/the-rich-list-the-24th-annual-ranking-of-the-highest-earning-hedge-fund-managers)); +23.3% in 2025 ([Institutional Investor, 26 Mar 2026](https://institutionalinvestor.com/article/hedge-funds/rich-list-institutional-investors-25th-annual-ranking-highest-earning-hedge)). No figure for 2026 was found.
-
-A second measure counts dollars. LCH Investments, a fund-of-funds firm, ranks managers by the total gains they have made for investors after fees. Its table for the end of 2024 put Appaloosa at $37bn since 1993, of which $2bn came in 2024 ([LCH table as reproduced by private banking magazin, January 2025](https://www.private-banking-magazin.de/diese-hedgefonds-manager-verdienten-2024-am-meisten-fuer-ihre-investoren/)). For the end of 2025, Institutional Investor's report on the table says the 20 firms on it did not change but does not give Appaloosa's line ([Institutional Investor, 19 Jan 2026](https://www.institutionalinvestor.com/index%2Ephp/article/chris-hohns-tci-tops-hedge-fund-gains-2025)). That figure was not found.
-
-> [!warn] Record confidence: grade B
-> - The long-run figure and 14 calendar years are reported consistently by Bloomberg, Institutional Investor, CNBC and New York magazine. The one underlying source is the firm's own letters and the investors who receive them. Nothing is audited in public.
-> - No exact figure was found for 18 of the 32 full calendar years, and the six figures for 1995 to 2008 rest on one magazine feature.
-> - Holdings of US-listed stocks, the firm's assets and who owns them are in regulatory filings. Those are grade A for what they cover.
-
-### What is public and what is not
-
-| Source | Shows | Leaves out |
-|---|---|---|
-| Form 13F, quarterly, up to 45 days late | US-listed shares and listed options on the last day of the quarter | Bonds, loans, most preferred shares, foreign shares, futures, short positions, cash, the return |
-| Form ADV, yearly | Gross assets, number of owners, the insiders' share, staff | Positions and returns |
-| Letters to investors | Returns and views | Not public. They reach the press through investors |
-
-On 31 March 2009, in the middle of the trade that made about $7bn, the firm's 13F listed only $848m of securities ([Form 13F for 31 Mar 2009](https://www.sec.gov/Archives/edgar/data/1006438/000100643809000002/a13f09q1.txt)). Most of the position was in bonds and preferred shares that the form does not cover.
-
-### Whose money it is
-
-In May 2019 a spokesman confirmed that Appaloosa planned to return all outside capital and become a family office (a firm that manages one family's money), with no timetable (Institutional Investor, 2019, above). That October Bloomberg reported a change: about 15 investors would stay, with $1.25bn to $1.5bn between them, out of about $14bn, of which some 70% was Tepper's ([Bloomberg via CNBC, 5 Oct 2019](https://www.cnbc.com/2019/10/05/david-tepper-to-keep-hedge-fund-alive-for-a-handful-of-investors.html)).
-
-The adviser form of 25 March 2026 shows where that ended. The firm reports $20.4bn of gross assets in two vehicles. The larger is owned entirely by the firm and people tied to it. The smaller, Palomino, has 50 owners, and 27% of it belongs to outsiders (Form ADV, above).
-
-The 94% used in this profile is an own calculation from that form: insiders hold all of the $15.71bn vehicle and 73% of the $4.68bn one, together $19.13bn or 93.8% of $20.40bn. The percentages are approximate shares of gross assets, and "related persons" includes partners and staff, so this is an upper bound on Tepper's own share.
-
-```figure
-{
- "kind": "stack",
- "title": "Appaloosa's reported gross assets, by owner",
- "sub": "Billions of US dollars, from the adviser form filed 25 March 2026",
- "unit": "$bn",
- "parts": [
-  ["Azteca Partners: owned 100% by the firm and related people", 15.71],
-  ["Palomino: the 73% owned by the firm and related people", 3.42],
-  ["Palomino: the 27% owned by outside investors", 1.26]
- ],
- "note": "Outside investors hold about 6% of the total. Gross assets count positions before any borrowing is deducted, so the firm's net capital is lower: Forbes puts it at roughly $17bn. The conversion announced in 2019 was never completed, but the firm is close to a family office in practice.",
- "source": "Form ADV of Appaloosa LP, 25 March 2026; own calculation",
- "sourceUrl": "https://reports.adviserinfo.sec.gov/reports/ADV/281909/PDF/281909.pdf"
-}
-```
-
-## Signature trades
-
-### Bankruptcies in the 1990s
-
-The first years were spent on the debt of bankrupt companies and of emerging-market governments. The trade usually named is Algoma Steel in 1993. By his own account, securities the Canadian steelmaker called preferred shares were in fact first mortgage bonds secured on its plants; he bought them at 20 cents on the dollar and sold within the year at 60 to 80 cents (Bloomberg Markets, above). No independent record of the prices was found.
-
-### Russia, 1998
-
-This is the large loss, and it is the mirror image of 2009. He owned Russian government debt on the view that Russia would let its currency fall but would not default. In August 1998 it did both. The loss ran to hundreds of millions of dollars (New York magazine, above). The flagship fund lost 29.2% in 1998; he has said twenty-something percent. He kept buying as prices fell, and the fund gained 60.9% in 1999 (Bloomberg Markets, above).
-
-The difference from 2009 is what he was relying on. In Russia he relied on his own reasoning about what a state would do. In 2009 he relied on a published document.
-
-### Enron, WorldCom and Conseco, 2002 to 2003
-
-In 2002 the market for junk bonds collapsed and the fund lost 25%. He held the debt of the three largest bankruptcies in American history to that date: Enron, WorldCom and the insurer Conseco. When the companies came out of bankruptcy in 2003 the debt rose and the fund made 148.8%, its best year. His own share was about $500m (New York magazine and Bloomberg Markets, above). Tepper told Bloomberg Markets that the senior debt of the telecoms supplier Marconi, bought in 2002 for less than the cash the company held, added more than 5 percentage points to that result.
-
-### Delphi, 2006 to 2009
-
-Delphi, a car-parts maker, went into Chapter 11 (the American court process for reorganising a bankrupt company) in 2005. Appaloosa became a large shareholder and then led a group that agreed to put up to $2.55bn into the company's exit from bankruptcy. On 4 April 2008, with credit markets closing, Appaloosa ended the agreement and said Delphi had broken its terms ([The Daily Record, 4 Apr 2008](https://thedailyrecord.com/2008/04/04/appaloosa-hedge-fund-terminates-255b-investment-agreement-with-auto-parts-supplier-delphi/)). Delphi sued the group, asserting claims for breach of contract and fraud and asking the court to order the investors to pay ([Aftermarket News, 2008](https://www.aftermarketnews.com/delphi-files-legal-action-against-appaloosa-management-and-other-plan-investors/)). The case was settled in October 2009, so the claims were never decided. Terms were not disclosed; Reuters' sources said the investors made a payment ([Reuters via just-auto, 30 Oct 2009](https://www.just-auto.com/?p=30876)). Bloomberg Markets reported that the firm lost money on the episode; the amount is not public.
-
-### The banks, 2009
-
-```figure
-{
- "kind": "timeline",
- "title": "The bank trade, step by step",
- "note": "The first government plan was followed by a further fall of 44% in Bank of America's shares. The published terms came two weeks later, and the low seven trading days after that.",
- "events": [
-  ["31 December 2008", "No Bank of America or Citigroup shares in the firm's filing"],
-  ["10 February 2009", "The Treasury outlines its Financial Stability Plan, without details", "The S&P 500 falls 4.9% that day. Bank of America falls 19.3% to $5.56."],
-  ["20 February 2009", "Bank of America closes at $3.79", "The common view is that the largest banks will be nationalised."],
-  ["25 February 2009", "The terms are published", "Government capital will be preferred shares that convert into ordinary shares at a 10% discount to the price before 9 February. For Bank of America that works out near $6.24. The stock closes at $5.16."],
-  ["27 February 2009", "Citigroup offers ordinary shares for preferred shares at $3.25", "The Treasury agrees to convert up to $25bn of its own preferred shares alongside private holders. The stock closes at $1.50."],
-  ["5–6 March 2009", "The lows", "Citigroup $1.02. Bank of America $3.14."],
-  ["9 March 2009", "The S&P 500 closes at its low, 676.53"],
-  ["31 March 2009", "The filing shows 47,550,000 Bank of America shares", "Worth $324m, 38% of the US-listed securities reported. Also Wells Fargo convertible preferred, Fifth Third, SunTrust."],
-  ["7 May 2009", "Results of the bank stress tests", "Bank of America closes at $13.51."],
-  ["30 September 2009", "79.7 million Citigroup ordinary shares appear in the filing", "The preferred shares have been exchanged."],
-  ["31 December 2009", "Bank of America $15.06, Citigroup $3.31", "About $7bn of profit for the firm in the year."]
- ],
- "source": "US Treasury press releases; Federal Reserve; SEC EDGAR; Yahoo Finance daily closes; own calculation",
+ "note": "The black line is the 9-day average, the blue one the 20-day. A stop at the low of 20 February was never touched. That is known only now.",
+ "source": "Yahoo Finance daily bars; US Treasury; TIME; Dow Jones Newswires, 27 Feb 2009",
  "sourceUrl": "https://home.treasury.gov/news/press-releases/tg40"
 }
 ```
 
-**What he read.** On 25 February 2009 the Treasury published the terms of its Capital Assistance Program. Government capital would be a preferred share that converts into ordinary shares "at a 10 percent discount to the price prevailing prior to February 9th" ([US Treasury, 25 Feb 2009](https://home.treasury.gov/news/press-releases/tg40)). Bank of America's average closing price over the 20 trading days to 9 February was $6.93; a 10% discount is $6.24 (own calculation from Yahoo Finance closes). That is 21% above that day's close; the same method gives $3.46 for Citigroup, 37% above. Bloomberg Markets reported the same two premiums (above). Bank of America then fell to $3.14.
+At the end of 2008 his firm had reported no Bank of America shares. On 31 March 2009 it reported 47.55 million ([SEC filing](https://www.sec.gov/Archives/edgar/data/1006438/000100643809000002/a13f09q1.txt)). By December the Wall Street Journal put the firm's profit for the year at about $7bn, citing people familiar with it ([23 Dec 2009](https://www.wsj.com/articles/SB126135805328299533)).
 
-Two days later Citigroup announced a separate exchange of preferred shares for ordinary shares at $3.25 a share, and the Treasury agreed to convert up to $25bn of its own preferred shares alongside private holders, on the best terms offered to any of them ([Citigroup filing, 27 Feb 2009](https://www.sec.gov/Archives/edgar/data/831001/000095010309000421/dp12698_ex9901.htm); [US Treasury, 27 Feb 2009](https://home.treasury.gov/news/press-releases/tg41)). Citigroup closed at $1.50 that day.
+> [!evidence] What the paper promised, and what he remembered of it
+> Tepper told the story on television in September 2010: "The government told you what they were going to do" ([CNBC, transcript](https://aletteraday.substack.com/p/letter-101-david-tepper-2010)). He dated the paper to March and said the government was coming in at six dollars.
+>
+> The document is a little different. The $6.24 was a conversion price, and the choice to convert belonged to **the bank**, with its regulator's approval. After seven years conversion was automatic. The Treasury did not offer to buy anyone's shares at that price. It said at what price its own money could become shares. How much money, and so how many new shares, stayed open until the bank tests of 7 May.
+>
+> - **23 February.** Five authorities said jointly that the plan strongly presumed that banks "should remain in private hands" ([Federal Reserve](https://www.federalreserve.gov/newsevents/pressreleases/bcreg20090223a.htm)).
+> - **26 February.** A Brookings paper still thought full nationalisation might be needed for one or two of the larger banks ([Douglas Elliott](https://www.brookings.edu/wp-content/uploads/2016/06/0225_bank_nationalization_elliott.pdf)).
+> - **27 February.** The Citigroup exchange. "We all thought we had the game plan", said one manager of a bank fund ([Dow Jones, copy at Duke University](https://people.duke.edu/~charvey/Media/2009/CNNMoney_February_27_2009.pdf)).
+> - **9 November.** The programme closed "with no investments having been made" ([US Treasury](https://home.treasury.gov/news/press-releases/tg359)). By then 18 of the 19 largest banks needed no more capital or had found it privately.
+>
+> He has said he bought the shares at two and three dollars. After the paper the share never traded below $3.00. It had touched $2.53 on 20 February, five days before.
+>
+> The $6.24 is worked out here from Yahoo Finance closes by the formula in the term sheet. Bloomberg Markets reported the same gap to the market price in 2010. Citigroup's figure by that formula was $3.46. If a bank's shareholders did not approve the new shares, the price would fall in steps, by up to 45%.
 
-His reading, as he gave it in 2010, was that the government had said in public what it would do. (He remembered the paper as coming in March; the Treasury's documents are dated 25 February.) It had named a price of about $6 for Bank of America. A government that puts its terms in a public document is bound by them. So the banks would not be taken over in a way that wiped out shareholders, and the shares were on offer at half the government's own reference price. If the ordinary shares were safe, the bonds and preferred shares ranking above them were safer still, and they were selling at 12 to 20 cents on the dollar (CNBC transcript, above).
+## He also bought the layer above the shares, which fell half as far
 
-**What he bought.** Bank of America ordinary shares at $2 to $3 by his own account, Citigroup preferred shares when the ordinary shares were near $1, and the junior debt of banks (CNBC transcript, Pittsburgh Tribune-Review and Bloomberg Markets, above). The lowest daily closes were $3.14 and $1.02; lower prices occurred only within the day. He told deputies to buy billions of dollars' worth in February and March (New York magazine, above). The filings show only the listed part: nothing in either bank at the end of 2008, then 47,550,000 Bank of America shares at the end of March. Financial companies were 93% of the US-listed securities the firm reported on that date ([SEC EDGAR, Appaloosa Management L.P.](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001006438&type=13F-HR&dateb=&owner=include&count=40), computed).
+A bank is financed in layers. If it fails, depositors are paid first, then bondholders, then owners of preferred shares. Ordinary shareholders get what is left. The [credit primer](/research/credit-primer) works through an example.
 
-```figure
-{
- "kind": "line",
- "title": "Bank shares through 2009",
- "sub": "Month-end closing prices, 31 December 2008 = 100",
- "unit": "",
- "zero": false,
- "x": ["Dec 08", "Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec 09"],
- "xName": "Month end",
- "series": [
-  {"name": "Bank of America", "values": [100, 46.7, 28.1, 48.4, 63.4, 80.0, 93.8, 105.0, 124.9, 120.2, 103.6, 112.6, 107.0]},
-  {"name": "Citigroup", "values": [100, 52.9, 22.4, 37.7, 45.5, 55.4, 44.3, 47.2, 74.5, 72.1, 61.0, 61.3, 49.3]},
-  {"name": "Financial sector fund", "values": [100, 73.8, 60.7, 70.4, 85.7, 97.7, 95.4, 103.9, 117.4, 119.3, 112.2, 117.1, 115.0]},
-  {"name": "S&P 500", "values": [100, 91.4, 81.4, 88.3, 96.6, 101.8, 101.8, 109.3, 113.0, 117.0, 114.7, 121.3, 123.5]}
- ],
- "marks": [["Feb", "Terms published 25 Feb"], ["Mar", "Lows on 5–9 March"]],
- "note": "Month ends hide the worst days: at its low on 6 March Bank of America stood at 22 on this scale. From that low to the year end it rose 380%, and Citigroup 225% from its own. Prices without dividends.",
- "source": "Yahoo Finance daily closes; own calculation",
- "sourceUrl": "https://finance.yahoo.com/quote/BAC/history/"
-}
-```
-
-**Outcome.** The Wall Street Journal reported in December 2009, citing people familiar with the matter, that the firm had made about $7bn so far that year and that Tepper was on track to earn more than $2.5bn himself ([Wall Street Journal, 23 Dec 2009](https://www.wsj.com/articles/SB126135805328299533)). The flagship fund returned 117.3% in the nine months to 30 September (Bloomberg Markets, above) and 132% after fees for the year (Institutional Investor, 2019, above); the firm more than doubled to about $12bn (Pittsburgh Tribune-Review, above). New York magazine later put his own gain at nearly $4bn (above), the figure usually attributed to a trade magazine's pay ranking of spring 2010, which was not opened (not verified). The Journal's estimate predates the year end; why the two differ could not be established.
-
-**The year before.** The same fund lost 26.7% in 2008. The trade was open only to someone who still had capital in March 2009.
-
-### September 2010
-
-On 24 September 2010 he gave a television interview. His argument had two branches. If the economy improved by itself, stocks would do well. If it did not, the central bank would buy more bonds, and for a time nearly everything would do well. Either way he wanted to own more shares, though not all he could (CNBC transcript, above). The S&P 500 rose 2.1% that day and was 14.0% higher six months later. The central bank announced the purchases on 3 November ([Federal Reserve, 3 Nov 2010](https://www.federalreserve.gov/newsevents/pressreleases/monetary20101103a.htm)). Traders later called the move the "Tepper rally" ([Market Folly, May 2013](https://www.marketfolly.com/2013/05/david-tepper-still-bullish-on-markets.html)).
-
-### 2013 and 2014
-
-On 14 May 2013 he said on CNBC that he remained bullish and that slower central bank purchases were no threat ([CNBC, 14 May 2013](https://www.cnbc.com/2013/05/14/its-a-my-cousin-vinny-market-bullish-tepper-says.html)). The fund made 42% that year. A year later he called it a "nervous time" and advised holding some cash (Institutional Investor, 2014, above).
-
-### Technology since 2023
-
-In December 2022 he said he was "leaning short" on stocks ([Fortune, 22 Dec 2022](https://fortune.com/2022/12/22/billionaire-investor-david-tepper-stock-market-outlook-leaning-short-recession-inflation-interest-rates/)). The filings show what followed. Reported US-listed stocks rose from $1.35bn at the end of 2022 to $5.39bn six months later, led by Nvidia, Meta, Microsoft and Amazon at about 8% each (SEC EDGAR, above). The fund made 18% to 19% in 2023.
-
-### China, 2024 to 2026
-
-On 24 September 2024 China's central bank announced rate cuts and support for the stock market, and on 26 September the Politburo promised more. That day Tepper said on CNBC that he had expected easing but not on this scale, and when asked what he was buying he answered: "Everything" ([Bloomberg, 26 Sep 2024](https://www.bloomberg.com/news/articles/2024-09-26/david-tepper-buys-everything-china-related-on-beijing-easing); [South China Morning Post, 26 Sep 2024](https://www.scmp.com/business/markets/article/3280134/wall-street-jumps-china-stocks-after-beijing-wields-stimulus-big-guns)).
-
-The filings add two facts. The position was already there. He had built most of it in the first quarter of 2024, when Alibaba traded between $68 and $78: Chinese shares and funds went from 9.8% of his reported stocks at the end of 2023 to 24.1% three months later. And the filing for the end of that September showed 5% fewer Alibaba shares than the quarter before, though more PDD and JD.com ([Bloomberg via BNN, 15 Nov 2024](https://bnnbloomberg.ca/business/2024/11/15/billionaire-investor-trims-alibaba-after-saying-buy-everything-china)). Futures, which he also mentioned, do not appear in these filings.
+Tepper said in 2010 that he had owned a lot of bank bonds and preferred shares, bought at 12 to 20 cents for each dollar of face value. The ordinary shares can only keep a value if the layers above them are paid. Two of the banks he owned still have preferred shares from that time on the exchange, so the choice can be measured.
 
 ```figure
 {
  "kind": "bar",
- "title": "Alibaba shares held by Appaloosa at each quarter end",
- "sub": "Millions of American depositary shares. 4Q23 is 31 December 2023.",
- "unit": "m",
- "dp": 1,
- "x": ["4Q23", "1Q24", "2Q24", "3Q24", "4Q24", "1Q25", "2Q25", "3Q25", "4Q25", "1Q26", "2Q26", "3Q26"],
- "xName": "Quarter end",
+ "title": "The safer layer fell half as far and earned nearly as much",
+ "sub": "From the close on 25 February 2009, percent: to the lowest close that followed, and to the end of 2009 with dividends",
+ "unit": "%",
+ "x": ["BofA shares", "BofA preferred", "Wells shares", "Wells preferred", "Citi shares"],
  "series": [
-  {"name": "Shares held, millions", "values": [4.35, 11.25, 10.5, 10.0, 11.84, 9.23, 7.07, 6.45, 5.14, 3.47, 2.0, 1.85]}
+  {"name": "Further fall", "values": [-39, -17, -40, -23, -60]},
+  {"name": "To the end of 2009", "values": [193, 186, 102, 118, 31]}
  ],
- "note": "He bought when the price was near $72 (first quarter of 2024), nine months before Beijing acted, and sold as it rose. Quarter-end prices over the same dates: $77.51, $72.36, $72.00, $106.12, $84.79, $132.23, $113.41, $178.73, $146.58, $125.46, $95.98, $107.54. By September 2026 he held 84% fewer shares than at the peak.",
- "source": "SEC EDGAR, Appaloosa LP, Form 13F filings; Yahoo Finance closes",
+ "note": "The two preferred issues are the convertible Series L of each bank. His firm's list of 31 March 2009 holds a Wells Fargo convertible preferred share worth $190m, beside the Bank of America shares. Five securities of banks that survived: in a bank that fails, both layers can go to nothing.",
+ "source": "Computed from Yahoo Finance daily prices; Form 13F for 31 March 2009",
+ "sourceUrl": "https://finance.yahoo.com/quote/BAC-PL/history/"
+}
+```
+
+Citigroup shows why the layer matters. The bank survived. Its ordinary shares gained only 31% to the end of the year, because so many new ones were issued. Owners of its listed preferred shares could swap $100 of face value for about 29 ordinary shares, worth $93 at the end of July.
+
+> [!evidence] How the Citigroup swap worked, and what a study found about the first bank rescue
+> Most of the listed preferred shares were exchanged at 95% of face value, with the ordinary share counted at $3.25: 7.3 shares for each $25 ([Citigroup's exchange document](https://www.sec.gov/Archives/edgar/data/0000831001/000119312509150642/ds4a.htm), read in a search extract). The Treasury swapped $25bn on the same price and sold its last ordinary shares in December 2010 ([US Treasury](https://home.treasury.gov/news/press-releases/tg1000)).
+>
+> The pattern was visible earlier. Two economists measured the days around the October 2008 programme, which put $125bn into the nine largest banks and guaranteed their new bonds. The banks' securities gained about $130bn in value, at a cost to taxpayers of $21bn to $44bn. The big winners were the **bondholders** ([Veronesi and Zingales, "Paulson's Gift"](https://www.nber.org/papers/w15458)).
+>
+> The list of US-listed shares that his firm filed for 31 March 2009 came to only $848m. Bonds and most preferred shares do not appear on that form. Bloomberg Markets put the whole bank position at up to 30% of the firm's assets.
+
+## A rescue saves some layers and gives up others
+
+"Too big to fail" says nothing about who is paid. Four official steps drew the line in four different places.
+
+```figure
+{
+ "kind": "machine",
+ "title": "Who is inside the rescue?",
+ "sub": "Four official steps and the owners they reached",
+ "nodes": [
+  {"id": "gov", "x": 8, "y": 50, "title": "The authority", "text": "money or a promise"},
+  {"id": "bank", "x": 38, "y": 50, "title": "The institution", "text": "keeps running"},
+  {"id": "dep", "x": 84, "y": 10, "title": "Depositors", "text": "first in the queue"},
+  {"id": "bond", "x": 84, "y": 37, "title": "Bondholders"},
+  {"id": "pref", "x": 84, "y": 64, "title": "Preferred, junior bonds"},
+  {"id": "com", "x": 84, "y": 91, "title": "Ordinary shares", "text": "last in the queue"}
+ ],
+ "links": [
+  {"from": "gov", "to": "bank", "label": "support", "size": 4, "tone": "in"},
+  {"from": "bank", "to": "dep", "size": 4, "tone": "in"},
+  {"from": "bank", "to": "bond", "size": 4, "tone": "in"},
+  {"from": "bank", "to": "pref", "size": 3, "tone": "in"},
+  {"from": "bank", "to": "com", "size": 3, "tone": "in"},
+  {"from": "com", "to": "bank", "label": "loss", "size": 4, "tone": "risk"},
+  {"from": "pref", "to": "bank", "label": "loss", "size": 4, "tone": "risk"}
+ ],
+ "scenes": [
+  {"name": "Fannie Mae, 2008", "say": "On 7 September 2008 the Treasury stood behind the debt of the mortgage lender Fannie Mae and put its shareholders last. The share closed at $7.04 on the Friday and at **$0.73** on the Monday.", "on": [0, 2, 5, 6], "values": {"bond": "protected", "com": "−90% in a day", "pref": "absorb losses"}, "hot": ["com"]},
+  {"name": "Bank of America, 2009", "say": "The terms of 25 February 2009 kept everyone in the queue. New money would come in beside the old preferred shares and could become ordinary ones. Old owners would be **diluted**, at a price now known and by an amount still open.", "on": [0, 1, 2, 3, 4], "values": {"com": "diluted, alive", "pref": "paid", "bond": "paid"}, "hot": ["pref", "com"]},
+  {"name": "Credit Suisse, 2023", "say": "On 19 March 2023 junior bonds of about **16bn francs** were written to zero, while shareholders received shares of UBS. A Swiss court annulled that order in October 2025. The appeal was still open in the latest report found.", "on": [0, 1, 2, 6], "values": {"pref": "written to zero", "com": "a little, in UBS shares", "bond": "paid"}, "hot": ["pref"]},
+  {"name": "Silicon Valley Bank, 2023", "say": "On 12 March 2023 all depositors were protected, above the insured limit too. The same statement said that shareholders and certain unsecured creditors **would not be**.", "on": [0, 1, 5, 6], "values": {"dep": "all protected", "bond": "not protected", "com": "not protected"}, "hot": ["dep"]}
+ ],
+ "note": "The queue is simplified. Fannie Mae took no deposits.",
+ "source": "US Treasury, 7 Sept 2008; Federal Reserve, 12 March 2023; FINMA, 19 March 2023 and 15 Oct 2025",
+ "sourceUrl": "https://home.treasury.gov/news/press-releases/hp1129"
+}
+```
+
+A share price can fall 90% on the day of a rescue, because the rescue is for somebody else. The first thing to read in any announcement is the sentence that says who is not covered. The Treasury's statement on Fannie Mae contained it, and so did the one on Silicon Valley Bank ([joint statement](https://www.federalreserve.gov/newsevents/pressreleases/monetary20230312b.htm)).
+
+## His worst trade had a published rescue behind it too
+
+It would be a tidy story if Tepper won when a government had promised and lost when it had not. The first edition of this note told it that way. It was wrong.
+
+In the summer of 1998 he owned Russian government debt. On 20 July the International Monetary Fund approved $11.2bn for Russia, the core of a package of about $22.6bn ([RFE/RL, 21 July 1998](https://www.rferl.org/a/1089128.html)). His reasoning, as he gave it later, included that deal: Russia might let its currency fall, but it would not default. On 17 August it did both.
+
+There were no buyers for the Russian debt, so he sold what he could: other emerging-market debt and junk bonds. By September he held cash, and then he bought more of the Russian debt far lower. The fund lost 29.2% in 1998 and gained 60.9% in 1999, as reported by [Bloomberg Markets](https://web.archive.org/web/20111004165025/http://www.opalesque.com/files/BloombergRichestHedgeFunds.pdf) in 2010.
+
+One difference between the two promises could be seen in advance. In 2009 the rescuer was the American government, lending in its own currency to banks under its own law. In 1998 the money came from abroad, in instalments and on conditions, and the debtor decided for itself whether to pay.
+
+## Of 43 official rescues, 16 were floors
+
+Two cases prove nothing. So here is the longer list. First, five of its entries, with what was known that evening.
+
+```figure
+{
+ "kind": "check",
+ "title": "Floor or headline?",
+ "sub": "It held if the home share index did not close more than 5% lower in the next three months.",
+ "items": [
+  {"q": "14 October 2008. The Treasury will buy bank shares for $250bn, and new bank debt is guaranteed. The money is law already. The day before, the S&P 500 rose 11.6%.", "options": ["It held", "It did not"], "answer": 1, "why": "The index closed 24.6% lower within three months. The programme did what it was built for: the large banks kept running. That was no promise about share prices."},
+  {"q": "26 July 2012. The head of the European Central Bank says it will do whatever it takes to preserve the euro. There is no programme, no sum and no date.", "options": ["It held", "It did not"], "answer": 0, "why": "The euro-area index never closed below that day's level in the next three months. The purchase programme that followed in September has never been used."},
+  {"q": "10 May 2010. Over a weekend Europe agrees a shield of €750bn, and the central bank starts to buy bonds. The euro-area index rises 10.3% in a day.", "options": ["It held", "It did not"], "answer": 1, "why": "The index closed up to 9.8% lower within three months. After a year the index was 6% above that day's close."},
+  {"q": "23 March 2020. The Federal Reserve will buy bonds without limit, and company bonds for the first time. The S&P 500 falls 2.9% that day.", "options": ["It held", "It did not"], "answer": 0, "why": "It was the lowest close of the crash. It was also the Fed's fifth step on this list in twelve days."},
+  {"q": "6 July 2015. China's brokers set up a fund to buy shares, and the central bank stands behind it. The Shanghai index rises 2.4%.", "options": ["It held", "It did not"], "answer": 1, "why": "The index closed up to 22.5% lower within three months. Tepper said that September that he had misread China and had left in early July."}
+ ],
+ "source": "Computed from Yahoo Finance daily closes; official statements of each date",
+ "sourceUrl": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20200323b.htm"
+}
+```
+
+The list was drawn up by a rule before any price was looked up. It holds steps in the United States, the euro area and China with Hong Kong, since 1998, in which an authority promised new money, a guarantee or purchases to stop a market fall or a banking failure. The home index had to be 10% below its high shortly before. The purchase is at the close of the first session, so the first jump is paid for. The list is not complete. A second pass found 14 more steps that fit the rule, and they are counted below.
+
+```figure
+{
+ "kind": "custom",
+ "module": "david-tepper-floors",
+ "title": "Forty-three rescues, and the three months after",
+ "sub": "Each line runs down to the lowest close within three months. The dot is the result after the chosen time. Filled dots held. Touch one to see its year.",
+ "height": 690,
+ "alt": "A chart of 43 official rescues since 1998. For each, a line shows how far the share index fell within three months and a dot shows the result. Sixteen held, 27 did not. The autumn of 2008 is a long row of failures, the spring of 2020 a row of gains.",
+ "data": {},
+ "table": {
+  "head": ["Group", "Steps", "Held", "Average after 1 month", "After 3 months", "After 1 year"],
+  "rows": [
+   ["All", "43", "16", "+0.9%", "+4.7%", "+19.5%"],
+   ["Money ready", "34", "12", "+1.8%", "+6.1%", "+22.8%"],
+   ["Plan only", "9", "4", "−2.8%", "−0.8%", "+7.2%"],
+   ["United States", "25", "7", "+1.0%", "+1.8%", "+18.4%"],
+   ["Euro area", "12", "5", "−0.7%", "+7.6%", "+16.1%"],
+   ["China and Hong Kong", "6", "4", "+3.6%", "+10.7%", "+31.1%"]
+  ]
+ },
+ "note": "Index prices without dividends or costs. Steps of one crisis overlap, so these are nearer to nine observations than to 43. The author knew the history when writing the rule; the list, the classes and the definition of holding were fixed before the prices were loaded.",
+ "source": "Computed from Yahoo Finance daily closes; dates from the statements of the Federal Reserve, US Treasury, ECB and others"
+}
+```
+
+Sixteen of 43 held. The average gain after three months was 4.7%, and most of that is the spring of 2020. Without it the average is −0.5%.
+
+The fair comparison is with ordinary days after an equally deep fall. For the 35 steps that have enough of them, the rescue days made 5.4% in three months and the ordinary days 3.0%. The rescue days also fell further on the way: 11.9% against 7.8% on average. Add the 14 missing steps and the lead is gone: 2.1% against 2.4%. With so few crises, that is **no clear difference**.
+
+In the American crisis of 2007 to 2009 the paper Tepper bought on was the 15th step on this list. Ten in a row before it, from July 2008 to January 2009, left the index lower after three months. A rescue is announced because things are getting worse, and often they go on getting worse.
+
+Announcements with money ready held in 12 of 34 cases, bare plans in 4 of 9. The best-known floor in Europe was a sentence in a speech. So the published terms that Tepper likes were no guarantee of timing in this list. They told him what he would own if he was early.
+
+> [!evidence] The rule, what was left out, what was missed, and the checks
+> **Rule.** A cut in the ordinary interest rate alone does not count, nor do general spending programmes or bond buying to help growth. A plan counts on its first day, and again when its terms or its money arrive. "Held" means no close more than 5% below the entry in the next 63 sessions. One of the 16 made it by a hair (−4.998%, June 2012), so 15 is as fair a count.
+>
+> **Left out.** The rescue of the fund LTCM in September 1998 (private money, brokered by the New York Fed); Britain, Japan and Switzerland (outside the three areas); the ECB's terms of September 2012 (the market had already recovered); the Chinese leadership's statement of 26 September 2024 (no money named).
+>
+> **Steps the first list missed.** A second pass through the same three areas, made when the results were known, found 14 more steps that fit the rule. Among them are the housing act of July 2008, the guarantees of single European states that autumn, the second and third Greek programmes, and the European Central Bank's new purchase tool of July 2022. Only 4 of the 14 held, and their average after three months was −3.9%. All 57 together: 20 held, +2.6% after three months, +17.5% after a year.
+>
+> **The 5% line.** It is a choice. With a line at 3%, 11 of the 43 held; at 7%, 19; at 10%, 23.
+>
+> **More steps.** Enlargements of programmes already running are not on the list. With six of them added, five from the autumn of 2008, 17 of 49 held and the three-month average falls to +2.9%.
+>
+> **Waiting.** An afterthought, tried once the results were known: wait ten sessions and look whether the index stands above the first close. If it did, 13 of 22 then held, against 8 of 21. The average after three more months was about the same, near 4%.
+>
+> **Bonds.** For the 25 American steps an old fund of US junk bonds, with its interest, gained 17.3% in the year after, on average. The S&P 500 gained 18.4%. The bond fund's average worst fall in three months was 8.0%, the index's 14.8% and that of bank shares 24.9%. The layer above the shares did the same work here as in his own trade.
+>
+> **Dates.** One date was corrected after the first run: Hong Kong's statement of August 1998 came on a Friday afternoon, so the entry moved to the next session. The American dates were checked against the official releases. Not all the European ones could be opened at the source.
+
+> [!more] Three famous promises that were hardly used
+> - The bank programme of February 2009: no investments.
+> - The Federal Reserve's support for company bonds of March 2020: up to $750bn announced, $14bn bought. The part that would have lent to companies directly never had a customer ([New York Fed](https://www.newyorkfed.org/medialibrary/media/research/staff_reports/sr986.pdf)).
+> - The European Central Bank's purchases of government bonds, terms of September 2012: no limit announced, none bought ([Mario Draghi, June 2019](https://www.bis.org/review/r190618c.pdf)).
+>
+> A promise that is believed does not have to be kept. That is no recipe, because the ones that were not believed look the same on their first day.
+
+## The three bad years belong to the same method
+
+Tepper started with $57m in 1993. Investors earned more than 25% a year after fees to the end of 2018, according to [Institutional Investor](https://institutionalinvestor.com/article/b1fjmvdjs7c2q1/David-Tepper-Will-Convert-Appaloosa-to-a-Family-Office-Eventually). The figure rests on the firm's letters to investors. **No audited record is public.** An exact number was found for 15 of the 32 calendar years since.
+
+```figure
+{
+ "kind": "bar",
+ "title": "The 15 years for which a figure was found",
+ "sub": "Return in percent, as reported in the press and not audited, beside an S&P 500 fund with dividends. The other 17 years from 1994 to 2025 are missing.",
+ "unit": "%",
+ "x": ["95", "97", "98", "99", "02", "03", "08", "09", "11", "12", "13", "22", "23", "24", "25"],
+ "xName": "Year",
+ "series": [
+  {"name": "Appaloosa, as reported", "values": [42, 29.5, -29.2, 60.9, -25, 148.8, -26.7, 132, -3.5, 30, 42, 12.5, 18.5, 8.25, 23.3]},
+  {"name": "S&P 500 fund", "values": [38.0, 33.5, 28.7, 20.4, -21.6, 28.2, -36.8, 26.4, 1.9, 16.0, 32.3, -18.2, 26.2, 24.9, 17.7]}
+ ],
+ "note": "The years that reach the press are the dramatic ones, so the chart overstates how wild a usual year is. Which source gives which year is in the fold below.",
+ "source": "Bloomberg Markets, New York magazine, Institutional Investor, CNBC, Bloomberg; Yahoo Finance for the index",
+ "sourceUrl": "https://web.archive.org/web/20111004165025/http://www.opalesque.com/files/BloombergRichestHedgeFunds.pdf"
+}
+```
+
+The bad years had different causes. **1998** was Russia. In **2002** he held the debt of bankrupt companies, among them Enron and WorldCom, while the junk-bond market sank; the same debt made the 148.8% of 2003. In **2008** he bet early on large companies and index futures, and lost money on the car-parts maker Delphi. He told Bloomberg Markets that the firm had been badly positioned and had traded badly.
+
+A loss of 29.2% followed by a gain of 60.9% leaves 13.9% after two years, which is ordinary. The other two pairs left 87% and 70%. The long record rests on being invested after the loss.
+
+He could be, for three reasons. Much of the money was his own. His investors had agreed to stay for three years. And he had borrowed little: about 1.4 times his capital in 1998, by his own account, and nothing in 2009 and 2010. What borrowing would have done to his two most famous years is simple arithmetic.
+
+```figure
+{
+ "kind": "hbar",
+ "title": "The same two years with borrowed money",
+ "sub": "Result over 2008 and 2009 together, percent, if every gain and loss had been multiplied",
+ "unit": "%",
+ "sign": true,
+ "dp": 0,
+ "rows": [
+  ["As reported", 70, "−27%, then +132%"],
+  ["1.5 times", 79, "−40%, then +198%"],
+  ["2 times", 70, "−53%, then +264%"],
+  ["2.5 times", 43, "−67%, then +330%"],
+  ["3 times", -1, "−80%, then +396%"],
+  ["3.5 times", -63, "−93%, then +462%"],
+  ["4 times", -100, "nothing left for 2009"]
+ ],
+ "highlight": ["As reported"],
+ "note": "Own arithmetic from the reported years, with no interest charged, the borrowing reset once a year and a lender who never calls. Reality would be worse. At three times, a gain of 396% does not repair the year before it.",
+ "source": "Bloomberg Markets, February 2010; Institutional Investor, 23 May 2019; own calculation"
+}
+```
+
+> [!evidence] The record in detail: which figure comes from whom, and how good it is
+> | As of | Figure | Source |
+> |---|---|---|
+> | 2004 | Above 30% a year after fees, 11 years | [Tepper magazine, Carnegie Mellon](https://web.archive.org/web/20060628201750/http://wpweb2.tepper.cmu.edu/magazine/pdfs/fall04.pdf) |
+> | Sept 2009 | 30.7% a year after fees, about 38% before | Bloomberg Markets, February 2010 |
+> | May 2014 | $1m from the start had become $181m: 28.3% a year | [Institutional Investor](https://inv.institutionalinvestor.com/article/2bsunjgzc86lyaiv9w3r4/portfolio/appaloosas-david-tepper-is-getting-nervous-about-the-market) |
+> | End of 2018 | More than 25% a year after fees | Institutional Investor, May 2019 |
+> | Jan 2024 | About 28% a year before fees | [Bloomberg](https://www.wealthmanagement.com/alternative-investments/tepper-s-2-billion-hedge-fund-payday-marred-by-nfl-meltdown) |
+>
+> The figures for 2014 and 2018 imply about 11% a year between them. The early years, on much less money, carry the average.
+>
+> **Single years.** 1995, 1997 to 1999, 2003 and 2008: Bloomberg Markets, main fund. 2002: [New York magazine](https://nymag.com/news/features/establishments/68513/). 2009: Institutional Investor. 2011 and 2012: [Institutional Investor](https://www.institutionalinvestor.com/index%2Ephp/article/2bsu0g9rnm44of6vcdatc/premium/david-teppers-appaloosa-rebounds-sharply-after-losing-2011). 2013: the same, 2014. 2022: Bloomberg. 2023: the middle of the 18% to 19% an investor gave [Institutional Investor](https://www.institutionalinvestor.com/index%2Ephp/article/2co6wewgebmswefl8nzls/premium/teppers-two-year-feat). 2024 and 2025: its pay rankings ([2025](https://institutionalinvestor.com/article/2ekchq8rll8mbbn2glq80/hedge-funds/the-rich-list-the-24th-annual-ranking-of-the-highest-earning-hedge-fund-managers), [2026](https://institutionalinvestor.com/article/hedge-funds/rich-list-institutional-investors-25th-annual-ranking-highest-earning-hedge)), which do not say whether fees are deducted.
+>
+> **Missing.** 1994, 1996, 2000, 2001, 2004 to 2007, 2010 and 2014 to 2021. For 2001 secondary accounts give 61% or 67%. The years 2004 to 2006 were each above 20%, and 2018 was a slight loss. Nothing was found for 2026.
+>
+> **In dollars.** LCH Investments estimated gains for investors of $37bn from 1993 to the end of 2024, after fees ([table, January 2025](https://www.private-banking-magazin.de/diese-hedgefonds-manager-verdienten-2024-am-meisten-fuer-ihre-investoren/)).
+>
+> **2009.** The Journal's $7bn was the firm's profit, and more than $2.5bn of it his own. New York magazine later wrote nearly $4bn. Why the two differ could not be established.
+>
+> **Grade B** in this series: several good outlets agree, but one unaudited source stands behind them all.
+
+> [!evidence] Whose money it is, and what the public filings leave out
+> In 2019 the firm said it would return outside money in time, and later that about 15 investors would stay ([Bloomberg via CNBC](https://www.cnbc.com/2019/10/05/david-tepper-to-keep-hedge-fund-alive-for-a-handful-of-investors.html)). Its [adviser form of 25 March 2026](https://reports.adviserinfo.sec.gov/reports/ADV/281909/PDF/281909.pdf) shows $20.4bn of gross assets in two vehicles. The larger, $15.7bn, belongs wholly to the firm and people tied to it. Outsiders hold about 27% of the smaller, $4.7bn. That makes roughly 94% insiders' money (own calculation, an upper limit for his own share). The firm has 21 employees.
+>
+> The quarterly list called Form 13F shows US-listed shares and options on the last day of the quarter, up to 45 days late. It leaves out bonds, loans, most preferred shares, foreign shares, futures, short sales and cash.
+
+## He buys large, and half is often sold within three quarters
+
+For years he kept to 10% or 15% of the fund in one theme. In September 2024 he said on air that this was probably no longer true. His own measure of risk was what let him sleep, and he had gone past his limit twice in a week ([CNBC, transcript](https://aletteraday.substack.com/p/letter-223-david-tepper-2024)).
+
+The filings show the other half of the habit. From the end of 2013 to September 2026 there are 52 quarterly lists. Forty-nine positions reached 5% of a list, and 45 of them were later at least halved. The median time from the largest number of shares to half of it was **three quarters**. Thirty were halved within a year.
+
+He also leaves markets as a whole.
+
+```figure
+{
+ "kind": "line",
+ "title": "The listed shares went from $10.4bn to $2.0bn in one year",
+ "sub": "US-listed shares reported at each quarter end, billions of dollars, options left out",
+ "unit": "$bn",
+ "x": ["4Q13","1Q14","2Q14","3Q14","4Q14","1Q15","2Q15","3Q15","4Q15","1Q16","2Q16","3Q16","4Q16","1Q17","2Q17","3Q17","4Q17","1Q18","2Q18","3Q18","4Q18","1Q19","2Q19","3Q19","4Q19","1Q20","2Q20","3Q20","4Q20","1Q21","2Q21","3Q21","4Q21","1Q22","2Q22","3Q22","4Q22","1Q23","2Q23","3Q23","4Q23","1Q24","2Q24","3Q24","4Q24","1Q25","2Q25","3Q25","4Q25","1Q26","2Q26","3Q26"],
+ "xName": "Quarter end",
+ "series": [{"name": "Listed shares, $bn", "values": [7.97,7.50,7.15,6.79,4.05,4.22,4.04,2.82,4.40,4.99,3.80,3.86,5.42,5.73,6.74,6.91,10.38,9.63,8.65,5.61,1.99,3.40,2.34,3.38,3.94,3.27,5.76,5.66,6.69,6.96,4.83,4.20,3.89,2.50,1.59,1.36,1.35,1.85,5.39,5.07,5.66,6.69,6.18,6.73,6.46,5.57,6.45,7.38,6.85,5.93,7.47,7.56]}],
+ "marks": [["4Q17", "$10.4bn"], ["4Q18", "$2.0bn"], ["2Q23", "Technology"]],
+ "note": "In 2018 the S&P 500 lost 6.2%, so most of the drop is selling. This is the listed part of the firm only: bonds, futures and cash do not appear.",
+ "source": "Form 13F filings of Appaloosa, copies at 13f.info; own calculation",
+ "sourceUrl": "https://13f.info/manager/0001656456"
+}
+```
+
+China shows both habits at once. On 26 September 2024, two days after Beijing announced loans for share purchases, he told CNBC he was buying everything Chinese. He owned much of it already.
+
+```figure
+{
+ "kind": "price",
+ "title": "Alibaba: he bought most of it before the rescue and sold most of it after",
+ "sub": "Weekly bars. Share counts are from his quarterly filings, so the exact days are unknown.",
+ "symbol": "BABA", "name": "Alibaba", "from": "2023-10-02", "to": "2026-12-24", "interval": "1wk",
+ "ma": ["sma40"], "volume": false,
+ "marks": [
+  ["2024-03-25", "buy", "In the first quarter of 2024 he goes from 4.35m to 11.25m shares."],
+  ["2024-09-23", "note", "26 September 2024: \"everything\". The share closes that day at $105.07."],
+  ["2024-12-30", "buy", "11.84m shares, the most he reports."],
+  ["2025-09-29", "sell", "6.45m left. The price has doubled in nine months."],
+  ["2026-09-28", "sell", "1.85m left, 84% fewer than at the peak."]
+ ],
+ "note": "A listener who bought at the close on the day of the interview was 64% ahead a year later and 19% behind on 24 December 2026. A fund of Chinese internet shares lost 31% over the same time, the Shanghai index gained 19% and the S&P 500 gained 29%. Without dividends.",
+ "source": "Yahoo Finance; Form 13F filings",
  "sourceUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001656456&type=13F-HR&dateb=&owner=include&count=40"
 }
 ```
 
-```figure
-{
- "kind": "line",
- "title": "After \"everything\": Chinese shares and the S&P 500",
- "sub": "Closing price, 23 September 2024 (the day before Beijing's announcement) = 100",
- "unit": "",
- "zero": false,
- "x": ["23 Sep", "26 Sep", "7 Oct", "4Q24", "1Q25", "2Q25", "3Q25", "4Q25", "1Q26", "2Q26", "3Q26", "17 Nov"],
- "xName": "Date",
- "series": [
-  {"name": "Alibaba", "values": [100, 116.6, 130.4, 94.1, 146.8, 125.9, 198.4, 162.7, 139.3, 106.5, 119.4, 96.2]},
-  {"name": "China internet fund", "values": [100, 119.9, 142.7, 107.4, 128.2, 126.1, 154.3, 125.0, 104.4, 89.9, 90.0, 81.1]},
-  {"name": "China large-company fund", "values": [100, 115.3, 132.6, 110.0, 129.5, 132.8, 148.6, 138.3, 129.7, 114.1, 122.9, 118.8]},
-  {"name": "S&P 500", "values": [100, 100.5, 99.6, 102.9, 98.1, 108.5, 117.0, 119.7, 114.2, 131.1, 133.8, 128.4]}
- ],
- "marks": [["26 Sep", "The interview"], ["3Q25", "Alibaba peaks 2 Oct 2025"]],
- "note": "Prices had already risen 15% to 20% in three days when he spoke. Alibaba doubled by September 2025 and then gave it all back. Measured from the close on the day of the interview to 17 November 2026: Alibaba −17.5%, PDD −40.2%, JD.com −33.1%, Baidu −30.6%, the China internet fund −32.4%, the S&P 500 +27.8%. Quarter ends, then 17 November 2026. Without dividends.",
- "source": "Yahoo Finance daily closes; own calculation",
- "sourceUrl": "https://finance.yahoo.com/quote/BABA/history/"
-}
-```
+He got into China early and sold over two years. A listener who bought Alibaba that day and held on has lost money. His list for 30 September, four days after the interview, had 5% fewer Alibaba shares than the one before it, though more of two other Chinese companies. In 2015 he had been less lucky: he said he had misread China and left in early July, around the time of that year's rescue ([Market Folly](https://www.marketfolly.com/2015/09/david-tepper-not-as-bullish-as-i-could.html)).
 
-The result depends on who is measured. Tepper bought early and sold on the way up; Institutional Investor credits Alibaba with a gain of more than 75% in his 2025 result. A listener who bought Alibaba at the close on the day of the interview and held was 64% ahead a year later and 17.5% behind by November 2026.
+> [!more] What he owned in September 2026, and a quarrel over washing machines
+> The latest list, filed on 16 November 2026, holds 24 positions worth $7.56bn. The largest: Micron 17.6%, Amazon 14.7%, Taiwan Semiconductor 9.5%, Space Exploration Technologies 7.4%, Uber 6.6% ([SEC filing](https://www.sec.gov/Archives/edgar/data/1656456/000165645626000004/xslForm13F_X02/primary_doc.xml)). Alibaba is down to 2.6%.
+>
+> Micron closed at $1,065 on 30 September and at $760 on 24 December, 29% lower. Whether he still held it is not known. He raised the stake from 0.5m to 1.67m shares while the price doubled, from September 2025 to March 2026. So he adds to winners as well as to losers.
+>
+> In early 2026 he attacked the board of the appliance maker Whirlpool in a public letter. A share issue, he wrote, had diluted owners needlessly, and management was protecting itself ([Schedule 13D, 3 March 2026](https://www.sec.gov/Archives/edgar/data/1656456/000149315226008749/primary_doc.xml)). The firm's shares had cost about $83 each. At the end of March the price was $54, and by September the position was gone. The company's answer was not found.
+>
+> In March 2025 his list showed put options, the right to sell, on S&P 500 fund shares worth $2.5bn. That is the value covered. What they cost is not public. The index fell 11.2% in the following week, and a quarter later the puts were gone.
 
-### The latest filing
+> [!more] The older trades: steel, Enron, Delphi
+> **Algoma Steel, 1993.** By his own account, what the company called preferred shares were really mortgage bonds secured on its plants. He bought at 20 cents on the dollar and sold within the year at 60 to 80. No independent record of the prices was found.
+>
+> **Enron, WorldCom, Conseco, 2002 to 2003.** Then the three largest bankruptcies in American history. Bought as debt, held through a year of loss, sold as the companies came out of court. Senior debt of the British telecoms maker Marconi, bought for less than the cash the company held, added more than five points to the 2003 result, he told Bloomberg Markets.
+>
+> **Delphi, 2006 to 2009.** Appaloosa led a group that agreed to put up to $2.55bn into the bankrupt parts maker. It ended the agreement on 4 April 2008 and said Delphi had broken the terms ([The Daily Record](https://thedailyrecord.com/2008/04/04/appaloosa-hedge-fund-terminates-255b-investment-agreement-with-auto-parts-supplier-delphi/)). Delphi sued, claiming breach of contract and fraud. The case was settled in October 2009, so nothing was decided; Reuters' sources spoke of a payment by the investors ([just-auto](https://www.just-auto.com/?p=30876)).
+
+## On television he is a poor guide to the market, in both directions
+
+His remarks can move prices on the day. In September 2010 he argued that shares would gain either way: the economy would mend, or the central bank would buy bonds. The S&P 500 rose 2.1%, and traders later named a rally after him. The figure takes every dated view on American shares that was found.
 
 ```figure
 {
  "kind": "hbar",
- "title": "Appaloosa's ten largest US-listed positions, 30 September 2026",
- "sub": "Percent of the $7.56bn reported on Form 13F, filed 16 November 2026",
- "unit": "%",
- "dp": 1,
- "rows": [
-  ["Micron Technology", 17.6, "memory chips"],
-  ["Amazon", 14.7],
-  ["Taiwan Semiconductor", 9.5],
-  ["Space Exploration Technologies", 7.4],
-  ["Uber", 6.6],
-  ["Nvidia", 6.0],
-  ["South Korea index fund", 5.1],
-  ["Meta Platforms", 5.0],
-  ["Alphabet", 4.5],
-  ["Vistra", 3.9, "power producer"]
- ],
- "highlight": ["Micron Technology"],
- "note": "24 positions in all. The ten largest are 80.4% of the total and the five largest 55.9%. Alibaba, the largest position a year earlier, is down to 2.6%. This is the listed-stock part of a firm with about $20bn of gross assets.",
- "source": "SEC EDGAR, Appaloosa LP, Form 13F for 30 September 2026",
- "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1656456/000165645626000004/xslForm13F_X02/primary_doc.xml"
-}
-```
-
-The book has moved from China to the hardware of artificial intelligence. Micron rose from $285 at the end of 2025 to $1,065 on 30 September 2026, and by 17 November had fallen back to $712 (Yahoo Finance, above).
-
-One recent position is documented beyond the quarterly filings. They show 5.5 million Whirlpool shares on 30 September 2025, 5.9% of the reported stocks. On 25 February 2026 Tepper wrote to the appliance maker's board that a share issue had diluted shareholders needlessly and that management was entrenching itself. The filing with the letter puts the cost of the 3.19 million shares then held at $265m, about $83 each (Schedule 13D, above; own arithmetic). The shares left on 31 March 2026 were reported at $54 each, and none on 30 September. Whirlpool's reply was not found; the result is not public.
-
-## The public calls against the record
-
-Tepper's remarks on television are widely reported and can move prices on the day. The table lists eight dated statements about the American stock market and what the S&P 500 did next.
-
-| Date | What he said | After 6 months | After 12 months |
-|---|---|---|---|
-| 24 Sep 2010 | Stocks gain either way | +14.0% | +1.2% |
-| 14 May 2013 | Still bullish; slower central bank buying is no threat | +8.5% | +14.4% |
-| 14 May 2014 | "Nervous time"; hold some cash | +8.0% | +12.3% |
-| 4 Jan 2018 | The market is "not rich"; he sees no overvaluation | +0.5% | −7.1% |
-| 20 Dec 2018 | "The Fed put is dead"; cash is acceptable | +19.7% | +30.6% |
-| 17 Jan 2020 | Still long: "I love riding a horse that's running" | −3.2% | +14.1% |
-| 13 May 2020 | The "second-most overvalued" market he has seen | +27.1% | +45.8% |
-| 22 Dec 2022 | "Leaning short" | +14.6% | +24.4% |
-
-Sources for the statements: CNBC transcript and Institutional Investor, above; [CNBC, 4 Jan 2018](https://www.cnbc.com/2018/01/04/david-tepper-says-market-is-as-cheap-as-a-year-ago.html); [CNBC, 20 Dec 2018](https://www.cnbc.com/amp/2018/12/20/david-tepper-says-the-fed-put-is-dead-and-so-cash-is-not-so-bad-as-an-investment-now.html); [CNBC, 17 Jan 2020](https://www.cnbc.com/2020/01/17/david-tepper-and-stanley-druckenmiller-both-still-bullish-on-stocks.html); [CNBC, 13 May 2020](https://www.cnbc.com/2020/05/13/david-tepper-says-this-is-the-second-most-overvalued-stock-market-hes-ever-seen-behind-only-99.html); Fortune, above. Prices: S&P 500 close on the day of the statement against the first close on or after the same day 6 and 12 months later, without dividends ([Yahoo Finance](https://finance.yahoo.com/quote/%5EGSPC/history/); own calculation). The "Fed put" is the belief that the central bank will step in when markets fall.
-
-```figure
-{
- "kind": "hbar",
- "title": "The S&P 500 in the 12 months after each statement",
- "sub": "Percent change from the close on the day he spoke",
+ "title": "The S&P 500 a year after he spoke",
+ "sub": "Percent change over 12 months, eight cautious views first, then eight hopeful ones",
  "unit": "%",
  "sign": true,
  "dp": 1,
  "rows": [
-  ["Sep 2010: bullish", 1.2, "+14.0% after six months"],
-  ["May 2013: bullish", 14.4],
-  ["May 2014: nervous, hold cash", 12.3],
-  ["Jan 2018: market not expensive", -7.1],
-  ["Dec 2018: support gone, cash is fine", 30.6, "said four days later that he was buying"],
-  ["Jan 2020: still long", 14.1, "−32.8% by 23 March 2020 on the way"],
-  ["May 2020: second-most overvalued", 45.8],
-  ["Dec 2022: leaning short", 24.4]
+  ["May 2014: hold some cash", 12.3, "cautious"],
+  ["Sep 2015: not a bull", 10.6, "cautious"],
+  ["Oct 2016: pretty cautious", 20.4, "cautious"],
+  ["Sep 2018: exposure cut", 3.6, "cautious; −19% on the way"],
+  ["Dec 2018: cash is not so bad", 30.6, "cautious; buying four days later"],
+  ["May 2020: overvalued", 45.8, "cautious"],
+  ["Oct 2021: not a great investment", -16.4, "cautious, and right"],
+  ["Dec 2022: leaning short", 24.4, "cautious"],
+  ["Sep 2010: gains either way", 1.2, "hopeful"],
+  ["May 2013: bullish", 14.4, "hopeful"],
+  ["Nov 2016: longer than before", 21.5, "hopeful"],
+  ["Feb 2017: still long", 15.8, "hopeful"],
+  ["Jan 2018: not rich", -7.1, "hopeful"],
+  ["Jan 2020: riding the horse", 14.1, "hopeful; −33% on the way"],
+  ["Mar 2021: hard to be bearish", 9.1, "hopeful"],
+  ["Sep 2025: how not to own it?", 15.4, "hopeful"]
  ],
- "note": "The index was higher 12 months after all four cautious statements, by 12% to 46%, and higher after three of the four bullish ones. Eight statements are a small sample, and a statement is not a position.",
- "source": "Yahoo Finance daily closes; own calculation",
- "sourceUrl": "https://finance.yahoo.com/quote/%5EGSPC/history/"
+ "note": "Average after the cautious views +16.4%, after the hopeful ones +10.6%, after any day since September 2010 +12.9%. Sixteen cases are too few to tell the groups apart. Prices without dividends.",
+ "source": "CNBC, Fortune, Institutional Investor, Market Folly and NBC for the statements; Yahoo Finance; own calculation",
+ "sourceUrl": "https://www.cnbc.com/2020/05/13/david-tepper-says-this-is-the-second-most-overvalued-stock-market-hes-ever-seen-behind-only-99.html"
 }
 ```
 
-His cautious remarks were poor signals: the market rose after every one. In the cases that can be checked he changed position quickly. Four days after the December 2018 remark he told CNBC he was buying ([CNBC, 24 Dec 2018](https://www.cnbc.com/2018/12/24/david-tepper-says-hes-buying-stocks-after-markets-worst-week-in-a-decade.html)). Six months after "leaning short" he held four times as much in listed stocks. A statement records a view on one day. The returns came from what he did afterwards.
+The index was higher a year later after seven of eight cautious views, and after seven of eight hopeful ones. That is what the market did on most days of those years.
 
-## Criticism and mistakes
+His words describe a day. Six months after "leaning short" in December 2022, his listed shares had quadrupled, led by Nvidia, Meta, Microsoft and Amazon. Anyone who followed the sentence and missed the filing had the wrong half.
 
-**The securities regulator, 2010.** In November 2008 Appaloosa sold short (sold borrowed shares, to profit from a fall) more than one million Wells Fargo shares and then bought 125,000 shares in Wells Fargo's public offering a few days later. A rule bars buying in an offering after shorting the same stock in the five business days before it is priced. The SEC found a violation and noted that the firm learned of the offering only after its short sales. Appaloosa settled "without admitting or denying the findings" and paid about $1.3m: $842,500 of profit, $40,773 of interest and a $421,250 penalty ([SEC order, 2 Jul 2010](https://www.sec.gov/litigation/admin/2010/34-62447.pdf)). In a letter to investors Tepper denied knowingly manipulating the share price, by New York magazine's account (above).
+> [!evidence] Where the 16 statements come from, and the best reply to the 2010 argument
+> [24 Sep 2010](https://aletteraday.substack.com/p/letter-101-david-tepper-2010), [14 May 2013](https://www.cnbc.com/2013/05/14/its-a-my-cousin-vinny-market-bullish-tepper-says.html), [14 May 2014](https://inv.institutionalinvestor.com/article/2bsunjgzc86lyaiv9w3r4/portfolio/appaloosas-david-tepper-is-getting-nervous-about-the-market), [10 Sep 2015](https://www.marketfolly.com/2015/09/david-tepper-not-as-bullish-as-i-could.html), [17 Oct 2016](https://www.cnbc.com/2016/10/17/david-tepper-on-donald-trump-rate-hikes-and-the-stock-market.html), [7 Nov 2016](https://www.cnbc.com/2016/11/07/billionaire-david-tepper-im-longer-on-the-stock-market-than-last-month.html), [27 Feb 2017](https://www.cnbc.com/2017/02/27/investing-david-tepper-likes-stocks-doesnt-like-bonds.html), [4 Jan 2018](https://www.cnbc.com/2018/01/04/david-tepper-says-market-is-as-cheap-as-a-year-ago.html), [13 Sep 2018](https://www.marketfolly.com/2018/10/david-tepper-interview-has-been.html), [20 Dec 2018](https://www.cnbc.com/amp/2018/12/20/david-tepper-says-the-fed-put-is-dead-and-so-cash-is-not-so-bad-as-an-investment-now.html), [17 Jan 2020](https://www.cnbc.com/2020/01/17/david-tepper-and-stanley-druckenmiller-both-still-bullish-on-stocks.html), [13 May 2020](https://www.cnbc.com/2020/05/13/david-tepper-says-this-is-the-second-most-overvalued-stock-market-hes-ever-seen-behind-only-99.html), [8 Mar 2021](https://www.nbcdfw.com/news/business/money-report/david-tepper-is-getting-bullish-on-stocks-believes-rising-rates-are-set-to-stabilize/2573083/), [22 Oct 2021](https://www.nbcboston.com/news/business/money-report/david-tepper-doesnt-think-stocks-are-a-great-investment-here-but-says-it-all-depends-on-rates/2531916/), [22 Dec 2022](https://fortune.com/2022/12/22/billionaire-investor-david-tepper-stock-market-outlook-leaning-short-recession-inflation-interest-rates/), [18 Sep 2025](https://www.ibtimes.co.uk/david-tepper-inflation-stock-valuations-1779624).
+>
+> The list is what a search finds, and there will be others. Sorting a remark into cautious or hopeful is a judgement; the words "not rich" in January 2018 are the weakest case.
+>
+> **The reply of 2010.** The economist David Rosenberg answered that Tepper had left out a third case: the central bank buys bonds, and it does not work ([RealClearMarkets](https://www.realclearmarkets.com/2010/09/28/david_rosenberg_rebuts_david_tepper039s_uber-bullishness_106059.html)). The next six months went Tepper's way, +14.0%. As logic the objection stands, and autumn 2008 is its evidence.
 
-**Washington Mutual, 2011.** In the bankruptcy of the failed bank's parent, Judge Mary Walrath found on 13 September 2011 that the official committee of shareholders had stated a "colorable" claim that four funds, Appaloosa among them, had traded the company's debt while holding confidential information from settlement talks, and let the committee pursue it. That is the low threshold of a motion to dismiss; the court reached no final judgment on the allegations. The funds denied them and appealed ([Reuters via Fox Business, 27 Sep 2011](https://www.foxbusiness.com/markets/hedge-funds-appeal-gross-injustice-of-wamu-ruling); [Harvard Law School Forum, 6 Oct 2011](https://corpgov.law.harvard.edu/2011/10/06/bankruptcy-court-decision-may-impact-claims-trading-and-plan-negotiation/)). A mediated settlement then made the withdrawal of that part of the opinion a condition of the final plan, and the company asked the judge for it ([American Banker, 25 Jan 2012](https://www.americanbanker.com/news/washington-mutual-judge-to-rethink-insider-trading-ruling)). The order confirming the plan, dated 23 February 2012, vacated "for all purposes" the parts of the September opinion and order that dealt with the committee's motion ([confirmation order, as filed with the SEC](https://www.sec.gov/Archives/edgar/data/933136/000090951812000087/jg02-2712_8ke23.htm)). The claim was never tried.
+> [!evidence] His dealings with regulators and courts, in their exact terms
+> **SEC, 2010.** In November 2008 Appaloosa sold more than a million Wells Fargo shares short, then bought 125,000 in the bank's share offering days later. A rule forbids buying in an offering after such short sales, whatever the intent. The order notes that the firm learned of the offering only after its short sales. It settled "without admitting or denying the findings" and paid about $1.3m: $842,500 of profit, $40,773 of interest and a $421,250 penalty. The order also censured the firm and told it to cease and desist from such violations ([order of 2 July 2010](https://www.sec.gov/litigation/admin/2010/34-62447.pdf)).
+>
+> **Washington Mutual, 2011 to 2012.** In the bankruptcy of the failed bank's parent, a judge found on 13 September 2011 that shareholders had stated a "colorable" claim that four funds, Appaloosa among them, had traded with confidential knowledge of settlement talks ([Harvard Law School Forum](https://corpgov.law.harvard.edu/2011/10/06/bankruptcy-court-decision-may-impact-claims-trading-and-plan-negotiation/)). That is a low threshold and no finding of wrongdoing. The funds denied it. After a settlement the court vacated that part of its opinion on 23 February 2012 ([confirmation order](https://www.sec.gov/Archives/edgar/data/933136/000090951812000087/jg02-2712_8ke23.htm)). The claim was never tried.
+>
+> **Rock Hill, 2022 to 2024.** A training site for his football team was abandoned, and his property company GT Real Estate went into bankruptcy. The county sheriff's office announced in December 2022 that it was looking into the use of $21m of public road money. The company settled with York County that month and paid about $21m. In September 2024 the state attorney general's office found that criminal charges were not warranted and that there was no evidence of misuse ([WRHI](https://www.wrhi.com/2024/09/attorney-generals-office-rules-that-gt-real-estate-has-been-cleared-of-criminal-wrongdoing-in-road-tax-money-192081); [WSOC on the settlement](https://www.wsoctv.com/news/local/york-county-approves-21m-settlement-with-tepper-led-entity-over-failed-panthers-project/M3VAYWOYCFG7XOCNRUPVUPTWAM/?outputType=amp)).
+>
+> No criminal charge against him was found.
 
-**Delphi.** Delphi's complaint, as New York magazine quotes it, accused him of forcing his way into the central role in its reorganisation and then turning away. Appaloosa's position was that Delphi had broken the agreement. Its former chief executive, Steve Miller, told the magazine two years later that he was no longer angry, and praised Tepper's balance-sheet arithmetic while calling him impatient.
+## What carries over is a set of questions for the evening of a rescue
 
-**The 2010 argument.** The economist David Rosenberg replied within days that the two-branch case left out a third: the central bank buys bonds and it fails to lift either profits or prices ([RealClearMarkets, 28 Sep 2010](https://www.realclearmarkets.com/2010/09/28/david_rosenberg_rebuts_david_tepper039s_uber-bullishness_106059.html)). Over the following six months the market sided with Tepper. As logic the objection stands: the trade depends on the rescue working.
+**Day trading.** Days in the middle of a rescue can have a range of their own. Bank of America moved 19%, 21%, 26% and 28% in single sessions within a month. A 5-minute opening range breakout with a fixed target meets different conditions on such a day, and results from it belong in a separate column.
 
-**The cautious calls.** The clearest miss is May 2020, when he called the market the second-most overvalued he had seen and said he was only 10% to 15% invested in stocks. The index gained 45.8% in the next year. His fund's result for 2020 was not found.
+**Swing trading.** This is the reader for whom the list was made: the one who buys the first strong day after a fall. Take every session since 1998 that rose 3% or more, with the index at least 10% below its high shortly before. A rescue from the list stood behind 23 of them, on that day or the day before. Behind 450 there was none.
 
-**Manner.** A person who had worked with him told New York magazine in 2010 that things had been thrown at him on the desk and that Tepper's mood was hard to predict. Tepper said he could be difficult and had been worse at Goldman.
+| Bought at the close of a strong day | After 1 month | After 3 months | After 1 year |
+|---|---|---|---|
+| With a rescue (23) | −1.9% | +2.2% | +18.9% |
+| Without one (450) | +1.7% | +3.8% | +14.0% |
 
-## Routine and mindset
+These are averages over the four indices, and the days come in clusters. Hong Kong and Shanghai weigh more in the second line. With the same mix of markets as the first, it reads +0.9%, +2.9% and +15.1%. Either way there is no clear difference. An announcement is a reason to read, and it gives no licence for a larger position. Five questions separate what can be known that evening from what cannot:
 
-Little is documented about his day. The firm is small: 21 employees, 12 of them in investment roles, with James Bolin and the finance chief Michael Palmer as long-serving officers (Form ADV, above).
+1. **Who is covered,** and is it what I am buying? The document says so.
+2. **Whose money is it,** and does it exist already, or does a parliament still have to agree?
+3. **What price or limit is named,** and where does the market stand against it?
+4. **How far away is a stop that makes sense?** On 25 February 2009 it was 51%. That sets the size.
+5. **How many rescues came before this one?** In that crisis it was the 15th.
 
-He describes the process as unemotional and the decisions as simple. In New York magazine's account a colleague joked that his skill is seeing what is plain: a government will keep its word, a state will not let its power company go dark. He put his confidence down to never having feared a return to Pittsburgh's steel mills. He also said that losing years used to upset him badly and no longer do, because the long record is what counts.
+> [!test] Three tests for a trade log or a price history
+> - Tag long trades opened within ten sessions of an official rescue. The claim to test is that they do **no better** than other long trades taken after a 10% fall. For the indices the pair to compare with is +2.2% against +3.8% after three months.
+> - After a rescue, compare the hardest-hit shares with a bond or preferred-share fund of the same sector. In the American cases here the junk-bond fund gave 17.3% in a year against 18.4% for the index, with about half the fall.
+> - Mark every addition to a losing trade with its reason: a new outside fact, or only a lower price. Compare the two groups in multiples of the amount risked.
 
-Outside the fund, he moved his home and the firm from New Jersey to Florida at the end of 2015 ([Financial Advisor magazine, 16 Mar 2016](https://www.fa-mag.com/news/tepper-s-most-profitable-2015-trade-may-be-miami-for-short-hills-25742.html)), and New Jersey lawmakers said in 2020 that he had come back ([Fox Business, 15 Feb 2021](https://foxbusiness.com/real-estate/carolina-panthers-owner-david-tepper-inks-contract-for-73-million-palm-beach-mansion)). The March 2026 adviser form gives Short Hills, New Jersey, as the firm's main office; a filing of the same month gives his own business address as West Palm Beach, Florida (Schedule 13D, above), and Forbes lists his home as Palm Beach. He bought the Carolina Panthers football team in 2018 for $2.275bn (Bloomberg via Wealth Management, above) and was awarded the Charlotte FC soccer franchise in December 2019. Forbes put his fortune at $28.5bn at the end of November 2026 ([Forbes](https://www.forbes.com/profile/david-tepper/)).
+**Investing.** For someone who buys an index fund every month, a rescue asks for no action. It is a reason to keep the order running. After the 43 steps the index was higher a year later in 32 cases. That is about three in four, the same share as after ordinary days in an equally deep fall.
 
-## What carries over
+His record sets a price for the rest. More than 25% a year came with three years of losing a quarter, little borrowed money, and capital that could not leave. Whoever copies the purchase without those three has copied the smaller part.
 
-```figure
-{
- "kind": "quadrant",
- "title": "Two questions about buying something that has collapsed",
- "xAxis": ["Price has not yet moved", "Price has already jumped"],
- "yAxis": ["A credible backstop has been published", "No backstop, only a low price"],
- "cells": [
-  ["Banks, late February 2009", "Terms published near $6; shares at $3 to $5. They still fell 39% more before turning."],
-  ["China, 26 September 2024", "Funds were up 15% to 20% in three days when he spoke. Twelve weeks later they were below that day's close."],
-  ["Russia, 1998", "He reasoned that the state would not default. Nothing had been promised. It defaulted."],
-  ["A bounce in a falling market", "No promise and no bargain. The weakest case."]
- ],
- "note": "His best result sits in the top left cell and his worst in the bottom left. The difference between them is a published commitment, and even with one the price fell a long way first."
-}
-```
+> [!more] What cannot be copied
+> - **The seat.** In a bankruptcy, large creditors negotiate the outcome. Appaloosa led such groups.
+> - **The securities.** Bank bonds at 15 cents trade between institutions, in large pieces. The bank preferred shares were on the exchange, as he said himself in 2010.
+> - **The capital.** About 94% is insiders' money, and nobody can call it back at the low.
+> - **The era.** Since 1998 American authorities have met each crisis with support. A method that trusts them needs them to go on.
 
-### Investing (years)
+> [!more] His life in dates
+> Born in 1957 in Pittsburgh, the son of an accountant and a teacher. Economics at the University of Pittsburgh, an MBA at Carnegie Mellon in 1982. Two years in the treasury of Republic Steel, a company always short of money; then an analyst of junk bonds in Boston.
+>
+> At Goldman Sachs from 1985 or 1986 he became head trader of the junk-bond desk. He was passed over for partner. He told his business school three times, in his view for his age, turf and politics; former colleagues told New York magazine that Jon Corzine, who decided, was not won over. No account comes from Goldman. He left in December 1992 and started Appaloosa in 1993 with Jack Walton.
+>
+> In 2010 a former colleague told New York magazine of things thrown on the desk. Tepper said he could be difficult and had been worse at Goldman. On his own desk stood a pair of brass testicles, a former employee's present after 2003.
+>
+> He bought the Carolina Panthers football team in 2018 for $2.275bn and owns the soccer club Charlotte FC. In 2026 he is 69 and still president of the firm, whose main office is in Short Hills, New Jersey. Forbes put his fortune at $28.5bn at the end of November 2026 ([Forbes](https://www.forbes.com/profile/david-tepper/)).
 
-- **Rescues are announced in public.** The Treasury's terms in February 2009 and the Federal Reserve's programmes of 23 March 2020 were press releases. An investor who adds to index funds on a schedule does not need to act on them. They are context for sitting through a fall: in 2009 and in 2020 the low came within two weeks of the terms being published.
-- **The first announcement was not the low.** Stocks fell 18% after the plan of 10 February 2009 before they turned. A backstop limited how the story could end. It did not mark the day.
-- **A famous investor's caution has been a poor reason to sell.** The index rose after all four of his cautious statements.
-- **A 25% record came with 25% losing years.** The long-run figure and the three large losses come from the same position sizes.
+> [!more] Seven questions asked of every name in this series
+> | Question | What the record shows |
+> |---|---|
+> | Sizing up when right, cutting when wrong | Starts large. Adds on weakness if the case stands (1998, 2009) and on strength (Micron). No stop-loss found |
+> | After a string of losses | 1998: sold everything else for cash, then bought the same debt lower |
+> | Keeping gains | Sells into the recovery: half within three quarters, at the median. Returned capital to investors in eight of the nine years to 2018 |
+> | Market-wide filter | Yes: what governments and central banks say they will do |
+> | Separate books by horizon | Not found |
+> | Record-keeping | Not found |
+> | Preparation against execution | He says doing nothing can be the hardest part (New York magazine, 2010) |
+>
+> [Stan Druckenmiller](/research/stan-druckenmiller) also starts from the central bank and uses currencies and interest rates. [Michael Burry](/research/michael-burry) is the opposite case: he was paid when nobody came to the rescue. How names are graded is in the [method post](/research/investor-styles-method).
 
-### Swing trading (days to weeks)
-
-- **A policy trigger is an entry signal that can be dated, unlike a price that has merely fallen far.** A swing trader who buys pullbacks in leading stocks could tag each market-wide sell-off by whether a central bank or government had acted, and compare the results.
-- **The hardest-hit group led the recovery when the backstop held.** Financial shares gained 46.5% in the 12 weeks after the terms of February 2009, against 18.1% for the index. Energy shares gained 69.5% in the 12 weeks after 23 March 2020, against 37.1%.
-- **When the price has already moved, the edge is smaller.** Chinese internet shares were 20% higher within three days of Beijing's announcement and were lower 12 weeks after that.
-- **Selling into strength is how he keeps gains.** The Alibaba share count fell in almost every quarter as the price doubled. There is no sign of a trailing stop; he reduces as the gap between promise and price closes.
-- **Size decides who survives being early.** He could add as bank shares fell another 40% because he had no borrowed money and no investors at the door. A trader who works with a fixed risk per trade and a daily loss limit sits at the other end: small, frequent, bounded losses. His record shows what the opposite choice costs and what it requires.
-
-### Day trading (minutes to hours)
-
-Nothing in his method is intraday. Two observations transfer.
-
-- **Policy days are range days.** Bank of America fell 19.3% on 10 February 2009 and rose 26.0% on 23 March 2009. The China internet fund rose 10.3% and 11.5% on 24 and 26 September 2024. The S&P 500 rose 2.1% on the day of his 2010 interview. Strategies built on a normal day's range, such as 5-minute opening range breakouts with a fixed target, meet different conditions on such days and could be measured separately on them.
-- **Central bank policy as a background filter.** His whole approach treats the stance of the central bank as the first fact about a market. Whether long setups perform differently when the central bank is easing than when it is tightening is a question a trade log can answer.
-
-### Seven questions
-
-| Question | What the record shows |
-|---|---|
-| Sizing up when right, cutting when wrong | Starts large. Adds on weakness if the policy case stands (1998, 2009) and on strength too (Micron, 2025–26). No stop-loss found |
-| After a string of losses | 1998: sold other positions for cash, then bought the same debt lower. No rule for reducing size found |
-| Keeping gains | Sells as prices recover and returns capital to investors. No trailing exits found |
-| Market-wide filter | Yes: central bank and government policy (2010, 2018, 2022, 2024) |
-| Separate books by horizon | Not found |
-| Record-keeping | Not found |
-| Preparation against execution | Not documented. He says waiting is the hard part |
-
-```figure
-{
- "kind": "bar",
- "title": "After five large policy announcements: the hardest-hit sector and the index",
- "sub": "Percent change from the close on the day of the announcement",
- "unit": "%",
- "x": ["Oct 08", "10 Feb 09", "25 Feb 09", "Mar 20", "Sep 24"],
- "xName": "Announcement",
- "series": [
-  {"name": "Hardest-hit sector, 4 weeks later", "values": [-23.1, -19.1, 16.5, 39.5, 8.7]},
-  {"name": "Hardest-hit sector, 12 weeks later", "values": [-27.0, 30.0, 46.5, 69.5, 1.4]},
-  {"name": "Index, 12 weeks later", "values": [-6.3, 9.3, 18.1, 37.1, 3.7]}
- ],
- "note": "Events: 14 October 2008, the first government capital for US banks; 10 February 2009, the Treasury's plan in outline; 25 February 2009, its terms; 23 March 2020, the Federal Reserve's open-ended purchases and corporate credit programmes; 24 September 2024, China's package. Sector: a US financial sector fund for the first three, a US energy sector fund for 2020, a China internet fund for 2024. Index: S&P 500, and the Hang Seng for 2024. Two of the five were followed by much lower prices: the worst close within 12 weeks was 46% below the announcement day for financials after October 2008 and 31% below after 10 February 2009. Five events prove nothing; they show what a fuller test would have to handle.",
- "source": "Yahoo Finance daily closes; own calculation",
- "sourceUrl": "https://finance.yahoo.com/quote/XLF/history/"
-}
-```
-
-> [!test] Hypothesis 1: a published backstop against a falling price
-> Buying the hardest-hit sector on the close of the day a large government or central bank support plan is published has a better 12-week result, and a smaller worst loss on the way, than buying the same sector after a fall of the same size with no announcement. The five events in the chart are far too few. A fuller list is needed (1987, 1998, 2001, 2008–09, Europe in 2011–12, 2020, 2023, China in 2024), with the announcement dates fixed before looking at prices.
-
-> [!test] Hypothesis 2: the policy stance as a filter on a trade log
-> In a trader's own log, long trades taken while the central bank is cutting rates or buying bonds have a higher expectancy (average result per trade, in units of risk) than those taken while it is raising rates. A second cut: the same comparison for the weeks after a large policy announcement against all other weeks.
-
-> [!test] Hypothesis 3: adding to a loser with and without a trigger
-> In the same log, additions to a losing position made when a dated outside event supported the original reason did better than additions made only because the price was lower. Tepper added to losers without a promise (Russia, 1998) and with one (banks, 2009), and both ended well. Two cases settle nothing.
-
-> [!take] What to take from it
-> - The signal was a public document. The price was the opinion that the document would not be honoured.
-> - Even with the document, the entry was early by weeks and by 40%. Only an unborrowed position could be held through that.
-> - The same sizing that made 132% in 2009 lost more than 25% in 2008. The two cannot be separated.
-> - His words on television and his positions a month later were often different. The filings, late as they are, are the better record.
-
-## What cannot be copied
-
-- **The seat in a bankruptcy.** Creditor groups, plan negotiations and the lawyers that go with them are not open to an individual.
-- **The securities.** Distressed bonds, bank loans and many preferred issues trade between institutions, in large pieces.
-- **Capital that stays.** About 94% of the money is insiders', and outside investors agreed to lock-ups. Nobody can force a sale at the low.
-- **The scale of 2009.** Billions of dollars of bank securities bought in a few weeks.
-- **The era.** From 1998 to 2020 American authorities met each crisis with support. A record built on trusting them needs them to keep doing it.
-
-What remains open to an individual is narrower: reading the terms of a rescue when it is published, comparing them with prices, and testing on index and sector data whether that has been a usable signal.
-
-## What to learn first
-
-- **High-yield and distressed debt:** what a bond at 20 cents on the dollar implies.
-- **Capital structure:** the order in which lenders, preferred shareholders and ordinary shareholders are paid.
-- **Chapter 11:** how debt becomes the shares of a reorganised company.
-- **Backstops:** what a government capital injection or a central bank purchase programme changes.
-- **Lock-ups and borrowed money:** why the same loss ends one fund and not another.
-- **Form 13F and Form ADV:** what each shows and leaves out.
-
-These are covered in the [credit primer](/research/credit-primer) and the [hedge fund equity primer](/research/hedge-fund-equity-primer). [Michael Burry](/research/michael-burry) is the contrast: an investor known for betting on the failure itself.
-
-## Sources
-
-All are linked where first used.
-
-- Primary: Appaloosa LP's [Form 13F filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001656456&type=13F-HR&dateb=&owner=include&count=40), 2016 to 2026 (43 quarterly reports read), and those of [Appaloosa Management L.P.](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001006438&type=13F-HR&dateb=&owner=include&count=40) for 2008 and 2009; the [Form ADV](https://reports.adviserinfo.sec.gov/reports/ADV/281909/PDF/281909.pdf) of 25 March 2026; the [Schedule 13D](https://www.sec.gov/Archives/edgar/data/1656456/000149315226008749/primary_doc.xml) of 3 March 2026; the [SEC order](https://www.sec.gov/litigation/admin/2010/34-62447.pdf) of 2 July 2010; the bankruptcy court's [order](https://www.sec.gov/Archives/edgar/data/933136/000090951812000087/jg02-2712_8ke23.htm) of 23 February 2012 in the Washington Mutual case; [Citigroup's announcement](https://www.sec.gov/Archives/edgar/data/831001/000095010309000421/dp12698_ex9901.htm) of 27 February 2009; the US Treasury's press releases of [25 February](https://home.treasury.gov/news/press-releases/tg40) and [27 February 2009](https://home.treasury.gov/news/press-releases/tg41); the Federal Reserve's releases of [23 March 2020](https://www.federalreserve.gov/newsevents/pressreleases/monetary20200323b.htm) and [7 May 2009](https://www.federalreserve.gov/newsevents/pressreleases/bcreg20090507a.htm); his [CNBC interview](https://aletteraday.substack.com/p/letter-101-david-tepper-2010) of 24 September 2010 in transcript; the [Carnegie Mellon magazine article](https://web.archive.org/web/20060628201750/http://wpweb2.tepper.cmu.edu/magazine/pdfs/fall04.pdf) of 2004, based on an interview with him.
-- Secondary: Richard Teitelbaum, ["Bullish at the Brink"](https://web.archive.org/web/20111004165025/http://www.opalesque.com/files/BloombergRichestHedgeFunds.pdf) (Bloomberg Markets, February 2010, archived copy); Jessica Pressler, ["Ready to Be Rich"](https://nymag.com/news/features/establishments/68513/) (New York magazine, 26 September 2010); Institutional Investor, Bloomberg, CNBC, Reuters, the Wall Street Journal, Fortune, Forbes and the Pittsburgh Tribune-Review as linked in the text; [Yahoo Finance](https://finance.yahoo.com/quote/%5EGSPC/history/) for every price calculation.
-- Limits of this research: the Wall Street Journal article of December 2009 and Institutional Investor's piece of January 2024 were read only in their openings, and the Bloomberg and South China Morning Post reports of September 2024 could not be reopened for this check. No exact return was found for 18 of the 32 full years from 1994 to 2025, or for 2026. Appaloosa's line in LCH's ranking for the end of 2025 was not found. Price comparisons stop at the close of 17 November 2026, the date used for this profile; later closes are not used.
+> [!evidence] Sources, and what was not opened
+> **Primary.** US Treasury releases of [25](https://home.treasury.gov/news/press-releases/tg40) and [27 February 2009](https://home.treasury.gov/news/press-releases/tg41), [9 November 2009](https://home.treasury.gov/news/press-releases/tg359) and [7 September 2008](https://home.treasury.gov/news/press-releases/hp1129); the joint statements of 23 February 2009 and 12 March 2023; 24 releases behind the American dates in the list; FINMA's notices of [2023](https://www.finma.ch/en/news/2023/03/20230319-mm-cs-ubs/) and [2025](https://www.finma.ch/en/news/2025/10/20251015-meldung-bvger-at1/); [Hong Kong's statement](https://www.info.gov.hk/gia/general/199808/14/0814196.htm) of 14 August 1998; the [ECB's terms](https://www.ecb.europa.eu/press/pr/date/2012/html/pr120906_1.en.html) of September 2012; his two CNBC interviews in transcript; the firm's quarterly lists, adviser form and Schedule 13D.
+>
+> **Features.** Richard Teitelbaum in Bloomberg Markets (February 2010, archived copy) and Jessica Pressler in New York magazine (September 2010), both based on interviews with him.
+>
+> **Not opened.** The IMF's release on Russia and Citigroup's exchange document were read only in search extracts, as were the BIS copy of Draghi's speech and the reports on the Swiss appeal. The Journal's article of December 2009 and several Institutional Investor pieces were read in their openings. Prices run to 24 December 2026.
 
 This is a study of how one person invests. It is not advice.

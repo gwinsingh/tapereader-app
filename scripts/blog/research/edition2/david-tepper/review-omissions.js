@@ -1,0 +1,22 @@
+// Independent review, 26 December 2026: steps that fit rule.md but were missing from events.js, and other assumptions. node review-omissions.js > review-omissions-results.txt
+// The reviewer knew the first results. The additions were listed from memory of the three areas' history, then R3 was applied by the machine.
+// Not all of these dates were opened at a source; see review.md.
+const {out,IDX,DD,r3,fw,low,H,avg,pos}=require('./backstop.js');const A=out.filter(o=>o.r3);const f=x=>x==null?'n/a':(x>=0?'+':'')+x.toFixed(1);
+const X=[["2008-07-30","US","M","Housing act signed: Fannie/Freddie powers"],["2009-03-03","US","M","TALF opens, terms"],
+["2008-09-29","EU","M","Fortis"],["2008-09-30","EU","M","Irish bank guarantee, Dexia"],["2008-10-06","EU","M","Germany: savers' guarantee, Hypo Real Estate"],["2008-10-08","EU","M","ECB: unlimited loans at a fixed rate"],
+["2010-05-03","EU","M","Greece, EUR 110bn"],["2010-11-29","EU","M","Ireland, EUR 85bn"],["2012-02-21","EU","O","Second Greek programme agreed"],["2012-07-20","EU","M","Spanish bank programme, terms"],["2015-07-13","EU","O","Third Greek programme"],["2020-04-14","EU","O","Eurogroup EUR 540bn"],["2022-06-15","EU","O","ECB emergency meeting"],["2022-07-21","EU","M","ECB Transmission Protection Instrument"],
+["2023-10-12","CN","M","State fund buys bank shares"],["2023-10-24","CN","M","State fund buys index funds"],["2024-10-18","CN","M","Share-buying facilities open"]].map(([d,a,c,n])=>{const R=IDX[a],i=R.findIndex(r=>r[0]>=d);return{d,a,c,n,i,ok:R[i][0]===d,r3:r3(a,i),dd:DD[a][i-1],day:(R[i][1]/R[i-1][1]-1)*100,f:H.map(h=>fw(R,i,h)),low:low(R,i,63)}});
+X.forEach(o=>console.log(o.d,o.a,o.c,o.r3?'IN ':'out',o.ok?'':'NOT A SESSION',f(o.dd),f(o.day),o.f.map(f).join(' '),f(o.low),o.n));
+const l=(t,s)=>console.log(t,s.length,H.map((h,k)=>f(avg(s.map(o=>o.f[k]).filter(x=>x!=null)))).join(' '),'low',f(avg(s.map(o=>o.low))),'held',s.filter(o=>o.low>-5).length,'up12',s.filter(o=>o.f[2]>0).length);
+const N=X.filter(o=>o.r3);l('listed',A);l('missing',N);const Z=A.concat(N);l('together',Z);l('together M',Z.filter(o=>o.c==='M'));l('together O',Z.filter(o=>o.c==='O'));
+console.log('threshold of "held":',[3,5,7,10].map(t=>t+'%: '+A.filter(o=>o.low>-t).length+' of 43').join(', '));
+// matched ordinary days, each step against the days of the same index at the same depth; without 63 sessions after or 10 before any listed step (missing ones too in the second run)
+const run=(S,all)=>{const M=[];for(const o of S){const R=IDX[o.a],ev=all.filter(e=>e.a===o.a).map(e=>e.i),b=[];for(let i=252;i<R.length;i++){if(R[i][0]<'1998-01-01'||!r3(o.a,i)||Math.abs(DD[o.a][i-1]-o.dd)>5)continue;if(ev.some(e=>i-e>=0&&i-e<=63||e-i>=0&&e-i<=10))continue;b.push(i)}
+ if(b.length<20)continue;const m=H.map(h=>avg(b.map(i=>fw(R,i,h)).filter(x=>x!=null)));M.push({o,m,n:b.length,up:avg(b.map(i=>fw(R,i,252)).filter(x=>x!=null).map(x=>x>0?1:0)),low:avg(b.map(i=>low(R,i,63)))})}return M};
+const P=(t,M)=>console.log(t,M.length,'step v ordinary',H.map((h,k)=>f(avg(M.map(m=>m.o.f[k]).filter(x=>x!=null)))+' v '+f(avg(M.map(m=>m.m[k])))).join(' | '),'low',f(avg(M.map(m=>m.o.low))),f(avg(M.map(m=>m.low))),'up after 12m',M.filter(m=>m.o.f[2]>0).length+'/'+M.length,'v',(100*avg(M.map(m=>m.up))).toFixed(0)+'%');
+const M1=run(A,out);P('matched, list',M1);P('matched, with missing',run(Z,out.concat(X)));
+// episodes as the unit
+const ep={};M1.forEach(m=>{(ep[m.o.ep]=ep[m.o.ep]||[]).push(m.o.f[1]-m.m[1])});const D=Object.entries(ep).map(([k,v])=>[k,avg(v),v.length]);console.log('3-month difference by crisis:',D.map(d=>d[0]+' '+f(d[1])+' (n'+d[2]+')').join(', '));const mu=avg(D.map(d=>d[1])),sd=Math.sqrt(D.reduce((s,d)=>s+(d[1]-mu)**2,0)/(D.length-1));console.log('mean of crises',f(mu),'standard error',f(sd/Math.sqrt(D.length)),'n',D.length);
+// strong days, ordinary ones weighted to the same mix of markets
+const B={y:[],n:[]};for(const a of ['US','EU','CN','HK']){const R=IDX[a];for(let i=252;i<R.length;i++){if(R[i][0]<'1998-01-01'||!r3(a,i)||(R[i][1]/R[i-1][1]-1)*100<3)continue;const e=out.some(o=>o.a===a&&(o.i===i||o.i===i-1));B[e?'y':'n'].push({a,f:H.map(h=>fw(R,i,h))})}}
+const w=H.map((h,k)=>{let s=0;for(const a of ['US','EU','CN','HK'])s+=B.y.filter(o=>o.a===a).length*avg(B.n.filter(o=>o.a===a).map(o=>o.f[k]).filter(x=>x!=null));return s/B.y.length});l('strong, step',B.y.map(o=>({...o,low:0})));console.log('strong, no step, same mix of markets',w.map(f).join(' '));

@@ -1,0 +1,7 @@
+// Writes the data line of interactive/david-tepper-floors.js and the cover. node export.js
+const fs=require('fs'),{out,IDX}=require('./backstop.js');const A=out.filter(o=>o.r3);const G=["1998","2001","2007-09","2010-12","2020","2023","China 2008","China 2015","China 2024-25"];
+const all=A.map(o=>o).sort((a,b)=>{const g=e=>({"1998":0,"2001":1,"2007-09":2,"2010-12":3,"2020":4,"2023":5})[e.ep]??6;return g(a)-g(b)||(a.d<b.d?-1:a.d>b.d?1:0)});
+const ev=all.map(o=>{const R=IDX[o.a],p=[];for(let k=0;k<=252;k+=4)p.push(Math.round((R[o.i+k][1]/R[o.i][1]-1)*1000)/10);return[o.d,o.a,o.c,o.n,o.ep.replace(/^China.*/,'China'),o.f.map(x=>Math.round(x*10)/10),Math.round(o.low*1000)/1000,p]});
+const B=JSON.parse(fs.readFileSync(__dirname+'/data/BAC.json')).filter(r=>r[0]>='2009-01-16'&&r[0]<='2009-12-31');
+fs.writeFileSync(__dirname+'/data/floors.json',JSON.stringify(ev));fs.writeFileSync(__dirname+'/data/cover.json',JSON.stringify(B.map(r=>r[1])));console.log(ev.length,JSON.stringify(ev).length,B.length,'25Feb idx',B.findIndex(r=>r[0]==='2009-02-25'),'6Mar',B.findIndex(r=>r[0]==='2009-03-06'),'max',Math.max(...B.map(r=>r[1])));
+for(const nm of ['floors','cover']){const f=__dirname+'/../../../interactive/david-tepper-'+nm+'.js';if(fs.existsSync(f)){let s=fs.readFileSync(f,'utf8');s=s.replace(/\/\*DATA\*\/[\s\S]*?\/\*END\*\//,'/*DATA*/'+fs.readFileSync(__dirname+'/data/'+nm+'.json','utf8')+'/*END*/');fs.writeFileSync(f,s);console.log('wrote',f)}}

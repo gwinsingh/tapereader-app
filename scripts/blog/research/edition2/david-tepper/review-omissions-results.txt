@@ -1,0 +1,29 @@
+2008-07-30 US M IN   -19.3 +1.7 +1.3 -26.8 -23.2 -33.9 Housing act signed: Fannie/Freddie powers
+2009-03-03 US M IN   -50.9 -0.6 +16.5 +35.7 +60.7 -2.8 TALF opens, terms
+2008-09-29 EU M IN   -29.7 -4.7 -16.4 -18.5 -8.2 -28.0 Fortis
+2008-09-30 EU M IN   -33.0 +1.0 -16.8 -19.3 -8.1 -28.7 Irish bank guarantee, Dexia
+2008-10-06 EU M IN   -30.6 -7.9 -5.5 -12.3 +0.5 -24.5 Germany: savers' guarantee, Hypo Real Estate
+2008-10-08 EU M IN   -35.9 -6.4 -3.4 -9.0 +6.8 -19.6 ECB: unlimited loans at a fixed rate
+2010-05-03 EU M out  -6.7 -0.0 -6.5 +0.2 +6.7 -11.6 Greece, EUR 110bn
+2010-11-29 EU M out  -9.3 -2.4 +6.4 +12.9 -12.7 -0.7 Ireland, EUR 85bn
+2012-02-21 EU O IN   -17.9 +0.8 +1.0 -15.2 +4.3 -16.0 Second Greek programme agreed
+2012-07-20 EU M IN   -17.0 -2.8 +11.3 +15.1 +22.5 -3.8 Spanish bank programme, terms
+2015-07-13 EU O IN   -7.8 +1.7 +0.4 -10.2 -19.6 -15.9 Third Greek programme
+2020-04-14 EU O IN   -25.2 +0.9 -5.4 +15.8 +36.3 -5.4 Eurogroup EUR 540bn
+2022-06-15 EU O IN   -21.0 +1.6 -3.8 +1.5 +23.9 -4.9 ECB emergency meeting
+2022-07-21 EU M IN   -18.5 +0.3 +1.7 -3.5 +21.6 -8.8 ECB Transmission Protection Instrument
+2023-10-12 CN M out  -9.3 +0.9 -2.2 -7.4 +6.9 -7.4 State fund buys bank shares
+2023-10-24 CN M IN   -13.4 +0.8 +2.7 -7.0 +17.2 -7.0 State fund buys index funds
+2024-10-18 CN M IN   -9.2 +2.9 +1.9 -0.8 +21.3 -3.1 Share-buying facilities open
+listed 43 +0.9 +4.7 +19.5 low -12.0 held 16 up12 32
+missing 14 -1.0 -3.9 +11.1 low -14.5 held 4 up12 10
+together 57 +0.4 +2.6 +17.5 low -12.6 held 20 up12 42
+together M 44 +1.3 +3.7 +20.1 low -12.4 held 15 up12 33
+together O 13 -2.5 -1.2 +8.5 low -13.5 held 5 up12 9
+threshold of "held": 3%: 11 of 43, 5%: 16 of 43, 7%: 19 of 43, 10%: 23 of 43
+matched, list 35 step v ordinary +1.3 v +1.6 | +5.4 v +3.0 | +15.6 v +12.7 low -11.9 -7.8 up after 12m 24/35 v 75%
+matched, with missing 48 step v ordinary +0.3 v +1.5 | +2.1 v +2.4 | +13.4 v +10.2 low -12.8 -8.1 up after 12m 33/48 v 73%
+3-month difference by crisis: 1998 +33.7 (n1), 2001 +3.6 (n1), 2020 +22.5 (n8), 2023 +13.0 (n1), 2007-09 -19.8 (n11), 2010-12 +5.0 (n9), China 2015 -13.3 (n1), China 2024-25 +13.3 (n3)
+mean of crises +7.2 standard error +6.2 n 8
+strong, step 23 -1.9 +2.2 +18.9 low +0.0 held 23 up12 18
+strong, no step, same mix of markets +0.9 +2.9 +15.1

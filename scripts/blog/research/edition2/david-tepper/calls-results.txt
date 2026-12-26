@@ -1,0 +1,19 @@
+2010-09-24 B 9.5 14.0 1.2 low -2.5 Stocks gain either way
+2013-05-14 B 2.1 8.5 14.4 low -4.7 Still bullish
+2014-05-14 C 3.5 8.0 12.3 low -1.4 Nervous time, hold cash
+2015-09-10 C 5.1 1.9 10.6 low -6.3 Cannot call himself a bull
+2016-10-17 C 6.6 10.5 20.4 low -1.9 Pretty cautious
+2016-11-07 B 7.6 12.6 21.5 low 0.0 Longer than last month
+2017-02-27 B 1.8 3.1 15.8 low -1.7 Still long stocks
+2018-01-04 B -2.9 0.5 -7.1 low -13.7 Market is not rich
+2018-09-13 C -8.7 -3.2 3.6 low -19.0 Exposure down to about 25%
+2018-12-20 C 14.5 19.7 30.6 low -4.7 The Fed put is dead
+2020-01-17 B -13.7 -3.2 14.1 low -32.8 Riding a horse that's running
+2020-05-13 C 19.6 27.1 45.8 low 0.0 Second-most overvalued
+2021-03-08 B 10.6 18.1 9.1 low 0.0 Difficult to be bearish
+2021-10-22 C -3.0 -6.0 -16.4 low -21.3 Not a great investment here
+2022-12-22 C 3.0 14.6 24.4 low -1.0 Leaning short
+2025-09-18 B 2.2 -0.1 15.4 low -4.3 How do I not own it?
+B 8 2.1 up 6/8 | 6.7 up 6/8 | 10.6 up 7/8
+C 8 5.1 up 6/8 | 9.1 up 6/8 | 16.4 up 7/8
+any day 12m 12.9 up 86%
