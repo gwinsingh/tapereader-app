@@ -1,0 +1,16 @@
+const fs=require("fs"),old=fs.readFileSync("before-reader-first.md","utf8").replace(/\r\n/g,"\n"),L=old.split("\n");
+const figs=old.match(/```figure\n[\s\S]*?\n```/g);
+let t=fs.readFileSync("turn.tpl.md","utf8");
+const fold=n=>{let i=n-1,o=[];while(L[i]&&L[i].startsWith(">"))o.push(L[i++]);return o.join("\n");};
+// order in the old file: 0 replay,1 box,2 shorts fund,3 crowd,4 13F,5 campaign,6 fees,7 growth (HFR, left out)
+const seven=figs[6].replace(/ \["Today's average", \{[^}]*\}\],/,"");
+const map={FIG1:figs[0],FIG2:figs[1],FIG3:figs[2],FIG4:figs[3],FIG5:figs[4],FIG6:figs[5],FIG7:seven};
+let src=fold(382).split("\n").map(x=>x.startsWith("> **Limits.**")?"> **Limits.** The option prices are one morning's quotes. The researchers' working papers were read as abstracts where the full text was closed. The study by Brav and others says “approximately 7%” in its summary; the exact days it measured were not checked. The borrowing fees for GameStop are S3 Partners' figures as printed by the press on those days.":x.replace("every yearly rate and stretch in the section on the average fund, the fee examples","the fee examples, the GameStop accounts, the long and short example"));
+map.SRC=src.join("\n");
+t=t.replace(/@@(\w+)@@/g,(m,k)=>k[0]==="L"?fold(+k.slice(1)):map[k]);
+let fm=old.match(/^---\n[\s\S]*?\n---\n/)[0];
+const set=(k,v)=>{fm=fm.replace(new RegExp("^"+k+":.*$","m"),()=>k+": "+v);};
+set("title",'"Hedge fund primer: short sales, activists and what clients keep"');set("updated","2026-12-27");
+set("summary","How a short sale works, what can go wrong before it goes right, what an activist means for a holder, and what a hedge fund's clients keep. Shown on GameStop.");
+set("hook","GameStop, sold short at $39, was back near $40 a month later. In between it had closed at $347.51.\nfit: US shares · short sellers, holders of attacked shares, allocators · checks before a short sale\nproof: Daily prices from Yahoo Finance and Alpaca, FINRA short interest lists, Berkshire Hathaway's letter for 2017, and published studies.");
+fs.writeFileSync("../../../posts/2026-11-24-hedge-fund-equity-primer.md",fm+"\n"+t);
