@@ -1,14 +1,16 @@
 ---
-title: "Bill Ackman: a dozen shares, and one that cost $4.3 billion"
+title: "Bill Ackman: the largest position is the one to fear"
 date: 2026-11-24
-updated: 2026-12-26
+updated: 2026-12-27
 edition: 2
 short: Bill Ackman
 order: 12
 tags: [research, profile, investor-styles, activist]
 series: investor-styles
-summary: Bill Ackman keeps almost all of his fund in about a dozen large companies. This note adds up his worst trade from the filings, shows what ten shares do to the odds compared with fifty, takes the famous $27 million hedge apart, and measures what holders of his listed fund really earned.
-hook: How few shares are enough? His audited record holds one disaster, one rescue, and a fund that sells for a third less than it owns.
+summary: Owns about a dozen large companies and holds them for years. One share cost $4.3bn, one hedge brought in $2.6bn. What a few large positions ask of their owner.
+hook: One share cost his funds $4.3bn. Three years later a hedge brought in $2.6bn. Had calm returned, it might have lost about $340m, by our estimate.
+fit: Large listed companies · years · about a dozen positions · concentrated investors, fund managers, swing traders
+proof: From 2013 a listed fund with audited accounts and a published value. Before that, the firm's own figures.
 accent: "#0f5b66"
 accentDark: "#6fc3cf"
 cover: bill-ackman-cover
@@ -17,18 +19,18 @@ vault: Studies/30 Investor Styles/20 Profiles/Bill Ackman
 ---
 
 > [!short]
-> - Bill Ackman puts nearly all of his fund into about a dozen large companies. One of them, Valeant, lost **$4.29bn**, added up here from every trade in the filings.
-> - Among 504 real shares from the end of 2015 to 2026, ten drawn at random beat the index one time in four. **So did fifty.** Ten ended with less than half of the index's money 3% of the time, fifty practically never. In shorter stretches the odds of beating the index moved a lot.
-> - The $27m he paid for his famous hedge of March 2020 bought about four weeks of insurance, by an estimate made here. The same position could have lost far more. It returned **$2.6bn**.
-> - Without that hedge and the one after it, his listed fund would have made roughly 9% to 10.5% a year from 2013 to 2025, by an estimate made here. It made 13.7%. The S&P 500 made 14.9%.
-> - $10,000 of the fund's shares from October 2014 had become $23,100 by 22 December 2026. The assets behind them grew to $34,400, the index to $44,200.
-> - What carries over: with few positions, the largest one is the risk. Decide what it may cost before buying it.
+> - He waits for a strong, simple business to fall for a reason he thinks will pass, buys a lot of it and holds for years.
+> - His listed fund made **13.7% a year** from 2013 to 2025. The index made 14.9%. One share, Valeant, cost more than that gap. Without two hedges, which carried a real risk of their own, the fund would lie much further behind, by our estimate.
+> - Worth copying: a written reason for every position, and a sale on the day the reason breaks. He learned the second part late.
+> - Handle with care: the size of the largest position, and buying more as it falls. Valeant, a quarter of the firm at its peak, lost **$4.29bn**.
 
-## On 13 March 2017 he sold eighteen million shares at $11
+## Bought at $197, sold at $11
 
-The funds of Bill Ackman's firm, Pershing Square, had begun to buy two years earlier, at an average of $197. The company was Valeant, a drug maker that grew by buying other drug makers. Ackman sat on its board. That Monday he sold everything ([filing with the SEC](https://www.sec.gov/Archives/edgar/data/885590/000119312517082039/d361454dsc13da.htm)).
+On Monday 13 March 2017 Bill Ackman sold 18.1 million shares of Valeant, a drug maker, at $11 each. His funds had bought most of their stake two years earlier, at an average of $197 ([filing](https://www.sec.gov/Archives/edgar/data/885590/000119312517082039/d361454dsc13da.htm)).
 
-A large holder of a US company must report its trades. The reports on Valeant list every purchase and sale over two years, so the trade can be replayed.
+Ackman runs Pershing Square, a New York investment firm known for large stakes and public arguments. Its largest listed holdings in September 2026: Uber, Amazon, Microsoft and Meta.
+
+He had sat on Valeant's board for a year. The gains still to come, he told investors, were too small to justify staying ([CNBC, 29 March 2017](https://www.cnbc.com/2017/03/29/bill-ackman-tells-investors-he-has-learned-from-his-valeant-mistake.html)).
 
 ```figure
 { "kind": "replay", "title": "Valeant, from the first purchase to the last sale", "sub": "Weekly bars, November 2014 to March 2017. The company is now called Bausch Health.",
@@ -49,11 +51,131 @@ A large holder of a US company must report its trades. The reports on Valeant li
  "sourceUrl": "https://www.sec.gov/Archives/edgar/data/885590/000119312515104528/d892712dsc13d.htm" }
 ```
 
-Added up, the filings show $5.7bn paid for shares and options and $1.4bn received. The loss is **$4.29bn**. Press reports at the time said $2.8bn to $4bn.
+The loss was $4.29bn, about $3.6bn of it from the first purchase. [The full ledger](#how-was-the-4-29bn-added-up) The shares passed $30 again in 2021, and cost about $9 in December 2026.
 
-The first purchase explains $3.6bn of it. Everything done after March 2015 cost about $675m more: the purchase in October, the options, and the sales for a tax loss. What those tax losses saved the investors is not in the filings, so it is not counted.
+## What one bad share does to a $50,000 account
 
-What would a stop have done? Taken as a mechanical rule, a sale the morning after the first close 20% below cost would have lost $0.95bn. Nobody can sell 19 million shares at one price, so the true figure would have been worse. The gap to $4.29bn leaves a lot of room for that.
+Valeant fell 94% from his average price. Put the same fall into two private accounts of $50,000:
+
+| | Ten equal positions | One position of a quarter |
+|---|---|---|
+| Money in the bad share | $5,000 | $12,500 |
+| Lost on it | $4,700 | $11,800 |
+| Gain the whole account needs to get back | 10% | 31% |
+
+That assumes the other shares stand still. By late January 2016 seven of his, none of them in drugs, were 20% to 67% below their highs. If the rest of the second account falls 20% as well, getting back takes 63%.
+
+His explanation: other funds had copied him, and when Valeant fell they probably had to sell the same shares he owned ([letter, 26 January 2016](https://web.archive.org/web/20160207124339/http://assets.pershingsquareholdings.com:80/2014/09/Pershing-Square-2015-Annual-Letter-PSH-January-26-2016.pdf)). Ten names held by one crowd are fewer than ten bets.
+
+A stop helps only in part. In March 2016 Valeant lost half its price in one day, and against that only a smaller position helps.
+
+## He waits for a good business to have a bad month
+
+The firm follows several hundred companies and owns about a dozen. It wants a simple, cash-rich business with little debt and few rivals, and waits until something frightens the other owners. He bought Alphabet when ChatGPT raised doubts about search, and Meta after a 20% fall in November 2025 ([2025 report](https://assets.pershingsquareholdings.com/wp-content/uploads/2026/02/18175039/Pershing-Square-Holdings-Ltd.-2025-Annual-Report.pdf)).
+
+He refuses loans that a falling market can call back, uses no price stops, and since 2018 no longer attacks companies in public to profit from a fall. Only a change in the business tells him he is wrong, and that can show late.
+
+> [!card] How he decides, on one card
+> | Moment | What he does |
+> |---|---|
+> | A new idea | Asks whether the business is simple, rich in cash, low in debt and hard to attack |
+> | When to buy | After a fall with a cause he expects to pass |
+> | How much | Eight to twelve main holdings: a tenth each on average, some much larger |
+> | One grows too large | Trims. In early 2020 Chipotle had passed a fifth, and a third of it was sold |
+> | The reason breaks | Sells all of it, as with Netflix in 2022 |
+> | It reaches its value | Sells, as with Hilton in 2026 |
+> | Who can force a sale | Almost nobody: 98% of the fee-paying money cannot be withdrawn |
+>
+> From his reports and [prospectus](https://www.sec.gov/Archives/edgar/data/2026053/000114036126018103/ny20040230x30_424b4.htm), 2019 to 2026. The order is ours.
+
+## In February 2020 he turned the odds around
+
+His best-known trade was built the other way. In late February he expected the virus to close the economy. He kept his shares and insured a huge amount of company debt against default, with [credit default swaps](def:cds). The buyer pays a yearly price, by his account close to its lowest ever. If investors grow afraid, the contract is worth more.
+
+By 23 March, the day US shares touched bottom, he had sold it all for $2.6bn. Premiums and commissions had come to $27m ([letter, 26 March 2020](https://web.archive.org/web/20200329083427/https://pershingsquareholdings.com/wp-content/uploads/2020/03/Pershing-Square-Capital-Management-L.P.-Releases-Letter-to-Investors-March-26-2020.pdf)).
+
+```figure
+{ "kind": "custom", "module": "bill-ackman-bet", "title": "What the bet could have done", "sub": "The position of March 2020, about $70bn of insured debt. Move the price of insurance and the time that passes.",
+ "height": 560,
+ "alt": "A curve of profit and loss against the yearly price of credit insurance. At 1.40% after 17 days the position gains $2.7bn. If nothing happens for four weeks it loses $27 million. If the price falls to 0.40% in four weeks it loses about $340 million. A year without a crisis costs about $350 million.",
+ "data": {},
+ "table": { "head": ["What happens to the price of insurance", "After", "Result"], "rows": [["Rises to 1.40% (12 March 2020)", "17 days", "+$2.7bn"], ["Stays at 0.50%", "4 weeks", "−$27m"], ["Falls to 0.40%", "4 weeks", "−$343m"], ["Stays at 0.50%", "1 year", "−$348m"], ["Stays at 0.50%", "4.8 years, to the end", "−$1.7bn"]] },
+ "note": "A model, not the fund's books. The size is inferred from his letter; all contracts are treated as insurance on solid companies, and defaults are left out.",
+ "source": "Own calculation from the letter of 26 March 2020 and the 2019 Annual Report" }
+```
+
+He never published the size of the position. Worked out here from his letter, the $27m was about four weeks of premium, and no ceiling on the loss. Had the fear faded within the month, the contracts would have lost value too: about $340m in this model.
+
+Scaled to a $50,000 account, the hedge gained $19,700. A quick return of calm would have cost about $2,600, and the shares would probably have risen.
+
+He began to sell on 12 March, eleven days before the low, and bought more Lowe's and Hilton.
+
+## Two hedges carry the record of the listed fund
+
+Since 2013 the record is that of Pershing Square Holdings, a listed and audited fund. In the nine years before, a private partnership made 20% a year against 5% for the index, by the firm's figures.
+
+```figure
+{
+ "kind": "hbar",
+ "title": "Take one thing away, and the record changes",
+ "sub": "Pershing Square Holdings, 2013–2025, percent a year after fees, against the S&P 500 with dividends",
+ "unit": "%",
+ "rows": [["Without Valeant", 16.6, "estimate"], ["S&P 500", 14.9], ["The fund as it was", 13.7, "audited"], ["Without the two hedges", 8.9, "estimate, up to 10.6"]],
+ "highlight": ["The fund as it was"],
+ "note": "Rough by nature. Without the hedges: 2020 at 15.4%, the firm's own figure for its January portfolio left untouched, and 2022 without the 14.3 points from interest rates. Without Valeant: 19.2 points given back in 2016, 1.0 in 2017 and half of the loss of 2015. Fees are ignored. If only the hedge's own share of 2020 is taken out, and the gain on the shares bought with its money is kept, the last bar is 10.6%.",
+ "source": "Annual reports of Pershing Square Holdings for 2015 to 2017, 2020, 2022 and 2025; own calculation",
+ "sourceUrl": "https://assets.pershingsquareholdings.com/2021/03/29115525/Pershing-Square-Holdings-Ltd.-2020-Annual-Report-1.pdf"
+}
+```
+
+The second hedge, against rising interest rates, returned $2.8bn on $419m from 2020 to 2023. The worst stretch was 2015 to 2018: four losing years in a row, and a fall of 46% in the fund's assets per share.
+
+With three or four such events in 22 years, no statistic can tell skill from luck. [Year by year](#how-solid-is-the-record)
+
+In December 2017 the Pershing funds, Ackman and Valeant agreed to pay $290m to investors who accused them of trading in the drug maker Allergan with knowledge of a coming bid. The judgment on the main settlement calls it no admission of wrongdoing by anyone. [The case](#what-else-did-he-win-and-lose)
+
+## Now his investors can only sell to each other
+
+Before the slump of 2015 about two thirds of the firm's money could be withdrawn. Traders sold his other shares because they expected clients to leave. They did, his own prospectus says.
+
+Now 98% of the fee-paying money is permanent. An owner who wants out must find a buyer on the stock exchange, and pays for it: on 22 December 2026 a share of the fund owned assets worth $80.44 and cost $50.80. [What owners earned](#what-did-the-shareholders-get)
+
+For a manager with clients: money that can leave in three months should not sit in an idea that needs three years.
+
+## Three habits to copy, one to handle with care
+
+**Leave when the reason is gone.** In January 2022 he put $1.1bn into Netflix. In April it reported weak results, and he sold everything the next day at a loss of more than $430m. He could no longer predict the business, he wrote, and past mistakes had taught him to act promptly ([letter, quoted by Interactive Investor](https://www.ii.co.uk/analysis-commentary/bill-ackman-cuts-losses-netflix-after-losing-confidence-ii523609)). In 2026 he bought it again.
+
+**Not tested here.** A log can show whether exits on the day the reason broke beat the later ones.
+
+**Own few names, all of them understood.** He tells private investors that a dozen companies give most of the protection, spread without much concentration and with nothing borrowed ([interview, February 2024](https://lexfridman.com/bill-ackman-transcript/)).
+
+**No clear difference.** Ten large US shares drawn at random beat the index about one time in four from 2015 to 2026, and so did fifty. Shorter stretches varied. The draw tests the number of names; his choices were not tested. A dozen are easier to know well. [The draw](#how-many-shares-are-enough)
+
+**Buy insurance for a named reason.** In 2020 it was the virus. A low price alone says little. **No clear difference.** When a similar measure of credit fear was low, it was higher a month later only about half the time. [Forty years of it](#is-cheap-insurance-a-signal)
+
+**With care: buying more of what has fallen.** He bought more Valeant at $108. In 2026 he added 18 million shares of Fannie Mae and Freddie Mac, two mortgage companies under government control, while both lost about two thirds of their price. This time the stake began the year at a little over a tenth of the core money, and clients cannot force a sale. How it ends is open.
+
+## A little progress every day
+
+After Valeant he took all the blame and apologised. Clients were withdrawing. "I was pretty grim," he said later. His way through was a little progress each day, without looking up at where he used to be. He had the firm's principles cut into stone for every desk ([interview](https://lexfridman.com/bill-ackman-transcript/)).
+
+The next part is his account alone. In 2017 another activist fund, Elliott, bought into his listed company and bet against the shares it held. He feared the end of his firm, borrowed $300m to buy shares in his own fund, and kept control. He tells others never to borrow. When he told the story in 2024, Elliott [declined to comment](https://fortune.com/2024/02/22/bill-ackman-details-mercy-activist-dimon-bank/).
+
+Being wrong in public took longer. In December 2012 he called Herbalife, a seller of nutrition products, a pyramid scheme, and predicted that the shares he had sold [short](def:short) would go to zero. The company called the pyramid claim ["bogus"](https://ir.herbalife.com/news-events/press-releases/detail/454/herbalife-company-statement-regarding-ackman-allegations). Twice the shares fell far below his price, and he held on. In 2016 the regulator settled with the company for $200m without calling it a pyramid scheme; its chairwoman declined to say that it was not one. He was out in February 2018, with the shares at a record. [How it ended](#how-did-the-bet-against-herbalife-end)
+
+> [!test] Try this on the five worst days
+> Take the five worst days for the index in the last three months. For each, list the open positions that fell more than twice as much, and add up the dollars they lost. Names that appear together on three of the five days count as one position when the next size is set.
+
+**Read next.** [Warren Buffett](/research/warren-buffett) also bought few companies, and found money that could not leave decades earlier. [Michael Burry](/research/michael-burry) paid for insurance too, and waited years while his clients pulled at the door. [Ken Griffin](/research/ken-griffin) does the opposite: many hedged positions, held with borrowed money.
+
+## Under the hood
+
+Tested here: the Valeant trades from the filings, random portfolios of real shares, a model of the hedge of 2020, and the audited record with single events taken out. Not tested: his skill at choosing companies.
+
+### How was the $4.29bn added up?
+
+A large holder of a US company must report its trades. The filings show $5.7bn paid for shares and options and $1.4bn received. Press reports at the time said $2.8bn to $4bn. After his sale the shares fell to $8.31 in April 2017 and reached $34.80 in March 2021 (Yahoo Finance). The later $675m comes from the purchase in October 2015, the options, and sales for a tax loss. What those tax losses saved the investors is not in the filings, so it is not counted.
 
 > [!evidence] The ledger, trade by trade
 > | When | What the funds did | Shares after |
@@ -89,11 +211,15 @@ What would a stop have done? Taken as a mechanical rule, a sale the morning afte
 > - A good management team can still make large mistakes.
 > - A collapse in the share price can itself damage the business.
 
-## Ten names are enough to escape ruin, if none is too big
+### Would a stop have helped?
 
-Many people hold a handful of shares and wonder whether that is too few. The usual answer is a number. It can be tested on real shares.
+As a mechanical rule, a sale on the morning after the first close 20% under cost would have lost $0.95bn. Nobody can sell 19 million shares at one price, so the true figure would have been worse. The gap to $4.29bn leaves a lot of room for that. This is one trade and proves nothing about stops in general. The table is in the ledger above.
 
-Take the 504 members of the S&P 500 on the last day of 2015. That list includes the ones that later went bankrupt or were bought. Draw ten at random, put the same sum into each and leave them alone until 24 December 2026. Do it thousands of times.
+### How many shares are enough?
+
+The 504 members of the S&P 500 at the end of 2015 include those that later went bankrupt or were bought. Ten were drawn at random, in equal sums, and left alone until 24 December 2026, thousands of times. Disasters disappeared quickly: with one share a third of the results ended below half of the index's money, with ten about one in thirty.
+
+The odds of beating the index depend on the years. From 2015 to 2020 ten shares did it 24% of the time and fifty 11%. From 2020 to 2026 it was 44% and 48%. In both periods ten shares almost never ended below half of the index's money.
 
 ```figure
 { "kind": "custom", "module": "bill-ackman-draw", "title": "How many shares are enough?", "sub": "What $10,000 became in 2,000 random portfolios of real shares, end of 2015 to December 2026. Choose a number. The dashed outline is the choice before.",
@@ -105,17 +231,10 @@ Take the 504 members of the S&P 500 on the last day of 2015. That list includes 
  "source": "Own calculation; members from the fja05680/sp500 list; prices from Yahoo Finance and Alpaca" }
 ```
 
-Two things happen as the number grows. The disasters disappear quickly: with one share, a third of the results end below half of the index's money. With five it is one in ten, with ten about one in thirty, with twenty almost none.
-
-The odds of beating the index did not improve. They stayed near one in four, with one share or with fifty. A few giants made much of the money. Nvidia rose to 177 times its price, and the ten best shares made a quarter of all the gains. Most small portfolios miss them, and most of the 504 did worse than the average.
-
-This was one stretch of eleven years in which the largest companies won. The odds of beating the index depend on the years. From 2015 to 2020, ten shares beat the index 24% of the time and fifty only 11%. From 2020 to 2026 it was 44% and 48%. The escape from ruin held in both: with ten shares, almost no portfolio ended below half of the index's money.
-
-The skew itself is old: since 1926, the best 4% of US companies account for the whole gain of the stock market over Treasury bills ([Bessembinder, 2018](https://doi.org/10.1016/j.jfineco.2018.06.004)).
-
-So the count is the easy part. Ackman speaks of eight to twelve main holdings, and his results swing far more than ten names should. In a single year, ten random shares in equal parts ended more than 20 points away from the S&P 500 about 9% of the time. His listed fund has missed or beaten the S&P 500 by more than 20 points in **seven years out of thirteen**.
-
-The difference comes from what the count hides. He makes some positions much larger than a tenth. He borrows through bonds and buys hedges, and for five years he was heavily short one share. He also picks companies that share his followers, which mattered more than he had expected.
+> [!more] Why most small portfolios trailed, and why his results swing more than ten names should
+> A few giants made much of the money. Nvidia rose to 177 times its price, and the ten best shares made a quarter of all the gains. Most small portfolios miss them, and most of the 504 did worse than the average. The skew is old: since 1926, the best 4% of US companies account for the whole gain of the stock market over Treasury bills ([Bessembinder, 2018](https://doi.org/10.1016/j.jfineco.2018.06.004)).
+>
+> In a single year, ten random shares in equal parts ended more than 20 points away from the S&P 500 about 9% of the time. His listed fund has missed or beaten the index by more than 20 points in **seven years out of thirteen**. The count hides the reasons. He makes some positions much larger than a tenth. He borrows through bonds and buys hedges, and for five years he was heavily short one share. He also picks companies that share his followers.
 
 > [!evidence] How the draw was made, and the case for few positions
 > **Method.** The return of each share runs from 31 December 2015 to 24 December 2026. For 399 names the prices include dividends. The other 105 were followed in an archive of all US shares, including delisted ones, up to their last trading day. After a takeover the money moves into an S&P 500 fund. Seven companies went bankrupt and count as zero.
@@ -137,13 +256,46 @@ The difference comes from what the count hides. He makes some positions much lar
 >
 > **The other side.** Random draws say nothing about skill. Cohen, Polk and Silli looked at the one share each US fund manager had bet on most, compared with a benchmark. Those "best ideas" beat the market by 0.39 to 1.27 points a month, depending on the yardstick, and did better than the rest of the same managers' portfolios. Their reading is that managers can pick shares and then dilute the picks. It is the best argument for a method like Ackman's.
 
-## What he buys: a dozen large companies, held for years
+### What did the hedge of 2020 really risk?
 
-The firm follows several hundred companies and waits. It wants businesses that are simple and predictable, earn a lot of cash, carry little debt and are hard to compete with. Then it waits for something to knock the price down.
+The story is told as $27m risked for $2.6bn, 96 to 1. Worked back from his figures, he had insured roughly $70bn of debt, about ten times the firm's money (some $6.6bn), and $27m is about four weeks of premium on it. If the price of insurance had slipped from 0.50% to 0.40% within the month, the model loses near $340m. That example gives about 8 to 1, still very good.
 
-Alphabet was bought after ChatGPT raised doubts about search. Amazon was bought in the days after the tariff shock of April 2025. Meta was bought after a 20% fall in November 2025 ([2025 report](https://assets.pershingsquareholdings.com/wp-content/uploads/2026/02/18175039/Pershing-Square-Holdings-Ltd.-2025-Annual-Report.pdf)).
+> [!evidence] The arithmetic of the bet, and the hedges that followed
+> He had thought of selling everything, then insured the debt of hundreds of American and European companies. The contracts were worth $1.8bn on 9 March and $2.75bn on the 12th, when he began to sell. It was his only such purchase in twelve years.
+>
+> The contracts gained 0.90 points a year on five-year insurance. Each dollar insured was then worth about 4 cents more. $2.75bn divided by that gives about $70bn. As a check, 0.50% on $70bn is $29m a month, close to the $27m he reports for the period. If the true size was $40bn, the loss in the "fear fades" case would be about $200m; at $85bn, about $420m.
+>
+> **Interest rates, 2020 to 2023.** From late 2020 he bought swaptions, options that gain when interest rates rise. They cost $419m and returned $2.8bn. In 2022 they added 14.3 points to the fund's result ([2022 report](https://pershingsquareholdings.com/wp-content/uploads/2025/02/Pershing-Square-Holdings-Ltd.-2022-Annual-Report.pdf)).
+>
+> **Treasuries, 2023.** A bet against 30-year US bonds, announced in August and closed in October, is reported to have made about $200m (not verified in a primary source).
 
-In the first half of his career he then pushed the managers. This is called activism. At the railway Canadian Pacific his candidates won about 90% of the votes in 2012 and a new chief executive rebuilt the company. The profit was about $2.6bn. Since 2018 he mostly talks to managers in private.
+> [!evidence] Did he talk the market down on television?
+> On 18 March 2020 he said on CNBC that "hell is coming" and called for a national shutdown of 30 days ([CNBC](https://www.cnbc.com/2020/03/18/bill-ackman-advises-trump-to-shut-down-us-says-market-would-soar.html)). Commentators pointed out that he held a hedge that gained from fear.
+>
+> By his account, the hedge had been announced on 3 March, selling had begun on the 12th, and slightly more than half was gone before the interview. The rest was worth about the same when it was sold. On air he said that he was buying shares, and named some. The S&P 500 was already down 6.5% when he began to speak. Motive cannot be settled from documents. The sequence can, and it rests on his letter and the audited report.
+
+### Is cheap insurance a signal?
+
+By itself it was none. A daily series of bond prices reaches back to 1986. On days when the extra yield on medium-grade company bonds stood in the lowest quarter of its last ten years, it was no higher a month later about half of the time. A rise of a quarter followed on fewer than one such day in a hundred. In all, it has risen by a quarter within a month in eight separate episodes, and doubled once.
+
+```figure
+{
+ "kind": "bar",
+ "title": "In forty years, credit fear doubled within a month once",
+ "sub": "Largest rise in the extra yield of medium-grade company bonds within 20 trading days, each year, percent",
+ "unit": "%",
+ "x": ["86","87","88","89","90","91","92","93","94","95","96","97","98","99","00","01","02","03","04","05","06","07","08","09","10","11","12","13","14","15","16","17","18","19","20","21","22","23","24","25","26"],
+ "xName": "Year",
+ "series": [{"name": "Largest one-month rise", "values": [35,50,15,34,25,16,14,9,18,17,10,9,36,7,28,21,14,8,7,14,5,30,49,13,23,19,8,9,8,10,11,7,18,15,102,10,24,23,20,23,12]}],
+ "note": "Bonds rated Baa by Moody's against ten-year Treasuries. This is a cousin of the contracts he bought, whose own history is not free. 2026 to 23 December.",
+ "source": "Federal Reserve Bank of St. Louis, series BAA10Y; own calculation",
+ "sourceUrl": "https://fred.stlouisfed.org/series/BAA10Y"
+}
+```
+
+### What else did he win and lose?
+
+The positions that broke his own list lost the most. Valeant lived on takeovers and on the price of drugs. J.C. Penney needed a rescue that had not begun. In the first half of his career he pushed the managers, which is called activism. At Canadian Pacific his candidates won about 90% of the votes in 2012, and a new chief executive rebuilt the company. Since 2018 he mostly talks to managers in private. Other purchases on a fall: Amazon, in the days after the tariff shock of April 2025.
 
 ```figure
 {
@@ -170,8 +322,6 @@ In the first half of his career he then pushed the managers. This is called acti
  "source": "Filings, Reuters, Bloomberg, Fortune, Institutional Investor and Billboard, linked in the folds"
 }
 ```
-
-The positions that broke his own list lost the most. Valeant lived on takeovers and on the price of drugs. J.C. Penney needed a rescue that had not begun.
 
 > [!evidence] The method in detail: finding, building, sizing, selling
 > **The list.** The [prospectus of 2026](https://www.sec.gov/Archives/edgar/data/2026053/000114036126018103/ny20040230x30_424b4.htm) describes simple, predictable businesses that generate free cash flow, the cash left after costs and investment. The reports add high barriers to entry, limited dependence on commodity prices or regulation, and a price below the firm's estimate of value.
@@ -210,17 +360,9 @@ The positions that broke his own list lost the most. Valeant lived on takeovers 
 >
 > **Nike, 2024–2025.** About 30% lost in 18 months, more than $600m.
 
-## One large loss pulled the rest of the fund down with it
+### How did the bet against Herbalife end?
 
-Valeant peaked on 5 August 2015. By late January 2016 it had fallen 66%. Seven of his other holdings had lost between 20% and 67% from their highs, although their businesses had nothing to do with drugs.
-
-His own explanation is worth knowing. Other fund managers had copied his portfolio. When Valeant collapsed, their investors asked for money back, and they had to sell the same shares he held. He called this perhaps the largest correlation in the portfolio, and one he had overlooked until then ([letter, 26 January 2016](https://web.archive.org/web/20160207124339/http://assets.pershingsquareholdings.com:80/2014/09/Pershing-Square-2015-Annual-Letter-PSH-January-26-2016.pdf)).
-
-His prospectus of 2026 goes further. Traders sold his other shares and bought the one he was short, because they expected his investors to leave and force him to sell. The prospectus says that they were right. About two-thirds of the firm's money could be withdrawn.
-
-The fund lost money four years running: 20.5%, 13.5%, 4.0% and 0.7%. From July 2015 to March 2016 its assets per share fell 46%. The firm shrank from more than $20bn to $8.2bn ([CNBC, 5 April 2018](https://www.cnbc.com/2018/04/05/how-bill-ackmans-hedge-fund-empire-crumbled-in-less-than-three-years.html)).
-
-The share he was short was Herbalife, a seller of nutrition products through distributors. He called it a pyramid scheme and predicted that the shares would go to zero. [Short](def:short) sellers borrow shares, sell them and hope to buy them back cheaper.
+He sold about 20 million shares short from May 2012, at $47 on average. He made his case in public on 20 December; the company had called the charge "bogus" the evening before ([statement, 19 December 2012](https://ir.herbalife.com/news-events/press-releases/detail/454/herbalife-company-statement-regarding-ackman-allegations)). In July 2016 the company settled with the Federal Trade Commission: it paid $200m and changed its business. The regulator did not call it a pyramid scheme, and its chairwoman declined to say that it was not one ([CBS, 15 July 2016](https://www.cbsnews.com/news/is-herbalife-a-pyramid-scheme-billionaires-bicker-ftc-punts)). By then the loss was estimated at $500m, including borrowing costs and the campaign ([Fortune, 15 July 2016](https://fortune.com/2016/07/15/herbalife-bill-ackman-settlement-ftc/)). The firm never published a total.
 
 ```figure
 {
@@ -242,9 +384,8 @@ The share he was short was Herbalife, a seller of nutrition products through dis
 }
 ```
 
-He sold about 20 million shares short from May 2012 at $47 on average. Twice the price fell far below that. His target was zero, and he held on. In July 2016 the company settled with the Federal Trade Commission: it paid $200m and changed its business. The regulator did not call it a pyramid scheme, and its chairwoman declined to say that it was not one ([CBS, 15 July 2016](https://www.cbsnews.com/news/is-herbalife-a-pyramid-scheme-billionaires-bicker-ftc-punts)). By then the loss was estimated at $500m, including borrowing costs and the campaign ([Fortune, 15 July 2016](https://fortune.com/2016/07/15/herbalife-bill-ackman-settlement-ftc/)). The firm never published a total.
-
-Seen as trades, the two have the same shape. Each was argued in public at length. Neither had a price stop. Netflix and Nike had been the subject of no campaign, and he left them within three and eighteen months. Four cases prove nothing; they raise a question that a trade log can answer.
+> [!more] Four exits side by side
+> Seen as trades, Valeant and Herbalife have the same shape. Each was argued in public at length. Neither had a price stop. Netflix and Nike had been the subject of no campaign, and he left them within three and eighteen months. Four cases prove nothing; they raise a question that a trade log can answer.
 
 > [!evidence] Was the Herbalife campaign manipulation? Both sides
 > In March 2014 the New York Times reported that he had hired lobbyists and given money to community groups that then wrote to regulators, and that several letters to officials seemed to share an author. Harvey Pitt, a former SEC chairman, said that it was starting to look like manipulation unless Ackman believed his claims ([Fortune, 10 March 2014](https://fortune.com/2014/03/10/questioning-bill-ackmans-herbalife-profit-motive/)).
@@ -253,6 +394,10 @@ Seen as trades, the two have the same shape. Each was argued in public at length
 >
 > His account of the loss, in the [2017 report](https://web.archive.org/web/20220106035236/https://pershingsquareholdings.com/wp-content/uploads/2018/03/2017-Annual-Report.pdf): the business weakened as he had expected, but he had underestimated the company's ability to borrow money and buy back its own shares. In the listed fund the short made 6.1 points in 2014, and lost 4.0 points in 2017 and 3.3 in 2018.
 
+### What changed in 2018?
+
+The fund had lost 20.5%, 13.5%, 4.0% and 0.7% in four years, and the firm had shrunk from more than $20bn to $8.2bn ([CNBC, 5 April 2018](https://www.cnbc.com/2018/04/05/how-bill-ackmans-hedge-fund-empire-crumbled-in-less-than-three-years.html)). He cut staff, stopped shorting and moved to money that cannot leave. In October 2014 that was 34% of the firm's assets. In September 2026 it was 98% of the assets that pay a fee ([quarterly report](https://www.sec.gov/Archives/edgar/data/2026053/000119312526450239/ps-20260930.htm)).
+
 > [!more] What he changed in 2018, and why the first firm had failed the same way
 > His first firm, Gotham Partners, ran from 1993 to 2003. It put a large part of its money into assets that could not be sold quickly, above all golf courses. When investors asked for their money the assets could not be turned into cash, and the funds were wound down ([Commercial Observer, April 2011](https://commercialobserver.com/2011/04/the-busybody-of-the-beresford-bill-ackman-fixed-his-own-imageand-now-hell-fix-you)). In 2003 the SEC and New York's attorney general investigated its trading for about six months. No charges were brought.
 >
@@ -260,84 +405,9 @@ Seen as trades, the two have the same shape. Each was argued in public at length
 >
 > From late 2017 the firm stopped raising money for the funds that allow withdrawals, cut its staff, gave up activist short selling and moved into large, simple businesses. The next three years brought gains of 58.1%, 70.2% and 26.9%.
 
-## What the $27 million bought, and what could have been lost
+### How solid is the record?
 
-In late February 2020 Ackman expected the virus to close the economy. He thought of selling everything, then bought insurance: [credit default swaps](def:cds) on hundreds of American and European companies. The buyer pays a yearly price. If investors grow afraid, the price of new insurance rises and the old contract is worth more.
-
-The timing is documented in a [letter of 26 March 2020](https://web.archive.org/web/20200329083427/https://pershingsquareholdings.com/wp-content/uploads/2020/03/Pershing-Square-Capital-Management-L.P.-Releases-Letter-to-Investors-March-26-2020.pdf). The insurance cost about 0.50% a year when he bought it. On 9 March his contracts were worth $1.8bn. On 12 March, at about 1.40%, they were worth $2.75bn and he began to sell. By the morning of 23 March, the day US shares reached their low, he was out with $2.6bn.
-
-The premiums and commissions had come to $27m. The story is usually told as $27m risked for $2.6bn, 96 to 1. The arithmetic says something else.
-
-He never published the size of the position. Worked back from his figures, which is an inference made here, he had insured roughly $70bn of debt, about ten times the firm's money, and $27m would be about four weeks of premium on it. On that reading it is what he had paid by the time he left. What he could have lost is another sum: premiums for as long as he stayed, plus a fall in the value of the contracts.
-
-```figure
-{ "kind": "custom", "module": "bill-ackman-bet", "title": "What the bet could have done", "sub": "The position of March 2020, about $70bn of insured debt. Move the price of insurance and the time that passes.",
- "height": 560,
- "alt": "A curve of profit and loss against the yearly price of credit insurance. At 1.40% after 17 days the position gains $2.7bn. If nothing happens for four weeks it loses $27 million. If the price falls to 0.40% in four weeks it loses about $340 million. A year without a crisis costs about $350 million.",
- "data": {},
- "table": { "head": ["What happens to the price of insurance", "After", "Result"], "rows": [["Rises to 1.40% (12 March 2020)", "17 days", "+$2.7bn"], ["Stays at 0.50%", "4 weeks", "−$27m"], ["Falls to 0.40%", "4 weeks", "−$343m"], ["Stays at 0.50%", "1 year", "−$348m"], ["Stays at 0.50%", "4.8 years, to the end", "−$1.7bn"]] },
- "note": "A model, not the fund's books. The size is inferred from his letter; all contracts are treated as insurance on solid companies, and defaults are left out.",
- "source": "Own calculation from the letter of 26 March 2020 and the 2019 Annual Report" }
-```
-
-If the fear had passed and the price had slipped from 0.50% to 0.40% within the month, the loss in this model would have been near $340m. Set against the gain, that example gives about 8 to 1. Such odds are still very good. His own argument was that the price stood close to its lowest ever, so it had little room to fall. And if the fear had passed, his shares would probably have risen.
-
-Such chances are rare. A daily series of bond prices reaches back to 1986. The extra yield on medium-grade US company bonds has risen by a quarter within a month in eight separate episodes. It has doubled once.
-
-```figure
-{
- "kind": "bar",
- "title": "In forty years, credit fear doubled within a month once",
- "sub": "Largest rise in the extra yield of medium-grade company bonds within 20 trading days, each year, percent",
- "unit": "%",
- "x": ["86","87","88","89","90","91","92","93","94","95","96","97","98","99","00","01","02","03","04","05","06","07","08","09","10","11","12","13","14","15","16","17","18","19","20","21","22","23","24","25","26"],
- "xName": "Year",
- "series": [{"name": "Largest one-month rise", "values": [35,50,15,34,25,16,14,9,18,17,10,9,36,7,28,21,14,8,7,14,5,30,49,13,23,19,8,9,8,10,11,7,18,15,102,10,24,23,20,23,12]}],
- "note": "Bonds rated Baa by Moody's against ten-year Treasuries. This is a cousin of the contracts he bought, whose own history is not free. 2026 to 23 December.",
- "source": "Federal Reserve Bank of St. Louis, series BAA10Y; own calculation",
- "sourceUrl": "https://fred.stlouisfed.org/series/BAA10Y"
-}
-```
-
-Cheap insurance alone was no signal. On days when this premium stood in the lowest quarter of its last ten years, it was no higher a month later about half of the time. A rise of a quarter followed on fewer than one day in a hundred. He bought once in twelve years, for a specific reason, and sold everything within a month.
-
-> [!evidence] Did he talk the market down on television?
-> On 18 March 2020 he said on CNBC that "hell is coming" and called for a national shutdown of 30 days ([CNBC](https://www.cnbc.com/2020/03/18/bill-ackman-advises-trump-to-shut-down-us-says-market-would-soar.html)). Commentators pointed out that he held a hedge that gained from fear.
->
-> By his account, the hedge had been announced on 3 March, selling had begun on the 12th, and slightly more than half was gone before the interview. The rest was worth about the same when it was sold. On air he said that he was buying shares, and named some. The S&P 500 was already down 6.5% when he began to speak. Motive cannot be settled from documents. The sequence can, and it rests on his letter and the audited report.
-
-> [!evidence] The arithmetic of the bet, and the hedges that followed
-> The contracts gained 0.90 points a year on five-year insurance. Each dollar insured was then worth about 4 cents more. $2.75bn divided by that gives about $70bn. As a check, 0.50% on $70bn is $29m a month, close to the $27m he reports for the period. If the true size was $40bn, the loss in the "fear fades" case would be about $200m; at $85bn, about $420m.
->
-> **Interest rates, 2020 to 2023.** From late 2020 he bought swaptions, options that gain when interest rates rise. They cost $419m and returned $2.8bn. In 2022 they added 14.3 points to the fund's result ([2022 report](https://pershingsquareholdings.com/wp-content/uploads/2025/02/Pershing-Square-Holdings-Ltd.-2022-Annual-Report.pdf)).
->
-> **Treasuries, 2023.** A bet against 30-year US bonds, announced in August and closed in October, is reported to have made about $200m (not verified in a primary source).
-
-## Two hedges carry the record of the listed fund
-
-An investor who joined in 2004 and moved to the listed fund in 2012 would have earned 16.2% a year after fees to the end of 2025, against 10.7% for the S&P 500. That is a fine record, and it has two halves.
-
-The first nine years belong to a private partnership that few could join: 20% a year against 5%. The listed fund, Pershing Square Holdings, began on the last day of 2012. Anyone can buy it, and its accounts are audited. From 2013 to 2025 it made **13.7% a year. The index made 14.9%.**
-
-```figure
-{
- "kind": "hbar",
- "title": "Take one thing away, and the record changes",
- "sub": "Pershing Square Holdings, 2013–2025, percent a year after fees, against the S&P 500 with dividends",
- "unit": "%",
- "rows": [["Without Valeant", 16.6, "estimate"], ["S&P 500", 14.9], ["The fund as it was", 13.7, "audited"], ["Without the two hedges", 8.9, "estimate, up to 10.6"]],
- "highlight": ["The fund as it was"],
- "note": "Rough by nature. Without the hedges: 2020 at 15.4%, the firm's own figure for its January portfolio left untouched, and 2022 without the 14.3 points from interest rates. Without Valeant: 19.2 points given back in 2016, 1.0 in 2017 and half of the loss of 2015. Fees are ignored. If only the hedge's own share of 2020 is taken out, and the gain on the shares bought with its money is kept, the last bar is 10.6%.",
- "source": "Annual reports of Pershing Square Holdings for 2015 to 2017, 2020, 2022 and 2025; own calculation",
- "sourceUrl": "https://assets.pershingsquareholdings.com/2021/03/29115525/Pershing-Square-Holdings-Ltd.-2020-Annual-Report-1.pdf"
-}
-```
-
-In 2020 the fund gained 70.2%. The portfolio he held in January, left untouched, would have gained 15.4%. The hedge and the shares bought with its proceeds made up 70% of that year's gain, by the firm's own count.
-
-The estimate replaces the 70.2% of 2020 with that 15.4% and takes 14.3 points off 2022. That gives 8.9% a year. A milder version removes only the hedge itself and gives 10.6%. Both stay well below the index.
-
-One position took the lead away and two hedges brought most of it back. This can be read as proof of skill, since both hedges were reasoned in advance. It can also be read as a record that rests on three or four events in 22 years. With so few, no statistic can tell the two readings apart.
+An investor who joined in 2004 and moved to the listed fund in 2012 would have earned 16.2% a year after fees to the end of 2025, against 10.7% for the S&P 500. In 2020 the fund gained 70.2%, while the portfolio he held in January, left untouched, would have gained 15.4%. By the firm's count the hedge and the shares bought with its proceeds made 70% of that year's gain. Putting that 15.4% in and taking 14.3 points off 2022 gives 8.9% a year. Removing only the hedge itself gives 10.6%. Both are estimates, and both stay well below the index.
 
 > [!evidence] The yearly record, and how far each part can be trusted
 > | Year | Fund | S&P 500 | | Year | Fund | S&P 500 |
@@ -362,13 +432,9 @@ One position took the lead away and two hedges brought most of it back. This can
 >
 > How records are graded is explained in the [method post](/research/investor-styles-method).
 
-## The money cannot leave, so the shareholder pays instead
+### What did the shareholders get?
 
-After 2018 Ackman drew one conclusion above all: work with money that nobody can take back. In October 2014 that was true of 34% of the firm's assets. In September 2026 it was 98% of the assets that pay a fee ([quarterly report](https://www.sec.gov/Archives/edgar/data/2026053/000119312526450239/ps-20260930.htm)).
-
-A closed-end fund makes this possible. Its shares trade on an exchange. Someone who wants out must find a buyer, and the fund never has to sell anything. The buyer may offer less than the assets are worth, and the gap is the discount.
-
-On 22 December 2026 each share of the fund owned assets worth $80.44. In London it cost **$50.80**, or 36.8% less. That is wider than at any month-end since the shares began trading in 2014 ([the fund's own table](https://pershingsquareholdings.com/performance/net-asset-value-and-returns/)).
+From the end of October 2014 to 22 December 2026 the fund's assets grew by 10.7% a year, its shares returned 7.1% and the index made 13.0%. The discount of 36.8% is wider than at any month-end since the shares began trading in 2014 ([the fund's own table](https://pershingsquareholdings.com/performance/net-asset-value-and-returns/)).
 
 ```figure
 {
@@ -389,13 +455,12 @@ On 22 December 2026 each share of the fund owned assets worth $80.44. In London 
 }
 ```
 
-From the end of October 2014 to 22 December 2026 the assets grew by 10.7% a year. The shares returned 7.1%. The index made 13.0%.
-
-The discount also does harm when it hurts most. In the slump the assets fell 46% and the shares 56%. In the first days of March 2020 the hedge lifted the assets per share from $25.04 to $27.70, while the share price sank from $17.30 to $16.04. The shareholders owned the best hedge of the year and could not see it in the price.
-
-Nobody can prove why the gap lasts. Three candidates stand out. The fund charges 1.5% a year and 16% of new gains; in 2025 that came to $697m. The shares cannot be marketed in the United States. And no one can force the fund to hand out its assets. It has spent $1.9bn on its own shares since 2017, at an average discount of 29%, and the discount is wider today.
-
-A discount can also help. Whoever bought at the end of 2018 did a little better than the fund, since the gap was slightly narrower in 2025. A buyer at 37% off owns more assets per dollar. The gain comes only if the next buyer pays more.
+> [!more] Why the discount lasts, and when it hurts most
+> In the slump the assets fell 46% and the shares 56%. In the first days of March 2020 the hedge lifted the assets per share from $25.04 to $27.70, while the share price sank from $17.30 to $16.04. The shareholders owned the best hedge of the year and could not see it in the price.
+>
+> Nobody can prove why the gap lasts. Three candidates stand out. The fund charges 1.5% a year and 16% of new gains; in 2025 that came to $697m. The shares cannot be marketed in the United States. And no one can force the fund to hand out its assets. It has spent $1.9bn on its own shares since 2017, at an average discount of 29%, and the discount is wider today.
+>
+> A discount can also help. Whoever bought at the end of 2018 did a little better than the fund, since the gap was slightly narrower in 2025. A buyer at 37% off owns more assets per dollar. The gain comes only if the next buyer pays more.
 
 > [!more] The American fund that opened 18% lower, and what it says about discounts
 > In July 2024 Ackman planned a US fund. Talk of $25bn shrank to $2bn, and he withdrew it ([Fortune, 1 August 2024](https://fortune.com/2024/08/01/bill-ackman-shelves-pershing-square-ipo-lack-of-investor-interest/)). John Cole Scott, who specialises in such funds, said that they usually fall to a discount.
@@ -404,9 +469,9 @@ A discount can also help. Whoever bought at the end of 2018 did a little better 
 >
 > The new fund charges 2% a year and no share of the gains. A fifth of that income lowers the performance fee of the older one.
 
-## 2026: the reset is eight years old, and the year is a bad one
+### How is 2026 going?
 
-By 22 December the fund was down 4.9% while the S&P 500 had gained about 8%. A week earlier it had been down 11.4%, on course for its worst year since 2016. Its shares had lost about 20%, dividends included.
+Badly. By 22 December the fund was down 4.9% while the S&P 500 had gained about 8%. A week earlier it had been down 11.4%, on course for its worst year since 2016. Its shares had lost about 20%, dividends included. By August Fannie Mae and Freddie Mac had each cost the fund 3.1 points. Valeant alone cost it 19 in 2016.
 
 ```figure
 {
@@ -426,11 +491,10 @@ By 22 December the fund was down 4.9% while the S&P 500 had gained about 8%. A w
 }
 ```
 
-The largest losses came from two positions. Fannie Mae and Freddie Mac guarantee American mortgages and have been controlled by the government since 2008. He bought their shares in 2013 and expects them to be released. They made 11 points of the fund's gain in 2025. In 2026 no decision came, and both lost about two-thirds.
-
-On 17 December he wrote that his funds had bought 18 million more of the two this year, and that they hold over 200 million ([24/7 Wall St., 18 December 2026](https://247wallst.com/investing/2026/12/18/bill-ackman-kept-buying-fannie-mae-and-freddie-mac-stock-as-they-fell-67/)). He has argued the case in public for years. A falling share, a public case and more buying: Valeant looked like that in the autumn of 2015.
-
-The differences count too. In January the two made up a little over a tenth of the firm's core money, where Valeant had been about a quarter at its peak. The fund cannot be forced to sell. And nobody knows how it ends. By August each of the two had cost the fund 3.1 points. Valeant alone cost it 19 in 2016.
+> [!more] Fannie Mae and Freddie Mac
+> They guarantee American mortgages and have been controlled by the government since 2008. He bought their shares in 2013 and expects them to be released. They made 11 points of the fund's gain in 2025. In 2026 no decision came.
+>
+> On 17 December he wrote that his funds had bought 18 million more of the two this year, and that they hold over 200 million ([24/7 Wall St., 18 December 2026](https://247wallst.com/investing/2026/12/18/bill-ackman-kept-buying-fannie-mae-and-freddie-mac-stock-as-they-fell-67/)). He has argued the case in public for years. A falling share, a public case and more buying: Valeant looked like that in the autumn of 2015.
 
 > [!evidence] The rest of the year: a refused merger, a lawsuit, an insurer
 > **Universal Music.** In April he proposed a merger. The company's board rejected it on 29 May, saying that it undervalued the company. In the first days of June the funds sold their whole stake. Bloomberg reported about 80.6 million shares on offer; the company itself bought 14.2 million of them at €17.66 ([Music Business Worldwide, June 2026](https://www.musicbusinessworldwide.com/umg-spends-290m-buying-back-stock-from-bill-ackmans-pershing-square-amid-funds-exit-from-music-company/)). Press reports put the profit since 2021 at about $600m ([24/7 Wall St., 4 June 2026](https://247wallst.com/investing/2026/06/04/billionaire-bill-ackmans-pershing-square-exits-universal-music-after-failed-takeover-bids-stock-slumps-7/)). In 2026 alone the share cost the listed fund 2.6 points.
@@ -441,22 +505,17 @@ The differences count too. In January the two made up a little over a tenth of t
 >
 > **New shares.** Visa, Mastercard, Netflix, S&P Global, Intercontinental Exchange and Alcon, all bought in the first half after falls ([interim report, 13 August 2026](https://assets.pershingsquareholdings.com/wp-content/uploads/2026/08/13002306/Pershing-Square-Holdings-Ltd.-June-2026-Interim.pdf)). Alphabet, Hilton and Hertz were sold.
 
-## What carries over
+### What else can a trader or an investor use?
 
-**Day trading.** Nothing in his method works within a day. One habit does. His hedge had a stated reason and a known running cost, and he sold when the reward left no longer paid for the risk. A day trade can carry the same three on one line, written before the order: reason, cost, exit. Herbalife is also a warning about shares that many people are short. When few are left to buy, good news or a determined buyer can push the price up fast, whatever the business is worth.
+**Within a day** nothing in his method works. One habit does: write reason, cost and exit on one line before the order, as his hedge had them. And be careful with shares that many people are short. When few are left to buy, good news or a determined buyer can push the price up fast.
 
-**Swing trading.** Someone who holds five to ten strong shares is as concentrated as he is, with two advantages: a small position can be sold in a minute, and a stop can cap it. Three things follow.
+**Over days and weeks** a holder of five strong shares is as concentrated as he is, but can sell in a minute. Five equal names typically strayed 15 points a year from the index. A single one of 25% that halves costs 12.5 points alone. A purchase below the entry needs its own reason and its own stop.
 
-- **The largest position is the risk.** In the test above, five equal names typically strayed 15 points a year from the index. A single one of 25% that halves costs 12.5 points alone.
-- **Shares that the same people own fall together.** Ten names in one crowd are fewer than ten bets.
-- **An add below the entry needs its own reason and its own stop.** In Valeant everything done after the first purchase added about $675m to the loss.
+**Over years** ten to twenty names remove most of the risk of a disaster. Whoever holds few is betting on choosing better than chance, and can check it against a cheap index fund.
 
-**Investing.** Between ten and twenty names removes most of the risk of a disaster. More names did not cure trailing the index: from 2015 to 2026 about three in four random portfolios did, from one share to fifty. Whoever holds few shares is betting on choosing better than chance, and can check it after some years against a cheap index fund. And a fund bought below the value of its assets can be sold further below it.
-
-> [!test] Three questions for a trade log or a price history
+> [!more] Two more questions for a trade log
 > - Do the largest positions earn more per unit of risk than the smallest? If they do not, equal sizes would serve as well.
 > - Trades that were added to below the entry price: compare the real result with closing at the moment of the add. In Valeant the adds and options made the loss 19% larger.
-> - On the worst day of each month, how many open positions fell more than twice as much as the index? If it is usually most of them, the real number of bets is far below the number of names.
 
 > [!more] What an individual cannot copy, and seven questions answered from the record
 > **Out of reach:** capital that cannot be withdrawn; $3.6bn of bonds at 3.6% on average that no fall in prices can call back; board seats; two million followers; insurance on tens of billions of dollars of debt. The fund's bonds were 19.5% of its capital at the end of 2025. It uses no margin loans.

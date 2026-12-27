@@ -26,7 +26,7 @@ for (let i = i0 + 1; i <= i1; i++) v *= (+L[i][1] + L[i][2] / 12) / +L[i - 1][1]
 show("Lynch May 1977-May 1990 (29.2)", 29.2, (Math.pow(v, 1 / 13) - 1) * 100, 13, 1);
 // SoftBank: months of purchase ahead of the index on three days (counts from the note on Masayoshi Son)
 [[292, 320], [77, 322], [188, 323]].forEach((a) => console.log(a.join(" of "), f(100 * a[0] / a[1])));
-console.log("Vision Fund 1 per dollar: cash", f(14.8 / 27.7), "paper", f(20.8 / 27.7), " classes of 19:", [7, 7, 3, 2].map((n) => f(100 * n / 19)).join(" "));
+console.log("Vision Fund 1 per dollar: cash", f(14.8 / 27.7), "paper", f(20.8 / 27.7), " classes of 19:", [7, 6, 4, 2].map((n) => f(100 * n / 19)).join(" "));
 
 // Does the order survive? Griffin only from the end of 2007 (13.4%, 18 years), Ackman only from 2013 (13.7%, 13 years). [return, years, worst]
 const O = { Simons: [39, 31, -4], Druckenmiller: [30, 24, 0], Lynch: [29.2, 13, 1], Burry: [26, 8, -18], Tepper: [25, 26, -29], Buffett: [19.7, 61, -49], Griffin: [19.5, 34, -55], Ackman: [16.2, 22, -21], Wood: [12.5, 12, -67], Thiel: [10.9, 9, -25], "O'Leary": [10.8, 11, -9], Dalio: [7.9, 18, -13] };
