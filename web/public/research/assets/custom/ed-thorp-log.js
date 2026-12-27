@@ -4,7 +4,7 @@
 // Ceiling: none while the range includes zero, under 30 trades or under 10 losing ones; else the smallest of three: Kelly at the low end of the range, half of the Kelly
 // size shortened by t²/(1 + t²), and the size at which 1R, or the worst trade of the list if larger, costs 5% of the account. Checked in research/edition2/ed-thorp/log-check.js.
 TR.custom("ed-thorp-log", function (el, data, api) {
-  var MAXR = 0.05, P = { w: 40, b: 2.5, n: 100, k: 1, u: 1 }, list = null, bad = [], th = api.theme(), D = document, R;
+  var MAXR = 0.05, P = { w: (data && data.w) || 40, b: (data && data.b) || 2.5, n: 100, k: 1, u: 1 }, list = null, bad = [], th = api.theme(), D = document, R;
   el.classList.add("edt-mod");
   function dial(id, t, a, z, s) { return '<label class="islide" data-i="' + id + '"><span>' + t + '</span><output></output><input type="range" min="' + a + '" max="' + z + '" step="' + s + '"></label>'; }
   el.innerHTML = '<div class="edt-btn edt-tabs"><button type="button" class="ibtn" aria-pressed="true">Four numbers</button><button type="button" class="ibtn" aria-pressed="false">Paste a list of results in R</button></div><div class="edt-top"><div class="edt-n"><b></b><span>average result of a trade in the log</span></div><div class="edt-n edt-hot"><b></b><span>where the true average probably lies</span></div><div class="edt-n"><b></b><span>trades until a log like this stands clear of zero</span></div></div>' +

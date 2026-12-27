@@ -1,0 +1,8 @@
+// The $50,000 example: 45% winners at 2 to 1, 100 trades, by size. Exact end values and 40,000 simulated runs (falls). node fifty.js
+const G=(w,b,f)=>w*Math.log(1+b*f)+(1-w)*Math.log(1-f);
+for(const w of[.45,.40,.36])for(const f of[.01,.02,.0875,.175,.25,.35,.45])console.log(w,f,Math.round(50000*Math.exp(100*G(w,2,f))),(100*(Math.exp(G(w,2,f))-1)).toFixed(2));
+let a=.2,z=.6;for(let i=0;i<50;i++){let m=(a+z)/2;G(.45,2,m)>0?a=m:z=m}console.log('zero',a);
+for(const [w,b] of [[.45,2],[.4,2.5]])for(const n of[50,100,200,300,500]){const m=w*b-1+w,sd=Math.sqrt(w*b*b*1.81+(1-w)*1.16-m*m),q=n>150?1.97:1.984;const lo=m-q*sd/Math.sqrt(n);const t=m*Math.sqrt(n)/sd,k=w-(1-w)/b;console.log(w,n,m.toFixed(2),lo.toFixed(3),(2*m-lo).toFixed(3),'need',(1.97*sd/m)**2,'cap',Math.min(k*lo/m,k*t*t/(1+t*t)/2), 'fixed payoff lo',m-q*(1+b)*Math.sqrt(w*(1-w)/n))}
+// sims of 100 trades @45%,2:1: fall of half from peak, end below start; losing run
+let s=7;const r=()=>{s|=0;s=s+0x6D2B79F5|0;let t=Math.imul(s^s>>>15,1|s);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296};
+const F=[.01,.02,.0875,.175,.35,.45],N=40000;for(const tw of[.45,.40]){const h=F.map(()=>0),b=F.map(()=>0),b50=F.map(()=>0);let r6=0,r8=0;for(let i=0;i<N;i++){const e=F.map(()=>1),p=F.map(()=>1),d=F.map(()=>0);let run=0,mx=0;for(let j=0;j<100;j++){const w=r()<tw;run=w?0:run+1;mx=Math.max(mx,run);F.forEach((f,k)=>{e[k]*=w?1+2*f:1-f;p[k]=Math.max(p[k],e[k]);d[k]=Math.max(d[k],1-e[k]/p[k])})}if(mx>=6)r6++;if(mx>=8)r8++;F.forEach((f,k)=>{if(d[k]>=.5)h[k]++;if(e[k]<1)b[k]++;if(e[k]<=.5)b50[k]++})}console.log(tw,'dd50',h.map(x=>x/N),'below',b.map(x=>x/N),'half gone',b50.map(x=>x/N),'run6',r6/N,'run8',r8/N)}

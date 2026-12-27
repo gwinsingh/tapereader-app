@@ -1,0 +1,264 @@
+const fs=require("fs"),b=fs.readFileSync(__dirname+"/before-reader-first.md","utf8").replace(/\r\n/g,"\n"),out=__dirname+"/../../../posts/2026-11-29-ed-thorp.md";
+const used={},FG=b.match(/```figure[\s\S]*?```/g),FO=b.match(/^> \[!(?:more|evidence|test)\][^\n]*\n(?:>[^\n]*\n?)*/gm);
+const F=t=>{const x=FG.filter(y=>y.includes(t));if(x.length!==1)throw t+x.length;used[t]=1;return x[0].trim()},O=t=>{const x=FO.filter(y=>y.split("\n")[0].includes(t));if(x.length!==1)throw t+x.length;used[t]=1;return x[0].trim()};
+let log=F('"What does the log prove?"').replace('"height": 860,','"height": 860,\n "data": {"w": 45, "b": 2},').replace(/"alt": "[^"]*"/,'"alt": "A bell-shaped curve of where the true average result may lie. For 100 trades at a win rate of 45 percent and a payoff of 2, the average is +0.35R and the range runs from −0.04 to +0.74R, so no bet size is shown."').replace(/"table": .*\n/,'"table": {"head": ["Trades at 45% and 2 to 1", "Average", "Where the truth probably lies"], "rows": [["50", "+0.35R", "−0.20 to +0.90R"], ["100", "+0.35R", "−0.04 to +0.74R"], ["200", "+0.35R", "+0.08 to +0.62R"], ["500", "+0.35R", "+0.18 to +0.52R"]]},\n');
+const fifty='```figure\n'+`{
+ "kind": "custom", "module": "ed-thorp-fifty",
+ "title": "The log said 45 winners. The next 100 trades brought 40",
+ "sub": "One account of $50,000, the same trades at four sizes. Every win pays twice the loss. Each step up the scale is ten times more money.",
+ "height": 560,
+ "alt": "Four lines from $50,000 over 100 trades with 40 winners. Risking 1 percent a trade ends at $60,400, half Kelly at $130,200, Kelly at $79,400 and twice Kelly at about $490.",
+ "table": {"head": ["Risk on each trade", "After 100 trades, 45 winners", "After 100 trades, 40 winners"], "rows": [["1%", "$70,100", "$60,400"], ["8.75%, half Kelly", "$460,800", "$130,200"], ["17.5%, Kelly", "$931,000", "$79,400"], ["35%, twice Kelly", "$60,200", "$490"]]},
+ "note": "Arithmetic, before costs. The order of the wins is drawn at random: it changes the road and never the end. No gaps, no limits on what can be bought. Nobody trades the larger sizes for long.",
+ "source": "Calculated for this note from the formula of Kelly, 1956",
+ "sourceUrl": "https://www.princeton.edu/~wbialek/rome/refs/kelly_56.pdf"
+}
+`+'```';
+let card=O("His method on one card").replace("His method on one card","The method in seven fields, as a trader would file it");
+const T=`---
+title: "Ed Thorp: how much to bet when the edge is real"
+date: 2026-11-29
+updated: 2026-12-27
+edition: 2
+short: Ed Thorp
+tags: [research, profile, trader-styles, quant, options]
+summary: From blackjack to a hedged fund, Ed Thorp kept asking how large the bet should be. His answer, worked through on a $50,000 account, with a calculator for any trade log.
+hook: He beat blackjack, then ran a hedged fund with 3 losing months in 230, by his own count. What a trader can use is how he sized the bet.
+fit: Blackjack, warrants, stock baskets · days to years · hedged bets · every trader who keeps a log
+proof: His own papers, columns and interviews from 1971 to 2022, which agree with each other. No audit is public.
+${b.match(/^accent: [\s\S]*?(?=^---)/m)[0]}---
+
+> [!short]
+> - **How he makes money:** he looks for a bet whose odds can be calculated, removes the risks he is not paid for, and makes the bet many times. He is retired now.
+> - **What he achieved:** a way to beat blackjack, then 15.1% a year for the investors in his first fund over 19 years. The figures are his own.
+> - **What to copy:** he let the size of the bet follow the evidence, one step at a time.
+> - **What to handle with care:** the formula for the best size. It needs the true odds, and a log gives only an estimate. A hundred trades rarely tell an edge from luck.
+
+## He was offered $100,000 and took $10,000
+
+In 1961 two wealthy gamblers offered a young mathematician $100,000 to play blackjack in Nevada. Ed Thorp had worked out that the odds change as cards leave the deck, and that a player who counts them can be ahead of the house. He took $10,000, as a safety measure.
+
+He also refused to bet it properly at first. For eight hours he played $1 to $10 a hand, to see that everything ran as he expected, that nobody was cheating him, and to get used to handling the money. Then he went to $2 to $20, to $5 to $50, to $25 to $200. After 15 hours he played the full size, $50 to $500 a hand. In the next 20 hours he won $11,000. His forecast had been $10,000 ([Thorp, 2003](http://www.edwardothorp.com/wp-content/uploads/2016/11/thorpwilmottqfinrev2003.pdf)).
+
+It sounds like proof that counting works. A simulation of those 20 hours, made for this note, says that he could easily have come home a loser.
+
+${F('"The same 20 hours, played 10,000 times"')}
+
+Every one of these players has the edge and makes no mistake. Almost a quarter still lose, and one in ten loses half the money or more. So the $11,000 proved little. The evidence was in the calculation he had made at home. The small first bets made sure that a bad week could not end the experiment.
+
+[How the trip was simulated](#how-often-does-a-perfect-counter-lose)
+
+## The same question on Wall Street
+
+Thorp published the method in *Beat the Dealer* in 1962 and then went looking for a larger casino. He found it in warrants, which give the right to buy a company's share at a fixed price for some years. A warrant and its share are tied together. When one was too cheap for the other, he bought the cheap one and sold the dear one [short](def:short).
+
+In late 1970 his fund bought 15,000 warrants of the builder Kaufman and Broad near $17 and sold 11,200 of its shares short near $38. The share went to almost $60. The short sale lost heavily, the warrants gained more, and he reports a profit of about 20% on what the warrants had cost. [The trade at every price](#how-did-the-hedge-win-when-the-share-rose)
+
+From 1992 he did it with about 200 shares bought and 200 sold short, some 10,000 bets a year. One such bet gains almost nothing. Ten thousand of them add up.
+
+There are bets he leaves alone. Without an edge that can be named and measured he does not play. He turned down Long-Term Capital Management, the fund that collapsed in 1998, because its partners took too much risk for him.
+
+> [!card] How he handles a bet, on one card
+> | Moment | What he does |
+> |---|---|
+> | Before any bet | Names the edge and calculates it. No edge, no bet |
+> | The first real money | Bets small: does it run as expected, and does the sum feel normal? |
+> | It does | Goes up one step |
+> | Choosing the size | Never above the Kelly size. In markets, less |
+> | One share in a basket | At most 2.5% of the money, so a fall of 40% costs 1% |
+> | The whole market | Asks beforehand what a fall of 25% in a day would do |
+> | A record looks too smooth | Checks its trades against an outside source |
+> | The edge shrinks | Closes the strategy |
+>
+> From his papers and magazine columns, and interviews up to 2022. The order is ours.
+
+## How large, on a $50,000 account
+
+Take ordinary numbers. A trader's log shows 45% winners, and the average winner is twice the average loser. In 100 trades that is 45 wins of 2 and 55 losses of 1, so 35 more than was lost. The edge is 0.35 of the amount risked, per trade. At this payoff anything above one winner in three makes money, before costs.
+
+The size at which such an account grows fastest is called the [Kelly](def:kelly) size, after the engineer who published the formula in 1956. It is the win rate, minus the loss rate divided by the payoff: 0.45 − 0.55 ÷ 2, or 17.5% of the account. That is $8,750 at risk on one trade.
+
+It assumes that the 45% is the truth. A method that really wins 45% of the time brings 40 winners or fewer in almost one run of 100 out of five. Here is such a run.
+
+${fifty}
+
+At the Kelly size $50,000 becomes $79,400. At half of it, $130,200: the smaller bet earns more. At twice the size about $490 is left, from a method that still made money on every dollar risked.
+
+With all 45 winners the full size does win, with $931,000 against $460,800 for the half. Twice the size ends at $60,200, below the $70,100 of an account that risked 1% a trade. A bet that is too small costs some growth. A bet twice too large gives all of it back.
+
+Thorp's own case for half the size is that it keeps about three quarters of the growth, and the chance of ever being down to half the starting money falls from one in two to one in eight ([Thorp, 2006](https://gwern.net/doc/statistics/decision/2006-thorp.pdf)).
+
+**Half is still far too rough for most accounts.** In a simulation of this method, six in ten runs of 100 trades at the half size saw the account cut in two along the way. At 1% none did. For a share at $100 with a stop at $97, 1% means $500 at risk, or 166 shares. The full Kelly size would need 2,916 shares, worth almost six times the account.
+
+**For day traders costs decide it.** If spread and commission take a quarter of the amount risked on each trade, most of this edge is gone, and the Kelly size drops from 17.5% to about 5%. [More on size](#what-does-betting-too-much-cost)
+
+## Three habits worth taking
+
+**Let the log earn the size.** Before a method gets more money, its log has to be long enough to rule out luck. In the example the average is +0.35R, where [R](def:r) is the amount risked. After 100 trades the true figure could still be anywhere from −0.04R to +0.74R. That range includes nothing at all. After 200 trades it runs from +0.08R to +0.62R, and the log supports a risk of 4% at the very most. The first four settings below are any trader's own.
+
+${log}
+
+**Held up.** Of 100-trade logs drawn from 72,947 real breakouts, bought by a rule that earned nothing, almost half showed a profit. [What 100 trades can prove](#how-much-can-100-trades-prove)
+
+That was a test of a rule by itself. Nobody's judgement was tested. A long log is no guarantee either, because markets change while it is being written.
+
+**Price the bad morning before it comes.** About ten years before the crash of 1987 Thorp asked what a fall of 25% in one day would do to his fund. On 19 October the S&P 500 fell 20.5%, and by his account the fund broke even that day. A swing trader can ask the same. Five positions of $10,000, each with $500 at risk, look like $2,500 of danger. If all five open 10% lower, the loss is $5,000. The stops do nothing until the open.
+
+**With care: use the formula as a ceiling.** Kelly's size is right for one bet at a time with known odds. Traders have neither. Five positions in one sector can turn into a single bet, and Thorp warned that an edge estimated in markets is more likely to be too high than too low. An account that stays far below the ceiling can be wrong about its win rate and survive to find out.
+
+## Calm came from the size of the bet
+
+**The stake he could sleep with.** He later wrote that the lesson of Nevada served him ever after: bet only what is comfortable, and what leaves a really bad outcome bearable. In his memoir he says that staying at such a level let him play calmly and exactly ([a reader's extract](https://www.goodreads.com/notes/30194505-a-man-for-all-markets/145381-brian?page=1)). He moved up when the present sum had become ordinary.
+
+**Waiting to get back to even.** One of his early stocks was Electric Autolite, 100 shares at $40. It fell to $20. He decided to hold until it returned to his price, and after four years it did. In the memoir he calls this a mistake, although he got his $4,000 back. The price he had paid mattered to him and to nobody else. The better question was whether the money would do more elsewhere ([extract, pages 146 to 148](https://www.stafforini.com/quotes/?p=3590)).
+
+**Leaving when he could not check.** In 1991 a client asked him to look over its hedge funds. One reported gains of 1% to 2% every month. It was Bernard Madoff's. Thorp was refused a visit, so he compared about 160 option trades with the exchanges' own records. For half of them the exchange named showed no trade at all. He called it a fraud and told the client to get out. If he was wrong, he argued, it gave up a return of 20% for one of 16% elsewhere; if he was right, it was saved ([interview, 2022](https://tim.blog/2022/05/28/ed-thorp-transcript/)). The client left. The fraud became public in 2008.
+
+**Enough.** By 2002 the returns of his last fund had fallen from the 20% range to the low teens. He decided that it was no longer worth doing and that he might as well enjoy himself ([interview, 2011](https://a-us.storyblok.com/f/1016289/x/5119be2a29/edward-thorp-masters-series.pdf)). In his column he named the value of his time as perhaps the most important reason. In 2022 he added that he had enough wealth and would never spend it all.
+
+## The record is long, smooth and his own
+
+His first fund, later called Princeton Newport Partners, ran from November 1969 to the end of 1988. Its investors earned 15.1% a year, against 10.2% for the S&P 500: a dollar became $14.82, or $6.45 in the index. He counts three losing months in 230, each smaller than 1%. Nearly every figure goes back to Thorp himself. A hedged book of many small bets can be that smooth; a trader who bets on direction should not expect it. [How far to trust it](#how-good-is-the-record)
+
+The fund ended after a criminal case against others. Thorp was not charged. In 1989 a jury convicted six people, his partner James Regan among them; in 1991 an appeals court vacated every conviction of four of them, Regan included, while two stayed convicted of conspiracy, wire fraud and securities fraud over the price of one stock. [The exact status](#what-happened-to-his-partners-firm)
+
+> [!test] Try this with one setup and one evening
+> List the last 100 trades of one setup in R, losers and bad days included. Paste them into the calculator above, and set how many setups were tried before this one was kept. If the range includes zero, the size stays where it is until the next 50 trades are in.
+>
+> Day traders should enter results after costs. Swing traders should count positions opened on the same day in the same sector as one trade.
+
+**Read next.** [Stan Druckenmiller](/research/stan-druckenmiller) goes the other way and bets very large when he is convinced. [Jim Simons](/research/jim-simons) took the idea of many small bets furthest. The [quant primer](/research/quant-primer) shows how to test whether a method works at all.
+
+## Under the hood
+
+Tested here: his casino trip in a simulation, the arithmetic of bet size, and what logs of 100 trades can show, on 72,947 real breakouts. Not tested: his hedges and his funds, which rest on his own figures.
+
+### How often does a perfect counter lose?
+
+About one time in four in 20 hours, on the settings that best match his forecast. How fast the dealer worked in 1961 is not known; across the versions tried, 23% to 45% lost. Thorp's $11,000 is an ordinary result for a player with an edge. Of players with no edge who risked similar sums, about one in eight won as much or more.
+
+${F('"One guess: does more time fix it?"')}
+
+${O("How the trip was simulated")}
+
+${O("The shoe computer that beat roulette")}
+
+### Where did the edge at blackjack come from?
+
+Every card already played changes the odds of the next hand. In 1960 Thorp had a large computer work out by how much, and a three-page paper gave the answer: take the four fives out of a deck, and a small house edge becomes a player's edge of 3.3%.
+
+${F('"Take cards out and watch the edge move"')}
+
+Most of the time there is nothing to do. In the simulation the edge was above 2% in about one hand in five. The counter bets the minimum in most hands and puts real money down in the few that pay. A dealer who shuffles after every hand ends the counting. [Time magazine](https://time.com/archive/6873350/games-beating-the-dealer/) reported in January 1963 that casinos kept this as a last resort, because it slows the game and cuts their profit.
+
+### What does betting too much cost?
+
+Here is a second method, with 40% winners that pay 2.5 to 1 and a Kelly size of 16%. If the true win rate is 35%, that bet loses about 85% of the growth. At 30% it leads to ruin, although the method still makes money on average.
+
+${F('"The hill moves, the bet stays"')}
+
+At the blackjack table, where the odds could be calculated, Thorp bet the full Kelly size within each step.
+
+${O("Why 1% is far below Kelly")}
+
+> [!evidence] The $50,000 example: what was calculated
+> The end values are exact: $50,000 × (1 + 2f) to the power of the winners × (1 − f) to the power of the losers, where f is the share risked. A method that truly wins 45% of the time brings 40 or fewer winners in 18% of runs of 100. The falls come from 40,000 simulated runs of 100 trades with a true win rate of 45%.
+>
+> | Risk on each trade | Runs with a fall of half from a peak | Runs that end below the start |
+> |---|---|---|
+> | 1% | none | 1% |
+> | 8.75% | 59% | 4% |
+> | 17.5% | 99.7% | 13% |
+> | 35% | all | 46% |
+>
+> At a true win rate of 40% the account that risks 35% ends below the start in 82% of runs. Growth reaches zero at a risk of 35.6% for this method. The range in the calculator is wider than for wins and losses of fixed size, because real ones vary: with fixed sizes 100 trades would give +0.05R to +0.65R, just clear of zero.
+
+${O("The economists who thought Kelly was wrong")}
+
+### How much can 100 trades prove?
+
+Less than a trader hopes. The 72,947 breakouts, bought by a fixed rule with a fixed stop between December 2015 and December 2026, averaged 0.000R after costs. Dealt out in logs of 100, almost half of the logs showed a profit, and one in eleven averaged +0.2R or better.
+
+${F('"A method that earns nothing, seen through logs of 100 trades"')}
+
+The next 100 trades after a profitable log were profitable 49% of the time, the same as after any other log. A trader who computed the Kelly size from each profitable log, and bet it on the next 100 trades, ended below the start in 70% of cases. In 39% at least half of the account was gone.
+
+Choosing makes it worse. When the best of five logs was kept, 97% of the keepers were profitable. Take five methods that all truly win 40% of the time, and the best of them shows 45.7% on average over 100 trades.
+
+${O("What the smaller bet protects against, tested")}
+
+${O("How the 72,947 trades were chosen")}
+
+${O("Does the first half of the log predict the second?")}
+
+### How did the hedge win when the share rose?
+
+The warrants gained faster than the short shares lost. On the price lines Thorp had fitted, a fall would have paid as well. The one thing he needed was that the two prices kept their usual distance.
+
+${F('"A real hedge from 1970')}
+
+The [paper that describes it](https://gwern.net/doc/statistics/decision/1975-thorp.pdf) counts 200 such hedges completed: 190 winners, 6 break-evens and 4 losers. The losses ran from 1% to 15%. When a bet looked that safe, he bet big. Several times the fund put 30% of its money into one hedge, and once 150% into a single arbitrage.
+
+${O("Did he have the Black–Scholes formula first?")}
+
+${O("His third game")}
+
+> [!more] Why 10,000 small bets are enough
+> Each bet of the 1990s was expected to gain about two thirds of a percent before costs, and costs took nearly half of it. The number of bets makes such an edge visible. A coin that wins 52% of the time is behind after 100 throws in about one case in three. After 10,000 throws the figure is 3 in 100,000.
+
+### How good is the record?
+
+The first five years are the best documented, because Thorp printed them at the time. They include a market that fell by more than a third.
+
+${F('"The fund and the market in its first five full years"')}
+
+No audit is public. What speaks for the numbers: they agree with each other in papers and interviews from 1971 to 2022, the fund had outside investors, and prosecutors seized its records and brought no charge about the returns it had reported. Treasury bills made 8.1% a year over the life of the fund ([Wilmott](https://catalogimages.wiley.com/images/db/pdf/9781118519479.excerpt.pdf)).
+
+${F('October 1987: the index fell')}
+
+${O("The record in full, fees, and the second fund")}
+
+${O("His life in twelve dates")}
+
+### What happened to his partners' firm?
+
+${b.split("## Others at the firm were tried, and most of the convictions fell\n\n")[1].split("> [!evidence] The case in order")[0].trim()}
+
+${O("The case in order, with the exact legal status")}
+
+### What did the Madoff check find?
+
+For half of about 160 option trades, no trade at all had taken place on the exchange named. For many of the others, the client's two accounts showed more volume than the whole exchange had reported. He had a broker look into some of the rest, and none could be linked to Madoff's firm ([Novel Investor, quoting Thorp's 2009 account](https://novelinvestor.com/too-good-to-be-true/)). The sources opened here do not say whether he told a regulator.
+
+${F('"Two records, side by side"')}
+
+> [!more] The regulator had its own chance a year later
+> In 1992 examiners from the Securities and Exchange Commission wanted records from the central depository for US shares, and accepted copies from Madoff himself. Its inspector general concluded that a direct request would very probably have exposed the fraud in 1992 ([SEC inspector general, 2009](https://www.sec.gov/files/oig-509-exec-summary.pdf)). It became public in December 2008.
+
+### What else carries over, and what does not?
+
+For money outside a measured game his default is an index fund, held through falls. The warrants of the 1960s cannot be had again: such securities are now priced by model everywhere.
+
+> [!more] For day traders, swing traders and investors
+> **Day trading.** Thorp's staircase fits a new intraday setup well. Small size comes first, and it stays small until the results match a forecast written down beforehand. Without the forecast there is nothing to match. A log needs one setup per list, all trades included, and the number of setups that were tried and dropped.
+>
+> **Swing trading.** In his stock fund he expected about one "torpedo" a month, a share that collapses on a bad surprise. That is why no share was above 2.5% of the money invested ([his column, part I](https://c.mql5.com/forextsd/forum/70/statistical_arbitrage_-_part_i.pdf)).
+>
+> **Investing.** His one stock tip shows how hard holding is. In 1985 he let his former house cleaner buy two shares of [Berkshire Hathaway](/research/warren-buffett) for $2,500 each, on condition that she ask him before selling. They doubled. After the crash of October 1987 she sold near $2,600, without asking. In early 2003, when he wrote the story down, the share stood above $60,000 ([his column on Berkshire](https://c.mql5.com/forextsd/forum/102/berkshire_hathaway.pdf)).
+
+${O("What would one bad morning cost?")}
+
+${card}
+
+${O("What cannot be copied, and four common misreadings")}
+
+${O("Small habits, and where to read on")}
+
+### Where does all this come from?
+
+Mostly from Thorp's own papers, columns and interviews, and for the trial from court decisions. His memoir was read only in extracts that others have published.
+
+${O("What could not be verified").replace("> - The memoir, *Beat the Market* and Schwager's interview book were not opened.","> - The memoir, *Beat the Market* and Schwager's interview book were not opened. The two stories from the memoir come from extracts that readers have put online.\n> - The 2022 interview does not say which of his businesses the remark about enough wealth refers to.\n>")}
+`;
+fs.writeFileSync(out,T.replace(/\n>\n? The figures of 19/,"\n> - The figures of 19"));
+[...FG.map(x=>x.match(/"title": "([^"]*)/)[1]),...FO.map(x=>x.split("\n")[0])].forEach(t=>{if(!Object.keys(used).some(u=>t.includes(u.replace(/"/g,""))))console.log("UNUSED",t)});

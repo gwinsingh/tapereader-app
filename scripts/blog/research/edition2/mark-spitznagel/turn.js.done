@@ -1,0 +1,8 @@
+const fs=require("fs"),P=__dirname+"/../../../posts/2026-11-29-mark-spitznagel.md",O=fs.readFileSync(__dirname+"/before-reader-first.md","utf8").replace(/\r\n/g,"\n");
+const figs=O.match(/^```figure\n[\s\S]*?\n```/gm),F=t=>{const x=figs.filter(f=>f.includes('"title": "'+t)||f.includes('"title":"'+t));if(x.length!==1)throw t+x.length;return x[0]};
+const folds=O.match(/^> \[!(?:more|evidence)\][^\n]*\n(?:>[^\n]*\n?)*/gm),D=t=>{const x=folds.filter(f=>f.split("\n")[0].includes(t));if(x.length!==1)throw t+x.length;return x[0].trim()};
+let T=fs.readFileSync(__dirname+"/turned.md","utf8").replace(/\r\n/g,"\n").replace(/^@F (.*)$/gm,(m,t)=>F(t)).replace(/^@D (.*)$/gm,(m,t)=>D(t));
+const swap=(a,b)=>{if(T.split(a).length!==2)throw "swap "+a;T=T.replace(a,()=>b)};
+swap('He warned what it would feel like: "looking like a jerk, feeling like a jerk" (','(');
+swap('**New in this edition, primary.**','**Added on 27 December 2026 for the first half of the page.** Interviews with [Fortune, August 2023](https://fortune.com/2023/08/05/black-swan-hedge-fund-mark-spitznagel-interview-taleb-credit-bubble) and [April 2024](https://fortune.com/2024/04/06/mark-spitznagel-hedge-fund-permabear-cassandras-make-terrible-investors/), and with William Cohan at [SALT New York, October 2021](https://archive2.salt.org/talks/library/saltny-42).\n>\n> **New in the second edition, primary.**');
+fs.writeFileSync(P,T);

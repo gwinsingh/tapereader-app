@@ -1,0 +1,4 @@
+.edf-pic { height: 300px; margin-top: 12px; } .edf-key { margin-top: 8px; border-top: 1px solid var(--line); }
+.edf-key div { display: grid; grid-template-columns: 14px 1fr auto 118px; align-items: center; gap: 10px; padding: 8px 0; border-bottom: 1px solid var(--line); font: 400 15px/1.35 var(--sans); color: var(--ink); font-variant-numeric: tabular-nums; }
+.edf-key i { width: 14px; height: 4px; border-radius: 2px; } .edf-key b { font-weight: 700; } .edf-key em { font-style: normal; text-align: right; color: var(--ink2); }
+@media (max-width: 760px) { .edf-pic { height: 270px; } .edf-key div { grid-template-columns: 14px 1fr auto 106px; gap: 8px; font-size: 14px; } }
