@@ -1,0 +1,3 @@
+// node anchors.js : links between notes that point to a heading that is not there
+const fs=require("fs"),d=require("path").join(__dirname,"../../../posts"),h={},P={};fs.readdirSync(d).filter(f=>/\.md$/.test(f)).forEach(f=>{const s=f.replace(/^\d{4}-\d\d-\d\d-|\.md$/g,""),t=fs.readFileSync(d+"/"+f,"utf8").replace(/\r/g,"");P[s]=t;h[s]={};(t.match(/^#{2,4} .*$/gm)||[]).forEach(x=>{h[s][x.replace(/^#+ /,"").replace(/\[([^\]]*)\]\([^)]*\)/g,"$1").toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"")]=1;});});
+let n=0,b=0;for(const s in P)for(const m of P[s].matchAll(/\/research\/([a-z0-9-]+)#([a-z0-9-]+)/g)){n++;if(h[m[1]]&&!h[m[1]][m[2]]){b++;console.log(s+" → "+m[1]+"#"+m[2]);}}console.log(n+" links to headings, "+b+" do not land");
