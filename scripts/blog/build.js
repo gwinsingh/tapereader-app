@@ -59,7 +59,7 @@ const shelf = site.collections.filter((c) => c.posts.length);
 // ---------------------------------------------------------------- Markdown
 const slugify = (s) => s.toLowerCase().replace(/<[^>]+>/g, "").replace(/&[a-z]+;/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 let ctx = null;
-const CALLOUT = { take: "What to take from it", warn: "Limits", define: "In plain words", test: "A test worth running", note: "Note", memo: "In memory", short: "The one-minute version" };
+const CALLOUT = { take: "What to take from it", warn: "Limits", define: "In plain words", test: "A test worth running", note: "Note", memo: "In memory", short: "The one-minute version", card: "The rules on one card" };
 // folds: closed until the reader opens them. "> [!more] Title" for detail, "> [!evidence] Title" for proof and method
 const FOLD = { more: "More on this", evidence: "The evidence" };
 const glossary = JSON.parse(fs.readFileSync(path.join(ROOT, "glossary.json"), "utf8"));
@@ -238,23 +238,30 @@ function seriesStats(s) {
   return { order, done, total: order.length, members: members.length, membersDone: members.filter((m) => bySlug[m.post]).length };
 }
 
-// One card of the shelf: what the collection is, how much of it exists, and its three newest notes.
+// What each name of a series is known for, in a few words ("line" in the series file)
+const lineOf = {};
+Object.keys(site.series).forEach((id) => site.series[id].groups.forEach((g) => g.members.forEach((m) => { if (m.line) lineOf[m.post] = m.line; })));
+const lastTouched = (c) => fmtDate(c.posts.map((p) => p.updated || p.date).sort().pop());
+// the three notes a card shows: the chosen ones ("picks" of the collection in site.json), or the newest
+const picks = (c) => (c.picks || []).map((s) => bySlug[s]).filter(Boolean).concat(c.posts.filter((p) => (c.picks || []).indexOf(p.slug) < 0)).slice(0, 3);
+
+// One card of the shelf: what the collection is, how much of it exists, and three of its notes.
 function shelfCard(c) {
   const s = c.series && site.series[c.series];
   let prog = "";
   if (s && !SHOW_PLANNED) {
-        prog = `<p class="cmeta">${plural(c.posts.length, "note")} · updated ${c.posts[0].dateText}</p>`;
+        prog = `<p class="cmeta">${plural(c.posts.length, "note")} · updated ${lastTouched(c)}</p>`;
   } else if (s) {
     const st = seriesStats(s);
     prog = `<div class="prog" role="img" aria-label="${st.done.length} of ${st.total} parts published"><i style="width:${Math.max(2, (st.done.length / st.total) * 100).toFixed(1)}%"></i></div>
-  <p class="cmeta">${st.done.length} of ${st.total} parts published · ${st.membersDone} of ${st.members} profiles · updated ${c.posts[0].dateText}</p>`;
-  } else prog = `<p class="cmeta">${plural(c.posts.length, "note")} · updated ${c.posts[0].dateText}</p>`;
+  <p class="cmeta">${st.done.length} of ${st.total} parts published · ${st.membersDone} of ${st.members} profiles · updated ${lastTouched(c)}</p>`;
+  } else prog = `<p class="cmeta">${plural(c.posts.length, "note")} · updated ${lastTouched(c)}</p>`;
   return `<article class="ccard">
   <p class="kicker">${s ? "Series" : "Collection"}</p>
   <h3><a href="${colUrl(c)}">${esc(c.title)}</a></h3>
   <p class="csum">${esc(c.summary)}</p>
   ${prog}
-  <ul class="clist">${c.posts.slice(0, 3).map((p) => `<li><a href="${url(p.slug)}">${esc(shortTitle(p))}</a><time datetime="${p.date}">${p.dateText.replace(/ \d{4}$/, "")}</time></li>`).join("")}</ul>
+  <ul class="clist">${picks(c).map((p) => `<li><a href="${url(p.slug)}">${esc(shortTitle(p))}</a>${lineOf[p.slug] ? `<span>${esc(lineOf[p.slug])}</span>` : `<time datetime="${p.date}">${p.dateText.replace(/ \d{4}$/, "")}</time>`}</li>`).join("")}</ul>
   <a class="call" href="${colUrl(c)}">${c.posts.length > 3 ? "See all " + c.posts.length : "Open the collection"}<span>→</span></a>
 </article>`;
 }
@@ -367,7 +374,7 @@ ${site.status ? `<p class="status"><b>Note</b>${esc(site.status)}</p>` : ""}
 shelf.filter((c) => !c.series).forEach((c) => {
   out[`collections/${c.id}.html`] = page({
     title: c.title, path: url("collections/" + c.id), nav: "home", description: c.summary,
-    body: `<div class="wrap"><section class="hero small"><p class="kicker"><a href="${url("")}">Collections</a></p><h1>${esc(c.title)}</h1><p class="lede">${esc(c.summary)}</p><p class="progtext">${plural(c.posts.length, "note")} · updated ${c.posts[0].dateText}</p></section><section class="list">${c.posts.map((p) => postRow(p, true)).join("")}</section></div>`,
+    body: `<div class="wrap"><section class="hero small"><p class="kicker"><a href="${url("")}">Collections</a></p><h1>${esc(c.title)}</h1><p class="lede">${esc(c.summary)}</p><p class="progtext">${plural(c.posts.length, "note")} · updated ${lastTouched(c)}</p></section><section class="list">${c.posts.map((p) => postRow(p, true)).join("")}</section></div>`,
   });
 });
 
@@ -380,7 +387,7 @@ Object.keys(site.series).forEach((id) => {
     if (!SHOW_PLANNED && !shown.length) return "";
     const members = shown.map((m) => {
       const p = bySlug[m.post];
-      return `<li class="${p ? "done" : "todo"}">${p ? `<a href="${url(p.slug)}">${esc(m.name)}</a>` : `<span>${esc(m.name)}</span>`}<small>${p ? p.dateText : m.depth === "full" ? "planned · full profile" : "planned · short profile"}</small></li>`;
+      return `<li class="${p ? "done" : "todo"}">${p ? `<a href="${url(p.slug)}">${esc(m.name)}</a>` : `<span>${esc(m.name)}</span>`}${p ? (m.line ? `<em>${esc(m.line)}</em>` : "") : `<small>${m.depth === "full" ? "planned · full profile" : "planned · short profile"}</small>`}</li>`;
     }).join("");
     return `<section class="group" id="${g.id}">
   <h3>${esc(g.title)}</h3>
@@ -400,6 +407,7 @@ Object.keys(site.series).forEach((id) => {
 </section>
 <h2 class="sect">The map: ${SHOW_PLANNED ? st.members : st.membersDone} names by style</h2>
 <div class="groups">${groups}</div>
+${s.also ? `<p class="also">${esc(s.also.text)} ${s.also.posts.filter((x) => bySlug[x]).map((x) => `<a href="${url(x)}">${esc(shortTitle(bySlug[x]))}</a>${lineOf[x] ? ` (${esc(lineOf[x])})` : ""}`).join(", ")}.</p>` : ""}
 <h2 class="sect">${SHOW_PLANNED ? "Published so far, in reading order" : "Every part, in reading order"}</h2>
 <section class="list">${published.map((p) => postRow(p, true)).join("")}</section>
 </div>`;
@@ -437,7 +445,8 @@ posts.forEach((p) => {
   ${kicker ? `<p class="kicker">${kicker}</p>` : ""}
   <h1>${esc(p.title)}</h1>
   <p class="hook">${esc(p.hook)}</p>
-  <p class="cmeta2"><span>${p.minutes} min read</span><span>Expanded ${p.updatedText}</span></p>
+  ${p.fit ? `<p class="fit">${String(p.fit).split(/\s*·\s*/).map((x) => `<span>${esc(x)}</span>`).join("")}</p>` : ""}
+  <p class="cmeta2"><span>${p.minutes} min read${p.hood ? ", then the tests" : ""}</span><span>Updated ${p.updatedText}</span></p>
 </div></div></header>
 `;
   const body = `${cover}<div class="wrap post${toc ? " has-toc" : ""}">

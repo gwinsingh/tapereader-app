@@ -75,10 +75,12 @@
   "collections": [
     {
       "id": "investor-styles",
+      "picks": ["warren-buffett", "stan-druckenmiller", "michael-burry"],
       "series": "investor-styles"
     },
     {
       "id": "trader-styles",
+      "picks": ["paul-tudor-jones", "mark-minervini", "steve-cohen"],
       "series": "trader-styles"
     },
     {

@@ -1,0 +1,15 @@
+const fs=require('fs');const R=JSON.parse(fs.readFileSync(__dirname+'/rule-on-his-entries.json'));
+const Q=JSON.parse(fs.readFileSync('C:/TradingMedia/TimeMachine/bars/daily/QQQ.json')).bars,qi=Object.fromEntries(Q.map((b,i)=>[b[0],i]));
+const med=a=>{a=[...a].sort((x,y)=>x-y);return a[a.length>>1]},avg=a=>a.reduce((x,y)=>x+y,0)/a.length,pc=x=>(100*x).toFixed(2);
+// size: 0.5% of the account at risk, position at most 20% of the account (his published ranges: 0.25-1%, mostly 10-20%)
+const size=o=>Math.min(0.005/o.sd,0.20);
+let s=7;const rnd=()=>{s=(s*1664525+1013904223)>>>0;return s/4294967296};
+const boot=(X,f)=>{const g={};X.forEach(o=>(g[o.d.slice(0,7)]=g[o.d.slice(0,7)]||[]).push(f(o)));const G=Object.values(g),v=[];for(let b=0;b<4000;b++){let t=0,n=0;for(let i=0;i<G.length;i++){const z=G[Math.floor(rnd()*G.length)];t+=z.reduce((a,b)=>a+b,0);n+=z.length}v.push(t/n)}v.sort((a,b)=>a-b);return[v[100],v[3899]]};
+console.log('n',R.length,'median stop distance %',pc(med(R.map(o=>o.sd))),'median size %',pc(med(R.map(size))));
+for(const k of ['ma10','ma20','ma10third','ma20third'])for(const y of ['','2019','2020','2021','2022']){const X=R.filter(o=>o.d.startsWith(y));if(X.length<30)continue;const c=X.map(o=>size(o)*o[k].ret).sort((a,b)=>b-a);const tot=c.reduce((a,b)=>a+b,0);const pos=c.filter(x=>x>0);const n10=Math.round(c.length/10);
+const q=X.map(o=>{const i=qi[o.d],j=qi[o[k].end];return size(o)*(Q[j][4]/Q[i][1]-1)});
+console.log(k,y||'all','n',X.length,'win%',(100*pos.length/c.length).toFixed(1),'stopped day0 %',(100*X.filter(o=>o[k].why=='stop'&&o[k].days==0).length/X.length).toFixed(1),'avg ret%',pc(avg(X.map(o=>o[k].ret))),'avg acct %',(100*avg(c)).toFixed(3),y?'':'CI '+boot(X,o=>size(o)*o[k].ret).map(x=>(100*x).toFixed(3)),'QQQ same windows',(100*avg(q)).toFixed(3),'sum %',(100*tot).toFixed(1),'top10% give',(100*c.slice(0,n10).reduce((a,b)=>a+b,0)).toFixed(1),'rest',(100*c.slice(n10).reduce((a,b)=>a+b,0)).toFixed(1),'median hold',med(X.map(o=>o[k].days)),'avgR',avg(X.map(o=>o[k].ret/o.sd)).toFixed(2))}
+// his last exit against the rule
+for(const [nm,ff] of [['all seen',o=>o.his],['held over at least one night',o=>o.his&&o.his.date>o.d],['same, exit said aloud',o=>o.his&&o.his.date>o.d&&/speech/.test(o.his.src)]]){const X=R.filter(ff);for(const k of ['ma10','ma20']){const d=X.map(o=>o[k].ret-o.his.ret);console.log(nm,k,'n',X.length,'his avg%',pc(avg(X.map(o=>o.his.ret))),'rule avg%',pc(avg(X.map(o=>o[k].ret))),'rule better in %',(100*d.filter(x=>x>0).length/d.length).toFixed(0),'median diff',pc(med(d)),'CI mean diff',boot(X,o=>o[k].ret-o.his.ret).map(pc))}}
+const X=R.filter(o=>o.his&&o.his.date>o.d);console.log('biggest left on the table (ma20)',X.sort((a,b)=>(b.ma20.ret-b.his.ret)-(a.ma20.ret-a.his.ret)).slice(0,14).map(o=>[o.s,o.d,'his',o.his.date,pc(o.his.ret),'rule',o.ma20.end,pc(o.ma20.ret)].join(' ')).join('\n'));
+console.log('best rule trades',R.sort((a,b)=>size(b)*b.ma20.ret-size(a)*a.ma20.ret).slice(0,14).map(o=>[o.s,o.d,'sd',pc(o.sd),'ret',pc(o.ma20.ret),o.ma20.end,o.status].join(' ')).join('\n'));

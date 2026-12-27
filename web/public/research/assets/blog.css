@@ -145,7 +145,7 @@ h2.sect { margin-top: 44px; }
 .primer { font-size: 13px; padding: 7px 10px; border-radius: 6px; background: var(--wash); margin-bottom: 6px; }
 .primer.todo { background: none; border: 1px dashed var(--line); color: var(--muted); }
 .group ul { list-style: none; margin: 0; padding: 0; }
-.group li { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; padding: 7px 0; border-top: 1px solid var(--line); font-size: 14.5px; }
+.group li { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 1px 10px; padding: 7px 0; border-top: 1px solid var(--line); font-size: 14.5px; }
 .group li:first-child { border-top: 0; }
 .group li.todo span { color: var(--ink2); }
 .group li small { font: 11.5px var(--mono); color: var(--muted); white-space: nowrap; }
@@ -700,3 +700,22 @@ label.find { max-width: 560px; margin: 0 0 16px; }
 }
 @media print { .fold > div { display: block; } .cover .scene { display: none; } }
 @media (prefers-reduced-motion: reduce) { .fold summary::after, .e2 .toc li a::before { transition: none; } }
+
+/* reader-first notes (December 2026): the line under the title, the rule card, a few words per name */
+.cover .fit { display: flex; flex-wrap: wrap; gap: 6px 0; margin: 20px 0 0; font: 550 14px/1.4 var(--sans); color: var(--ink); }
+.cover .fit span:not(:last-child)::after { content: "·"; margin: 0 8px; color: var(--note, var(--accent)); font-weight: 700; }
+.cover .fit + .cmeta2 { margin-top: 12px; }
+@media (min-width: 761px) and (max-width: 1300px) { .cover .ctext { max-width: min(560px, calc(50vw - 84px)); } }
+.callout.card { border: 1px solid var(--line); border-top: 4px solid var(--note, var(--accent)); border-radius: 10px; background: var(--surface); padding: 18px 20px 14px; }
+.callout.card .ct { font: 700 19px/1.25 var(--sans); letter-spacing: -0.014em; text-transform: none; margin-bottom: 8px; }
+.callout.card .ct::before { content: none; }
+.callout.card .scroll { overflow: visible; margin: 0 0 10px; }
+.callout.card table.t { width: 100%; min-width: 0; font-size: 15.5px; line-height: 1.45; border: 0; }
+.callout.card table.t thead { display: none; }
+.callout.card table.t td { white-space: normal; vertical-align: top; text-align: left; padding: 9px 0; border-top: 1px solid var(--line); border-bottom: 0; background: none; font-family: var(--sans); }
+.callout.card table.t td:first-child { width: 33%; padding-right: 16px; font-weight: 650; color: var(--ink); }
+.callout.card > p { font-size: 13.5px; color: var(--ink2); }
+@media (max-width: 760px) { .callout.card { padding: 16px 16px 10px; margin-left: -8px; margin-right: -8px; } .callout.card table.t td:first-child { width: 36%; } }
+.group li em { flex: 1 0 100%; font: 400 13.5px/1.4 var(--sans); color: var(--ink2); }
+.clist li span { font: 400 13px/1.35 var(--sans); color: var(--ink2); text-align: right; }
+.also { max-width: 720px; margin: 18px 0 4px; font-size: 15px; line-height: 1.55; color: var(--ink2); }

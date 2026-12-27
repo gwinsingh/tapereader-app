@@ -43,11 +43,15 @@ if [ -f "$SRC/scripts/blog/research/edition2/in-progress.txt" ]; then
     slug="$(echo "$slug" | tr -d '\r ')"; [ -n "$slug" ] || continue
     for f in "$WT"/scripts/blog/posts/*-"$slug".md; do [ -e "$f" ] && git -C "$WT" checkout -q HEAD -- "scripts/blog/posts/$(basename "$f")"; done
     rm -rf "$WT"/scripts/blog/interactive/"$slug"-* "$WT/scripts/blog/research/edition2/$slug"
+    # its interactive figures and scripts go back to the published version too
+    git -C "$WT" checkout -q HEAD -- "scripts/blog/research/edition2/$slug" 2>/dev/null || true
+    git -C "$WT" ls-files -z "scripts/blog/interactive/$slug-*" | xargs -0 -r git -C "$WT" checkout -q HEAD --
     echo "kept as published: $slug"
   done < "$SRC/scripts/blog/research/edition2/in-progress.txt"
 fi
 rm -f "$WT"/scripts/blog/research/edition2/in-progress.txt "$WT"/scripts/blog/research/edition2/*.sh "$WT"/scripts/blog/interactive/demo-*
 # downloaded data (prices, tables, pages of other sites) stays on this laptop: the scripts beside it fetch it again, and the build does not read it
+rm -f "$WT"/scripts/blog/research/edition2/reader-first/*.bak
 find "$WT/scripts/blog/research/edition2" -type f \( -size +200k -o -name '*.json' -o -name '*.csv' -o -name '*.tsv' -o -name '*.txt' -o -name '*.html' -o -name '*.htm' -o -name '*.pdf' -o -name '*.xls*' \) -delete
 # the home page: six views of one front door (scripts/home)
 rm -rf "$WT/scripts/home"; mkdir -p "$WT/scripts/home"

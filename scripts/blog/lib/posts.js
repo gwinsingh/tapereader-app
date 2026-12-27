@@ -74,10 +74,11 @@ function loadPosts(opts) {
     ["title", "summary"].forEach((k) => { if (!meta[k]) throw new Error(`${f}: front matter needs "${k}"`); });
     const date = meta.date || nm[1];
     // reading time counts what is open on the page: folds (> [!more], > [!evidence]) are left out
-    const words = body.replace(/^> \[!(?:more|evidence)\][^\n]*\n(?:>[^\n]*\n?)*/gm, " ").replace(/```figure[\s\S]*?```/g, " ").replace(/<[^>]+>/g, " ").split(/\s+/).filter(Boolean).length;
+    // and so is the part "Under the hood" (tests and sources), when a note has one
+    const words = body.replace(/^## Under the hood[ \t]*$[\s\S]*/m, " ").replace(/^> \[!(?:more|evidence)\][^\n]*\n(?:>[^\n]*\n?)*/gm, " ").replace(/```figure[\s\S]*?```/g, " ").replace(/<[^>]+>/g, " ").split(/\s+/).filter(Boolean).length;
     return Object.assign({}, meta, {
       file: f, slug: meta.slug || nm[2], date, dateText: fmtDate(date), updatedText: meta.updated ? fmtDate(meta.updated) : "",
-      tags: [].concat(meta.tags || []), body, words, minutes: Math.max(1, Math.round(words / 220)),
+      tags: [].concat(meta.tags || []), body, words, hood: /^## Under the hood[ \t]*$/m.test(body), minutes: Math.max(1, Math.round(words / 220)),
     });
   }).filter((p) => p && (opts.drafts || !p.draft || p.slug === opts.only));
   posts.sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : (a.order || 0) - (b.order || 0) || a.slug.localeCompare(b.slug)));
