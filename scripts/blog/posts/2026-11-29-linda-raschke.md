@@ -1,13 +1,15 @@
 ---
-title: "Linda Raschke: her Holy Grail stopped paying soon after she printed it"
+title: "Linda Raschke: small losses, quick exits, an evening plan"
 date: 2026-11-29
-updated: 2026-12-26
+updated: 2026-12-27
 edition: 2
 short: Linda Raschke
 tags: [research, profile, trader-styles, technical, momentum]
 series: trader-styles
-summary: Linda Raschke gave her short-term chart patterns away in a book in 1995 and kept trading. Run as exact rules over 64 years of prices, the best-known one gained on paper for three decades, until about that year, and has not paid since. This note tests the patterns, her own odds, the small stop and the time stop, and shows the evening routine around them.
-hook: On paper, her best-known pattern gained for three decades, until about the year she printed it. It has not paid since. She kept trading.
+summary: Trades single swings in index futures, with the stop and a time limit set early. Her rules on one card, a trade in dollars, and what held up in tests.
+hook: For years she copied 25 closing prices by hand every evening. When she skipped it, she wrote in 2004, she traded worse the next day.
+fit: Index futures · minutes to days · short swings and failed moves · day and swing traders
+proof: Her own word for the trading results. One client return, 116% in three and a half years to October 1996, was printed by a magazine that named no source.
 accent: "#7a2e5d"
 accentDark: "#dc93bd"
 cover: linda-raschke-cover
@@ -16,46 +18,54 @@ vault: Studies/35 Trader Styles/20 Profiles/Linda Raschke
 ---
 
 > [!short]
-> - Raschke printed her chart patterns, with entry and stop, in a book in 1995. She has traded for a living since 1981.
-> - Run as exact rules at today's low costs, the pattern called the Holy Grail gained in **19 of 22 Dow shares before 1996 and in 5 of 22 since**. This tests the printed rule. Her own trading adds judgment, and no test can show that.
-> - Two of her own market counts hold up on 33 years of S&P 500 data. A third is also correct and useless, because it is true of any day.
-> - On one S&P 500 fund, a tighter stop lowered the win rate of 916 first-hour breakouts from 49% to 9%. **The average trade stayed close to zero throughout.** Single stocks were not tested.
-> - Only one return from the client money she managed could be found: a gain of 116% in three and a half years to October 1996, reported by a magazine and not audited.
-> - What carries over is the way she works: a plan written the evening before, a trade that must prove itself within about one swing of the chart, and at least 200 cases before a pattern is believed.
+> - **How she makes money:** she trades one swing of the chart at a time. She buys the first pause in a strong move, or a breakdown that fails, and is often out within minutes or days.
+> - **What she achieved:** a living from trading since 1981, by her own account. The one client return in print is a gain of 116% in three and a half years to 1996, and no source is named.
+> - **What to copy:** the plan written the evening before, and a time limit on every trade. A trade that goes nowhere is closed.
+> - **What to handle with care:** her best-known pattern, the Holy Grail. As a bare rule it has not paid since the 1990s.
 
-## In 1995 she printed her patterns and kept on trading
+## Twenty-five closing prices, copied by hand
 
-In October 1996 Linda Bradford Raschke closed a futures programme. It had gained 116% in three and a half years, a magazine reported, without naming a source ([Financial Trader, September 1997](https://lindaraschke.net/wp-content/uploads/2026/01/ftrader.pdf)). One year before, she had done something traders are usually warned against. With Laurence Connors she published *Street Smarts*, a book of short-term patterns with the entry and the stop of each.
+For years Linda Raschke ended her day by copying numbers. She wrote down the closing prices of 25 markets and a few notes on momentum. She hardly ever looked at them again. If she skipped the page, she wrote in 2004, she did not trade as well the next day ([SFO](https://lindaraschke.net/wp-content/uploads/2026/01/SFO_July04.pdf)).
 
-The names were half the fun. Turtle Soup eats the Turtles, a famous group of trend followers. The Holy Grail speaks for itself ([contents, archived 2003](https://web.archive.org/web/20030603162037/http://www.lbrgroup.com/index.asp?page=Streetsmart)).
+On 3 November 2003 a reporter sat in her office. The euro had fallen for two days, and she had made money on the way down. This morning she bought instead, to see whether there was a bounce in it. The euro was moving sideways on the larger charts, so she did not ask for much. She would offer the position for sale a little above the market. If nobody took it within two or three minutes, she would sell at whatever price was there. She got out, and the euro went back to falling ([Active Trader, 2004](https://lindaraschke.net/wp-content/uploads/2026/01/raschke0204.pdf)). What the trade made is not stated.
 
-She had come to rules the hard way. In 1982, a year after starting as an options trader on a San Francisco exchange floor, she sold options on Cities Service, an oil company that others wanted to buy. A bid arrived overnight. She lost $80,000 by one telling and $86,000 by another, owed the money to her clearing firm, and was not yet 24 ([The New Market Wizards](https://archive.org/details/newmarketwizards0000schw); [Trading Sardines](https://lindaraschke.net/wp-content/uploads/2026/01/Trading-Sardine-Sample.pdf)).
+Raschke began in 1981 as an options trader on an exchange floor and is one of Jack Schwager's *New Market Wizards* (1992). In 1995 she and Laurence Connors printed their chart patterns in *Street Smarts*. Two are still known by the names used there: the Holy Grail and Turtle Soup.
 
-In her later method each trade has a small loss, fixed in advance. In S&P 500 futures it was 3 to 5 index points, and by her account the average trade lasted about ten minutes ([Active Trader, 2000](https://lindaraschke.net/wp-content/uploads/2026/01/rituals.pdf)).
+## She trades one swing at a time
 
-So here is a test that few famous traders allow. The rules are in print, the prices are on file, and thirty years have passed.
+A price moves in steps. One step, from turn to turn, is a swing. On a 10-minute chart it lasts roughly half an hour, on a daily chart two or three days. Raschke tries to catch one, and waits for one of three things.
 
-> [!more] Her life in twelve dates
-> - **1980:** a degree in economics and music composition from Occidental College.
-> - **1981:** options market maker (a trader who quotes both a buying and a selling price) at the Pacific Coast exchange, with $25,000 from a backer who took half the profits. She made about $25,000 in three months.
-> - **June 1982:** the loss in Cities Service. Gulf Oil signed an agreement to buy it at $63 a share on 17 June, against a hostile bid from Mesa ([Gettler v. Cities Service](https://www.leagle.com/decision/19871254739p2d51511253)). Which of the bids hit her is not stated.
-> - **1986:** a riding accident ends the floor years. She trades from an office, later from home.
-> - **October 1987:** by her account she stops trading a month before the crash, then buys ten S&P futures contracts on the afternoon of the crash and is about $100,000 behind at the close. They open higher and she sells part. The result is not stated.
-> - **1992:** registers as a commodity trading advisor; Schwager's book appears.
-> - **1995:** *Street Smarts*.
-> - **October 1996:** closes the advisory programme. A year later the magazine announces a new offshore fund, Watermark.
-> - **2002:** starts a new fund.
-> - **2015:** gives up managing client money and trades her own account.
-> - **2019:** *Trading Sardines*, a memoir.
-> - **2024:** lifetime award of the International Federation of Technical Analysts.
+**The first pause in a strong move.** The price has run and slips back for the first time. She does not buy the fall. The order waits just above, so the price must turn up first.
+
+**A move that fails.** The price drops under an old low, sellers rush in, and it climbs back. She buys as it returns, with the exit just under the new low.
+
+**The end of a quiet spell.** After an unusually narrow day she places an order on each side of the early range, and lets the market choose.
+
+Each has a mirror image for selling short. The tests ran the printed rules without her judgement.
+
+**Did not hold up as a bare rule.** The first pause, her Holy Grail, gained on paper in large US shares before 1996 and has not paid since; short sales did most of the damage ([the count](#did-the-holy-grail-stop-paying)). [Failed lows](#can-a-failed-low-be-tested) and [quiet days](#do-her-market-counts-hold) showed no clear edge on one index fund, in small samples.
+
+The first 15 to 30 minutes show her what kind of day it is. If the price runs with volume and most shares behind it, she tries to stay until the close. If it swings back and forth, a point or two is enough.
+
+There are two ways out of a bad trade. One is the [stop](def:stop), fixed before the order goes in. The other is the clock: "Prove it or lose it!" says her course manual. She does not add to a loser or carry one overnight, and she will not trade against a strong trend.
+
+> [!card] Her rules on one card
+> | Moment | What she does |
+> |---|---|
+> | The evening before | Picks three to five ideas; for each, buyer or seller |
+> | The first half hour | Trend day: hold to the close. Range day: small gains |
+> | The entry | Lets the price turn her way first |
+> | It goes wrong | Out at a stop set beforehand |
+> | Nothing happens | Out after about one average swing of the chart |
+> | It goes right | Sells half at the old high or low; a quick trade goes in one piece |
+> | The close | Keeps a winner overnight, never a loser |
+> | After a run | Of losses: smaller size. Of gains: fewer trades, never larger |
 >
-> Most dates rest on [her own biography](https://lindaraschke.net/bio-linda/) and interviews.
+> From interviews and her course manual, 1993 to 2012. The order is ours.
 
-## Each pattern is an order that waits for the market to come
+## American Express shows where the order goes
 
-She once reduced all her patterns to three ideas: buy a pause in a trend, buy a failed move, or buy the exit from a quiet range. Each is mirrored for selling ([AIQ Opening Bell, 1997](https://lindaraschke.net/wp-content/uploads/2026/01/august1997.pdf)). In none of them does she guess the bottom. A buy order rests a little above the market. If the price never gets there, there is no trade.
-
-The Holy Grail is the clearest case. It needs a strong trend, measured by a gauge of trend strength called ADX, which runs from 0 to 100 and says nothing about direction. Once it is above 30 and rising, the first fall back to the 20-day average is a chance to join. In the summer of 1997 she named American Express as an example.
+In 1997 she named this chart as a good example of the Holy Grail.
 
 ```figure
 { "kind": "replay", "title": "Her own example of the Holy Grail, day by day",
@@ -73,9 +83,46 @@ The Holy Grail is the clearest case. It needs a strong trend, measured by a gaug
   ] }
 ```
 
-The entry is exact. The exit is not. "Everything I do is discretionary", she said in 2004, and her one try at fully mechanical trading lasted two weeks ([Active Trader](https://lindaraschke.net/wp-content/uploads/2026/01/raschke0204.pdf)). The mechanical entry is there to pull a hesitant trader in. After that, judgment takes over.
+The order filled at about $76.06, with the stop at $73.69, the low of the pause. A day later the share closed at $83.00. She picked it afterwards, so it shows the shape, not the odds.
 
-The quickest way to learn the entries is to place some orders. These twelve charts were drawn by lot from the tests in this note, so most of them lose. They teach where the orders go. Twelve cases say nothing about the odds.
+## An invented day trade, with $100 at risk
+
+The prices are made up. A share climbs from $100.00 to $102.40 in 20 minutes, then slips to $101.20. The order for 250 shares waits at $101.60, with the stop at $101.20. The last swings took 15 to 20 minutes, so the trade gets 20.
+
+```figure
+{ "kind": "line", "title": "One made-up purchase, three endings",
+  "sub": "Illustration, not real prices. A share on a 5-minute chart, bought at $101.60 at 10:40",
+  "x": ["10:00","10:05","10:10","10:15","10:20","10:25","10:30","10:35","10:40","10:45","10:50","10:55","11:00"], "unit": "$", "zero": false, "endValues": false,
+  "series": [
+    { "name": "Works: +$200", "values": [100.0,100.7,101.4,102.1,102.4,102.0,101.6,101.2,101.6,101.9,102.2,102.4,null] },
+    { "name": "Fails: −$100", "values": [null,null,null,null,null,null,null,null,101.6,101.4,101.2,null,null], "dash": true },
+    { "name": "Goes nowhere: −$25", "values": [null,null,null,null,null,null,null,null,101.6,101.7,101.5,101.6,101.5], "dash": true } ],
+  "marks": [["10:20", "First swing ends"], ["10:40", "Buy"]] }
+```
+
+Sold at the old high, the trade makes $200. At the stop it loses $100. If nothing has happened by 11:00, it is sold at $101.50 and loses $25. Costs come on top. The clock also throws out trades that were only slow.
+
+## Her results rest mostly on her own word
+
+The best evidence is one line in a magazine. Her futures programme for clients gained 116% in three and a half years to October 1996 ([Financial Trader, 1997](https://lindaraschke.net/wp-content/uploads/2026/01/ftrader.pdf)). That is about 25% a year, against roughly 16% for the S&P 500. No source is named, and the falls along the way are missing.
+
+She told Schwager that about 70% of her trades won, with an average gain of $450 a contract and an average loss of just over $200. Nobody checked that.
+
+Her worst documented blow came early. In 1982 she sold options on an oil company, Cities Service, and a takeover bid arrived overnight. She lost more than $80,000, ended in debt to her clearing firm, and took years to pay it back. She managed clients' money until 2015 and now trades her own.
+
+## Her working habits, checked where prices allow
+
+**Pick a few ideas at night, and let the rest go.** In 1993 about half of her chosen trades set up the next day. The copying of prices has stopped, but in November 2026 she still wrote a plan each evening, in half an hour. Only a trade log can show whether that helps.
+
+**Put a clock on every trade.** In July 1997 the shares of Eaton had pulled back in a strong trend, then stood still for five sessions. She saw "no reason to be in this trade". Over the next two days they fell by as much as 4.9%. Four sessions later they stood at a new high.
+
+**No clear difference.** On first-hour breakouts in an S&P 500 fund, leaving after 30 minutes helped by an amount that chance can explain. On faster breakouts five minutes was too soon: trades not yet in profit gained on average afterwards. The clock does free the money for the next trade ([minute by minute](#when-should-a-trade-that-goes-nowhere-be-closed)).
+
+**After a strong close, look for one more push.** When the S&P 500 closes near its high, she said in 2004, it will probably pass that high the next day, but closing above it is a coin toss. A trader who is still long can sell into the push. **Held up.** Since 1993 the new high came 78% of the time, against 54% after any day, and a close above it 47% of the time, before costs ([her counts](#do-her-market-counts-hold)).
+
+**With care: the very small stop.** In 2000 she risked 3 points on a quick S&P trade, about 0.2% of the index. In late 2026 that is about 14 points: $70 on one micro contract, $700 on an E-mini. First-hour breakouts with such a stop won 31% of the time and once lost 21 times in a row. **No clear difference.** On one index fund the average trade stayed close to zero [at every stop](#does-a-tighter-stop-pay). By 2005 she advised placing the first stop well outside the noise.
+
+Twelve charts from the tests, drawn by lot, to practise on. Nine of them lose, which says nothing about the odds.
 
 ```figure
 { "kind": "custom", "module": "linda-raschke-trainer", "title": "Place the order, then the stop",
@@ -91,23 +138,32 @@ The quickest way to learn the entries is to place some orders. These twelve char
   "source": "Yahoo Finance daily bars; one-minute bars of the consolidated tape" }
 ```
 
-> [!evidence] The rules of all the named patterns, with the source of each
-> | Pattern | What must be there | Buy order | Stop and exit |
-> |---|---|---|---|
-> | Holy Grail | 14-day ADX above 30 and rising, then a fall to the 20-day exponential average | Above the high of the previous bar | At the low of the pause, trailed as the profit grows; a retest of the old high as objective |
-> | Turtle Soup | A new 20-day low, with the old one at least four sessions back | A few ticks above the old low, the same day | One tick under the day's low; a trailing stop |
-> | Turtle Soup Plus One | A new 20-day low that also closes there; the old low at least three sessions back | At the old low, next day only | One tick under the lower of the two lows; part sold within two to six bars |
-> | 80-20 | Yesterday opened in the top fifth of its range and closed in the bottom fifth; today trades under yesterday's low | At yesterday's low | Near today's low; out the same day |
-> | Momentum Pinball | A 3-day index of the daily price change under 30 | Next day, above the high of the first hour | The low of the first hour; out by the next session |
-> | The Anti | Her oscillator's slow line has just turned up and the fast line dips toward it | None is spelled out | A swing equal to the one before the pause |
->
-> All are mirrored for short sales. The book itself was not opened. The first row is from a [rule box printed beside her 1997 interview](https://lindaraschke.net/wp-content/uploads/2026/01/august1997.pdf), the Anti from her [course manual](https://web.archive.org/web/20111005074048/http://www.lbrgroup.com:80/images/Linda%27s%20Trading%20Techniques%202011/TechnicaltradingManual-1.pdf), Plus One from the [co-author's firm](https://tradingmarkets.com/recent/breakout_after_failure-654653), the others from [her old question page](https://web.archive.org/web/20030210191756/http://www.lbrgroup.com/index.asp?page=FAQ) and a [programmer's restatement](https://www.mql5.com/en/articles/2785). Her own site lists the Holy Grail, the Anti, the 80-20 bars and Momentum Pinball as her concepts. Turtle Soup is not on that list.
->
-> Her oscillator is the gap between a 3-day and a 10-day average, with a 16-day average of that gap. She has used it since 1981. Behind the short swings stands a book of 1950, *The Taylor Trading Technique*: a rhythm of two to three days, with the previous day's high and low as the reference points.
+## Nine hundred contracts short, in the dentist's chair
 
-## On paper the Holy Grail paid for three decades, and stopped soon after the book
+One Friday afternoon Raschke was short about 900 stock index futures and left early for the dentist. In the chair she got a message: the government was taking over the mortgage lenders Fannie Mae and Freddie Mac, and the market had shot up. On Sunday night the futures opened 60 points against her; in another telling it was 40. By her account she traded her way out, how she does not say, and ended the month about 3% ahead ([interview, 2017](https://www.elitetrader.com/et/threads/breaking-through-linda-raschke-part-1.315958/)). Her advice for such a night: "don't freeze, get smaller" ([CMC Markets](https://assets.cmcmarkets.com/pdfs/theartfultrader-transcription_episode3cmc.docx.pdf)).
 
-A test needs exact rules, and she leaves some choices open. Fixed here in advance: 22 companies that were in the Dow Jones index at the end of 1995, both long and short, every signal since 1963, sold at the old high, at the stop, or after ten sessions. What she adds by judgment is not in it. Results are in [R](def:r), multiples of the amount risked.
+**Losing runs.** In 2000 she said she never walked away on a losing day: she was angry and wanted the money back. Her advice in 2026 was calmer. Losing runs are normal, so the size must allow for them. In a longer slide, a trader who works by judgement should trade smaller and look for the cause: poor sleep, a changed market, sloppy trades. If the stress builds up, take some days off ([interview, November 2026](https://www.youtube.com/watch?v=caLSbXnkaj4)).
+
+**Trades nobody planned.** Her cure takes three days: log every trade, circle the ones that were reactions, add up what they cost.
+
+> [!test] Try this for 20 trades: write the time beside the stop
+> **Tonight.** On one page, for at most five markets: buyer or seller, the price that would trigger the trade, the stop.
+>
+> **Day traders.** Take the last six swings on the chart in use and note their middle length. That is the clock. At each entry write down the minute when it runs out. At that minute note the profit or loss; change nothing else yet.
+>
+> **Swing traders.** Do the same with a date, two sessions after the entry.
+>
+> At the end, add up what the trades without a profit at that moment earned from then on. Below zero, the clock would have helped. Twenty trades give only a hint.
+
+**Read next.** [Paul Tudor Jones](/research/paul-tudor-jones) also leaves when nothing happens, and adds to what works. [Steve Cohen](/research/steve-cohen) sells half when he does not know why he is losing.
+
+## Under the hood
+
+Tested: her best-known pattern on 60 large US shares since 1963, and the short-term rules on one S&P 500 fund, minute by minute, for 958 days. Not tested: her own trades, her judgement, and single stocks on 1-minute or 5-minute charts, which may behave differently.
+
+### Did the Holy Grail stop paying?
+
+Yes, as a bare rule, soon after the book. The pattern needs a strong trend, measured by a gauge called ADX that runs from 0 to 100. Once it is above 30, the first fall back to the 20-day average is a chance to join. It was run on 22 companies that were in the Dow Jones index at the end of 1995, long and short. Results are in [R](def:r), multiples of the amount risked.
 
 ```figure
 { "kind": "line", "title": "Three counts, one turn",
@@ -119,13 +175,11 @@ A test needs exact rules, and she leaves some choices open. Fixed here in advanc
   "source": "Computed from Yahoo Finance daily bars" }
 ```
 
-Before 1996 the pattern won 42% of the time on the Dow shares and made about a quarter of the risk per trade. Since then it has won 34% and lost a sixth. That is the strict count; on the kind one the loss is 0.05R, too small to tell from zero.
+Before 1996 it won 42% of the time and made about a quarter of the risk per trade. It gained in 19 of the 22 shares. Since then it has won 34%, lost a sixth of the risk, and gained in 5 of 22. That is the strict count; on the kind one the loss is 0.05R, too small to tell from zero.
 
 The short sales did the damage. Since 1996 they lost 0.2 to 0.3R each. The purchases about broke even, between −0.04R and +0.08R, after +0.28R to +0.40R before. They also made a little less than holding the same shares for the same number of days.
 
-The exact peak depends on the count: 1995 on the strict one, 1997 on the kind one, 1998 for a second group of 38 large companies that was chosen before it was tested. None of the three has seen a new high since.
-
-It is tempting to say the book killed it. The data say something wider. The same trade after a *weak* trend reading decayed as well, only from a lower level. Joining after a pause in a large American share looked like a good habit for decades and then stopped being one.
+The exact peak depends on the count: 1995, 1997, or 1998 for a second group of 38 large companies. None of the three has seen a new high since.
 
 ```figure
 { "kind": "bar", "title": "With a strong trend or without one, the trade stopped paying",
@@ -135,9 +189,9 @@ It is tempting to say the book killed it. The data say something wider. The same
   "source": "Computed from Yahoo Finance daily bars" }
 ```
 
-There is one more catch: the good years are good only at today's costs. Before any costs, they earned about 0.6% of the price per trade. From 1953 to 1975 a New York share cost at least 1% to buy and another 1% to sell, and each side fell under 0.5% only in 1991 ([Jones, 2002](https://business.columbia.edu/sites/default/files-efs/pubfiles/4048/A%20century%20of%20Market%20Liquidity%20and%20Trading%20Costs.pdf)). Charge the old trades what trading cost at the time, and the gain before 1996 turns into a loss of 0.3 to 0.4R. An ordinary customer could see this edge and not collect it. A few years after costs fell, the edge had gone.
+It is tempting to say the book killed it. But the same trade after a weak trend reading decayed as well. Joining after a pause in a large American share looked like a good habit for decades and then stopped being one.
 
-A study of 97 patterns from academic papers found the same thing on average: returns were 58% lower after publication ([McLean and Pontiff, 2016](https://rpc.cfainstitute.org/research/cfa-digest/2016/06/does-academic-research-destroy-stock-return-predictability-digest-summary)).
+The good years are also good only at today's costs. From 1953 to 1975 a New York share cost at least 1% to buy and another 1% to sell, and each side fell under 0.5% only in 1991 ([Jones, 2002](https://business.columbia.edu/sites/default/files-efs/pubfiles/4048/A%20century%20of%20Market%20Liquidity%20and%20Trading%20Costs.pdf)). At the costs of the time, the gain before 1996 turns into a loss of 0.3 to 0.4R. A study of 97 patterns from academic papers found returns 58% lower after publication ([McLean and Pontiff, 2016](https://rpc.cfainstitute.org/research/cfa-digest/2016/06/does-academic-research-destroy-stock-return-predictability-digest-summary)).
 
 > [!evidence] How the test was done, what was varied, and what it cannot show
 > **Signal.** ADX (14 days) above 30 on the day before, in the direction of the trend. Five sessions wholly on one side of the 20-day exponential average, then a day that touches it. A buy order just above the high of the previous bar, moved each day, for five sessions. A stop just under the lowest low since the touch. The mirror image for short sales.
@@ -174,13 +228,29 @@ A study of 97 patterns from academic papers found the same thing on average: ret
 >
 > Scripts: `daily.js`, `robust.js` and `review-variants.js`, kept with this note. Rules were written down before the first run. The controls with weaker trends, the second group one correction (a smaller price step for the split-adjusted prices of the 1960s) and the table of departures came after it.
 
-## Turtle Soup is won or lost inside a single day
+### What are the exact rules?
 
-Turtle Soup bets on a failure. The price falls under its low of the last 20 days, the trend followers sell, and an order waits just above to buy if the fall is taken back.
+The entries are exact and the exits are not. "Everything I do is discretionary", she said in 2004, and her one try at fully mechanical trading lasted two weeks. In 1997 she reduced her patterns to three ideas: a pause in a trend, a failed move, and the exit from a quiet range ([AIQ Opening Bell](https://lindaraschke.net/wp-content/uploads/2026/01/august1997.pdf)). Turtle Soup eats the Turtles, a famous group of trend followers ([contents of the book, archived 2003](https://web.archive.org/web/20030603162037/http://www.lbrgroup.com/index.asp?page=Streetsmart)).
 
-Here the daily chart gives no verdict at all. On the same shares since 1996 there were 4,282 signals. In half of them, the day that filled the order also touched the stop. Assume the stop came last, and the pattern loses 0.36R a trade. Assume it came first, and it gains 0.13R. The whole question of profit or loss is hidden inside one bar.
+> [!evidence] The rules of all the named patterns, with the source of each
+> | Pattern | What must be there | Buy order | Stop and exit |
+> |---|---|---|---|
+> | Holy Grail | 14-day ADX above 30 and rising, then a fall to the 20-day exponential average | Above the high of the previous bar | At the low of the pause, trailed as the profit grows; a retest of the old high as objective |
+> | Turtle Soup | A new 20-day low, with the old one at least four sessions back | A few ticks above the old low, the same day | One tick under the day's low; a trailing stop |
+> | Turtle Soup Plus One | A new 20-day low that also closes there; the old low at least three sessions back | At the old low, next day only | One tick under the lower of the two lows; part sold within two to six bars |
+> | 80-20 | Yesterday opened in the top fifth of its range and closed in the bottom fifth; today trades under yesterday's low | At yesterday's low | Near today's low; out the same day |
+> | Momentum Pinball | A 3-day index of the daily price change under 30 | Next day, above the high of the first hour | The low of the first hour; out by the next session |
+> | The Anti | Her oscillator's slow line has just turned up and the fast line dips toward it | None is spelled out | A swing equal to the one before the pause |
+>
+> All are mirrored for short sales. The book itself was not opened. The first row is from a [rule box printed beside her 1997 interview](https://lindaraschke.net/wp-content/uploads/2026/01/august1997.pdf), the Anti from her [course manual](https://web.archive.org/web/20111005074048/http://www.lbrgroup.com:80/images/Linda%27s%20Trading%20Techniques%202011/TechnicaltradingManual-1.pdf), Plus One from the [co-author's firm](https://tradingmarkets.com/recent/breakout_after_failure-654653), the others from [her old question page](https://web.archive.org/web/20030210191756/http://www.lbrgroup.com/index.asp?page=FAQ) and a [programmer's restatement](https://www.mql5.com/en/articles/2785). Her own site lists the Holy Grail, the Anti, the 80-20 bars and Momentum Pinball as her concepts. Turtle Soup is not on that list.
+>
+> Her oscillator is the gap between a 3-day and a 10-day average, with a 16-day average of that gap. She has used it since 1981. Behind the short swings stands a book of 1950, *The Taylor Trading Technique*: a rhythm of two to three days, with the previous day's high and low as the reference points.
 
-That matters because the setups have been tested in print, which the first edition of this note failed to find. The analyst Davide Pandini ran four patterns from the book and the original Turtle rule on 17 funds and 14 currency pairs for 2005 to 2021 and called nearly all of them statistically significant ([IFTA Journal, 2023](https://www.ifta.org/assets/docs/journal_23.pdf)). He worked with daily bars, does not say how he ordered the prices inside a day, and does not mention trading costs. Oxford Capital Strategies tested Plus One on 42 futures markets over 32 years. Its page shows the mark D, on a scale from A to D, without a comment ([page](https://oxfordstrat.com/?p=5614)).
+### Can a failed low be tested?
+
+Not on daily bars. On the same 22 shares since 1996 there were 4,282 signals of the version called Turtle Soup Plus One. In half of them, the day that filled the order also touched the stop. Assume the stop came last, and the pattern loses 0.36R a trade. Assume it came first, and it gains 0.13R.
+
+The setups have been tested in print. The analyst Davide Pandini ran four patterns from the book and the original Turtle rule on 17 funds and 14 currency pairs for 2005 to 2021 and called nearly all of them statistically significant ([IFTA Journal, 2023](https://www.ifta.org/assets/docs/journal_23.pdf)). He worked with daily bars, does not say how he ordered the prices inside a day, and does not mention trading costs. Oxford Capital Strategies tested Plus One on 42 futures markets over 32 years. Its page shows the mark D, on a scale from A to D, without a comment ([page](https://oxfordstrat.com/?p=5614)).
 
 > [!warn] What to ask of any back-test with a tight stop
 > When the stop is closer than one day's range, daily bars cannot say what happened. Ask what the test assumed, and what the result is under the opposite assumption.
@@ -203,9 +273,9 @@ One-minute bars do show the order. For the S&P 500 fund they were at hand for 95
 >
 > **A stop is not a guarantee.** On 31 March 2025 the S&P 500 fund gave a basic Turtle Soup signal near 549.78 with a stop at 546.86. Two sessions later the trade was five times its risk ahead. The next morning opened at 545.11, under the stop. Whoever still held everything lost 1.6R against a plan of 1R; whoever had sold half the evening before ended 1.7R ahead.
 
-## Her counts are right, and a right count can say nothing
+### Do her market counts hold?
 
-Raschke does not test complete systems. She counts tendencies: how often does one thing follow another? In 2004 she gave examples from her notebooks. Here are three, checked on the S&P 500 fund since 1993.
+Two of three do. The third is correct and useless, because it is true of any day. A high percentage means nothing until it is set beside the percentage of all days.
 
 ```figure
 { "kind": "check", "title": "Three counts from her notebooks", "sub": "S&P 500 fund, 8,533 days from 1993 to 2026", "items": [
@@ -215,9 +285,7 @@ Raschke does not test complete systems. She counts tendencies: how often does on
 ] }
 ```
 
-The third one is a trap for every trade log. A high percentage means nothing until it is set beside the percentage of all days.
-
-The same care applies to her favourite condition for a big day. A quiet day, she says, is often followed by a wide one, and after the narrowest range of seven days she almost always places orders on both sides of the early range. On the S&P 500 fund the day after such a quiet day was indeed wider 81% of the time. Wider than a very narrow day is a low bar, though. Against a usual day it was 9% *narrower*.
+A quiet day, she says, is often followed by a wide one. On the S&P 500 fund the day after the narrowest range of seven days was wider 81% of the time. Wider than a very narrow day is a low bar, though. Against a usual day it was 9% *narrower*.
 
 ```figure
 { "kind": "hbar", "title": "Big days follow big days", "sub": "How often the next day has at least 1.5 times the usual range. S&P 500 fund, 1993 to 2026", "unit": "%", "dp": 1,
@@ -227,7 +295,7 @@ The same care applies to her favourite condition for a big day. A quiet day, she
   "source": "Computed from Yahoo Finance daily bars" }
 ```
 
-As a filter for breakouts it made no difference either. First-hour breakouts after a quiet day averaged −0.01R, on other days −0.04R, well inside chance. With 143 such days, a small effect could still hide. One of her own findings did repeat: it hardly matters whether the early range is 45 minutes or an hour.
+First-hour breakouts after a quiet day averaged −0.01R, on other days −0.04R, well inside chance. With 143 such days a small effect could hide. One of her own findings did repeat: it hardly matters whether the early range is 45 minutes or an hour.
 
 > [!evidence] Trend days, range days, and how she tells them apart
 > A trend day opens near one end of its range and closes near the other. She counts two or three a month in index futures. Taking "near" as the outer fifth, the S&P 500 fund has had 4.4 a month since 1993. They came no more often after a quiet day (21.0%) than after any day (20.9%).
@@ -243,9 +311,9 @@ As a filter for breakouts it made no difference either. First-hour breakouts aft
 >
 > From interviews in Active Trader ([2000](https://lindaraschke.net/wp-content/uploads/2026/01/rituals.pdf), [2004](https://lindaraschke.net/wp-content/uploads/2026/01/raschke0204.pdf)) and her course manual. With the ADX under 20 and falling she avoids a market. With it above 32 and rising she does not trade against the trend ([1993](https://lindaraschke.net/wp-content/uploads/2026/01/Discerning-trader.pdf)).
 
-## A tighter stop changes how often a trade wins, and little else
+### Does a tighter stop pay?
 
-She keeps a small, fixed stop. What does that do to the results? The next figure takes 916 breakouts of the first hour on the S&P 500 fund, long and short, and lets the stop move. Nothing else changes. This is one index fund. A single stock with news behind it moves differently and needs its own test.
+On this fund it only changed how often a trade won. The figure takes 916 breakouts of the first hour, long and short, and lets the stop move. With no stop 49% win, at 0.2% of the price 31%, at 0.05% 9%, and the average trade stays near zero throughout.
 
 ```figure
 { "kind": "custom", "module": "linda-raschke-dial", "title": "Move the stop",
@@ -258,11 +326,11 @@ She keeps a small, fixed stop. What does that do to the results? The next figure
   "source": "Computed from one-minute bars of the consolidated tape" }
 ```
 
-On these trades the stop decides the shape of the results: many small losses and a few large wins, or the reverse. It does not create a profit where the entry has none. A trader with a tight stop needs an entry that is right quickly, and the nerve for twenty losses in a row.
+A trader with a tight stop needs an entry that is right quickly, and the nerve for twenty losses in a row. Raschke has made the point herself. A pattern that wins 60% of the time, she said in 2004, has about a 90% chance of five straight losses within 200 trades. The exact figure is 71%, which is still most of the time. Her advice to place the first stop outside the noise is from [SFO, 2005](https://lindaraschke.net/wp-content/uploads/2026/01/Rashke_0406.pdf).
 
-She has made the point about losing runs herself. A pattern that wins 60% of the time, she said in 2004, has about a 90% chance of five straight losses within 200 trades. The exact figure is 71%, which is still most of the time. In 2005 she advised placing the first stop well outside the noise, because a tight one gets hit by ordinary jiggles ([SFO](https://lindaraschke.net/wp-content/uploads/2026/01/Rashke_0406.pdf)).
+### When should a trade that goes nowhere be closed?
 
-Her second stop is a clock. "Prove it or lose it!" says her manual: a trade that is not in profit after a set time is closed. The time is about one average swing of the chart in use: roughly 30 minutes on a 10-minute chart, less on a faster one ([Active Trader, 2004](https://lindaraschke.net/wp-content/uploads/2026/01/raschke0204.pdf)). This one can be tested too.
+Her answer is about one average swing: roughly 30 minutes on a 10-minute chart, less on a faster one.
 
 ```figure
 { "kind": "bar", "title": "On the index fund, five minutes was too soon to give up", "sub": "S&P 500 fund only. Trades not in profit after so many minutes: what they earned from then on if they were kept, in R",
@@ -272,9 +340,9 @@ Her second stop is a clock. "Prove it or lose it!" says her manual: a trade that
   "source": "Computed from one-minute bars" }
 ```
 
-At 30 minutes the clock helped a little. Applied to every first-hour breakout it moved the average from −0.03R to 0.00R, most of it on the long side. That is about twice its standard error, and it is the best of several clocks tried, so chance can explain it. Applied after five minutes to the fast breakout of the first five minutes, it cost 0.12R a trade: many of the good ones dip first. Both effects have the same sign in 2019–2022 and in 2025–2026. For the fast breakout, the 30-minute clock does not: it helped in the first period and hurt in the second. 
+At 30 minutes the clock moved the average first-hour breakout from −0.03R to 0.00R, most of it on the long side. That is about twice its standard error, and it is the best of several clocks tried, so chance can explain it. Applied after five minutes to the breakout of the first five minutes, it cost 0.12R a trade. Both effects have the same sign in 2019–2022 and in 2025–2026. For the fast breakout, the 30-minute clock does not: it helped in the first period and hurt in the second.
 
-All this is one index fund on 958 days. It is no evidence about opening range breakouts in single stocks, on 1-minute or 5-minute charts. A fund averages 500 companies, while a stock in play has its own news, volume and spread. The question carries over. The numbers do not.
+All this is one index fund on 958 days. It is no evidence about opening range breakouts in single stocks. A fund averages 500 companies, while a stock in play has its own news, volume and spread.
 
 > [!evidence] Size, adding, and how she gets out
 > - **Size.** One unit per market, more only when a trend gains speed, less when prices swing more. In stocks, no more than 2% of capital at risk ([2003](https://web.archive.org/web/20030210191756/http://www.lbrgroup.com/index.asp?page=FAQ)). Futures: $500 a contract. She has not stated her risk per futures trade as a share of the account.
@@ -287,9 +355,9 @@ All this is one index fund on 958 days. It is no evidence about opening range br
 > - **After losses.** No daily limit that sends her home. The position gets smaller. After a long run of gains she trades less, never larger.
 > - **The clock in her own words.** In July 1997 Eaton, another of her examples, fell back almost to its 20-day average and then stood still for five sessions. There was "no reason to be in this trade", she said. It fell by as much as 4.9% in the next two days and stood at a new high six sessions after her remark. A time stop saves slow losses and gives up some late winners.
 
-## The evening decides the morning
+### What did her day look like?
 
-She plans when nothing is moving. For decades she has written down by hand, every evening, the closing prices of about 25 markets with a few momentum readings. She rarely looks at them again. If she skips it, she wrote in 2004, she does not trade as well the next day ([SFO](https://lindaraschke.net/wp-content/uploads/2026/01/SFO_July04.pdf)).
+It was planned while nothing was moving. In 2017 she said that she no longer logged her numbers every day. The plan survived. In November 2026 she called the evening game plan her main ritual and said it takes half an hour.
 
 ```figure
 { "kind": "flow", "title": "Her day, from one close to the next",
@@ -305,9 +373,7 @@ She plans when nothing is moving. For decades she has written down by hand, ever
   "source": "Active Trader (2000, 2004); SFO (2004); Stocks & Commodities (1993); CMC Markets", "sourceUrl": "https://lindaraschke.net/wp-content/uploads/2026/01/SFO_July04.pdf" }
 ```
 
-The same article holds two surprises. For all her records, she keeps no statistics on her own trades, no win rate and no average win, because they make her anxious. She watches the account from month to month. And she puts "very little value" on any research with fewer than 200 cases.
-
-By that second rule, her own patterns on a single market fall short. The Holy Grail gave 105 trades on the S&P 500 fund in 33 years.
+The article of 2004 holds one more rule: she puts "very little value" on research with fewer than 200 cases. By that rule her own patterns on a single market fall short. The Holy Grail gave 105 trades on the S&P 500 fund in 33 years.
 
 She also expects patterns to die. Scalping the gap between bid and offer by hand had almost disappeared by 2005, she wrote: when a trader finds the key, the lock is changed. Her best research, by her account, came after losing periods.
 
@@ -319,13 +385,11 @@ She also expects patterns to die. Scalping the gap between bid and offer by hand
 >
 > Asked by Schwager about women as traders, she said that being one had never held her back, and that women seemed to her less likely to use trading as an ego trip. It was one trader's impression in 1992.
 
-## One number survives from the money she managed
+### Who vouches for her results?
 
-What did all this earn? In 1992 she told Schwager that about 70% of her trades won, with an average gain of $450 a contract and an average loss of just over $200. Those are her own figures, from before the patterns were printed, and nobody checked them.
+Nobody independent. The magazine of September 1997 wrote that her advisory business "showed a net gain of 116 percent" over three and a half years to October 1996, with at most $34.5m under management. That is 24.6% a year. The S&P 500 with dividends made roughly 70% over a similar stretch, about 16% a year (computed; the exact months are not given). The yearly numbers are missing.
 
-The first edition of this note said that no return had ever been published. A scan on her own site corrects that. In September 1997 the magazine Financial Trader reported that her advisory business "showed a net gain of 116 percent" over three and a half years to October 1996, with at most $34.5m under management.
-
-That is 24.6% a year. The S&P 500 with dividends made roughly 70% over a similar stretch, about 16% a year (computed; the exact months are not given). It is a good result, if the figure is right. The magazine names no source, and the yearly numbers and the falls on the way are missing.
+No regulatory or court matter involving her turned up in the searches for this note. That is weaker than a look at the register.
 
 > [!evidence] What is claimed, who says it, and what could be checked
 > | Claim | Who says so | Checked |
@@ -338,7 +402,7 @@ That is 24.6% a year. The S&P 500 with dividends made roughly 70% over a similar
 > | Advisor from 1992, fund operator from 2002, both ended 2015 | Herself | Not verified: the regulator's [public register](https://www.nfa.futures.org/BasicNet/) could not be read by script |
 > | An S&P scalp with 66% winners by rule and 90% live, as counted by members of her paid trading room | Her old site, 2003 | No. It is a seller's count of its own product |
 >
-> In 2005 she described herself as principal trader of the Granat Fund and president of its operator, LBR Asset. No regulatory or court matter involving her turned up in the searches for this note. That is weaker than a look at the register.
+> In 2005 she described herself as principal trader of the Granat Fund and president of its operator, LBR Asset.
 >
 > Grades used in this series: record **C** (self-reported), method **M1** for the named patterns (tested by independent researchers, with results that disagree; the first edition said M3, untested). The scale is explained in the [method post](/research/investor-styles-method).
 
@@ -352,26 +416,41 @@ That is 24.6% a year. The S&P 500 with dividends made roughly 70% over a similar
 >
 > **Misread:** any touch of the average is a Holy Grail (it needs a strong trend first, and usually there is one per trend); Turtle Soup calls the bottom (it is a trade of days); she is only a scalper (she says most of the profit comes from a few trades that run); judgment means no rules (entry, stop, size and plan are fixed before the open); the book is out of date and so is she (she was still teaching and trading in [October 2026](https://www.fxstreet.com/education/how-market-wizard-linda-raschke-finds-the-best-trade-of-the-day-step-by-step-breakdown-video-202610071327)).
 
-## What carries over is the clock, the count and the log
+### How did she get here?
 
-**Day trading.** Her clock deserves a test in any log of opening range trades, because the figures here come from the S&P 500 fund alone and single stocks may behave in the opposite way. On that fund a breakout of the first five minutes was worth keeping when it stood at a loss after five, and a first-hour breakout without profit was, by a small margin, worth closing after 30. The narrow day before, a popular filter, made no visible difference. Yesterday's wide range said more about today's.
+By way of a large loss. In 1982, a year after starting on a San Francisco exchange floor, she sold options on Cities Service, an oil company that others wanted to buy. A bid arrived overnight. She lost $80,000 by one telling and $86,000 by another, and owed the money to her clearing firm ([The New Market Wizards](https://archive.org/details/newmarketwizards0000schw); [Trading Sardines](https://lindaraschke.net/wp-content/uploads/2026/01/Trading-Sardine-Sample.pdf)). Paying it back took five or six years, depending on the telling.
 
-A stop should be judged by the average result in R and by the longest losing run. The win rate alone only says how close the stop is.
+> [!more] Her life in twelve dates
+> - **1980:** a degree in economics and music composition from Occidental College.
+> - **1981:** options market maker (a trader who quotes both a buying and a selling price) at the Pacific Coast exchange, with $25,000 from a backer who took half the profits. She made about $25,000 in three months.
+> - **June 1982:** the loss in Cities Service. Gulf Oil signed an agreement to buy it at $63 a share on 17 June, against a hostile bid from Mesa ([Gettler v. Cities Service](https://www.leagle.com/decision/19871254739p2d51511253)). Which of the bids hit her is not stated.
+> - **1986:** a riding accident ends the floor years. She trades from an office, later from home. With only a price screen she has, by her count, 45 winning weeks in a row. In 1987 she buys her first charting software and loses money for three months; she calls it a distraction ([Active Trader, 2004](https://lindaraschke.net/wp-content/uploads/2026/03/raschke_pt2_0304.pdf)).
+> - **October 1987:** by her account she stops trading a month before the crash, then buys ten S&P futures contracts on the afternoon of the crash and is about $100,000 behind at the close. They open higher and she sells part. The result is not stated.
+> - **1992:** registers as a commodity trading advisor; Schwager's book appears.
+> - **1995:** *Street Smarts*.
+> - **October 1996:** closes the advisory programme. A year later the magazine announces a new offshore fund, Watermark.
+> - **2002:** starts a new fund.
+> - **2015:** gives up managing client money and trades her own account.
+> - **2019:** *Trading Sardines*, a memoir.
+> - **2024:** lifetime award of the International Federation of Technical Analysts.
+>
+> Most dates rest on [her own biography](https://lindaraschke.net/bio-linda/) and interviews.
 
-**Swing trading.** The pause to the 20-day average is still a popular way to join a leading stock. In large, old companies the plain rule has not paid for thirty years, and on the short side it has been costly. Whoever uses it needs something the rule does not have: a better list of stocks, a better day, or a better exit. The number to beat for purchases is between −0.04R and +0.08R, depending on how the first day is counted.
+### What else could be tested in a trade log?
 
-> [!test] Four tests for a trade log or for price history
+The size of yesterday's range, the pause to the 20-day average, and the unplanned trades. In large, old companies the plain pause rule has not paid for thirty years, and on the short side it has been costly.
+
+> [!more] Four tests for a trade log or for price history
 > - Mark every opening range trade by its profit or loss at 5, 15 and 30 minutes. Compare what the losing ones earned from that moment on. On the S&P 500 fund it was +0.29R after 5 minutes and −0.04R after 30 for the fast breakout; a log of single stocks may well differ.
 > - Tag each trade with the range of the day before, as the narrowest of seven, the widest of seven or neither. Compare the averages in R.
 > - Among leading growth stocks, buy the first touch of the 20-day average with the trend reading above 30, by the rule in this note. It has to beat +0.08R after costs, the kinder of the two counts, and it has to beat the same purchase with a reading under 20.
 > - Circle the unplanned trades of three days and add them up. Her claim is that the total is negative.
-
-**Investing.** Little of this concerns a long-term investor, with one exception. A pattern that gained on paper for three decades in some of the largest companies in the world stopped within a few years, and no bell rang. An index fund does not depend on any pattern going on.
-
-The names made her famous. The page she fills in every evening has no names on it, only prices, copied by hand.
+>
+> **For a long-term investor** little of this matters, with one exception. A pattern that gained on paper for three decades in some of the largest companies in the world stopped within a few years, and no bell rang. An index fund does not depend on any pattern going on.
 
 > [!evidence] Sources, methods, and what was not opened
 > - **Her own words:** Schwager's interview (1992); Stocks & Commodities (1993); AIQ Opening Bell (1997); Active Trader (2000, two in [2004](https://lindaraschke.net/wp-content/uploads/2026/03/raschke_pt2_0304.pdf)); articles in SFO (2003, 2004, 2005); her course manual and old site in archived copies; the first chapter of *Trading Sardines*; a CMC Markets transcript.
+> - **On the mental side:** her articles in SFO (2003, 2004); a two-part interview by Trading Technologies, December 2017, reposted on Elite Trader (in [part two](https://www.elitetrader.com/et/threads/breaking-through-linda-raschke-part-2.316197/) she calls making back a loss the best feeling there is); the CMC Markets transcript of 2017; a video interview with Titans of Tomorrow, 9 November 2026, read in an [automatic transcript](https://sozai.app/transcript/woman-beat-hedge-funds-orderflow-noise-game/).
 > - **New in this edition:** the magazine report of 1997, the SFO articles of 2004 and 2005, the two published tests of the setups, the court record that dates the Cities Service bid, and all tests of the rules.
 > - **Prices:** Yahoo Finance daily bars; one-minute bars from Alpaca's consolidated feed for 958 days. Dividends are left out of the trades.
 > - **Not opened:** *Street Smarts* itself, chapters 2 to 46 of *Trading Sardines*, two scanned interviews on her site, a MarketWatch interview of November 2025, the futures register.

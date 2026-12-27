@@ -1,0 +1,245 @@
+// one-off: builds the reader-first post from before-reader-first.md (figures and folds copied, never retyped). After this run the post is the source.
+const fs=require("fs"),P=__dirname+"/../../../posts/2026-11-29-masayoshi-son.md",old=fs.readFileSync(__dirname+"/before-reader-first.md","utf8").replace(/\r\n/g,"\n");
+const used=new Set(),figs=old.match(/```figure[\s\S]*?```/g),folds=old.match(/^> \[!(?:more|evidence|test)\][^\n]*\n(?:>[^\n]*\n?)*/gm).map(x=>x.trimEnd());
+const pick=(a,k)=>{const h=a.filter(x=>x.split("\n").slice(0,6).join("\n").includes(k));if(h.length!==1)throw Error(k+" "+h.length);used.add(h[0]);return h[0];};
+const F=k=>pick(figs,k),D=k=>pick(folds,k);
+const plain=old.replace(/```figure[\s\S]*?```/g,"").replace(/^>.*$/gm,"").split(/\n\n+/).map(x=>x.trim()).filter(Boolean);
+const T=k=>{const h=plain.filter(x=>x.startsWith(k));if(h.length!==1)throw Error("para "+k+" "+h.length);used.add(h[0]);return h[0];};
+let fm=old.match(/^---[\s\S]*?\n---\n/)[0];
+const set=(k,v)=>{fm=fm.replace(new RegExp("^"+k+": .*$","m"),()=>k+": "+v)};
+set("updated","2026-12-27");
+set("summary","Backs one technology theme at a time with very large cheques and borrows against the winners. What a loan does when the price falls, and how he handled being wrong.");
+set("hook","SoftBank's shares fell 98.6% and took 21 years to come back. He still borrows against his best holding, and a falling price makes that loan heavier.\nfit: Technology companies, listed and private · years to decades · large stakes with loans · anyone using margin\nproof: SoftBank's accounts are audited and its share price is public. The values of private companies are set by its own fund managers.");
+const top=`
+> [!short]
+> - **How the money is made:** his company, SoftBank, buys large stakes in technology firms, borrows against the ones that rise, and puts the money into the next idea.
+> - **What was achieved:** a stake in Alibaba that cost about $100 million brought in about $79 billion in cash before tax. The chip designer Arm has since added more, on paper.
+> - **What to copy:** begin with a cheque small enough to lose. In a storm, raise cash first.
+> - **What to be careful with:** the loan. When a price falls the debt stays the same, so the position grows against the money behind it. SoftBank's own shares once lost 98.6%.
+
+## The price of February 2000 was seen again 21 years later
+
+Masayoshi Son founded SoftBank in 1981 and still runs it. The company is listed in Tokyo, and he owns [about a third](https://group.softbank/en/ir/stock/ownership) of it. Its two largest holdings are the chip designer Arm and a stake of about 13% in OpenAI.
+
+On Friday, 18 February 2000, the share closed at ¥2,528, adjusted for later splits. Around then, Son has said, he was [the richest person in the world for three days](https://www.bloomberg.com/news/articles/2017-10-11/how-softbank-s-son-bounced-back-after-the-dot-com-crash). On 18 November 2002 it cost ¥35.
+
+Whoever bought at the top had @5@ of the price left after five years, @10@ after ten and @20@ after twenty. The old price returned on 16 February 2021. Other months of purchase tell other stories.
+
+${F('"module": "masayoshi-son-hold"')}
+
+In dollars and counted to Christmas 2026, SoftBank beat the S&P 500 for 188 of 323 months of purchase. For buyers of 2013 to 2020, when he was already famous, it did so in 18 months of 96. [How much the last day matters](#how-did-buyers-of-other-months-do)
+
+## Six minutes with Jack Ma, and a long search for the next one
+
+In 2000, the year of the crash, Son met Jack Ma, who had a young website for traders and [no business plan](https://ca.finance.yahoo.com/news/japans-softbank-concludes-run-alibabas-093000078.html). Six minutes later he wanted in. By one account he offered $40 million and Ma took $20 million, from a group that SoftBank led. Later purchases added about $80 million.
+
+By SoftBank's own reports, that stake in Alibaba brought in about $79 billion. Half of it was raised after Alibaba had fallen more than 60% from its peak.
+
+Then the one that got away. In January 2019 his first Vision Fund, a venture fund of $98.6 billion, sold its Nvidia shares for [$3.6 billion](https://fortune.com/2019/02/06/softbank-nvidia-vision-fund/), after the price had halved. At Christmas 2026 they would have been worth about $142 billion.
+
+Meanwhile the cheques grew. The office company WeWork had received $10.3 billion by September 2019. Two months later SoftBank valued all of WeWork at $7.8 billion. OpenAI had received $64.6 billion by October 2026. Whether Alibaba taught him to bet bigger, nobody can prove. The sizes are on record.
+
+In the second Vision Fund, $1,000 spread over everything except OpenAI had become about $660. What carries the company is two winners.
+
+${F('"module": "masayoshi-son-winners"')}
+
+Without the gains on Alibaba and Arm, $67 billion of the $380 billion would be left.
+
+No stop was found in his record, and no rule for selling a loser. The one thing the company refuses is debt above a quarter of its holdings in normal times.
+
+> [!card] From the idea to the loan
+> | Moment | What he does |
+> |---|---|
+> | Looking | Follows one theme at a time: the internet, mobile phones, now artificial intelligence |
+> | Picking | Decides fast. He describes his choice of Jack Ma as instinct |
+> | Paying | Writes cheques large enough to set a private company's price |
+> | It works | Often buys more, at higher prices. Later borrows against it or sells it to pay for the next idea |
+> | It fails | Does not cut on price. SoftBank put more into WeWork after its listing had failed |
+> | Money is tight | Almost stops buying, raises cash, buys back SoftBank's own shares |
+> | The brake | Debt less cash below 25% of the holdings, 35% in an emergency |
+> | Getting paid | Through his own SoftBank shares, and through stakes beside the funds that shareholders have criticised |
+>
+> From SoftBank's [reports](https://group.softbank/media/Project/sbg/sbg/pdf/ir/financials/financial_reports/financial-report_q4fy2022_01_en.pdf) and his own statements, 2000 to 2026. The order is ours.
+
+## The debt stands still while the price falls
+
+Take a private account. The owner has $50,000 and borrows $50,000 more, so the shares are worth $100,000: twice the owner's money. They fall 25%. Now the shares are worth $75,000, the loan is still $50,000, and $25,000 is the owner's. The position has become three times the money behind it, and nobody bought a share.
+
+In the United States the owner's part must stay at [25% of the shares' value](https://www.finra.org/rules-guidance/rulebooks/finra-rules/4210) or more, and a broker may ask for more than that. This account reaches the line after a fall of 33%. Then the owner adds money, or the broker may sell.
+
+So **choose the loan by the fall it has to survive.** With the same $50,000, a loan of $30,000 meets that line only after a fall of 50%. The shares are then worth $40,000 and the owner has $10,000 left. The account is still open. Four fifths of the money is gone. This is arithmetic, before interest.
+
+SoftBank does the same sum with more room. On 30 September 2026 the parent company's debt, less its cash, was 15.9% of what it held. If Arm and OpenAI both halved, that would be 26.5%, above its own ceiling, without one new purchase.
+
+${F('"module": "masayoshi-son-ltv"')}
+
+At every quarter end since June 2020 the ratio has stayed inside the rule. It leaves out the loans secured on single holdings. Count those and it was 23%. [How close it came in December](#how-near-is-the-debt-to-its-ceiling)
+
+## The market pays about half of what he says it is worth
+
+SoftBank publishes the value of its holdings, less debts, for each share. From June 2020 to September 2026 it grew 22.8% a year. The S&P 500 with dividends, also counted in yen, made 24.6%.
+
+The accounts are audited. The value of OpenAI is an estimate by SoftBank's own fund, and cash is harder to argue with. For each dollar SoftBank put into the first Vision Fund, 53 cents had come back after nine years, and 75 cents were still on paper.
+
+On 9 November 2026 the share cost 57% less than the stated value. It looked like a sale. Two weeks later it was another 21% lower.
+
+**No clear difference.** Buying at the widest discounts did better over the next year on average, but 22 overlapping periods from six years prove nothing. A discount can still tell a buyer how little the market trusts the figures. [The discount since 2020](#is-a-share-at-half-its-stated-value-a-bargain)
+
+## Ashamed in 2022, greedier in 2026
+
+At a lunch some time after Alibaba's listing in 2014, the SoftBank executive Alok Sama asked him how it had felt to lose almost everything. [Son laughed](https://fortune.com/asia/2024/09/17/softbank-masayoshi-son-alok-sama-morgan-stanley-money-trap-book-excerpt/), Sama writes. Being that rich had made him worry about how to spend it, and the market had taken care of that. He also said that he would never sell Alibaba. SoftBank began to sell in 2016.
+
+WeWork was harder to laugh about. In November 2019 he called his own judgment ["really bad"](https://foxbusiness.com/markets/softbank-founder-calls-his-judgment-really-bad-after-4-7-billion-wework-loss) and said he had shut his eyes to the founder's faults.
+
+On 8 August 2022 SoftBank reported a quarterly loss of about ¥3.1 trillion. Son said he was [ashamed](https://uk.finance.yahoo.com/news/softbank-plans-vision-funds-cost-133913245.html) of how elated he had been by the profits before it. On a [call with analysts](https://group.softbank/system/files/pdf/ir/presentations/2022/earnings-conference-call_q1fy2022_01.pdf) that day he compared the market to heavy rain. It could last three months or three years, and nobody knew. He preferred too much protection to too little, and he wanted cash. The urge to buy was still there. Giving in to it, [he said](https://fortune.com/2022/08/08/softbank-ceo-masayoshi-cost-cuts-tech-investments-losses-economy/), could bring a blow that could not be undone.
+
+His funds approved $0.6 billion of new deals that quarter, against $20.6 billion a year earlier. The debt ratio went from 20.4% in March 2022 to 11.0% a year later. The price was selling a large part of Alibaba far below its peak.
+
+In June 2023 he told shareholders that it was [time to attack](https://www.cnbc.com/2023/06/21/softbank-to-shift-from-defense-mode-to-offense-mode-says-ceo-masayoshi-son.html). He also told them that he had [wept for days](https://fortune.com/2023/06/21/billionaire-vc-masayoshi-son-ai-what-is-mankind-superhuman-softbank/) the previous October, because his career had not fulfilled him. In June 2026, three weeks after a record price, he said that he had [become greedier](https://www.thestar.com.my/tech/tech-news/2026/06/24/talk-of-a-bubble-is-039blasphemy-against-ai039-says-softbank039s-son), and that calling AI a bubble was an insult to it. By 25 November the share had lost 68.8% from that record.
+
+His mood was a poor clock. A year after each of the two apologies the share was higher. What a trader can copy from 2022 is the order: first a smaller size and more cash, then the search for reasons. The day for going back to full size is best written down in the same hour.
+
+## What fits into a normal account
+
+**Let the first stake be small.** The $20 million for Alibaba would have passed a rule that risks the same small amount on every trade. The $10 billion for WeWork would not. **Not tested here.** One success shows that a small stake can be enough. It does not show how often.
+
+**Count one story as one position.** Arm was 54% of SoftBank's holdings in September 2026 and OpenAI 21%: one theme, three quarters of the value. Since Arm was listed, its weekly moves and SoftBank's have had a [correlation](def:correlation) of 0.66. Three good charts from one theme can share one limit on risk.
+
+**With care: selling a good holding to pay for the next.** SoftBank bought Nvidia again after 2019 and sold again in October 2025, for $5.83 billion, because OpenAI needed cash. Son said later that he [had been crying](https://finance.yahoo.com/news/dont-want-sell-single-share-002214711.html) over it and would have kept the shares with more money. At Christmas 2026 they would have brought $4.6 billion. One sale for cash cost a fortune and the other, so far, saved some. **Not tested here.** In a log such exits deserve their own mark, because neither the chart nor the plan asked for them.
+
+> [!test] Ask this before borrowing against a winner
+> At what price does the lender call, and what gets sold then?
+>
+> Tonight, work out that price for the whole account and write it beside the stops. If a halving of the largest theme would reach it, make the loan smaller first. A day trader using borrowed buying power asks about a trading halt: what is left if the share reopens 20% lower?
+
+**Read next.** [Marc Andreessen](/research/marc-andreessen) makes the same kind of bet with investors' money that is locked in for about ten years. [Ed Thorp](/research/ed-thorp) worked out how much to bet when the edge is real, where Son's size follows belief. [Warren Buffett](/research/warren-buffett) also runs a company that nobody can force to sell.
+`;
+const hood=`
+## Under the hood
+
+What was counted: every month of purchase since 2000, the cash from Alibaba, the gains of Arm, the debt after a fall, and the discount. His judgement was not tested, and a private trader's use of his habits was not either.
+
+### How did buyers of other months do?
+
+${T("In dollars, SoftBank beat").replace("In dollars, SoftBank beat the index for 188 of 323 months of purchase. Of","SoftBank won in 188 of 323 months, and the wins depend on the year. Of").replace(", when he was already famous for Alibaba,","")}
+
+${T("The day of the count").replace("Eight weeks separate the two.","Eight weeks separate the two. A plain S&P 500 fund did better for 135 of the 323 months at Christmas, and for 245 of 322 at that low.")}
+
+About one buyer in three was down by half or more at some point. Any of them who had borrowed half the price would have been sold out.
+
+The company's market value went from [more than $180 billion to about $2.5 billion](https://fortune.com/asia/2025/04/01/masayoshi-son-softbank-openai-trump/) in the crash. To undo a fall of 98.6% the share had to rise to 73 times its low.
+
+${D("His life in twelve dates")}
+
+### How much cash came out of Alibaba?
+
+${T("When Alibaba listed in 2014").replace(/ What it finally got[\s\S]*$/," What it finally got for them has been told in many round numbers. This search found no total, so one was added up from SoftBank's annual reports: $78.9 billion.")}
+
+${F('"title": "The cash that came out of Alibaba"')}
+
+${T("Divide the cash by those")}
+
+${T("It was the year his funds lost most")}
+
+${T("Against the peak the timing")}
+
+${D("How the $79 billion was counted")}
+
+### What is left without Arm?
+
+${T("Alibaba is told as the deal").replace("Alibaba is told as the deal that made him. Arm made more.","Arm made more than Alibaba.")}
+
+${T("There is a stricter way")}
+
+${T("So all of it without Arm")}
+
+${T("Arm's price does the same work")}
+
+${D("The calculation since June 2020")}
+
+### How near is the debt to its ceiling?
+
+${T("Vodafone's Japanese business")}
+
+${T("The button for 14 December").replace("The button for 14 December stands for a real day. On","In the figure above, the button for 14 December stands for a real day. On")}
+
+${T("The 15.9% leaves something out").replace("The 15.9% leaves something out. Loans secured on single holdings, ¥6.6 trillion of them, are taken off both sides. Count them and the figure is 23%. Those loans","The loans secured on single holdings, ¥6.6 trillion of them, are taken off both sides of the 15.9%. They")}
+
+${T("In fairness, at the end").replace("In fairness, at the end of each quarter since June 2020 the ratio has stayed inside the rule. The highest was 21.6%","The highest ratio at a quarter end since June 2020 was 21.6%").replace("much of that work","much of the work of keeping it there")}
+
+${D("Where the $56.5 billion")}
+
+${D("March 2020: how he got out")}
+
+<a id="on-paper-the-vision-funds-won-62-billion-in-one-year-and-lost-69-billion-in-the-next-two"></a>
+
+### What did the Vision Funds earn?
+
+On paper they won $62 billion in one year and lost $69 billion in the next two. ${T("In 2017 he raised")}
+
+${T("SoftBank prints a running score")}
+
+${F('"title": "The running score of the Vision Funds"')}
+
+${T("A score on paper can be")}
+
+${F('"title": "For each dollar SoftBank put in"')}
+
+${T("Nine years after its first closing")}
+
+${T("The best-known loss is WeWork").replace(/ In November SoftBank valued[\s\S]*$/,"")}
+
+${T("WeWork filed for bankruptcy protection")}
+
+${D("WeWork step by step")}
+
+${D("Other losses, the best single year")}
+
+### How large is the bet on artificial intelligence?
+
+${T("The next bet is artificial intelligence").replace("The next bet is artificial intelligence, and it is the largest so far.","It is the largest so far.")}
+
+${T("The money came from the old holdings")}
+
+${T("On 30 September Arm was 54%").replace("On 30 September Arm was 54% of the holdings and OpenAI 21%. The","The")}
+
+${F('"title": "SoftBank from the record to Christmas 2026"')}
+
+${T("The July to September quarter also")}
+
+${T("In September the fund left its value")}
+
+${D("Stargate, Ampere and the robots")}
+
+${D("Nvidia sold twice")}
+
+### Is a share at half its stated value a bargain?
+
+${T("One comparison takes some").replace("One comparison takes some of the shine off. The","Net asset value per share rose from ¥2,912 in June 2020 to ¥10,499 in September 2026, or 22.8% a year in yen. The").replace(" for him","  for SoftBank").replace("  "," ")} ${T("And few buyers take the scoreboard").replace("And few buyers take the scoreboard at its word. The","The")}
+
+${F('"title": "How much less the market pays"')}
+
+${T("The usual explanations")}
+
+${D("The critics, the side deals")}
+
+${D("Six things usually said of him")}
+
+### What cannot be copied, and what can be counted?
+
+Most of his advantages belong to the company. The first fold lists them. The second holds counts for a trade log.
+
+${D("Seven questions asked").replace("Describes","Describes")}
+
+${D("Four things to measure in a trade log").replace("> [!test] Four things","> [!more] Four things")}
+
+${D("Sources, methods and limits")}
+
+How the series grades its evidence is in the [method note](/research/investor-styles-method). [Peter Thiel](/research/peter-thiel) bets on the same kind of company without borrowing at the top.
+
+${T("This is a study of how one person")}
+`;
+const Q=JSON.parse(fs.readFileSync(process.argv[2]));
+let post=fm+top+hood;for(const k of Object.keys(Q))post=post.replace("@"+k+"@",Q[k]);
+fs.writeFileSync(P,post);
+console.log("unused:\n"+[...figs,...folds,...plain].filter(x=>!used.has(x)&&!/^---|^title/.test(x)).map(x=>"* "+x.slice(0,140).replace(/\n/g," ")).join("\n"));

@@ -1,0 +1,68 @@
+const fs=require("fs"),p="posts/2026-11-29-linda-raschke.md";let t=fs.readFileSync(p,"utf8").replace(/\r\n/g,"\n");
+const cut=(a,b,n)=>{const i=t.indexOf(a);if(i<0||t.indexOf(a,i+1)>=0)throw a;const j=t.indexOf(b,i);if(j<0)throw b;t=t.slice(0,i)+n+t.slice(j)};
+const rep=(a,b)=>{if(t.split(a).length!==2)throw "x"+t.split(a).length+" "+a;t=t.replace(a,()=>b)};
+rep("The euro had fallen for two days, and she had made money on the way down. Selling a third time was tempting. She bought instead, to see whether there was a bounce in it. The wider market was moving sideways, so she did not ask for much. She would offer the position a little above the market.","The euro had fallen for two days, and she had made money on the way down. This morning she bought instead, to see whether there was a bounce in it. The euro was moving sideways on the larger charts, so she did not ask for much. She would offer the position for sale a little above the market.");
+rep("she would sell at whatever price was there. She got out, and the euro went on falling","she would sell at whatever price was there. She got out, and the euro went back to falling");
+cut("**The first pause in a strong move.**","There are two ways out of a bad trade.",`**The first pause in a strong move.** The price has run and slips back for the first time. She does not buy the fall. The order waits just above, so the price must turn up first.
+
+**A move that fails.** The price drops under an old low, sellers rush in, and it climbs back. She buys as it returns, with the exit just under the new low.
+
+**The end of a quiet spell.** After an unusually narrow day she places an order on each side of the early range, and lets the market choose.
+
+All three are turned round for selling short. The printed rules were tested by themselves, without her judgement.
+
+**Did not hold up as a bare rule.** In large US shares the first pause gained on paper before 1996 and has not paid since; the short sales did most of the damage ([the count](#did-the-holy-grail-stop-paying)). [Failed lows](#can-a-failed-low-be-tested) and [quiet days](#do-her-market-counts-hold) showed no edge on one index fund, in small samples.
+
+Which way she trades depends on the day. The first 15 to 30 minutes usually tell her. If the price leaves the early range with volume and most shares behind it, she goes along and tries to stay until the close. If it swings back and forth, a point or two is enough.
+
+`);
+rep("| It goes wrong | Out at a stop set beforehand: 3 points on a quick S&P trade in 2000 |","| The first half hour | Trend day: hold to the close. Range day: small gains |\n> | It goes wrong | Out at a stop set beforehand |");
+rep("> | A losing stretch | Trades smaller |\n> | A winning stretch | Trades less, never larger |","> | After a run | Of losses: smaller size. Of gains: fewer trades, never larger |");
+rep("> | The entry | Lets the price turn her way first |\n> | The first half hour | Trend day: hold to the close. Range day: small gains |","> | The first half hour | Trend day: hold to the close. Range day: small gains |\n> | The entry | Lets the price turn her way first |");
+cut("## The same idea inside one hour","```figure\n{ \"kind\": \"line\", \"title\": \"One purchase",`## An invented day trade, with $100 at risk
+
+This is an example with made-up prices. A share climbs from $100.00 to $102.40 in 20 minutes, then slips to $101.20. The order for 250 shares waits at $101.60, with the stop at $101.20. The last swings took 15 to 20 minutes, so the trade gets 20.
+
+`);
+rep('"title": "One purchase, three endings"','"title": "One made-up purchase, three endings"');
+{const i=t.indexOf('    { "name": "Goes nowhere'),j=t.indexOf('    { "name": "Fails'),k=t.indexOf("\n",j);const a=t.slice(i,j).trimEnd().replace(/,$/,""),b=t.slice(j,k).replace(/ \],$/,"");t=t.slice(0,i)+b+",\n"+a+" ],"+t.slice(k)}
+rep("Costs come on top. The clock makes some full losses small, and throws out some trades that were only slow.","Costs come on top. The clock turns some full losses into small ones, and throws out some trades that were only slow.");
+rep(" She was not yet 24. She managed"," She managed");
+cut("**Pick a few ideas at night","```figure\n{ \"kind\": \"custom\", \"module\": \"linda-raschke-trainer\"",`**Pick a few ideas at night, and let the rest go.** In 1993 about half of her chosen trades set up the next day. The others she dropped. She no longer copies every price, but in November 2026 she still wrote a plan each evening, in half an hour. Prices cannot show whether that helps; a trade log can.
+
+**Put a clock on every trade.** In July 1997 the shares of Eaton had pulled back in a strong trend, then stood still for five sessions. She saw "no reason to be in this trade". Over the next two days they fell by as much as 4.9%. Four sessions later they stood at a new high.
+
+**No clear difference.** On first-hour breakouts in an S&P 500 fund, leaving after 30 minutes helped by an amount that chance can explain. On faster breakouts five minutes was too soon: the trades still behind at that point gained on average afterwards. What the clock does for certain is free the money ([minute by minute](#when-should-a-trade-that-goes-nowhere-be-closed)).
+
+**After a strong close, look for one more push.** If the S&P 500 closes near its high, she said in 2004, it will probably trade above that high the next day, but closing above it is a coin toss. A trader who is still long can sell into the push. **Held up.** Since 1993 the new high came 78% of the time, against 54% after any day, and a close above it 47% of the time, before costs ([her counts](#do-her-market-counts-hold)).
+
+**With care: the very small stop.** In 2000 she risked 3 points on a quick S&P trade, about 0.2% of the index. In late 2026 that is about 14 points: $70 on one micro contract, $700 on an E-mini. First-hour breakouts with such a stop won 31% of the time and once lost 21 times in a row. **No clear difference.** On one index fund the average trade stayed close to zero [at every stop](#does-a-tighter-stop-pay). By 2005 she advised placing the first stop well outside the noise.
+
+These twelve charts were drawn by lot from the tests, and nine of them lose. They train the hand, and say nothing about the odds.
+
+`);
+cut("One Friday in September 2008 Raschke","> [!test]",`One Friday afternoon Raschke sold about 900 stock index futures and left early for the dentist. In the chair she got a message: the government was taking over the mortgage lenders Fannie Mae and Freddie Mac, and the market had shot up. On Sunday night the futures opened 60 points against her; in another telling it was 40. By her account she traded her way out and ended the month about 3% ahead ([interview, 2017](https://www.elitetrader.com/et/threads/breaking-through-linda-raschke-part-1.315958/)). How, she does not say. Her advice for such a night: "don't freeze, get smaller" ([CMC Markets](https://assets.cmcmarkets.com/pdfs/theartfultrader-transcription_episode3cmc.docx.pdf)).
+
+The best feeling, she says, is making back a loss, because whoever has done it once can do it again ([part two](https://www.elitetrader.com/et/threads/breaking-through-linda-raschke-part-2.316197/)).
+
+**A new tool.** In 1986 an accident ended her years on the floor. In an office with nothing but a price screen she had, by her count, 45 winning weeks in a row. Then she bought her first charting software and lost money for three months. She called it a distraction ([Active Trader, 2004](https://lindaraschke.net/wp-content/uploads/2026/03/raschke_pt2_0304.pdf)).
+
+**Losing runs.** In 2000 she said she never walked away on a losing day: she was angry and wanted the money back. Her advice in 2026 was calmer. Losing runs are normal, so the size must allow for them. In a longer slide, a trader who works by judgement should trade smaller and look for the cause: poor sleep, a changed market, sloppy trades. If the stress builds up, take some days off ([interview, November 2026](https://www.youtube.com/watch?v=caLSbXnkaj4)).
+
+**Trades nobody planned.** Her cure takes three days: log every trade, circle the ones that were reactions, add up what they cost.
+
+`);
+cut("> [!test]","**Read next.**",`> [!test] Try this for 20 trades: write the time beside the stop
+> **Tonight.** On one page, for at most five markets: buyer or seller, the price that would trigger the trade, the stop.
+>
+> **Day traders.** Take the last six swings on the chart in use and note their middle length. That is the clock. At each entry write down the minute when it runs out. At that minute note the profit or loss, and change nothing else yet.
+>
+> **Swing traders.** Do the same with a date, two sessions after the entry.
+>
+> At the end, add up what the trades without a profit at that moment earned from then on. Below zero, the clock would have helped. Twenty trades give only a hint.
+
+`);
+// hood
+rep("> In 2005 she described herself as principal trader of the Granat Fund and president of its operator, LBR Asset. No regulatory or court matter involving her turned up in the searches for this note. That is weaker than a look at the register.","> In 2005 she described herself as principal trader of the Granat Fund and president of its operator, LBR Asset.");
+rep("The yearly numbers are missing.\n","The yearly numbers are missing.\n\nNo regulatory or court matter involving her turned up in the searches for this note. That is weaker than a look at the register.\n");
+fs.writeFileSync(p,t);

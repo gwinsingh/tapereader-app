@@ -1,13 +1,15 @@
 ---
 title: "Masayoshi Son: two winners, many loans and a 21-year climb"
 date: 2026-11-29
-updated: 2026-12-26
+updated: 2026-12-27
 edition: 2
 order: 28
 tags: [research, profile, investor-styles, venture-capital]
 series: investor-styles
-summary: Masayoshi Son's SoftBank fell 98.6% after February 2000 and needed 21 years to come back. This note counts what Alibaba and Arm really brought in, what is left without them, and what a fall in the shares does to a company that borrows against them.
-hook: SoftBank's shares fell 98.6% and needed 21 years to come back. Without the gains on two holdings, less than a fifth of its value would be left.
+summary: Backs one technology theme at a time with very large cheques and borrows against the winners. What a loan does when the price falls, and how he handled being wrong.
+hook: SoftBank's shares fell 98.6% and took 21 years to come back. It still borrows against its best holding, and a falling price makes that loan heavier.
+fit: Technology companies, listed and private · years to decades · large stakes with loans · anyone using margin
+proof: SoftBank's accounts are audited and its share price is public. The values of private companies are set by its own fund managers.
 accent: "#1b5a86"
 accentDark: "#7ab6e2"
 cover: masayoshi-son-cover
@@ -16,20 +18,18 @@ vault: Studies/30 Investor Styles/20 Profiles/Masayoshi Son
 ---
 
 > [!short]
-> - Shares of Masayoshi Son's company, SoftBank Group, fell **98.6%** between February 2000 and November 2002. They first closed above the old high 21 years later.
-> - In 2000 he led a $20 million round in Alibaba and later added about $80 million. By SoftBank's own reports the stake brought in about **$79 billion** in cash before tax. Half of that was raised after Alibaba had fallen more than 60% from its peak.
-> - From June 2020 to September 2026 the chip designer Arm added about $233 billion to SoftBank. **Everything else together, OpenAI included, lost about $29 billion**, because Alibaba fell. Start the count at another quarter up to June 2023 and that second figure runs from a loss of $87 billion to a gain of $53 billion. Arm's stays above $220 billion.
-> - He pays for new bets with loans. By the company's own measure, debt less cash was 16% of its holdings in September 2026. If Arm and OpenAI both halved, it would be 26.5%, above the company's own ceiling of 25%, without a single new purchase.
-> - The shares have usually cost about half of what the company says it owns. In November 2026 they fell another 21% in two weeks from a discount of 57%.
-> - What carries over: a loan makes a position grow while the price falls. Count the borrowed part and the shared theme before the entry, because the market will count them later.
+> - **How the money is made:** his company, SoftBank, buys large stakes in technology firms, borrows against the ones that rise, and puts the money into the next idea.
+> - **What was achieved:** a stake in Alibaba that cost about $100 million brought in about $79 billion in cash before tax. The chip designer Arm has since added more, on paper.
+> - **What to copy:** begin with a cheque small enough to lose. In a storm, raise cash first.
+> - **What to be careful with:** the loan. When a price falls the debt stays the same, so the position grows against the money behind it. SoftBank's own shares once lost 98.6%.
 
 ## The price of February 2000 was seen again 21 years later
 
-On Friday, 18 February 2000, SoftBank closed at its highest price of the internet boom: ¥2,528 in today's shares, after all splits and without dividends. Its founder has said that around then he was [the richest person in the world for three days](https://www.bloomberg.com/news/articles/2017-10-11/how-softbank-s-son-bounced-back-after-the-dot-com-crash). On 18 November 2002 the same share cost ¥35.
+Masayoshi Son founded SoftBank in 1981 and still runs it. The company is listed in Tokyo, and he owns [about a third](https://group.softbank/en/ir/stock/ownership) of it. Its two largest holdings are the chip designer Arm and a stake of about 13% in OpenAI.
 
-A fall of 98.6% needs a gain of 73 times to undo it. SoftBank managed that. It took until 16 February 2021. The company's market value had gone from [more than $180 billion to about $2.5 billion](https://fortune.com/asia/2025/04/01/masayoshi-son-softbank-openai-trump/) on the way down.
+On Friday, 18 February 2000, the share closed at ¥2,528, adjusted for later splits. Around then, Son has said, he was [the richest person in the world for three days](https://www.bloomberg.com/news/articles/2017-10-11/how-softbank-s-son-bounced-back-after-the-dot-com-crash). On 18 November 2002 it cost ¥35.
 
-Those are the two buyers everybody hears about, the one at the top and the one at the bottom. Most people bought on some other day. Pick yours.
+A buyer at the top had 7% of the price left after five years and 52% after twenty. The old price returned on 16 February 2021.
 
 ```figure
 {
@@ -47,11 +47,125 @@ Those are the two buyers everybody hears about, the one at the top and the one a
 }
 ```
 
-In dollars, SoftBank beat the index for 188 of 323 months of purchase. Of the 144 months from 2001 to 2012, 116 ended ahead. Of the 96 months from 2013 to 2020, when he was already famous for Alibaba, 18 did.
+Buyers of 188 of the 323 months had beaten the S&P 500 by Christmas 2026, in dollars. Of the 96 months from 2013 to 2020, when he was already famous, 18 did. [How much the last day matters](#how-did-buyers-of-other-months-do)
 
-The day of the count matters as much as the day of purchase. Stop on 30 September 2026 and 292 of 320 months are ahead. Stop at the low of 25 November and it is 77 of 322. Eight weeks separate the two.
+## Jack Ma recalled a meeting of six minutes
 
-About one buyer in three was down by half or more at some point. Any of them who had borrowed half the price would have been sold out. Son stayed in charge. He owns about a third of the company: [32.67% of the shares](https://group.softbank/en/ir/stock/ownership) on 30 September 2026.
+In 2000, the year of the crash, Son met Jack Ma, who had a young website for traders and [no business plan](https://ca.finance.yahoo.com/news/japans-softbank-concludes-run-alibabas-093000078.html). Six minutes were enough, Ma said later. Son offered more than Ma would take: [$50 million](https://finance.yahoo.com/news/softbanks-son-sticks-gut-led-092330204.html) by Ma's account, $40 million by another. Ma took $20 million, from a group that SoftBank led. Later purchases added about $80 million.
+
+By SoftBank's own reports, the stake brought in about $79 billion. Half of that was raised after Alibaba had fallen more than 60% from its peak.
+
+Nvidia got away. In January 2019 his first Vision Fund, a venture fund of $98.6 billion, sold its shares for [$3.6 billion](https://fortune.com/2019/02/06/softbank-nvidia-vision-fund/), after the price had halved. At Christmas 2026 they would have been worth about $142 billion.
+
+Later cheques were of another size. The office company WeWork had received $10.3 billion by September 2019. Two months later SoftBank valued all of WeWork at $7.8 billion. OpenAI had received $64.6 billion by October 2026.
+
+```figure
+{
+ "kind": "custom",
+ "module": "masayoshi-son-winners",
+ "title": "SoftBank without its winners",
+ "sub": "Net asset value in billions of dollars. A button removes everything gained on one holding since it was bought",
+ "height": 478,
+ "alt": "380 squares, one for each billion dollars of SoftBank's net asset value on 30 September 2026. Without the gains on Arm 146 are left, without Alibaba 301, without both 67, and without OpenAI's paper gain as well about 22.",
+ "table": {"head": ["Taken away", "30 Sep 2026", "Arm at its price of 24 Dec 2026"], "rows": [["Nothing", "$380bn", "$284bn"], ["Alibaba", "$301bn", "$205bn"], ["Arm", "$146bn", "$146bn"], ["Alibaba and Arm", "$67bn", "$67bn"], ["Also OpenAI's paper gain", "$22bn", "$22bn"]]},
+ "data": {"gains": [["arm", "Arm"], ["baba", "Alibaba"], ["oai", "OpenAI"]], "when": [["30 September 2026", 380.3, {"arm": 234.8, "baba": 78.9, "oai": 45}, "on 30 September 2026"], ["Arm at its price of 24 December", 283.5, {"arm": 138, "baba": 78.9, "oai": 45}, "with Arm at its price of 24 December 2026"]]},
+ "note": "Simple subtraction: it does not say what he would have done instead, and Alibaba's cash was spent long ago on other things. OpenAI's gain is an estimate by SoftBank's own fund. The second view changes only Arm's price.",
+ "source": "SoftBank Group data sheet for September 2026 and financial reports; computed for this note",
+ "sourceUrl": "https://group.softbank/media/Project/sbg/sbg/pdf/ir/presentations/2026/earnings-datasheet_q2fy2026_02.pdf"
+}
+```
+
+SoftBank's holdings, less debts, stood at $380 billion. Without the gains on Alibaba and Arm, $67 billion would be left.
+
+No rule for selling a loser was found in his record. What the company refuses is debt above a quarter of its holdings in normal times.
+
+> [!card] From the idea to the loan
+> | Moment | What he does |
+> |---|---|
+> | Looking | Follows one theme at a time: the internet, mobile phones, now artificial intelligence |
+> | Buying | Decides fast, by his own account on instinct. Cheques can be large enough to set a private company's price |
+> | It works | Often buys more, at higher prices. Later borrows against it or sells it for the next idea |
+> | It fails | Does not cut on price. SoftBank put more into WeWork after its listing had failed |
+> | Money is tight | Almost stops buying, raises cash, buys back SoftBank's own shares |
+> | The brake | Debt less cash below 25% of the holdings, 35% in an emergency |
+> | Getting paid | Through his own SoftBank shares, and through stakes beside the funds that shareholders have criticised |
+>
+> From SoftBank's [reports](https://group.softbank/media/Project/sbg/sbg/pdf/ir/financials/financial_reports/financial-report_q4fy2022_01_en.pdf) and his own statements, 2000 to 2026. The order is ours.
+
+## The debt stands still while the price falls
+
+Take a private account with $50,000 of the owner's money and a loan of $50,000. The shares are worth $100,000, twice the owner's money. After a fall of 25% they are worth $75,000. The loan is still $50,000, so $25,000 is the owner's, and the position is three times the money behind it.
+
+In the United States the owner's part must stay at [25% of the shares' value](https://www.finra.org/rules-guidance/rulebooks/finra-rules/4210), and a broker may ask for more. This account reaches that line after a fall of 33%. Then the owner adds money, or the broker may sell, [without calling first](https://www.finra.org/investors/investing/investment-accounts/brokerage-accounts/margin-accounts).
+
+So **choose the loan by the fall it has to survive.** Had the owner borrowed $30,000 instead, the $80,000 of shares could halve before reaching the line. The account would still be open, with $10,000 of the $50,000 left. This is arithmetic, before interest.
+
+SoftBank has more room. On 30 September 2026 the parent company's debt, less its cash, was 15.9% of what it held. If Arm and OpenAI both halved, that would be 26.5%, above its own ceiling, without a new purchase.
+
+```figure
+{
+ "kind": "custom",
+ "module": "masayoshi-son-ltv",
+ "title": "What a fall does to the ratio",
+ "sub": "SoftBank Group on 30 September 2026, in trillions of yen. Two holdings fall; everything else stands still",
+ "height": 494,
+ "alt": "SoftBank's debt was 15.9% of its holdings on 30 September 2026. If Arm halves it becomes 22.6%. If Arm and OpenAI both halve it is 26.5%, and at minus 70% for both 36.2%. Counting the secured loans the starting figure is 23%.",
+ "table": {"head": ["Fall", "Arm alone", "Arm and OpenAI"], "rows": [["None", "15.9%", "15.9%"], ["30%", "19.3%", "20.9%"], ["50%", "22.6%", "26.5%"], ["70%", "27.1%", "36.2%"]]},
+ "data": {"V": 71.14, "L": 11.30, "arm": 42.06, "oai": 14.94, "sec": 6.59, "pay": 1.5735, "price": 289.66, "pre": [["As published", 0, 0, false], ["Both −30%", 30, 30, false], ["Both −50%", 50, 50, false], ["Both −70%", 70, 70, false], ["Arm on 14 December", 48, 0, true]]},
+ "note": "An illustration built on the company's figures. OpenAI is taken as 21% of the holdings, as the company states. In a real fall other holdings and the exchange rate would move too, and SoftBank would sell or borrow in other ways.",
+ "source": "SoftBank Group, data sheet and finance briefing, 10 November 2026; own arithmetic",
+ "sourceUrl": "https://group.softbank/media/Project/sbg/sbg/pdf/ir/presentations/2026/earnings-datasheet_q2fy2026_02.pdf"
+}
+```
+
+At every quarter end since June 2020 the ratio has stayed inside the rule. Count the loans secured on single holdings too, and it was 23% on 30 September. By our own sum it [came close to the ceiling](#how-near-is-the-debt-to-its-ceiling) in December 2026.
+
+## The market pays about half of what he says it is worth
+
+SoftBank publishes the value of its holdings, less debts, for each share. From June 2020 to September 2026 it grew 22.8% a year. The S&P 500 with dividends, also counted in yen, made 24.6%.
+
+The accounts are audited, but OpenAI's value is an estimate by SoftBank's own fund. On 9 November 2026 the share cost 57% less than the stated value. Two weeks later it was [another 21% lower](#is-a-share-at-half-its-stated-value-a-bargain).
+
+## Ashamed in 2022, greedier in 2026
+
+One story has a single witness: the banker Alok Sama, who later made deals for SoftBank. At a lunch soon after Alibaba's listing in 2014 he asked how it had felt to lose almost everything. [Son laughed](https://fortune.com/asia/2024/09/17/softbank-masayoshi-son-alok-sama-morgan-stanley-money-trap-book-excerpt/), Sama writes in his memoir. Spending the money had been a worry, Son joked, and the market had solved it. He would never sell Alibaba, he added. SoftBank started selling in 2016.
+
+In November 2019, after WeWork, he called his own judgment ["really bad"](https://foxbusiness.com/markets/softbank-founder-calls-his-judgment-really-bad-after-4-7-billion-wework-loss) and said he had shut his eyes to much that spoke against the founder.
+
+On 8 August 2022 SoftBank reported a quarterly loss of about ¥3.1 trillion. He was [ashamed](https://uk.finance.yahoo.com/news/softbank-plans-vision-funds-cost-133913245.html), he said, of how elated the earlier profits had made him. To [analysts](https://group.softbank/system/files/pdf/ir/presentations/2022/earnings-conference-call_q1fy2022_01.pdf) he compared the market to heavy rain that might last three months or three years. Nobody knew, so he was piling up cash. He felt the urge to buy, [he said](https://fortune.com/2022/08/08/softbank-ceo-masayoshi-cost-cuts-tech-investments-losses-economy/), and acting on it could bring a blow that could not be undone.
+
+That quarter his funds approved $0.6 billion of new deals, against $20.6 billion a year earlier. The company's debt ratio fell from 20.4% to 11.0% in the year to March 2023. The cost: Alibaba shares sold far below their peak.
+
+In June 2023 he told shareholders that he had [wept for days](https://fortune.com/2023/06/21/billionaire-vc-masayoshi-son-ai-what-is-mankind-superhuman-softbank/) the October before, over an emptiness in his career, and that it was time for ["offense mode"](https://www.cnbc.com/2023/06/21/softbank-to-shift-from-defense-mode-to-offense-mode-says-ceo-masayoshi-son.html). In June 2026, three weeks after a record price, he said he had [become greedier](https://www.thestar.com.my/tech/tech-news/2026/06/24/talk-of-a-bubble-is-039blasphemy-against-ai039-says-softbank039s-son). By 25 November the share had lost 68.8% from that record.
+
+His mood was a poor clock: a year after each apology the share was higher, and a year after "offense mode" as well. The useful part of 2022 is the cut in size, made without claiming to know when the rain would stop. A trader can do the same, and note at once what must happen before full size returns.
+
+## What fits into a normal account
+
+**Let the first stake be small.** The $20 million for Alibaba was about a ten-thousandth of SoftBank's market value at the top of that year. WeWork's $10.3 billion equalled a tenth of the first Vision Fund. **Not tested here.** One success does not show how often a small stake is enough.
+
+**With care: selling a good holding to pay for the next.** SoftBank bought Nvidia again and sold again in October 2025, for $5.83 billion, to pay for OpenAI. Son said later that he [was crying](https://finance.yahoo.com/news/dont-want-sell-single-share-002214711.html) over it. By Christmas 2026 the shares were worth less, $4.6 billion. The sale of 2019 had cost a fortune. **Not tested here.**
+
+> [!test] Ask this before borrowing against a winner
+> At what price does the lender call, and what gets sold then?
+>
+> Tonight, work out that price for the whole account and write it beside the stops. Then add up everything that rests on one story: Arm and OpenAI were three quarters of SoftBank's holdings. If a halving of the largest story would reach the price, make the loan smaller first.
+
+**Read next.** [Marc Andreessen](/research/marc-andreessen) makes such bets with money locked in for about ten years. [Warren Buffett](/research/warren-buffett) also built a company that nobody can force to sell.
+
+## Under the hood
+
+What was counted: every month of purchase since 2000, the cash from Alibaba, the gains of Arm, the debt after a fall, and the discount. His judgement was not tested, and neither were his habits in a private account.
+
+### How did buyers of other months do?
+
+SoftBank won in 188 of 323 months, and the wins depend on the year. Of the 144 months from 2001 to 2012, 116 ended ahead; of the 96 from 2013 to 2020, 18.
+
+The day of the count matters as much as the day of purchase. Stop on 30 September 2026 and 292 of 320 months are ahead. Stop at the low of 25 November and it is 77 of 322. A plain S&P 500 fund did better for 135 of the 323 months at Christmas, and for 245 of 322 at that low.
+
+About one buyer in three was down by half or more at some point. Any of them who had borrowed half the price would have been sold out.
+
+SoftBank's market value went from [more than $180 billion to about $2.5 billion](https://fortune.com/asia/2025/04/01/masayoshi-son-softbank-openai-trump/) in the crash. To undo that, the share had to rise to 73 times its low.
 
 > [!more] His life in twelve dates, from a wholesaler of software to Stargate
 > - **1957:** born on the island of Kyushu, in a family that had come from Korea. He leaves for California at 16 and studies economics at Berkeley ([New York Times, 1995](https://www.nytimes.com/1995/02/19/business/a-japanese-gambler-hits-the-jackpot-with-softbank.html)). As a student he sells the design of an electronic translator to Sharp for about $1 million.
@@ -67,11 +181,9 @@ About one buyer in three was down by half or more at some point. Any of them who
 > - **2023:** Arm is listed in New York at $51. WeWork files for bankruptcy protection.
 > - **2025–26:** OpenAI, and the data centres that go with it.
 
-## A stake that began with $20 million brought in about $79 billion, half of it late
+### How much cash came out of Alibaba?
 
-In 2000 Son met Jack Ma, who had a young website for traders and [no business plan](https://ca.finance.yahoo.com/news/japans-softbank-concludes-run-alibabas-093000078.html). The meeting lasted six minutes. By one account he wanted to put in $40 million and Ma took $20 million, from a group that SoftBank led. Later purchases added about $80 million.
-
-When Alibaba listed in 2014, SoftBank held [797.7 million shares](https://www.sec.gov/Archives/edgar/data/1577552/000119312514184994/d709111df1.htm), 34.4% of the company. What it finally got for them has been told in many round numbers and never, as far as this search found, added up. SoftBank's annual reports allow it.
+When Alibaba listed in 2014, SoftBank held [797.7 million shares](https://www.sec.gov/Archives/edgar/data/1577552/000119312514184994/d709111df1.htm), 34.4% of the company. No total was found for what it finally got for them, so one was added up from SoftBank's annual reports: $78.9 billion.
 
 ```figure
 {
@@ -89,11 +201,9 @@ When Alibaba listed in 2014, SoftBank held [797.7 million shares](https://www.se
 }
 ```
 
-Divide the cash by those 797.7 million shares and SoftBank received about $99 for each, before tax. One share of 2014 is still one Alibaba share in New York today, so the prices compare directly. The highest close, in October 2020, was $317. At that price the stake of 2014 would have been worth $253 billion. The largest slice, $35.5 billion, was raised in the year to March 2023, when the price moved between $63 and $122.
+Divide the cash by those 797.7 million shares and SoftBank received about $99 for each, before tax. One share of 2014 is still one Alibaba share in New York today, so the prices compare directly. The highest close, in October 2020, was $317. At that price the stake of 2014 would have been worth $253 billion. The largest slice came in the year to March 2023, at $63 to $122.
 
-It was the year his funds lost most. SoftBank called its course [defensive](https://group.softbank/media/Project/sbg/sbg/pdf/ir/financials/financial_reports/financial-report_q4fy2022_01_en.pdf): raise cash, cut debt, almost stop investing. The price was whatever it was that year.
-
-Against the peak the timing was poor. Against keeping the shares, the answer changes with the day. Alibaba closed at $189 in October 2025, almost twice SoftBank's average. On 24 December 2026 it closed at $85.29, below it.
+SoftBank called its course that year [defensive](https://group.softbank/media/Project/sbg/sbg/pdf/ir/financials/financial_reports/financial-report_q4fy2022_01_en.pdf): raise cash, cut debt, almost stop investing. Against the peak the timing was poor. Against keeping the shares, the answer changes with the day. Alibaba closed at $189 in October 2025, almost twice SoftBank's average. On 24 December 2026 it closed at $85.29, below it.
 
 > [!evidence] How the $79 billion was counted, and what a forward contract does
 > | Fiscal year | What | $bn |
@@ -112,31 +222,13 @@ Against the peak the timing was poor. Against keeping the shares, the answer cha
 >
 > The well-known gain of ¥4.6 trillion ($34.1 billion) of [August 2022](https://uk.news.yahoo.com/softbank-book-34-billion-gain-091941040.html) is an accounting entry for shares whose cash had partly come in earlier. Adding it to the cash would count the same money twice.
 
-## Since 2020 Arm made more than everything else put together
+### What is left without Arm?
 
-Alibaba is told as the deal that made him. Arm made more. SoftBank bought it in 2016 for $31 billion. At the end of September 2026 the shares it held were worth $267 billion.
+Arm made more than Alibaba. SoftBank bought it in 2016 for $31 billion. At the end of September 2026 the shares it held were worth $267 billion.
 
-SoftBank publishes what it owns, less its debts, as [net asset value](def:nav): $380 billion on that day. Each square below is one billion. Take the winners away and see how much is left.
+From June 2020 to September 2026 the company created about $204 billion, counting what it paid out to shareholders. Arm brought $233 billion of that. Alibaba lost $63 billion. OpenAI is up $45 billion on paper. The rest, with the other fund companies, the phone business and the interest, comes to a loss of about $11 billion.
 
-```figure
-{
- "kind": "custom",
- "module": "masayoshi-son-winners",
- "title": "SoftBank without its winners",
- "sub": "Net asset value in billions of dollars. A button removes everything gained on one holding since it was bought",
- "height": 478,
- "alt": "380 squares, one for each billion dollars of SoftBank's net asset value on 30 September 2026. Without the gains on Arm 146 are left, without Alibaba 301, without both 67, and without OpenAI's paper gain as well about 22.",
- "table": {"head": ["Taken away", "30 Sep 2026", "Arm at its price of 24 Dec 2026"], "rows": [["Nothing", "$380bn", "$284bn"], ["Alibaba", "$301bn", "$205bn"], ["Arm", "$146bn", "$146bn"], ["Alibaba and Arm", "$67bn", "$67bn"], ["Also OpenAI's paper gain", "$22bn", "$22bn"]]},
- "data": {"gains": [["arm", "Arm"], ["baba", "Alibaba"], ["oai", "OpenAI"]], "when": [["30 September 2026", 380.3, {"arm": 234.8, "baba": 78.9, "oai": 45}, "on 30 September 2026"], ["Arm at its price of 24 December", 283.5, {"arm": 138, "baba": 78.9, "oai": 45}, "with Arm at its price of 24 December 2026"]]},
- "note": "Simple subtraction: it does not say what he would have done instead, and Alibaba's cash was spent long ago on other things. OpenAI's gain is an estimate by SoftBank's own fund. The second view changes only Arm's price.",
- "source": "SoftBank Group data sheet for September 2026 and financial reports; computed for this note",
- "sourceUrl": "https://group.softbank/media/Project/sbg/sbg/pdf/ir/presentations/2026/earnings-datasheet_q2fy2026_02.pdf"
-}
-```
-
-There is a stricter way to ask. The SoftBank tables used here list its holdings one by one, every quarter, from June 2020. From then to September 2026 it created about $204 billion, counting what it paid out to shareholders. Arm brought $233 billion of that. Alibaba lost $63 billion. OpenAI is up $45 billion on paper. The rest, with the other fund companies, the phone business and the interest, comes to a loss of about $11 billion.
-
-So all of it without Arm: about minus $29 billion. That number depends on the starting date, because Alibaba was still near its peak in 2020. Counted from each quarter end up to June 2023, the rest runs from minus $87 billion (September 2020) to plus $53 billion. From every start after 2021 it is positive. Arm brought between $223 billion and $233 billion each time, at least four times as much.
+So all of it without Arm: about minus $29 billion. That number depends on the starting date, because Alibaba was still near its peak in 2020. Counted from other quarter ends up to June 2023, it runs from minus $87 billion (September 2020) to plus $53 billion. From every start after 2021 it is positive. Arm brought between $223 billion and $233 billion each time, at least four times as much.
 
 Arm's price does the same work in the other direction. By 24 December it had fallen 36% from its September level, and about $97 billion of the $380 billion went with it.
 
@@ -156,35 +248,15 @@ Arm's price does the same work in the other direction. By 24 December it had fal
 >
 > Part of the yen figures comes from the weak yen: 108 to the dollar in June 2020, 157 in September 2026. That is why this table is in dollars. The scripts are kept with this note.
 
-## He borrows against the winner, so a fall raises the ratio by itself
+### How near is the debt to its ceiling?
 
-Vodafone's Japanese business and Sprint were bought largely with borrowed money. In 2026 a bridge loan paid first for new OpenAI shares. SoftBank often borrows first and sells something later. In the quarter to September 2026 it raised [$56.5 billion](https://group.softbank/media/Project/sbg/sbg/pdf/ir/presentations/2026/investor-finance_q2fy2026_01_en.pdf), its record. Every line was a loan, a bond or a forward sale. The new dollar bonds cost 9.4% a year on average.
+Vodafone's Japanese business, Sprint and the newest OpenAI shares were first paid for largely with loans. In the quarter to September 2026 it raised [$56.5 billion](https://group.softbank/media/Project/sbg/sbg/pdf/ir/presentations/2026/investor-finance_q2fy2026_01_en.pdf), its record. Every line was a loan, a bond or a forward sale. The new dollar bonds cost 9.4% a year on average.
 
-One number is meant to keep this safe: the parent company's debt, less its cash, as a share of the value of its holdings. It is called loan to value. The company promises to stay below 25% in normal times and below 35% in an emergency. It printed 15.9% for 30 September 2026, the last figure published.
+In the figure above, the button for 14 December stands for a real day. On 1 October SoftBank paid the final $10 billion to OpenAI. On 14 December Arm closed at $151.90, 48% below its September price. With nothing else changed, the ratio would have stood between 24% and 25%. The company has not published one for that day. Asked in November about the ratio after the payment, the finance chief said that SoftBank [manages it by the quarter](https://group.softbank/media/Project/sbg/sbg/pdf/ir/presentations/2026/investor-presentation_q2fy2026_02_en.pdf), not by the day, and can hold back investments or raise money on its holdings.
 
-Holdings move every day and debt does not. So the ratio can climb while nobody at SoftBank does anything. Try it.
+The loans secured on single holdings, ¥6.6 trillion of them, are taken off both sides of the 15.9%. They have their own alarm: if the pledged shares fall below a set price, the lender can ask for more security or for early repayment. [SoftBank's notice to shareholders](https://group.softbank/media/Project/sbg/sbg/pdf/ir/investors/shareholders/2026/shareholders-meeting_46_02_en.pdf) says that 769 million Arm shares, most of what it owns, were pledged for one such loan in March 2026. It does not give the price that sets it off.
 
-```figure
-{
- "kind": "custom",
- "module": "masayoshi-son-ltv",
- "title": "What a fall does to the ratio",
- "sub": "SoftBank Group on 30 September 2026, in trillions of yen. Two holdings fall; everything else stands still",
- "height": 494,
- "alt": "SoftBank's debt was 15.9% of its holdings on 30 September 2026. If Arm halves it becomes 22.6%. If Arm and OpenAI both halve it is 26.5%, and at minus 70% for both 36.2%. Counting the secured loans the starting figure is 23%.",
- "table": {"head": ["Fall", "Arm alone", "Arm and OpenAI"], "rows": [["None", "15.9%", "15.9%"], ["30%", "19.3%", "20.9%"], ["50%", "22.6%", "26.5%"], ["70%", "27.1%", "36.2%"]]},
- "data": {"V": 71.14, "L": 11.30, "arm": 42.06, "oai": 14.94, "sec": 6.59, "pay": 1.5735, "price": 289.66, "pre": [["As published", 0, 0, false], ["Both −30%", 30, 30, false], ["Both −50%", 50, 50, false], ["Both −70%", 70, 70, false], ["Arm on 14 December", 48, 0, true]]},
- "note": "An illustration built on the company's figures. OpenAI is taken as 21% of the holdings, as the company states. In a real fall other holdings and the exchange rate would move too, and SoftBank would sell or borrow in other ways.",
- "source": "SoftBank Group, data sheet and finance briefing, 10 November 2026; own arithmetic",
- "sourceUrl": "https://group.softbank/media/Project/sbg/sbg/pdf/ir/presentations/2026/earnings-datasheet_q2fy2026_02.pdf"
-}
-```
-
-The button for 14 December stands for a real day. On 1 October SoftBank paid the final $10 billion to OpenAI. On 14 December Arm closed at $151.90, 48% below its September price. With nothing else changed, the ratio would have stood between 24% and 25%. The company has not published one for that day. Asked in November about the ratio after the payment, the finance chief said that SoftBank [manages it by the quarter](https://group.softbank/media/Project/sbg/sbg/pdf/ir/presentations/2026/investor-presentation_q2fy2026_02_en.pdf), not by the day, and can hold back investments or raise money on its holdings.
-
-The 15.9% leaves something out. Loans secured on single holdings, ¥6.6 trillion of them, are taken off both sides. Count them and the figure is 23%. Those loans have their own alarm: if the pledged shares fall below a set price, the lender can ask for more security or for early repayment. [SoftBank's notice to shareholders](https://group.softbank/media/Project/sbg/sbg/pdf/ir/investors/shareholders/2026/shareholders-meeting_46_02_en.pdf) says that 769 million Arm shares, most of what it owns, were pledged for one such loan in March 2026. It does not give the price that sets it off.
-
-In fairness, at the end of each quarter since June 2020 the ratio has stayed inside the rule. The highest was 21.6%, in December 2021. Alibaba's cash did much of that work.
+The highest ratio at a quarter end since June 2020 was 21.6%, in December 2021. Alibaba's cash helped to keep it there.
 
 > [!evidence] Where the $56.5 billion of one quarter came from
 > | July to September 2026 | $bn |
@@ -208,9 +280,11 @@ In fairness, at the end of each quarter since June 2020 the ratio has stayed ins
 >
 > In November 2026 the finance chief, Yoshimitsu Goto, was asked whether a similar plan was coming. Conditions were [very different](https://group.softbank/media/Project/sbg/sbg/pdf/ir/presentations/2026/investor-presentation_q2fy2026_02_en.pdf), he said, and buy-backs can hurt the debt ratio. In 2020 there was a large holding to sell, Alibaba. In 2026 the largest one is the one that fell.
 
-## On paper the Vision Funds won $62 billion in one year and lost $69 billion in the next two
+<a id="on-paper-the-vision-funds-won-62-billion-in-one-year-and-lost-69-billion-in-the-next-two"></a>
 
-In 2017 he raised $98.6 billion, then by far the largest venture fund, with the state funds of [Saudi Arabia](https://group.softbank/en/news/press/20161014) and Abu Dhabi among the investors. A second fund is almost all SoftBank's own money. How such funds are valued and paid out is in the [venture primer](/research/venture-primer).
+### What did the Vision Funds earn?
+
+On paper they won $62 billion in one year and lost $69 billion in the next two. In 2017 he raised $98.6 billion, then by far the largest venture fund, with the state funds of [Saudi Arabia](https://group.softbank/en/news/press/20161014) and Abu Dhabi among the investors. A second fund is almost all SoftBank's own money. How such funds are valued and paid out is in the [venture primer](/research/venture-primer).
 
 SoftBank prints a running score for them: everything gained or lost since the start. In June 2021 it stood at $66 billion. Draw the next five years.
 
@@ -231,7 +305,7 @@ SoftBank prints a running score for them: everything gained or lost since the st
 }
 ```
 
-A score on paper can be compared with the cash that came back. SoftBank gives both figures for its own money in each fund.
+Cash that came back is a harder figure.
 
 ```figure
 {
@@ -250,7 +324,7 @@ A score on paper can be compared with the cash that came back. SoftBank gives bo
 
 Nine years after its first closing the first fund stands at 1.27 times the money paid in, for all its investors together. The second fund rests on OpenAI. Everything else in it had cost about $68 billion and was worth or had brought in about $45 billion: 66 cents on the dollar.
 
-The best-known loss is WeWork, which rented offices. SoftBank and its funds had put in $10.3 billion by September 2019, and their own purchases had set its value of [$47 billion](https://fortune.com/2023/11/07/wework-bankruptcy-unicorns-venture-capital-softbank-masayoshi-son-billionaire/). The planned listing failed that month. In November SoftBank valued the whole company at $7.8 billion. "My own investment judgment was [really bad](https://foxbusiness.com/markets/softbank-founder-calls-his-judgment-really-bad-after-4-7-billion-wework-loss)," Son said.
+The best-known loss is WeWork, which rented offices. SoftBank and its funds had put in $10.3 billion by September 2019, and their own purchases had set its value of [$47 billion](https://fortune.com/2023/11/07/wework-bankruptcy-unicorns-venture-capital-softbank-masayoshi-son-billionaire/). The planned listing failed that month.
 
 WeWork filed for bankruptcy protection on 6 November 2023, and the funds wrote their shares down to zero. It left the court's protection in June 2024 as a private company. SoftBank kept [a minority stake](https://ca.finance.yahoo.com/news/wework-cleared-exit-bankruptcy-slash-144125167.html).
 
@@ -275,13 +349,13 @@ WeWork filed for bankruptcy protection on 6 November 2023, and the funds wrote t
 >
 > **After 2022.** With a quarterly loss of about ¥3.1 trillion, Son said he was ["ashamed of myself"](https://uk.finance.yahoo.com/news/softbank-plans-vision-funds-cost-133913245.html) for having been elated by big profits. The funds approved $0.6 billion of new investments that quarter, against $20.6 billion a year before.
 
-## In 2026 two holdings carried three quarters of the value
+### How large is the bet on artificial intelligence?
 
-The next bet is artificial intelligence, and it is the largest so far. By 1 October 2026 SoftBank had paid [$64.6 billion](https://group.softbank/en/news/press/20260227) for about 13% of OpenAI. Its fund valued the stake at $110 billion on that day. OpenAI is not listed, so the gain is an opinion until somebody pays it.
+By 1 October 2026 SoftBank had paid [$64.6 billion](https://group.softbank/en/news/press/20260227) for about 13% of OpenAI. Its fund valued the stake at $110 billion on that day. OpenAI is not listed, so the gain is an opinion until somebody pays it.
 
 The money came from the old holdings and from lenders. In the year to March 2026 SoftBank sold T-Mobile shares for $16.25 billion and all its Nvidia shares for $5.83 billion ([business report](https://group.softbank/media/Project/sbg/sbg/pdf/ir/investors/shareholders/2026/shareholders-meeting_46_01_en.pdf)). Then came the bridge loan, and the quarter of $56.5 billion that replaced it.
 
-On 30 September Arm was 54% of the holdings and OpenAI 21%. The share price shows how that felt.
+On 30 September Arm was 54% of the holdings and OpenAI 21%. Since Arm was listed, its weekly moves and SoftBank's have had a [correlation](def:correlation) of 0.66. Two charts that look good because of one story can share one limit on risk.
 
 ```figure
 {
@@ -309,6 +383,8 @@ The July to September quarter also brought a loss of ¥1.1 trillion. More than h
 
 In September the fund left its value for OpenAI unchanged. At the next review it will look at the price of [comparable companies](https://group.softbank/media/Project/sbg/sbg/pdf/ir/presentations/2026/investor-presentation_q2fy2026_02_en.pdf), the business itself and the market. SoftBank's next figures will show whether the $110 billion holds.
 
+In 2020 he had been right about large technology shares and still lost, on options that ran out within months. A bought option needs the direction and the date.
+
 > [!evidence] Stargate, Ampere and the robots: what is running and what is announced
 > **Stargate.** On 21 January 2025 SoftBank, OpenAI and Oracle announced a plan to spend [$500 billion over four years](https://group.softbank/en/news/press/20250122) on data centres. It is an intention. In April 2026 a research group counted [0.3 gigawatts in operation](https://epoch.ai/blog/openai-stargate-where-the-us-sites-stand), all at one campus in Texas whose equipment belongs to Oracle. SoftBank's own sites were not running on 30 September 2026: one in Texas was being built, a much larger one in Ohio was being prepared, and one in France was waiting for permits.
 >
@@ -325,13 +401,9 @@ In September the fund left its value for OpenAI unchanged. At the next review it
 >
 > A gain in one quarter was almost cancelled by a loss of $2.8 billion on derivatives in the next. SoftBank's market value fell by as much as $17 billion when the trade became known. Son called it ["a rounding error"](https://finance.yahoo.com/news/softbank-winding-down-options-trading-033000810.html). By September 2026 the unit had lost ¥703 billion in all, about $4.5 billion, and held mainly bonds. What such options cost while time passes is in the [options primer](/research/options-primer).
 
-## By his own scoreboard he did well, and the market pays about half of it
+### Is a share at half its stated value a bargain?
 
-The common view is a lucky gambler. The best answer to it stands in SoftBank's own tables. Net asset value per share rose from ¥2,912 in June 2020 to ¥10,499 in September 2026. That is 22.8% a year, through the worst years of the funds, with the debt inside its limits.
-
-One comparison takes some of the shine off. The S&P 500 with dividends, counted in yen, made 24.6% a year over the same time. In dollars it was 17.2% for the index and 15.5% for him. SoftBank's dividends would add a few tenths of a point.
-
-And few buyers take the scoreboard at its word. The line shows how far below it the share has traded.
+Net asset value per share rose from ¥2,912 in June 2020 to ¥10,499 in September 2026: 22.8% a year in yen, against 24.6% for the S&P 500 with dividends. In dollars it was 15.5% against 17.2%. SoftBank's dividends would add a few tenths of a point.
 
 ```figure
 {
@@ -349,9 +421,9 @@ And few buyers take the scoreboard at its word. The line shows how far below it 
 }
 ```
 
-The usual explanations are the tax due on a sale, private values that nobody has tested, loans, and one man who decides. A study of listed holding companies in [South Africa](https://sajems.org/index.php/sajems/article/view/5485/3024) found the same lasting gap, and no significant effect from the measures that companies took to close it.
+**No clear difference.** Buying at the widest discounts did better over the next year on average, but 22 overlapping periods from six years prove nothing.
 
-As a signal it was weak. Purchases at the widest discounts did better over the next year on average. But 22 overlapping periods from one stretch of six years prove nothing.
+The usual explanations are the tax due on a sale, private values that nobody has tested, loans, and one man who decides. A study of listed holding companies in [South Africa](https://sajems.org/index.php/sajems/article/view/5485/3024) found the same lasting gap, and no significant effect from the measures that companies took to close it.
 
 > [!evidence] The critics, the side deals and two court cases
 > **The critics.** Aswath Damodaran of New York University called the Vision Fund "SoftBank on steroids". The analyst Kirk Boodry argued that the size of its cheques created values that later [collapsed](https://fortune.com/2023/11/07/wework-bankruptcy-unicorns-venture-capital-softbank-masayoshi-son-billionaire/). The fund Elliott took a stake of about [$2.5 billion](https://techcrunch.com/2020/02/06/advocating-reform-activist-investor-elliott-management-takes-a-2-5b-stake-in-softbank) in February 2020 and pressed for a smaller discount. In late 2025 David Gibson of MST Financial counted [$113 billion of commitments](https://fortune.com/2025/11/11/softbank-nvidia-openai-masayoshi-son-sam-altman-investment/) against $58.5 billion of funding capacity. The loans of 2026 filled that gap.
@@ -372,27 +444,9 @@ As a signal it was weak. Purchases at the widest discounts did better over the n
 > | SoftBank's debt is only 16% of its assets | By its own measure. With the secured loans it was 23% |
 > | Stargate is a $500 billion project | It is a plan of that size. 0.3 gigawatts were running in April 2026 |
 
-## What carries over is to count the loan and the theme before the entry
+### What cannot be copied, and what can be counted?
 
-**Day trading.** Nothing he does is intraday. One episode travels. In 2020 he was right about large technology shares and lost on options that ran out within months. A bought option needs the direction and the date.
-
-The opposite of his method is a fixed amount of risk for every trade. The $20 million for Alibaba would have passed that rule. The $10 billion for WeWork would not.
-
-**Swing trading.** Three observations fit anyone who holds shares for days or weeks.
-
-*Borrowed size grows as the price falls.* Buy $200 of shares with $100 of your own. After a fall of 25% the shares are worth $150 and the loan is still $100. The position is now three times the money behind it, and nobody added a share. SoftBank's ratio is the same sum with more zeros.
-
-*One theme is one position.* Since Arm was listed, its weekly moves and SoftBank's have had a [correlation](def:correlation) of 0.66. Two charts that both look good because of the same story should share one limit on risk.
-
-*An exit made to raise cash is its own kind of exit.* Nvidia was sold in 2019 for reasons that had little to do with Nvidia. In a log, such exits deserve a mark, because neither the chart nor the plan asked for them.
-
-**Investing.** A share below the value of what it owns is no bargain by that fact alone. Here the middle discount over six years was 51%, and a buyer at 57% was down 21% two weeks later. And counted to Christmas 2026, a plain S&P 500 fund did better for 135 of 323 months of purchase. Counted to the low one month earlier, it did better for 245 of 322.
-
-> [!test] Four things to measure in a trade log
-> - **Size from conviction.** Mark the trades taken larger than normal because the idea felt strong. Compare their average result, in multiples of the amount risked, with the rest. The claim to test is that they do no better.
-> - **Theme risk.** For each day add up the open risk by theme. Look at the ten worst days: how many came from one theme held in several names? If it is more than half, the limit belongs on the theme.
-> - **Exits for cash.** Follow each position that was sold to pay for a new one for the next 20 days, and compare it with the new one. If the old one wins more often, the swap costs money.
-> - **Borrowed exposure.** On price history, compare 1.5 times an index with the index itself, after interest: count the months spent below the old high. The figure to beat is the simple one.
+First the advantages no private account has, then counts for a trade log.
 
 > [!more] Seven questions asked of every name in this series
 > | Question | What the record shows |
@@ -407,12 +461,18 @@ The opposite of his method is a fixed amount of risk for every trade. The $20 mi
 >
 > **What cannot be copied:** control of a listed company from which nobody can withdraw money; Japanese savers and banks that lend in yen; cheques large enough to set a private company's price; and a third of Alibaba for $20 million, which was on offer once.
 
+> [!more] Four things to measure in a trade log
+> - **Size from conviction.** Mark the trades taken larger than normal because the idea felt strong. Compare their average result, in multiples of the amount risked, with the rest. The claim to test is that they do no better.
+> - **Theme risk.** For each day add up the open risk by theme. Look at the ten worst days: how many came from one theme held in several names? If it is more than half, the limit belongs on the theme.
+> - **Exits for cash.** Follow each position that was sold to pay for a new one for the next 20 days, and compare it with the new one. If the old one wins more often, the swap costs money.
+> - **Borrowed exposure.** On price history, compare 1.5 times an index with the index itself, after interest: count the months spent below the old high. The figure to beat is the simple one.
+
 > [!evidence] Sources, methods and limits
 > **Main sources.** SoftBank Group's data sheets for fiscal [2021](https://group.softbank/media/Project/sbg/sbg/pdf/ir/presentations/2021/earnings-datasheet_q4fy2021_01.pdf) to [2025](https://group.softbank/media/Project/sbg/sbg/pdf/ir/presentations/2025/earnings-datasheet_q4fy2025_02.pdf) and for [September 2026](https://group.softbank/media/Project/sbg/sbg/pdf/ir/presentations/2026/earnings-datasheet_q2fy2026_02.pdf), its annual reports, its papers for the shareholders' meeting of June 2026, and the briefings of 10 November 2026. Alibaba's and WeWork's listing documents. Prices from Yahoo Finance, read on 26 December 2026.
 >
 > **Record grade: A, with one caution.** The accounts are audited and the prices public. The values of private companies are set by SoftBank's own fund managers.
 >
-> **Calculated for this note.** The buyers of 323 months; the cash from Alibaba; the gains of Arm; the company without its winners; the debt ratio after a fall; the discount. The share fell by more than half from a major high seven times since 2000: 98.6%, 86.9%, 54.8%, 55.1%, 59.9%, 51.0% and 68.8%. An eighth fall, of 59.5%, came inside the rebound of late 2003.
+> **Calculated for this note.** The buyers of 323 months; the cash from Alibaba; the gains of Arm; the company without its winners; the debt ratio after a fall; the discount. The share fell by more than half from a major high seven times since 2000: 98.6%, 86.9%, 54.8%, 55.1%, 59.9%, 51.0% and 68.8%. An eighth fall, of 59.5%, came inside the rebound of late 2003. A year after 6 November 2019 the share stood 56% higher, a year after 8 August 2022 23% higher, and a year after 21 June 2023 43% higher. From 24 June 2026 to Christmas it lost 33%.
 >
 > **Not closed.** The price of the shares at their listing in July 1994. The price at which the Arm loan calls for more security. The final owners of WeWork. Son's pledges after December 2025. The cause of each day's move in November 2026 beyond what the press reported.
 >
@@ -422,6 +482,6 @@ The opposite of his method is a fixed amount of risk for every trade. The $20 mi
 >
 > **Changed since the first edition.** The total from Alibaba, which had been missing, is now counted. The Nvidia sale of 2025 is $5.83 billion, from the company's own report.
 
-The nearest profiles: [Marc Andreessen](/research/marc-andreessen) and [Peter Thiel](/research/peter-thiel), who bet on the same kind of company without borrowing at the top, and [Warren Buffett](/research/warren-buffett), whose company also cannot be forced to sell. How the series grades its evidence is in the [method note](/research/investor-styles-method).
+How the series grades its evidence is in the [method note](/research/investor-styles-method). [Peter Thiel](/research/peter-thiel) bets on the same kind of company without borrowing at the top.
 
 This is a study of how one person invests. It is not advice to buy or sell anything.
