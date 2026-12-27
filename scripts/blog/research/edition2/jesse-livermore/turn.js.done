@@ -1,9 +1,0 @@
-// moves the blocks of before-reader-first.md into the new order; text lives in turn.txt
-const fs=require("fs"),D=__dirname+"/",old=fs.readFileSync(D+"before-reader-first.md","utf8").replace(/\r\n/g,"\n");
-const figs={};(old.match(/```figure[\s\S]*?```/g)).forEach(b=>figs[JSON.parse('"'+b.match(/"title"\s*:\s*"((?:[^"\\]|\\.)*)"/)[1]+'"')]=b);
-const folds={};(old.match(/^> \[!(?:more|evidence|test)\][^\n]*\n(?:>[^\n]*\n?)*/gm)).forEach(b=>folds[b.match(/\] (.*)/)[1]]=b.trimEnd());
-const used={};const pick=(o,k)=>{const m=Object.keys(o).filter(x=>x.startsWith(k));if(m.length!==1)throw Error(k+" "+m.length);used[m[0]]=1;return o[m[0]]};
-let t=fs.readFileSync(D+"turn.txt","utf8").replace(/\r\n/g,"\n").replace(/^@FIG (.*)$/gm,(_,k)=>pick(figs,k)).replace(/^@FOLD (.*)$/gm,(_,k)=>pick(folds,k));
-JSON.parse(fs.readFileSync(D+"turn-edits.json","utf8")).forEach(([a,b])=>{if(t.split(a).length!==2)throw Error("edit "+(t.split(a).length-1)+"x: "+a.slice(0,60));t=t.split(a).join(b)});
-console.log("unused:",[...Object.keys(figs),...Object.keys(folds)].filter(k=>!used[k]));
-fs.writeFileSync(D+"../../../posts/2026-11-29-jesse-livermore.md",t);

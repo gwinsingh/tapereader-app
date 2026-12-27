@@ -187,7 +187,7 @@ Sitting still had its price as well. Not selling several large holdings at bubbl
 
 **With care: keep cash for the crash.** Berkshire held $352bn in cash and Treasury bills in September 2026. But new money arrived every week, and most of Berkshire was invested all the time.
 
-**Did not hold up as a bare rule.** Since 1950, saving monthly but waiting for a 20% fall ended with less in two of three ten-year periods. That tests the rule alone, not his judgement. [The test](#does-it-pay-to-wait-for-a-crash)
+**No clear difference.** Since 1950, saving monthly but waiting for a 20% fall left a saver behind in half to two thirds of ten-year periods, depending on the prices used. When it went wrong it cost far more than it ever won: 59% less at worst, 23% more at best. That tests the rule alone, not his judgement. [The test](#does-it-pay-to-wait-for-a-crash)
 
 ## His advice to an ordinary investor was an index fund
 
@@ -456,13 +456,13 @@ That he sat on too much cash, and that what he called moats is market power. Pro
 
 ### Does it pay to wait for a crash?
 
-Usually not. Waiting for a 20% fall ended with less money in two out of three ten-year periods. The other third is real too, and it contains the stories that people remember.
+Not reliably, and the risk is lopsided. On monthly average prices, waiting for a 20% fall ended with less money in two out of three ten-year periods. On daily closing prices it was about half of them, with almost no gap in the middle case. Both results are within what chance can do, because the periods overlap and few of them are really separate. The [primer on funds](/research/funds-and-etfs-primer) runs the daily version from 1928.
 
 ```figure
 {
  "kind": "bar",
- "title": "Waiting for the crash usually cost money",
- "sub": "Share of periods since 1950 in which waiting for a fall ended with less than investing $100 every month, percent",
+ "title": "How often waiting for the crash left a saver behind",
+ "sub": "Share of periods since 1950 in which waiting for a fall ended with less than investing $100 every month, percent, on monthly average prices",
  "unit": "%",
  "x": ["Wait for a 10% fall", "Wait for a 20% fall", "Wait for a 30% fall"],
  "xName": "Rule",
@@ -478,7 +478,7 @@ Usually not. Waiting for a 20% fall ended with less money in two out of three te
 > [!evidence] How the waiting test was done, and what would change it
 > All 803 ten-year and 683 twenty-year periods starting in each month from January 1950, with $100 saved a month. Index levels are monthly averages, so the shortest falls are blurred. Dividends are reinvested; for the latest years, where the data set has no dividend yet, the last known rate is used. "High" means the highest month since 1950, up to 50 years back. Counting the high of 1929 as well leaves the share of losing periods as it is. No tax and no costs. The periods overlap, so they are far from independent. In 9% of the ten-year periods a 20% fall never came.
 >
-> **What moves the result.** Measuring from the high of the last five years changes nothing (67%). For periods that start from 1970 the figure is 75%. For those that start between 1965 and 1980, when shares went nowhere for years and bills paid well, waiting was as good as buying: it ended lower in 48%.
+> **What moves the result.** The prices, first of all: on daily closes the share of losing ten-year periods falls from about two thirds to 51%, and the middle result from 11% behind to 0.4% behind. Measuring from the high of the last five years changes nothing (67%). For periods that start from 1970 the figure is 75%. For those that start between 1965 and 1980, when shares went nowhere for years and bills paid well, waiting was as good as buying: it ended lower in 48%.
 >
 > The monthly comparison with Berkshire uses month-end prices and the S&P 500 Total Return index. Over the 30 years from the end of 1996 the order is reversed: about $262,000 in Berkshire, $237,000 in the index, for $36,000 paid in.
 

@@ -1,9 +1,0 @@
-const fs=require("fs"),p="scripts/blog/posts/2026-11-24-hedge-fund-equity-primer.md";let t=fs.readFileSync(p,"utf8");
-const r=(a,b)=>{if(t.split(a).length!==2)throw Error("not once: "+a);t=t.replace(a,()=>b);};
-r("## The clients carried the losses and kept 36 cents","## What is left for the clients of a hedge fund");
-r("That was a chosen group, years ago, and some accused companies have been cleared. A holder can check the claims that can be checked, and set an exit price before the company answers.","That was a small, chosen group. An accusation can also fail: India's regulator dismissed those it had examined against the Adani group. A holder can check what can be checked, and set an exit price before the company answers.");
-r("One plain rule meets all five: after a stop, no new short in the same share that day. **Not tested here.**","A rule against the second and the fourth: after a stop, no new short in the same share that day. **Not tested here.**");
-r("It cost $700,000, about a fifth of his account. He is not alone: professional traders in Chicago who had lost in the morning [regularly","It cost $700,000, about a fifth of his account, and he needed about a month to earn it back. In a study of professional traders in Chicago, those who had lost in the morning [regularly");
-r("chose a bet that could lose only its price, and nearly lost his clients.","chose a bet that could lose only its price, and his clients still wanted out.");
-r("Their clients paid two layers of fees.","Their clients paid two layers of fees. No reliable way to pick the good funds in advance was found for this note.");
-fs.writeFileSync(p,t);

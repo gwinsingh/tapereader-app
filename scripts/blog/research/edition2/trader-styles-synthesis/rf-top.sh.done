@@ -1,1 +1,0 @@
-for s in "$@"; do echo "#### $s"; f=$(ls posts/*-$s.md); awk '/^## Under the hood/{exit}1' $f | awk '/^```figure/{f=1;print "[FIGURE]"} !f{print} /^```$/{f=0}' | grep -v '^accent\|^cover\|^edition\|^vault\|^date\|^series\|^tags'; echo "--- hood heads"; awk '/^## Under the hood/{p=1} p' $f | grep '^#'; done

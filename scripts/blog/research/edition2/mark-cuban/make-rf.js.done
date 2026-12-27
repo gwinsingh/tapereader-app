@@ -1,8 +1,0 @@
-const fs=require('fs'),old=fs.readFileSync('before-reader-first.md','utf8').replace(/\r\n/g,'\n');let t=fs.readFileSync('tpl.md','utf8').replace(/\r\n/g,'\n');
-const used=[];
-const figs=old.match(/```figure[\s\S]*?```/g).map(x=>[JSON.parse(x.replace(/^(> ?)?```figure|```$/g,'').replace(/^> ?/gm,'')).title,x]);
-const folds=(old.match(/^> \[!(?:more|evidence)\].*\n(?:>.*\n)*/gm)).map(x=>[x.split('\n')[0].replace(/^> \[!\w+\] /,''),x.trimEnd()]);
-const get=(a,k)=>{const h=a.find(y=>y[0]===k);if(!h)throw k;used.push(k);return h[1]};
-t=t.replace('{{cover}}',()=>old.match(/^cover: .*\ncoverAlt: .*$/m)[0]).replace(/\{\{(\w+):(.*?)\}\}/g,(m,k,v)=>k==='fold'?get(folds,v):k==='fig'?get(figs,v):get(figs,v).split('\n').map(l=>'> '+l).join('\n'));
-console.log('unused:',[...figs,...folds].map(x=>x[0]).filter(x=>!used.includes(x)));
-fs.writeFileSync('../../../posts/2026-11-29-mark-cuban.md',t);

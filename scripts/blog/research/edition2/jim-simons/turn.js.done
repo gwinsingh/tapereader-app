@@ -1,5 +1,0 @@
-const fs=require("fs"),p=__dirname+"/../../../posts/2026-11-23-jim-simons.md",old=fs.readFileSync(__dirname+"/before-reader-first.md","utf8").replace(/\r/g,"");
-const figs={},folds={};(old.match(/```figure[\s\S]*?```/g)||[]).forEach(x=>figs[x.match(/"title": "([^"]*)"/)[1]]=x);
-(old.match(/^> \[!(?:more|evidence)\][^\n]*\n(?:>[^\n]*\n?)*/gm)||[]).forEach(x=>folds[x.match(/\] (.*)/)[1]]=x.trimEnd());
-const used={};let t=fs.readFileSync(__dirname+"/top.tpl","utf8").replace(/\r/g,"").replace(/\{\{(FIG|FOLD):(.*?)\}\}/g,(m,k,n)=>{const v=(k=="FIG"?figs:folds)[n];if(!v)throw n;used[n]=1;return v});
-[...Object.keys(figs),...Object.keys(folds)].filter(n=>!used[n]).forEach(n=>console.log("UNUSED",n));fs.writeFileSync(p,t);

@@ -1,5 +1,0 @@
-const fs=require("fs"),p="scripts/blog/posts/2026-11-24-hedge-fund-equity-primer.md";let t=fs.readFileSync(p,"utf8");
-const r=(a,b)=>{if(t.split(a).length!==2)throw Error("not once: "+a);t=t.replace(a,()=>b);};
-r("He was out in 2018, with the shares at a record.","By 2016 the loss was estimated at $500m. He was out in 2018, with the shares at a record.");
-r("| 2017 | 12.2% | 10.6% | 15.6% | closed |","| 2017 | 12.2% | 10.6% | 15.6% | liquidated |");
-fs.writeFileSync(p,t);

@@ -1,0 +1,12 @@
+// Why this note and the Warren Buffett note differ on waiting for a 20% fall: one step at a time. node review-wait.js
+const {trig,run,M,days,md}=Object.assign({},require("./wait-vary.js"),require("./wait.js"));
+const pc=x=>(100*x).toFixed(1);
+// month-end closes, and a saver who looks only on pay day (first close of the month)
+function trigAt(cut,which){const hiAt={},px={},tr={};let h=0;days.forEach(d=>{h=Math.max(h,d[1]);const m=d[0].slice(0,7);if(which==="first"&&px[m]!=null)return;px[m]=d[1];hiAt[m]=h;tr[m]=d[2]});return M.map(o=>px[o.m]<=hiAt[o.m]*(1-cut)?tr[o.m]:null)}
+const V={"daily close (this note)":trig(.2,Infinity),"looks on pay day only":trigAt(.2,"first"),"month-end close":trigAt(.2,"last"),"monthly average (Buffett note)":trig(.2,0,"avg")};
+for(const n in V)for(const y of [120,240])for(const f of ["1928-01","1950-01","1980-01"])console.log(n,"|",y/12+"y from",f,run(V[n],y,0,f));
+// separate, non-overlapping periods: average gap over the periods for each possible offset
+const win=(T,i,n)=>{let u=0,v=0,c=0;for(let j=i;j<i+n;j++){u+=100/M[j].tr;c+=100;if(T[j]!=null){v+=c/T[j];c=0}c*=1+M[j].rf}const e=M[i+n].tr;return(v*e+c)/(u*e)-1};
+for(const n in V)for(const y of [120,240])for(const s of [0,264]){const a=[],t=[];let k=0;for(let o=0;o<y;o++){const r=[];for(let i=s+o;i+y<M.length;i+=y)r.push(win(V[n],i,y));k=r.length;if(k<2)continue;const m=r.reduce((x,z)=>x+z,0)/k,se=Math.sqrt(r.reduce((x,z)=>x+(z-m)**2,0)/(k-1)/k);a.push(m);t.push(m/se)}console.log("separate",n,y/12+"y from",M[s].m,"about",k,"periods: average gap, median offset",pc(md(a)),"range",pc(Math.min(...a)),pc(Math.max(...a)),"t median",md(t).toFixed(2),"t below -2 in",pc(t.filter(x=>x<-2).length/t.length)+"%")}
+// resampled history: blocks of 5 years of monthly returns and bills, 20 years after a 20-year warm-up for the record; the rule on month-end values
+{let seed=7;const R=()=>(seed=(seed*16807)%2147483647)/2147483647,mr=[],pr=[],rf=[];for(let i=1;i<M.length;i++){mr.push(M[i].tr/M[i-1].tr);pr.push(M[i].px/M[i-1].px);rf.push(M[i-1].rf)}const g=[];for(let s=0;s<4000;s++){let t=1,p=1,h=1,u=0,v=0,c=0,j=0;for(let i=0;i<480;i++){if(i%60===0)j=Math.floor(R()*mr.length);const k=(j+i%60)%mr.length;if(i>=240){u+=1/t;c+=1;if(p<=.8*h){v+=c/t;c=0}c*=1+rf[k]}t*=mr[k];p*=pr[k];h=Math.max(h,p)}g.push((v*t+c)/(u*t)-1)}console.log("resampled: behind",pc(g.filter(x=>x<0).length/g.length)+"%","median",pc(md(g)),"mean",pc(g.reduce((a,b)=>a+b)/g.length))}

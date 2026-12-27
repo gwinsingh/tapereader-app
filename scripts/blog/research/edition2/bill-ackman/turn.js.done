@@ -1,6 +1,0 @@
-const fs=require("fs"),o=fs.readFileSync(__dirname+"/before-reader-first.md","utf8").replace(/\r/g,"");
-const F={},D={};(o.match(/```figure[\s\S]*?```/g)).forEach(x=>F[x.match(/"title"\s*:\s*"([^"]*)"/)[1]]=x);
-(o.match(/^> \[!(?:more|evidence)\] .*\n(?:>.*\n?)*/gm)).forEach(x=>D[x.match(/\] (.*)/)[1]]=x.trimEnd());
-const u={};let t=fs.readFileSync(__dirname+"/turn.tpl.md","utf8").replace(/\{\{(FIG|FOLD):(.*)\}\}/g,(m,k,n)=>{const v=(k=="FIG"?F:D)[n];if(!v)console.log("MISSING",m);u[n]=1;return v});
-for(const n of [...Object.keys(F),...Object.keys(D)])if(!u[n])console.log("UNUSED",n);
-fs.writeFileSync(__dirname+"/../../../posts/2026-11-24-bill-ackman.md",t);
