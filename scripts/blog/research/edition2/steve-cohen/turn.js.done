@@ -1,0 +1,15 @@
+const fs=require("fs"),o=fs.readFileSync(__dirname+"/before-reader-first.md","utf8").replace(/\r\n/g,"\n");let t=fs.readFileSync(__dirname+"/turn.tpl.md","utf8");
+const figs=o.match(/^```figure[\s\S]*?^```$/gm),folds=o.match(/^> \[!(?:more|evidence)\][^\n]*\n(?:>[^\n]*(?:\n|$))*/gm);
+const between=(a,b)=>{const i=o.indexOf(a);if(i<0)throw a;const j=o.indexOf(b,i);if(j<0)throw b;return o.slice(i,j).trim()};
+const nofig=s=>s;const used=new Set();
+t=t.replace(/\{\{(fig|fold):([^}]*)\}\}/g,(m,k,n)=>{const l=k=="fig"?figs:folds,h=l.filter(x=>k=="fig"?x.includes('"title": "'+n):x.split("\n")[0].includes("] "+n));if(h.length!=1)throw m+h.length;used.add(h[0]);return h[0].trim()});
+const S={POINT72FEE:between("The filing gives a yearly charge","\n\n"),
+LEGAL:between("In the summer of 2008 SAC and its unit","\n\n> [!evidence] The $1.8bn"),
+MANAGER:between("One trader can watch only so many","\n\n```figure"),
+NETTING:between("The weak point is the fourth scene","\n\n> [!evidence] What is known"),
+GME1:between("Gabe Plotkin had been","\n\n```figure"),
+GME2:between("On 25 January Melvin announced","\n\n> [!more] What Point72 lost"),
+CHECKS:between("> - **The concentration.**","\n\nWhat cannot be copied")};
+t=t.replace(/\{\{([A-Z0-9]+)\}\}/g,(m,k)=>S[k]);
+[...figs,...folds].forEach(x=>{if(!used.has(x))console.log("unused",x.slice(0,90))});
+fs.writeFileSync(__dirname+"/../../../posts/2026-11-29-steve-cohen.md",t);

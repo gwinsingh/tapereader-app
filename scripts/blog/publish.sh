@@ -38,18 +38,18 @@ done
 # working notes (fact sheets, review logs, briefs, templates) stay on this laptop: they hold unverified leads and blunt judgements about living people
 find "$WT/scripts/blog/research" -type f -name '*.md' -delete
 # notes that are being rewritten right now (research/edition2/in-progress.txt, one slug a line) stay as they are published
-if [ -f "$SRC/scripts/blog/research/edition2/in-progress.txt" ]; then
-  while read -r slug; do
-    slug="$(echo "$slug" | tr -d '\r ')"; [ -n "$slug" ] || continue
-    for f in "$WT"/scripts/blog/posts/*-"$slug".md; do [ -e "$f" ] && git -C "$WT" checkout -q HEAD -- "scripts/blog/posts/$(basename "$f")"; done
-    rm -rf "$WT"/scripts/blog/interactive/"$slug"-* "$WT/scripts/blog/research/edition2/$slug"
-    # its interactive figures and scripts go back to the published version too
-    git -C "$WT" checkout -q HEAD -- "scripts/blog/research/edition2/$slug" 2>/dev/null || true
-    git -C "$WT" ls-files -z "scripts/blog/interactive/$slug-*" | xargs -0 -r git -C "$WT" checkout -q HEAD --
-    echo "kept as published: $slug"
-  done < "$SRC/scripts/blog/research/edition2/in-progress.txt"
+P="$SRC/scripts/blog/research/edition2/in-progress.txt"
+if [ -s "$P" ]; then
+  # one git call for all of them (a call per note took minutes and once hung)
+  KEEP="$(tr -d '\r ' < "$P" | grep . | sort -u)"
+  for slug in $KEEP; do rm -rf "$WT"/scripts/blog/interactive/"$slug"-* "$WT/scripts/blog/research/edition2/$slug"; done
+  LIST="$(mktemp)"
+  RX="$(echo "$KEEP" | paste -sd'|')"
+  git -C "$WT" ls-tree -r --name-only HEAD -- scripts/blog/posts scripts/blog/interactive scripts/blog/research/edition2 | grep -E "^scripts/blog/(posts/[0-9-]{10}-($RX)\.md|interactive/($RX)-[^/]*|research/edition2/($RX)/.*)$" > "$LIST" || true
+  if [ -s "$LIST" ]; then timeout 90 git -C "$WT" checkout -q HEAD --pathspec-from-file="$LIST" || { echo "error: published versions not restored"; exit 1; }; fi
+  echo "kept as published: $(echo "$KEEP" | wc -l) notes"; rm -f "$LIST"
 fi
-rm -f "$WT"/scripts/blog/research/edition2/in-progress.txt "$WT"/scripts/blog/research/edition2/*.sh "$WT"/scripts/blog/interactive/demo-*
+rm -f "$WT"/scripts/blog/research/edition2/in-progress.txt "$WT"/scripts/blog/research/edition2/ready.txt "$WT"/scripts/blog/research/edition2/*.sh "$WT"/scripts/blog/interactive/demo-*
 # downloaded data (prices, tables, pages of other sites) stays on this laptop: the scripts beside it fetch it again, and the build does not read it
 rm -f "$WT"/scripts/blog/research/edition2/reader-first/*.bak
 find "$WT/scripts/blog/research/edition2" -type f \( -size +200k -o -name '*.json' -o -name '*.csv' -o -name '*.tsv' -o -name '*.txt' -o -name '*.html' -o -name '*.htm' -o -name '*.pdf' -o -name '*.xls*' \) -delete
