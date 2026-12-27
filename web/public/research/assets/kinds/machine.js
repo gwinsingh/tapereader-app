@@ -35,7 +35,7 @@
     stage.appendChild(svg); stage.appendChild(cv);
     nodes.forEach(function (n) {
       n.el = mk("div", "mc-node", "<b>" + n.t + "</b>" + (n.s ? "<span>" + n.s + "</span>" : ""));
-      if (scenes.some(function (c) { return c.v[n.id]; })) { var v = mk("div", "mc-val"); n.v = scenes.map(function (c) { return v.appendChild(mk("em", "", c.v[n.id] || "")); }); n.el.appendChild(v); }
+      if (scenes.some(function (c) { return c.v[n.id]; })) { var v = mk("div", "mc-val"); n.v = scenes.map(function (c) { return v.appendChild(mk("em", /^\s*(\u2212|-)\s?\$?\d/.test(c.v[n.id] || "") ? "neg" : "", c.v[n.id] || "")); }); n.el.appendChild(v); }
       stage.appendChild(n.el);
     });
     links.forEach(function (l) {

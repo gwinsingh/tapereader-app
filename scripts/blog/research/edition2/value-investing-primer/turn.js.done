@@ -1,0 +1,8 @@
+const fs=require("fs"),o=fs.readFileSync(__dirname+"/before-reader-first.md","utf8").replace(/\r\n/g,"\n");let t=fs.readFileSync(__dirname+"/turn.tpl.md","utf8");
+const figs=o.match(/^```figure\n[\s\S]*?^```$/gm),folds=o.match(/^> \[!(?:more|evidence)\][^\n]*\n(?:>[^\n]*\n?)*/gm).map(x=>x.trimEnd()),used=new Set;
+const pick=(a,k,f)=>{const r=a.filter(x=>f(x).includes(k));if(r.length!==1)throw Error(k+" "+r.length);used.add(r[0]);return r[0]};
+t=t.replace(/\{\{fig:(.*?)\}\}/g,(m,k)=>pick(figs,k,x=>(x.match(/"title"\s*:\s*"([^"]*)"/)||[])[1])).replace(/\{\{fold:(.*?)\}\}/g,(m,k)=>pick(folds,k,x=>x.split("\n")[0]));
+const s=" S&P's yearly count of funds is quoted from a press report, not from S&P's own tables.";if(!t.includes(s))throw Error("spiva");t=t.replace(s,"");
+t=t.replace("Bogle's figures and the net-net study are second-hand.","Bogle's figures and the net-net study are second-hand. The study of fund money was read in its abstract, and the one on adding to losing shares in the university's own report. The cases of Chrysler, Ford and Bildner's, and the Berkshire meeting of 2000, are taken from the profiles of [Peter Lynch](/research/peter-lynch) and [Warren Buffett](/research/warren-buffett), where their sources stand.");
+[...figs,...folds].filter(x=>!used.has(x)).forEach(x=>console.log("UNUSED",x.slice(0,90)));
+fs.writeFileSync(__dirname+"/../../../posts/2026-11-23-value-investing-primer.md",t);

@@ -1,0 +1,34 @@
+// One-time turnover of the note: takes figures and folds unchanged from before-reader-first.md, puts them under the new text.
+const fs=require("fs"),old=fs.readFileSync(__dirname+"/before-reader-first.md","utf8").replace(/\r\n/g,"\n"),D=require("./fig-data.js");
+const F=t=>{const m=(old.match(/```figure[\s\S]*?```/g)||[]).find(x=>x.includes('"title": "'+t));if(!m)throw Error("figure "+t);return m};
+const B=t=>{const m=(old.match(/^> \[![a-z]+\][^\n]*\n(?:>[^\n]*\n?)*/gm)||[]).find(x=>x.split("\n")[0].includes(t));if(!m)throw Error("fold "+t);return m.trim()};
+const S=(a,b)=>{const i=old.indexOf(a),j=old.indexOf(b,i);if(i<0||j<0)throw Error("text "+a);return old.slice(i,j+b.length)};
+const Q=(kind,title,t)=>`> [!${kind}] ${title}\n`+t.trim().split("\n").map(l=>l?"> "+l:">").join("\n");
+const sub=(s,a,b)=>{if(!s.includes(a))throw Error("sub "+a);return s.replace(a,b)};
+const J=o=>"```figure\n"+JSON.stringify(o)+"\n```";
+const day=J({kind:"line",title:"One afternoon, four markets, $10,000 in each",sub:"Wednesday 18 December 2024, New York time. Value of $10,000 put into each fund at the close of the day before.",unit:"$",zero:false,x:D.x,xName:"New York time",series:[{name:"US shares",values:D.SPY},{name:"Government bonds",values:D.IEF},{name:"The dollar",values:D.UUP},{name:"Gold",values:D.GLD}],marks:[["14:00","2:00 statement"],["14:30","2:30 press"]],
+ note:"Funds: SPY (S&P 500), IEF (US government bonds of 7 to 10 years), UUP (the dollar against six currencies), GLD (gold). A point every five minutes; the last is the official close. Before costs.",source:"Alpaca one-minute prices"});
+const two=J({kind:"line",title:"Two Fed days, one first half hour",sub:"The S&P 500 fund SPY, in percent from its last price before the statement at 2 pm",unit:"%",x:D.x2,xName:"New York time",series:[{name:"18 December 2024, a cut",values:D.two[0]},{name:"9 December 2026, a rise",values:D.two[1]}],marks:[["14:00","2:00 statement"],["14:30","2:30 press"]],
+ note:"Two days picked because their first half hours are alike. They are no sample; the count of 87 days is in the text.",source:"Alpaca one-minute prices"});
+const head=old.slice(0,old.indexOf("\n---\n",4)+5);
+let fm=head.replace(/^title: .*$/m,'title: "Global macro primer: how one rate decision moves four markets"').replace(/^updated: .*$/m,"updated: 2026-12-27")
+ .replace(/^summary: .*$/m,"summary: Follow one Fed decision through bonds, currencies, shares and gold, hour by hour with $10,000, and learn what to look up on the evening before a big report.")
+ .replace(/^hook: .*$/m,"hook: On two Fed days shares were down almost 1% after half an hour. One day ended 3% lower, the other slightly higher. Macro helps with the size of a trade.\nfit: Rates, bonds, currencies, shares, gold · day traders, swing traders, investors · getting ready for big reports\nproof: Prices from Yahoo Finance, Alpaca and the US Treasury, decisions and forecasts from the Federal Reserve, and published studies.");
+const top=fs.readFileSync(__dirname+"/top.md","utf8").replace(/\r\n/g,"\n").replace("[[DAY]]",()=>day).replace("[[TWO]]",()=>two).replace("[[FED]]",()=>F("The decision sorts nothing"));
+let machine=F("The same four markets");machine=sub(machine,"They are no sample.","They are no sample. On the day after the rise of 9 December 2026 the S&P 500 fell 2.9%.");
+const counted=sub(B("How the days were counted"),"**Is it wilder?** Less than its reputation.","**Is it wilder?** Counted from close to close, less than its reputation; the wild part is the two hours after 2 pm.");
+const sources=sub(B("Sources, methods, limits"),"> **Fund returns.**","> **One-minute prices** of SPY, IEF, UUP and GLD: Alpaca, all US exchanges, read on 27 December 2026.\n>\n> **Fund returns.**");
+const hood=fs.readFileSync(__dirname+"/hood.md","utf8").replace(/\r\n/g,"\n").replace(/\[\[(\w+)(?::([^\]|]*))?(?:\|([^\]]*))?\]\]/g,(m,k,a)=>{
+ if(k==="F")return F(a);if(k==="B")return B(a);if(k==="MACHINE")return machine;if(k==="COUNTED")return counted;if(k==="SOURCES")return sources;
+ if(k==="TWODAYS")return Q("more","18 December 2024 and 9 December 2026: a cut that sank shares, a rise that left them where they were",S("On 18 December 2024 the Federal Reserve","recovered within the afternoon.")+"\n\nThe rise came with a harder forecast as well: two more rises in 2027, where September's table had shown none. Shares fell when the press conference began and recovered by the close. The next day the S&P 500 lost 2.9%.");
+ if(k==="BORROW")return Q("more","How futures and margin work, with one S&P 500 contract",S("Macro traders rarely buy the thing itself.","it was slightly above the starting price.")+"\n\n"+S("Losses come off the deposit each evening.","or be sold out.")+"\n\n"+S("How far large macro traders go","[Jones](/research/paul-tudor-jones)."));
+ if(k==="YEN")return Q("more","How the damage spread from Tokyo to New York",S("Between 10 July and 5 August","was one weak jobs report.")+"\n\n"+S("The pattern is older than 2024.","nobody was watching."));
+ if(k==="FUNDS")return Q("more","Good and bad years, the latest results, and what an average hides",S("In the three years that shares lost money","who measured them."));
+ if(k==="GAUGE")return Q("more","What the board is worth in money, its limits, and two objections",S("Look at the third pair of bars","used a day or two late.")+"\n\n"+S("The limits are as important","were 24% against 10%.")+"\n\n"+S("What is that worth in money?","what the board can offer."));
+ if(k==="BONDS")return Q("more","Why it changed: fear of a recession and fear of inflation",S("The usual explanation is the kind of fear.","built for every season."));
+ if(k==="ROAD")return Q("more","The textbook road, market by market",S("**Bonds** come first.","That is the textbook road."));
+ if(k==="USE")return Q("more","Day trading, swing trading, investing: the notes in full",S("**Day trading.** A Fed day is one","when inflation is the trouble."));
+ throw Error("tag "+m)});
+const out=fm+"\n"+top.trim()+"\n\n## Under the hood\n\n"+hood.trim()+"\n";
+if(/\[\[/.test(out.replace(/```figure[\s\S]*?```/g,"")))throw Error("tag left");
+fs.writeFileSync(__dirname+"/../../../posts/2026-11-23-global-macro-primer.md",out);console.log("written",out.length);
