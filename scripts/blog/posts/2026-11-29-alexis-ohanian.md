@@ -1,355 +1,325 @@
 ---
-title: "Alexis Ohanian: early cheques, and the price paid for a good idea"
+title: "Alexis Ohanian: he sold the rare one that was worth keeping"
 date: 2026-11-29
+updated: 2026-12-26
+edition: 2
 order: 31
 tags: [research, profile, investor-styles, venture-capital]
 series: investor-styles
-summary: The wins tied to Ohanian's name came from entries that were both early and cheap (a $300,000 Coinbase stake in a $7m fund, a soccer team started for a few million dollars), the losses from the same kind of idea bought near a peak, and no net return of any fund he has run has been published.
+summary: Alexis Ohanian sold Reddit after sixteen months for about $10 million. This note follows eighteen web companies sold in the same years to see who should regret it, and then looks at his funds, his football clubs and his forecasts.
+hook: He sold Reddit for about $10 million. Of eighteen web companies sold in those years, twelve never fetched their price again.
+accent: "#a82a52"
+accentDark: "#f08cab"
+cover: alexis-ohanian-cover
+coverAlt: Eighteen lines start at the price for which eighteen web companies were sold between 2005 and 2008. Twelve end lower, some near zero. Five end higher. Reddit's climbs to more than a hundred times the price.
 vault: Studies/30 Investor Styles/20 Profiles/Alexis Ohanian
 ---
 
-Alexis Ohanian co-founded the website Reddit in 2005, sold it sixteen months later, and since 2011 has been a venture capitalist (an investor in young private companies): first at Initialized Capital, and from 2020 at his own firm, Seven Seven Six. His method is to write the first cheque at the seed stage (the first outside money a company takes), for founders who are building a community in a field other investors ignore. The best outcomes tied to his name came from entries that were early and cheap. The worst came from the same kind of idea bought at a high price. The one thing worth taking: a category can be right and the purchase can still lose, because the result depends on the price paid.
+> [!short]
+> - Alexis Ohanian and Steve Huffman sold Reddit in 2006, sixteen months after starting it. By Ohanian's account the price was **$10 million**. At the listing in 2024, what the buyer still held of that purchase was worth **$1.4 billion**.
+> - Most sellers of those years did well to sell. Of eighteen web companies sold within eighteen months of Reddit, **twelve never fetched that price again**, as far as public prices show. For the middle one the later price was 35% of the first.
+> - Keeping all eighteen would still have made 9.6 times the money, against 1.9 times for selling and buying the index. That is Reddit's doing. Without Reddit and the ticket site StubHub, selling was the better choice.
+> - Reddit's own shares closed 68% below their high in November 2026. Of 33 month-end buyers since the listing, 11 were ahead at Christmas.
+> - His first venture fund returned almost 60 times its money, by the firm's own account. One stake that cost $300,000 explains most of it. No return of a later fund was found.
+> - What carries over: when nobody can tell the rare winner from the rest, a small slice kept costs little.
 
-The vocabulary used here (seed rounds, fund commitments, fees, marks, multiples, the power law) is explained in the [venture capital primer](/research/venture-primer). How each profile is researched and graded is in the [method post](/research/investor-styles-method).
+## On Halloween 2006 he sold Reddit, and felt relieved
 
-## At a glance
+Reddit was sixteen months old. It had raised $100,000 and had [70,000 visitors a day](https://techcrunch.com/2006/10/31/interview-with-reddit-founders). On 31 October 2006 the magazine publisher Condé Nast bought all of it. A few hours later a reporter pressed the two founders for the price, and they would not give it.
 
-| What | Detail |
-|---|---|
-| Style | Seed-stage venture capital, with side bets on crypto assets, collectibles and women's sports |
-| Instruments | Shares of private companies, crypto tokens, stakes in teams. Held for years and hard to sell |
-| Assets | Initialized: about $626m raised in five funds up to 2020. Seven Seven Six: $1.35bn of regulatory assets (the regulator's measure, which counts money promised but not yet drawn) at 31 December 2025 |
-| Headline record | First Initialized fund ($7m): almost 60 times returned to its investors, by the firm's own account |
-| Since 2020 | No return published for any Seven Seven Six fund |
-| Status, November 2026 | Age 43. Runs Seven Seven Six from Florida and is raising new funds |
+It has never been published officially. Press reports have said [$10 million to $20 million](https://www.cnbc.com/2018/07/25/the-1st-thing-alexis-ohanian-bought-after-he-sold-reddit-for-millions.html). Ohanian now says [$10 million](https://fortune.com/2025/10/28/reddit-cofounder-alexis-ohanian-sold-company-10-million-social-platform-now-worth-billions/). He was 23. Looking back a few years later, he said there had been so much going on in his life that he felt "[relieved more than anything else](https://signalvnoise.com/posts/2849-exit-interview-reddits-alexis-ohanian)".
 
-Sources for the table: the firm's adviser filing ([Form ADV, 31 Mar 2026](https://reports.adviserinfo.sec.gov/reports/ADV/311918/PDF/311918.pdf)) and its brochure ([Form ADV Part 2A, 31 Mar 2026](https://files.adviserinfo.sec.gov/IAPD/Content/Common/crd_iapd_Brochure.aspx?BRCHR_VRSN_ID=1035672)); his age from the commonly published birth date of 24 April 1983 (not checked against a primary record); fund sizes and the multiple as cited below.
+Nobody else saw a giant either. Earlier that year the Washington Post had looked at Reddit and [passed because of the price](https://thenextweb.com/news/the-washington-post-almost-bought-reddit-in-2006), by Ohanian's account.
 
-```figure
-{
- "kind": "timeline",
- "title": "Ohanian's career, 2005–2026",
- "note": "Two entries into Reddit, two venture firms, then sports. The early sale of Reddit and the 2012 Coinbase cheques sit at opposite ends of the same question: what an early stake is worth if it is kept.",
- "events": [
-  ["2005", "Reddit starts in Y Combinator's first batch", "With Steve Huffman, on $12,000."],
-  ["31 Oct 2006", "Reddit sold to Condé Nast", "Price by his own account: $10m."],
-  ["2011–12", "Initialized Capital", "First fund: $7m."],
-  ["2012–13", "Initialized's three Coinbase cheques", "$300,000 in total."],
-  ["Nov 2014", "Back at Reddit as executive chairman"],
-  ["June 2020", "Leaves Reddit's board and his managing role at Initialized"],
-  ["July 2020", "Angel City FC awarded a league place"],
-  ["June 2021", "Seven Seven Six closes a first fund of $150m"],
-  ["Feb 2022", "$500m more in two funds", "Pitched as mostly for crypto start-ups."],
-  ["Jan 2023", "Crypto fund files a $5.5m offering", "Target five months earlier: $177.6m."],
-  ["21 Mar 2024", "Reddit lists at $34 a share", "The prospectus does not name him."],
-  ["July 2024", "Control of Angel City sold at a $250m valuation"],
-  ["May 2025", "Stake in Chelsea FC Women", "Reported: about 10% for £20m."],
-  ["2026", "New funds on offer", "Filings list offerings of $300m, $100m and $50m."]
- ]
-}
-```
-
-## How he got started: Reddit, and selling too early
-
-Ohanian graduated from the University of Virginia in 2005 and started Reddit that summer with Steve Huffman, in the first group of companies funded by Y Combinator (a programme that gives founders a small sum and three months of coaching). He has said the company began with $12,000 ([Yahoo Finance transcript, 21 Feb 2019](https://finance.yahoo.com/news/influencers-transcript-alexis-ohanian-005102797.html)).
-
-On 31 October 2006 the founders sold all of Reddit to the publisher Condé Nast ([TechCrunch, 31 Oct 2006](https://techcrunch.com/2006/10/31/breaking-news-conde-nastwired-acquires-reddit/)). The buyer never gave a price, and press reports put it between $10m and $20m ([CNBC, 25 Jul 2018](https://www.cnbc.com/2018/07/25/the-1st-thing-alexis-ohanian-bought-after-he-sold-reddit-for-millions.html)). Ohanian now uses $10m himself, and has called the result "$10 million of value creation in 16 months" ([Fortune, 28 Oct 2025](https://fortune.com/2025/10/28/reddit-cofounder-alexis-ohanian-sold-company-10-million-social-platform-now-worth-billions/)). He was 23 and his mother was seriously ill. He has since called his younger self naive (Fortune, above). His own share of the money has not been published.
-
-He came back in November 2014 as executive chairman (Fortune, above) and was paid in shares (Yahoo transcript, above). He stepped back in 2018 and left the board on 5 June 2020, asking that a Black director take his seat ([CNBC, 5 Jun 2020](https://www.cnbc.com/2020/06/05/reddits-ohanian-resigns-from-board-in-support-of-black-community.html)).
-
-Reddit's shares began trading on 21 March 2024, after an offering at $34. The prospectus does not contain his name: he was not a director, an officer or a holder of more than 5% ([Reddit S-1, 22 Feb 2024](https://www.sec.gov/Archives/edgar/data/1713445/000162828024006294/reddits-1q423.htm)). He said he still owned some shares from his second spell ([Fortune, 23 Feb 2024](https://fortune.com/2024/02/23/alexis-ohanian-excluded-reddit-ipo-filing-steve-huffman/)). The same filing allows the cost of the 2006 sale to be worked out.
-
-```figure
-{
- "kind": "tiles",
- "title": "The arithmetic of selling Reddit in 2006",
- "tiles": [
-  ["$10m", "Sale of all of Reddit, 31 October 2006", "His own figure. Press reports say $10m to $20m."],
-  ["$5.4bn", "Reddit at its offering price, March 2024", "158,993,090 shares at $34."],
-  ["$1,435m", "The 2006 buyer's remaining stake at $34", "42.2m shares, 26.5% of the company. At most 143 times $10m, or 33% a year for 17.4 years."],
-  ["$159m", "Steve Huffman's shares and options at $34", "3.2% before the offering. He also sold in 2006 and returned as chief executive in 2015."],
-  ["Not disclosed", "Ohanian's holding", "Below every disclosure threshold in the prospectus."],
-  ["$18.1bn", "Reddit on 27 November 2026", "193,093,731 shares at $93.83."]
- ],
- "note": "The buyer owned 100% in 2006. After later funding rounds it held 29.4% before the offering and 26.5% after it (the first filing, on a slightly different share count, said 30.1%). A stake kept from 2006 would have shrunk in the same way: each 10% of the 2006 company, sold for $1m, would have been about 2.7% at the listing, worth about $143m. The 143 is an upper limit, not the buyer's return: the prospectus shows it paid $25m for more shares in 2021, and earlier purchases are not disclosed. If the 2006 price was $20m, the multiple halves to 72.",
- "source": "Reddit S-1 and final prospectus, 2024; Reddit 10-Q, October 2026; Yahoo Finance; own calculation",
- "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1713445/000162828024012380/reddit-final424b4.htm"
-}
-```
-
-Hindsight makes the sale look worse than it was. In 2006 Reddit was 16 months old. Its larger rival, Digg, was valued at $175m in 2008 and broken up and sold in parts in 2012 ([TechCrunch, 14 Jan 2026](https://techcrunch.com/2026/01/14/digg-launches-its-new-reddit-rival-to-the-public/)). Nothing known at the time separated the two outcomes. What the filing does show is the cost of selling everything: a kept slice of even a few percent would have been worth more than the whole sale.
-
-## Where the edge came from
-
-| Edge | Evidence | Open to an individual? |
-|---|---|---|
-| Access | 18 of Initialized's 23 early billion-dollar companies came out of Y Combinator, where he and his partners had worked | No |
-| Entering first and cheap | Coinbase in 2012 at a $9m valuation cap (a ceiling on the price at which early money turns into shares) | Rarely |
-| Seeing a category early | Crypto exchanges in 2012, ether in 2014, women's soccer in 2020 | The idea, yes. The entry, mostly not |
-| Luck or era | The 2012–13 cheques ripened into the 2021 boom | No |
-
-The Y Combinator count is from a database review ([Crunchbase News, 23 Feb 2022](https://news.crunchbase.com/business/initialized-capital-garry-tan-seed-unicorn-investor-under-the-hood/)). His co-founder Garry Tan said in 2020 that he had never seen anyone better at spotting promising teams at the idea stage ([TechCrunch, 14 Aug 2020](https://techcrunch.com/2020/08/14/with-a-new-general-partner-and-without-alexis-ohanian-initialized-capital-garners-230-million-for-fund-five)). That is a partner's opinion, not a measurement.
-
-## The process
-
-```figure
-{
- "kind": "flow",
- "title": "How Seven Seven Six says it invests",
- "note": "From the firm's regulatory brochure of March 2026 and Ohanian's interviews. The fourth step is the firm's selling point to founders; the last step is outside the investor's control.",
- "steps": [
-  ["Be near founders first", "A wide network of founders, and software that maps the firm's contacts."],
-  ["Judge the people and their community", "Founders and team, the community they have built, product, numbers, the problem, timing."],
-  ["Write the first cheque and lead the round", "Seed stage, often before there is revenue. Leading means setting the terms and putting in the largest share."],
-  ["Support", "Introductions through the firm's software; a founder fund capped at 2% of the first investment."],
-  ["Add to the ones that work", "Growth funds and single-deal vehicles: 22 of the latter at the end of 2025."],
-  ["Wait for a sale or a listing", "Years. The investor does not choose the date."]
- ]
-}
-```
-
-In his own words in 2019, the aim is to be the first investor, when a founder may have only a prototype, in software businesses that can grow very large, with "high conviction" and little regard for what other investors think (Yahoo transcript, above). His 2013 book, *Without Their Permission*, argues that the open internet lets anyone build a community or a company without asking a gatekeeper ([publisher's page](https://www.hachettebookgroup.com/titles/alexis-ohanian/without-their-permission/9781455520039/)). Community is the constant: the firm's brochure lists "the community they have built" among the things it judges in a start-up (Form ADV Part 2A, above).
-
-Two features are his own. The firm built internal software, called Cerebro, through which founders search its contacts and ask for introductions ([TechCrunch, 1 Feb 2022](https://techcrunch.com/2022/02/01/reddit-co-founder-alexis-ohanians-776-closes-new-500m-venture-fund/)). And it sets aside an extra 2% of each investment for founders' personal needs, such as childcare ([TechCrunch, 10 Jun 2021](https://techcrunch.com/2021/06/10/seven-seven-six-the-new-venture-firm-from-alexis-ohanian-closes-150-million-fund-1)). The fees are ordinary: 1% to 2.5% of commitments a year plus a share of profits (Form ADV Part 2A, above).
-
-Sizing follows the usual venture pattern of many small first cheques, then more money into the companies that work. There are no stops (pre-set prices at which a losing position is sold). A failed start-up goes to zero and a successful one is held until someone buys it.
-
-## The record and the risks
-
-### Initialized Capital, 2011 to 2020
-
-Ohanian started Initialized with Garry Tan and Harjeet Taggar. The first fund was $7m, of which $5m came from a single backer ([TechCrunch, 20 Apr 2021](https://techcrunch.com/?p=2141478)). Later funds grew quickly.
+In March 2024 Reddit was sold to the public at $34 a share. New investors had come in over the years, so the shares of 2006 had shrunk from all of the company to about 26% of it. That slice was worth $1.4 billion. What would a founder's small share of it have become?
 
 ```figure
 {
  "kind": "hbar",
- "title": "Money raised, fund by fund",
- "sub": "Millions of US dollars. Initialized funds up to his departure, then Seven Seven Six.",
+ "title": "What $1 million of the 2006 sale gave up",
+ "sub": "A tenth of Reddit at the $10m price: sold for $1m, or kept until the dates shown. Millions of US dollars",
  "unit": "$m",
  "rows": [
-  ["Initialized I, 2011–12", 7],
-  ["Initialized II, 2013", 39],
-  ["Initialized III, 2016", 125, "closed in 2017"],
-  ["Initialized IV, 2018", 225],
-  ["Initialized V, 2020", 230, "raised as he left"],
-  ["776 Fund I, 2021", 150],
-  ["776 Fund II, 2022", 301.3],
-  ["776 Arete I, 2022", 200, "growth stage"],
-  ["776 Kryptós, 2023", 5.5, "offering size; the 2022 target was $177.6m"],
-  ["776 Fund III and Arete II, to May 2024", 186.6, "of a $520m offering"]
+  ["Sold, held as cash", 1],
+  ["Sold, S&P 500 bought", 7.9, "with dividends, to Christmas 2026"],
+  ["Kept, at the listing price", 141, "March 2024, $34 a share"],
+  ["Kept, at the highest close", 1127, "18 September 2025, $270.71"],
+  ["Kept, on 24 December 2026", 480, "$115.27"]
  ],
- "highlight": ["Initialized I, 2011–12"],
- "note": "The smallest fund produced the only published multiple. Fundraising peaked in early 2022 and slowed after it. The last bar is the latest filed figure; the two funds probably took in more after May 2024.",
- "source": "SEC Form D filings for Initialized II to V and for Seven Seven Six; TechCrunch, 20 Apr 2021, for the first Initialized fund",
- "sourceUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001973699&type=D"
+ "highlight": ["Kept, on 24 December 2026"],
+ "note": "If the price of 2006 was $20m, halve every \"kept\" bar. Before tax. Ohanian's own share of the sale has never been published, so this is not his result.",
+ "source": "Reddit final prospectus, March 2024, as read for the first edition; Yahoo Finance; own calculation",
+ "sourceUrl": "https://finance.yahoo.com/quote/RDDT/history/"
 }
 ```
 
-The first fund made three seed investments in the crypto exchange Coinbase: $50,000 at a $9m valuation cap, $50,000 at $12m, and $200,000 in January 2013. Forbes credits the deal to Tan and put the firm's stake at about $680m when Coinbase listed in April 2021 ([Forbes, 16 Apr 2021, Colombian edition](https://forbes.co/2021/04/16/editors-picks/este-inversionista-convirtio-us300-000-que-puso-en-coinbase-en-un-tiquete-de-oro-de-us680-millones/)). The fund also backed Instacart. Other Initialized seed investments included Flexport, Cruise, Patreon, Ro and Opendoor (Crunchbase News, above; [Fortune, 15 Jul 2021](https://fortune.com/2021/07/15/initialized-vc-coinbase-new-partner/)).
+That is the famous half of the story. It picks the one company everybody remembers and asks its founders why they sold.
+
+> [!evidence] The arithmetic of the 2006 stake, and what the buyer really earned
+> At the listing Condé Nast's parent, Advance, held 42,207,274 shares, 26.5% of the company after the offering ([final prospectus](https://www.sec.gov/Archives/edgar/data/1713445/000162828024012380/reddit-final424b4.htm)). It had bought 588,592 of them in June 2021 for $25.0 million. The other 41,618,682 came from earlier: $1,415 million at $34, or 141 times $10 million and 33% a year for 17.4 years. If the price was $20 million it was 71 times.
+>
+> Purchases between 2006 and 2021, if there were any, are not disclosed, so 141 is an upper limit. Bloomberg's headline on the listing day put the family's gain at [5,800%](https://www.bloomberg.com/news/articles/2024-03-21/reddit-rddt-ipo-marks-3-700-return-for-newhouse-billionaires-early-bet), about 59 times. That fits a total cost near $36 million at the first day's close: the price of 2006 plus the $25 million of 2021. The article itself could not be opened, and its web address still carries an earlier figure, 3,700%.
+>
+> Without the shares of 2021, a tenth of the 2006 company became 4.16 million shares, 2.6% of Reddit. All of Reddit was worth $5.4 billion at the offer price, counting 158,993,090 shares outstanding, and $22.3 billion on 24 December 2026, counting the 193,093,731 of late October.
+>
+> Steve Huffman sold in 2006 too, came back as chief executive in 2015, and held shares and options worth $159 million at the offer price. Ohanian was [executive chairman](https://fortune.com/2025/10/28/reddit-cofounder-alexis-ohanian-sold-company-10-million-social-platform-now-worth-billions/) from November 2014 and was [paid in shares](https://finance.yahoo.com/news/influencers-transcript-alexis-ohanian-005102797.html). He left the board in [June 2020](https://www.cnbc.com/2020/06/05/reddits-ohanian-resigns-from-board-in-support-of-black-community.html). The prospectus does not name him. In February 2024 he said he [still owned some shares](https://fortune.com/2024/02/23/alexis-ohanian-excluded-reddit-ipo-filing-steve-huffman/). How many is not public.
+
+## Twelve of eighteen sellers never saw their price again
+
+So take the others. The rule: a consumer web company counts if it was sold whole, for a price that was reported, within eighteen months of Reddit's sale on either side. It also needs a later public price, from a resale or a listing.
+
+Eighteen were found, by hand. For each the **highest** later price was used, the choice that is hardest on the sellers.
+
+MySpace went for $580 million and was resold for $35 million. Bebo went for $850 million and fetched less than $10 million two years later. The bookmark site Delicious had cost Yahoo at least $15 million, and changed hands in 2017 for a reported [$35,000](https://siliconangle.com/2017/06/01/web-2-0-era-social-bookmarking-darling-delicious-close-14-years/).
+
+Now be all the founders at once. Keep a slice of each company and put the rest into the index.
 
 ```figure
 {
- "kind": "tiles",
- "title": "One cheque and a $7m fund",
- "tiles": [
-  ["$300,000", "Three Coinbase seed cheques, 2012 to January 2013", "The first at a $9m valuation cap."],
-  ["4.3%", "Share of the $7m fund", "Own arithmetic."],
-  ["$680m", "The firm's stake at the first-day close, 14 April 2021", "Forbes estimate. Includes later cheques."],
-  ["Almost 60 times", "Reported return of the first fund to its investors", "The firm's own figure, not audited in public."],
-  ["−67%", "Coinbase shares since that first close", "$328.28 to $107.04 on 27 November 2026."]
- ],
- "note": "Tan said most of the shares were handed to the fund's investors at the listing, so the later fall was theirs to manage. The size of this one result against the fund is the power law in a single case.",
- "source": "Forbes, 16 Apr 2021; Fortune, 15 Jul 2021 and 31 Aug 2022; Yahoo Finance; own calculation"
+ "kind": "custom",
+ "module": "alexis-ohanian-slice",
+ "title": "Sell eighteen companies, keep a slice of each",
+ "sub": "$100 of each at its sale price. Bar: the result on the day of the later price, log scale. Thin mark: everything sold and put into the S&P 500.",
+ "height": 780,
+ "alt": "With everything sold, eighteen times $100 became $3,342 in the index and $134 for the middle company. Keeping a tenth of each gives $4,741 and $137. Keeping everything gives $17,334, of which Reddit is $14,150, and $35 for the middle company. Without Reddit and StubHub, selling gives $2,491 and keeping everything $1,877.",
+ "table": {"head": ["Company", "Later price per $100", "Sold, in the index"], "rows": [["Reddit", "$14,150", "$537"], ["StubHub", "$1,306", "$314"], ["Allegro", "$589", "$319"], ["Trade Me", "$366", "$271"], ["Skype", "$327", "$123"], ["Allrecipes", "$265", "$115"], ["Provide", "$90", "$188"], ["uSwitch", "$76", "$194"], ["StumbleUpon", "$39", "$59"], ["Shopzilla", "$31", "$128"], ["Photobucket", "$24", "$77"], ["Friends Reunited", "$21", "$85"], ["HowStuffWorks", "$18", "$139"], ["lastminute.com", "$13", "$208"], ["PriceGrabber", "$10", "$128"], ["MySpace", "$6", "$121"], ["Bebo", "$1", "$89"], ["Delicious", "$0.2", "$246"]]},
+ "data": {"keep": 0.1, "rows": [["Reddit",141.50352,5.3652], ["StubHub",13.06452,3.1432], ["Allegro",5.89474,3.1861], ["Trade Me",3.65714,2.7139], ["Skype",3.26923,1.2307], ["Allrecipes",2.65152,1.1483], ["Provide",0.90147,1.875], ["uSwitch",0.7619,1.9376], ["StumbleUpon",0.38667,0.5861], ["Shopzilla",0.31429,1.2836], ["Photobucket",0.24,0.7684], ["Friends Reunited",0.20833,0.8533], ["HowStuffWorks",0.18,1.3948], ["lastminute.com",0.13172,2.0827], ["PriceGrabber",0.09816,1.2825], ["MySpace",0.06034,1.2122], ["Bebo",0.01176,0.8929], ["Delicious",0.00156,2.4621]]},
+ "note": "A thought experiment: these companies were bought whole and nobody offered the founders a slice. The holding times differ, from 2 to 17 years. Money the buyers put in later is not taken out. Before tax. Several prices are press reports.",
+ "source": "Prices and links in the fold below; S&P 500 with dividends from Yahoo Finance; own calculation"
 }
 ```
 
-The multiple is the firm's own figure. Fortune wrote that the first fund paid its investors "a nearly 60x return" and that Tan gave the number on his YouTube channel ([Fortune, 31 Aug 2022](https://fortune.com/2022/08/31/early-stage-vc-firm-initialized-capital-loses-last-co-founder-as-y-combinator-gets-a-new-ceo/)). It is not audited in public, though Forbes's count at the first-day price (seed cheques worth more than 80 times the fund, before fees) makes it plausible. No number has been reported for the four larger funds. Why one cheque can carry a whole fund is explained under the power law in the [primer](/research/venture-primer). The same pattern runs through the profiles of [Peter Thiel](/research/peter-thiel) and [Marc Andreessen](/research/marc-andreessen).
+Two things are true at once. The typical seller was right: for twelve of eighteen the later price was lower, and in the middle it was 35% of the sale price. And keeping all eighteen would have made 9.6 times the money, against 1.9 times for selling and buying the index.
 
-Ohanian gave up his managing role in June 2020 to invest even earlier than the seed stage (Fortune, 15 Jul 2021, above).
+The second result rests on one company. Take Reddit out and keeping everything leads by only 13%, thanks to StubHub and the Polish marketplace Allegro. Take StubHub out as well and keeping gains 17%, while selling gains 56%.
 
-### Seven Seven Six, 2020 to 2026
+This is a small list with a gap in it, and some of the prices were known before the rule was fixed. Companies that disappeared inside their buyer have no later price. YouTube is one. Booking.com, bought in July 2005 for [about $135 million](https://www.sec.gov/Archives/edgar/data/1075531/000110465905046410/a05-16954_18ka.htm) and now the centre of a group that took its name, is another. So Reddit was not the only giant sold in those months, and eighteen cases cannot say how often one comes along.
 
-The first fund closed at $150m in June 2021. In February 2022 the firm announced $500m more in two funds, and Ohanian told the Wall Street Journal that the new money would go "primarily" to crypto start-ups; to TechCrunch he added that the firm follows the founders it meets, in climate and space technology too (TechCrunch, 1 Feb 2022, above). Ether (the token of the Ethereum network) then fell 60% between the end of January and the end of June 2022 ([Yahoo Finance](https://finance.yahoo.com/quote/ETH-USD/history/)). A separate fund for buying tokens, Kryptós, set out in August 2022 to raise $177.6m ([Decrypt, 30 Aug 2022](https://decrypt.co/108560/reddit-co-founder-eyes-177m-crypto-fund-invest-strong-founders-discount-report)). The filing made for it in January 2023 gives an offering of $5.5m, with nothing yet sold ([Form D, 11 Jan 2023](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001941123&type=D)).
+> [!evidence] The eighteen prices, their sources, and who is missing
+> | Company | Sold for | Highest later price found |
+> |---|---|---|
+> | lastminute.com | £577m, May 2005 | [£76m ($120m), December 2014](https://www.cityam.com/?p=461589) |
+> | Shopzilla | $525m, June 2005 | [$165m, April 2011](https://techcrunch.com/2014/12/04/connexity-become-shopzilla) |
+> | MySpace | $580m with its parent, July 2005 | [$35m, June 2011](https://www.techradar.com/news/internet/bebo-bought-back-by-founders-for-850-times-less-than-what-they-sold-it-for-1163209) |
+> | Skype | $2.6bn, September 2005 | [$8.5bn with debt, May 2011](https://fortune.com/2011/05/10/yes-microsoft-is-buying-skype/) |
+> | Provide Commerce (ProFlowers) | [$477m, December 2005](https://www.infoworld.com/article/2224899/liberty-media-buys-e-commerce-provider-2.html) | [$430m, July 2014](https://www.sec.gov/Archives/edgar/data/0001355096/000110465914054661/a14-18052_1ex99d1.htm) |
+> | Friends Reunited | £120m, December 2005 | [£25m, August 2009](https://pressgazette.co.uk/?p=44099) |
+> | Delicious | $15m to $30m, December 2005 | [$35,000, June 2017](https://siliconangle.com/2017/06/01/web-2-0-era-social-bookmarking-darling-delicious-close-14-years/) |
+> | PriceGrabber, with LowerMyBills | [$815m for the two, 2005](https://www.digitalcommerce360.com/2012/05/10/experian-will-sell-pricegrabber-175-million/amp/) | [$80m, October 2012](https://moneyweek.com/25334/experian-sells-noncore-businesses-for-80m-dollars-121026-1013-87990) |
+> | Trade Me | [NZ$700m, March 2006](https://www.rnz.co.nz/news/business/123637/trade-me-sale-confirmed) | [NZ$2.56bn, December 2018](https://www.sbs.com.au/news/article/nzs-trade-me-backs-2-4b-buyout-offer/htzg8bglk) |
+> | uSwitch | [£210m, March 2006](https://www.theregister.com/2006/03/16/uswitch_scripp/) | [£160m, April 2015](https://www.cityam.com/?p=473948) |
+> | Allrecipes | [$66m, March 2006](https://archive.seattletimes.com/archive/20060331/weballrecipes31/allrecipescom-sold-for-66-million) | [$175m, January 2012](https://phys.org/news/2012-01-publisher-meredith-allrecipescom.html) |
+> | Reddit | $10m, October 2006 | $1,415m for the same shares, March 2024 |
+> | StubHub | $310m, January 2007 | [$4.05bn, February 2020](https://techcrunch.com/2019/11/25/ebay-to-sell-ticket-marketplace-stubhub-to-viagogo-for-4-05-billion) |
+> | Photobucket | $250m, May 2007 | [$60m, December 2009](https://techcrunch.com/?p=111717) |
+> | StumbleUpon | $75m, May 2007 | [$29m reported, April 2009](https://techcrunch.com/2011/03/17/stumbleupon/amp/) |
+> | HowStuffWorks | $250m, October 2007 | [$45m, April 2014](https://www.cbsnews.com/news/discovery-takes-big-loss-on-howstuffworks-sale) |
+> | Allegro, sold as Tradus | [$1.9bn, December 2007](https://www.cnbc.com/id/22307639) | [$11.2bn at its listing, October 2020](https://www.cliffordchance.com/news/news/2020/10/clifford-chance-advises-allegro--polands-number-one-commerce-pla.html) |
+> | Bebo | $850m, March 2008 | [under $10m, June 2010](https://techcrunch.com/2010/06/17/bebo-the-great-rock-n-roll-swindle-or-aols-screw-up) |
+>
+> **Choices.** Later payments tied to results are left out (Skype $530m, Photobucket $50m, Friends Reunited up to £55m, Trade Me NZ$50m, and up to £30m in the resale of uSwitch and $30m in that of PriceGrabber). Delicious is counted at $22.5m; it was sold several times, and the prices in between were not found. Reddit is measured by the buyer's old shares at the offer price, because new money had diluted them. Every other price is for the whole company as it stood, with whatever its owners had added or merged in, and without correction for inflation. Allegro was the largest part of Tradus. PriceGrabber's resale included a third, smaller site. The podcasts of HowStuffWorks had been split off and fetched [$55m](https://techcrunch.com/2018/09/13/iheartmedia-acquires-howstuffworks/) in 2018; with them the total is still far below $250m.
+>
+> **Other choices, same picture.** With those payments counted and Reddit at $20m, the middle later price is still 35% of the first and keeping everything makes 5.7 times the money. Without Delicious the middle is 39%. The number below the sale price stays at twelve, or eleven of seventeen. If Allegro is counted at its [2016 resale](https://techcrunch.com/2016/10/14/naspers-sells-polish-ebay-rival-allegro-to-permira-consortium-for-3-3b) of $3.25bn, the list without Reddit and StubHub loses 9% when kept.
+>
+> **The list grew.** It first had twelve names. A second search added six: lastminute.com, Provide Commerce, PriceGrabber, Trade Me, uSwitch and Allegro. The share of sellers who never saw their price again stayed at two in three. The middle later price rose from 28% to 35%, and the list without Reddit and StubHub turned from a loss of 27% into a gain of 17%. That last figure is the fragile one.
+>
+> **No later public price found:** YouTube, Last.fm, FeedBurner, Rivals, Kaboodle, Business.com, Club Penguin, Neopets and Xfire, among others. Several come from TechCrunch's [list of 2007 deals](https://techcrunch.com/2007/12/28/the-year-in-deals-2007-edition/amp/). The list was put together by hand and may miss quiet resales. The window of eighteen months was chosen after a first look at the best-known cases, so this is a description of eighteen sales and no test.
 
-The third round of funds was offered at $520m in April 2023. By May 2024 it had taken in $186.6m from 39 investors ([Form D/A, 10 May 2024](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001973699&type=D)). No later amendment has been filed, but more probably came in afterwards: the adviser filing shows the two funds with $364m of gross value, and 59 and 50 investors, at the end of 2025. Three more funds were filed in 2026, with offerings of $100m, $300m and $50m ([SEC EDGAR](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002130737&type=D)).
+> [!more] Three founders who bought their company back, and one who paid thirteen times more
+> The Birches sold Bebo for $850 million and bought it out of bankruptcy for [$1 million](https://www.entrepreneur.com/article/227267). Garrett Camp and his investors sold StumbleUpon for $75 million and took it back two years later for a reported $29 million. Digg was once Reddit's larger rival, [valued at $175 million in 2008](https://techcrunch.com/2026/01/14/digg-launches-its-new-reddit-rival-to-the-public/) and sold in parts in 2012. Its founder Kevin Rose bought it back in 2025, together with Ohanian and others. It opened in January 2026, [closed its app in March](https://techcrunch.com/2026/03/13/digg-lays-off-staff-and-shuts-down-app-as-company-retools) after automated accounts had flooded it, and returned in May as a [news collector](https://techcrunch.com/2026/05/11/digg-tries-again-this-time-as-an-ai-news-aggregator/).
+>
+> Eric Baker co-founded StubHub and [left before it was sold](https://techcrunch.com/2019/11/25/ebay-to-sell-ticket-marketplace-stubhub-to-viagogo-for-4-05-billion) for $310 million. His next company, Viagogo, bought it for $4.05 billion. The deal closed in February 2020, a month before concerts stopped. The joint company listed in September 2025 and closed its first day at $22. On 24 December 2026 the share cost $4.71, which values both businesses together at about $1.7 billion.
 
-No return has been published. The nearest thing is the yearly adviser filing, which gives each fund's gross asset value (what the fund holds, at the manager's own valuation, before fees and debts).
+## The buyer kept its shares, and most who came later are behind
+
+At the end of March 2026 Advance held [about 42.2 million shares](https://www.revenuememo.com/p/who-owns-reddit), as many as at the listing. In November 2024 it planned to [borrow against $1.2 billion](https://bnnbloomberg.ca/business/technology/2024/11/21/advance-magazine-said-to-seek-12-billion-in-reddit-share-sale) of them, Bloomberg reported. Such a loan turns part of a winner into money without selling it, at the price of a debt.
+
+For everyone else the ride began on 21 March 2024. Walk through it.
+
+```figure
+{
+ "kind": "replay",
+ "title": "Reddit in public: up eightfold, down by two thirds",
+ "sub": "Weekly bars since the listing at $34",
+ "symbol": "RDDT", "name": "Reddit", "from": "2024-03-21", "to": "2026-12-24", "interval": "1wk", "start": "2024-04-15",
+ "ma": ["sma40"], "volume": false, "log": true,
+ "steps": [
+  {"at": "2024-04-15", "act": "note", "ring": "l", "say": "Four weeks after the listing. The offer price was $34, the first trade $47, the first close $50.44. This week's low is {l}."},
+  {"at": "2024-10-28", "act": "note", "ring": "c", "say": "Results at the end of October 2024 lift the share by {chg} in a week. It closes at {c}, more than three times the offer price.", "ask": {"q": "Seven months, three times the money. What now?", "options": ["Sell all", "Sell half", "Hold"], "best": null, "after": "Fourteen weeks later the price had almost doubled again, to {c@2025-02-03}. Eight weeks after that it stood below {c}."}},
+  {"at": "2025-02-03", "act": "note", "ring": "c", "say": "The highest close so far: {c}."},
+  {"at": "2025-03-31", "act": "note", "ring": "c", "say": "The week ends at {c}, {size:2025-02-03,2025-03-31} lower than eight weeks before. The whole market is falling too."},
+  {"at": "2025-09-15", "act": "note", "ring": "h", "say": "Five months later: {h}, the highest price to date.", "ask": {"q": "From here to Christmas 2026, what comes?", "options": ["Another double", "About level", "Less than half"], "best": 2, "after": "Less than half. By Christmas 2026 it stood at {c@2026-12-21}."}},
+  {"at": "2026-10-26", "act": "note", "ring": "c", "say": "Sales have grown 53% in a year. The company warns that Google's search is sending it fewer visitors, and the share loses {size:2026-10-19,2026-10-26} in the week."},
+  {"at": "2026-12-21", "act": "note", "ring": "c", "say": "24 December 2026: {c}, more than three times the offer price and 57% under the highest close."}
+ ],
+ "note": "The line that begins at the end of 2024 is the average of 40 weeks. A close is that of the week's last session.",
+ "source": "Yahoo Finance; results of October 2026 from StockStory",
+ "sourceUrl": "https://stockstory.org/us/stocks/nyse/rddt/news/why-up-down/why-reddit-rddt-stock-is-trading-lower-today-5"
+}
+```
+
+Buy at the close of any month and hold to 24 December 2026. The seven earliest months, to September 2024, gained between 75% and 159%. Of the 24 that followed, two are ahead, by 10% and 3%. The two latest are up as well. That makes 11 of 33, and 9 that beat the S&P 500.
+
+The founders' regret and the public's experience belong to different prices. A share that made up to 141 times the money for one owner has lost money for most of those who bought it since late 2024.
+
+## One stake of $300,000 made the only result his funds have shown
+
+Ohanian started Initialized Capital with Garry Tan and Harjeet Taggar. It wrote the first cheques to very young companies; the [venture primer](/research/venture-primer) explains the trade. The [first fund](https://techcrunch.com/?p=2141478) was $7 million. In 2012 and January 2013 it put $300,000, 4% of its money, into Coinbase, an exchange for digital coins.
+
+Coinbase listed in April 2021. At the first close the firm's stake, later cheques included, was worth [about $680 million](https://forbes.co/2021/04/16/editors-picks/este-inversionista-convirtio-us300-000-que-puso-en-coinbase-en-un-tiquete-de-oro-de-us680-millones/), Forbes estimated. Forbes credits the deal to Tan. Fortune reported a return of [almost 60 times](https://fortune.com/2022/08/31/early-stage-vc-firm-initialized-capital-loses-last-co-founder-as-y-combinator-gets-a-new-ceo/) to the fund's investors, a figure Tan gave on his own video channel.
 
 ```figure
 {
  "kind": "bar",
- "title": "Seven Seven Six: money committed against value at the end of 2025",
- "sub": "Millions of US dollars. For Kryptós the first bar is the 2022 target, since almost none of it was raised.",
+ "title": "The smallest fund has the only published result",
+ "sub": "Millions of US dollars raised. The five funds of Initialized up to his departure, then the main funds of Seven Seven Six",
  "unit": "$m",
- "x": ["Fund I", "Fund II", "Arete I", "Kryptós"],
+ "x": ["I 2011", "II 2013", "III 2016", "IV 2018", "V 2020", "776 I 2021", "776 II 2022", "Arete 2022", "III+II 2024"],
  "xName": "Fund",
- "series": [
-  {"name": "Committed by investors (Kryptós: 2022 target)", "values": [150, 301.3, 200, 177.6]},
-  {"name": "Gross asset value, 31 Dec 2025", "values": [265.5, 278.3, 237.2, 7.8]}
- ],
- "note": "Fund I's reported value is 1.77 times its commitments, Arete I's 1.19 and Fund II's 0.92. None of these ratios is an investment return. The values are the manager's own marks (its estimates for unsold holdings), before fees. They appear to include commitments not yet called (an inference: the fund values add up exactly to the firm's regulatory assets), and they leave out anything already paid to investors. A fund's return to its investors cannot be worked out from them.",
- "source": "SEC: Form ADV of 776 Management, 31 Mar 2026; Form D filings; own calculation",
- "sourceUrl": "https://reports.adviserinfo.sec.gov/reports/ADV/311918/PDF/311918.pdf"
+ "series": [{"name": "Raised", "values": [7, 39, 125, 225, 230, 150, 301.3, 200, 186.6]}],
+ "note": "Arete is the growth fund. The last bar joins 776 Fund III and Arete II, as filed in May 2024; more came in later. Fund V was raised as he left Initialized.",
+ "source": "Filings with the US securities regulator, as read for the first edition; TechCrunch for the first fund"
 }
 ```
+
+The shares were mostly handed to the fund's investors at the listing. Whoever kept them has lost 69% since the first close. The early stake would still be worth about 25 times the whole fund.
+
+He gave up his managing role there in June 2020 and founded his own firm, Seven Seven Six. It reported $1.35 billion of assets at the end of 2025, a figure that seems to include money promised and not yet called. No return of any of its funds has been published. Nor has one been found for Initialized's four later funds, or his personal share of the Coinbase profit. A judgement on him as a fund manager would be a guess.
+
+> [!evidence] What the filings show, and why it is not a return
+> | Fund | Committed | Stated gross value, end of 2025 |
+> |---|---|---|
+> | Fund I, 2021 | $150m | $265.5m |
+> | Fund II, 2022 | $301.3m | $278.3m |
+> | Arete I (growth), 2022 | $200m | $237.2m |
+> | Kryptós (tokens) | $177.6m wanted in 2022 | $7.8m |
+>
+> The values are the manager's own estimates, before fees. They seem to include money promised and not yet called, and they leave out whatever has been paid to investors. So 1.77 times for Fund I is no result. Source: the firm's [adviser filing](https://reports.adviserinfo.sec.gov/reports/ADV/311918/PDF/311918.pdf) of 31 March 2026. Three more funds were filed in 2026, with $100m, $300m and $50m on offer.
+>
+> **The Coinbase stake.** Three cheques: $50,000 at a value of at most $9m, $50,000 at $12m, $200,000 in January 2013. They came to about 0.66% of the company at the listing, some $560m, or 80 times the fund before fees. At $101.72 on 24 December 2026 that is about $174m. The first fund also backed the grocery service Instacart.
+>
+> **Access.** [Crunchbase News](https://news.crunchbase.com/business/initialized-capital-garry-tan-seed-unicorn-investor-under-the-hood/) counted 23 companies worth a billion dollars that Initialized had backed early, 18 of them from Y Combinator, the start-up school where Reddit began and where he and Tan had both been partners.
+>
+> **How it chooses and what it charges.** The firm's [brochure](https://files.adviserinfo.sec.gov/IAPD/Content/Common/crd_iapd_Brochure.aspx?BRCHR_VRSN_ID=1035672) lists the founders and the community they have built, product, numbers, the problem and the timing. Fees are 1% to 2.5% a year plus a share of profits. An [extra 2%](https://techcrunch.com/2021/06/10/seven-seven-six-the-new-venture-firm-from-alexis-ohanian-closes-150-million-fund-1) of each investment is set aside for founders' personal needs.
+
+## In women's football he was early, and his profit is not public
+
+In 2020 Ohanian put about $5 million into a new women's football club in Los Angeles, Angel City. By his account the league was glad of any money he offered. A first American league had cost its owners [more than $100 million](https://www.cbsnews.com/news/womens-soccer-league-kicks-bucket) and closed in 2003. A second closed in [2012](https://www.ebsco.com/research-starters/women-s-studies-and-feminism/national-womens-soccer-league-nwsl).
 
 ```figure
 {
- "kind": "compare",
- "title": "What is documented and what is self-reported",
- "cols": [
-  {
-   "title": "In regulatory filings",
-   "tag": "grade A for the fact, but not a return",
-   "items": [
-    "Money raised by each Seven Seven Six fund.",
-    "Regulatory assets of $1.35bn and each fund's gross value at the end of 2025.",
-    "Reddit's owners at its listing. He is not among those named.",
-    "No disciplinary event reported by the firm."
-   ]
-  },
-  {
-   "title": "His or his firm's own account",
-   "tag": "grade C",
-   "items": [
-    "Reddit's sale price of $10m.",
-    "The first Initialized fund at almost 60 times to its investors.",
-    "50,000 ether bought for $15,000 in 2014.",
-    "About $5m put into Angel City."
-   ]
-  },
-  {
-   "title": "Not public",
-   "tag": "unknown",
-   "items": [
-    "The net return of any fund after the first.",
-    "Cash actually paid out to investors by Seven Seven Six.",
-    "His Reddit holding and his share of the 2006 sale.",
-    "The size of his stake in Angel City."
-   ]
-  }
+ "kind": "story",
+ "title": "What a place in the American women's league cost",
+ "sub": "Entry fees, funding rounds and sales of control. Millions of US dollars",
+ "graphic": {"kind": "hbar", "unit": "$m", "rows": [
+  ["Angel City fee, 2020", 2],
+  ["Angel City round, 2021", 100, "more than"],
+  ["Bay FC fee, 2023", 53],
+  ["Portland, Jan 2024", 63],
+  ["San Diego, Mar 2024", 120],
+  ["Angel City, Jul 2024", 250],
+  ["Denver fee, 2025", 110],
+  ["Atlanta fee, 2025", 165],
+  ["Columbus fee, 2026", 205]
+ ]},
+ "steps": [
+  {"say": "Angel City's owners paid **$2 million** to enter the league. Other accounts of the fees of that time go up to $5 million.", "focus": {"rows": ["Angel City fee, 2020"]}},
+  {"say": "In April 2021 investors valued the club at more than $100 million. It had not yet played a match.", "focus": {"rows": ["Angel City round, 2021"]}},
+  {"say": "Then others paid: different sellers, different buyers, the same direction. This is the strongest evidence that the price of 2020 was low.", "focus": {"rows": ["Bay FC fee, 2023", "Portland, Jan 2024", "San Diego, Mar 2024"]}},
+  {"say": "In July 2024 control of Angel City changed hands at **$250 million**, eight times its sales of 2023.", "focus": {"rows": ["Angel City, Jul 2024"]}},
+  {"say": "New owners have since paid up to $205 million just to enter. A fee shows what a buyer hopes for. It says nothing about profit.", "focus": {"rows": ["Denver fee, 2025", "Atlanta fee, 2025", "Columbus fee, 2026"]}}
  ],
- "note": "Press estimates sit in between: the $680m Coinbase stake (Forbes) and the terms of the two soccer deals (unnamed sources)."
+ "source": "ESPN, Front Office Sports, Sportico, Field Level Media, CNBC, 2022 to 2026",
+ "sourceUrl": "https://africa.espn.com/football/story/_/id/48552463/columbus-crew-owners-18th-nwsl-franchise-record-fee"
 }
 ```
 
-> [!warn] Record confidence: grade C
-> - The amounts raised are in filings. The results are not.
-> - The one multiple, for a $7m fund, comes from the firm and rests on one company.
-> - A mark is an opinion until a holding is sold. Coinbase lost two thirds of its listing-day value afterwards.
+What did he make? He says he gave [about three quarters](https://frontofficesports.com/article/alexis-ohanian-angel-city-fc-terrible-idea/) of the equity to three co-founders who put up no money. That leaves him at most a quarter: $62 million at the price of 2024, twelve times his $5 million. Later investors diluted him, so the true figure is lower. It is not public, and he still holds a stake.
 
-## The same thesis at two prices
+He says the sale was forced by an ownership structure he had designed himself, and calls that structure "a terrible idea". The club did not immediately answer the reporter's questions about it.
 
-Ohanian's side bets rest on one idea: a community that others overlook will be worth more later. The outcomes divide by the price paid.
+In May 2025 he bought into Chelsea's women's team at a price that valued it at about £200 million, by CNBC's report. Its sales were £11.5 million in one season and [£21.3 million](https://www.chelseafc.com/en/news/article/financial-results-for-2024-25) in the next, when it lost £17.1 million. So the price was between nine and seventeen times sales. Men's clubs change hands at [four to six times](https://www.cityam.com/?p=2333707). This time little was overlooked.
 
-**Crypto and collectibles.** By his own account he bought 50,000 ether in the 2014 presale for $15,000, about 30 cents each, and has said he should have bought more ([Cointelegraph, 22 Feb 2023](https://cointelegraph.com/news/reddit-co-founder-bought-50-000-ether-during-pre-sale-for-15k)). At about $1,640 on 29 November 2026 that amount would be worth about $82m (Yahoo Finance, above); whether he still holds it is not known. In 2021 and early 2022 he bought and promoted non-fungible tokens (NFTs: tradable certificates of ownership of a digital image). He wore a CryptoPunk bought for his wife, Serena Williams, as a pin at the 2021 Met Gala, and gave her a Bored Ape in January 2022 ([Boardroom, 31 Jan 2022](https://boardroom.tv/?p=19033)). Reported prices were 85 ether for the first and 117 ether for the second (not verified; Boardroom puts the first at $280,000). The cheapest item on offer in each collection on 28 November 2026 stood at 28.1 ether (about $46,000) and 6 ether (about $9,800). That is 67% and 95% below the reported prices in ether, and 90% and 98% below each collection's own peak in dollars (CoinGecko: [CryptoPunks](https://www.coingecko.com/en/nft/cryptopunks), [Bored Apes](https://www.coingecko.com/en/nft/bored-ape-yacht-club)). A particular item can be worth more than the cheapest one.
+> [!more] Two versions of the Chelsea deal, and a track meet that skipped a year
+> **The terms.** Chelsea and Ohanian gave none. [CNBC](https://www.nbcnews.com/business/business-news/reddit-co-founder-alexis-ohanian-takes-minority-stake-chelsea-fc-women-rcna207012), citing a person familiar with the deal, reported £20 million for 10%. A football finance blog that read the group's accounts gives [£11.5 million for 4.86%](https://theesk.org/2026/07/23/the-analysis-series-chelsea-fc-blueco-consolidated-group-structure-report-on-cash-flow-debt-structure-squad-valuation-transfer-payables-receivables-and-forward-funding-requirements/), a value of £237 million. The accounts themselves were not opened for this note. In 2024 the club had sold the women's team to a sister company for [almost £200 million](https://www.rte.ie/sport/soccer/2026/0413/1568023-chelsea-sell-stadium-to-their-womens-team-accounts-show).
+>
+> **The doubt.** The football finance analyst Tom Markham said his own model gave the club at most just under [£64 million](https://www.cityam.com/?p=2333707).
+>
+> **Athlos.** Ohanian and his firm own this track meet for women, first held in 2024. In October 2025 he said it had [not yet made a profit](https://frontofficesports.com/article/athlos-profit-track-millions/). The New York meet of October 2026 was cancelled. He said the date had [asked too much of the athletes](https://frontofficesports.com/article/athlos-nyc-track-stadium-contract-deposit/) and promised a return in 2027.
 
-**Women's sports.** He was the lead founding investor in Angel City FC, a Los Angeles women's soccer team awarded a league place in July 2020. Teams then paid about $2m to $5m to join the league ([Sportico, 12 Aug 2022](https://sports.yahoo.com/nwsl-valuations-soar-angel-city-040100393.html)). He says he put in about $5m ([Front Office Sports, 28 Oct 2025](https://frontofficesports.com/alexis-ohanian-angel-city-fc-terrible-idea/)). In July 2024 control was sold at a $250m valuation ([CNBC via NBC News, 17 Jul 2024](https://www.nbcnews.com/business/business-news/willow-bay-bob-iger-take-controlling-stake-nwsl-angel-city-fc-rcna162410)). He remains a shareholder and director; the size of his stake is not public.
+## His first coins did well, his forecasts did not
+
+By his own account Ohanian bought 50,000 ether, the coin of the Ethereum network, for [$15,000 in 2014](https://cointelegraph.com/news/reddit-co-founder-bought-50-000-ether-during-pre-sale-for-15k). At Christmas 2026 that many would cost $79 million. Whether he kept them is not known.
+
+His forecasts are a separate matter. The rule here: a public statement counts if it gives a number and a date, and it is marked on that date with other people's figures. Two have come due. The five years of a third run out in these last days of 2026. Guess how they ended.
 
 ```figure
 {
- "kind": "hbar",
- "title": "Prices paid in US women's soccer, 2019–2025",
- "sub": "Team sales, funding rounds and league entry fees, millions of US dollars",
- "unit": "$m",
- "rows": [
-  ["Seattle team sale, 2019", 3.5, "the figure Ohanian cites"],
-  ["League entry fee, about 2020", 5, "reported range: $2m to $5m"],
-  ["Angel City funding round, April 2021", 100, "more than"],
-  ["Bay FC entry fee, April 2023", 53],
-  ["Portland sale, January 2024", 63],
-  ["San Diego sale, March 2024", 120],
-  ["Angel City control sale, July 2024", 250],
-  ["Denver entry fee, January 2025", 110]
+ "kind": "check",
+ "title": "Three forecasts with a date",
+ "items": [
+  {"q": "May 2018. Bitcoin costs $9,236. He expects $20,000 at the end of the year. Where did it close?", "min": 0, "max": 25000, "step": 250, "unit": "$", "answer": 3743, "why": "It lost 59% by New Year's Eve. The first close above $20,000 came in December 2020, two years late. Wrong."},
+  {"q": "The same interview. Ether costs $687, and he expects $1,500. Where did it close the year?", "min": 0, "max": 2000, "step": 20, "unit": "$", "answer": 133, "why": "Down 81% in eight months. It first closed above $1,500 in February 2021, and at Christmas 2026 it stood at $1,588. Wrong. The interview first said $15,000; he corrected it as a slip."},
+  {"q": "December 2021. Within five years, he says, 90% of people will only play games that pay them for their time. In April 2026 one trading firm counted the crypto games that were effectively dead. How many?", "min": 0, "max": 100, "step": 1, "unit": "%", "answer": 93, "why": "That is the count of the trading firm Caladan. Even at the peak only 12% of ordinary players had tried one, according to a survey it cites. The five years end as this is written, with no sign of 90%."}
  ],
- "highlight": ["Angel City control sale, July 2024"],
- "note": "The thesis that women's teams were underpriced in 2020 has been borne out by later transactions. These are prices paid by buyers, not profits, and few deals exist to compare.",
- "source": "Front Office Sports, 25 Sep 2024 and 2 Jan 2025; Sportico, 12 Aug 2022; CNBC, 17 Jul 2024",
- "sourceUrl": "https://frontofficesports.com/nwsl-denver-expansion-fee-womens-sports/"
+ "source": "Fortune, 2 May 2018; Inverse, January 2022; Caladan report of April 2026, through BlockTempo; Yahoo Finance",
+ "sourceUrl": "https://fortune.com/crypto/2018/05/02/reddit-alexis-ohanian-bitcoin"
 }
 ```
 
-In May 2025 he bought into Chelsea FC Women and took a seat on its board. He did not give terms; CNBC, citing a person familiar with the deal, reported £20m for 10% ([CNBC via NBC News, 15 May 2025](https://www.nbcnews.com/business/business-news/reddit-co-founder-alexis-ohanian-takes-minority-stake-chelsea-fc-women-rcna207012)). That values at £200m a club with revenue of £11m in 2023–24, more than 18 times revenue ([City AM, 26 May 2025](https://www.cityam.com/?p=2333707)). He has said it should become the first women's club worth a billion dollars ([City AM, 12 Sep 2025](https://www.cityam.com/?p=2361798)).
+In [May 2023](https://decrypt.co/143035/reddit-co-founder-still-believes-play-earn-standard-gaming) he renewed the forecast about games for the following five years, this time for "the majority" of players. That one is open.
 
-He and his firm own Athlos, a women-only track meet first held in New York in 2024 with prize money of $663,000 ([Front Office Sports, 25 Sep 2024](https://frontofficesports.com/athlos-nyc-business-of-track-ohanian/)). In October 2025 he said it had not yet made a profit and would not give its revenue ([Front Office Sports, 10 Oct 2025](https://frontofficesports.com/article/athlos-profit-track-millions/)). A prize pot of $2.1m across meets in London and New York was announced for 2026 ([Marathon Handbook, 21 May 2026](https://marathonhandbook.com/athlos-adds-london-meet-and-2-1-million-prize-pot-for-2026/)). The New York meet of 2 October 2026 was then cancelled; Ohanian said the date asked too much of athletes and promised a return in 2027 ([Front Office Sports, 4 Sep 2026](https://frontofficesports.com/article/athlos-nyc-track-stadium-contract-deposit/)).
+So is a fourth, which looks better. In October 2025 he expected [billion-dollar women's teams](https://fortune.com/2025/10/27/skyrocketing-valuations-revenues-investments-womens-sports-alexis-ohanian/) within five years. In May 2026 CNBC valued the basketball team Golden State Valkyries at [$1 billion](https://www.thegistsports.com/article/sportico-cnbc-wnba-valuations/), and Sportico at $850 million. No sale at such a price was found.
 
-```figure
-{
- "kind": "quadrant",
- "title": "Category against entry price",
- "xAxis": ["Bought early and cheap", "Bought after prices had run"],
- "yAxis": ["Category grew", "Category shrank"],
- "cells": [
-  ["Coinbase 2012, ether 2014, Angel City 2020", "The documented wins. Entry prices were a tiny fraction of later values."],
-  ["Chelsea Women at 18 times revenue, 2025", "Open. The category is growing and the price already assumes much of it."],
-  ["A small loss", "A cheap entry limits the damage when an idea fades."],
-  ["CryptoPunk and Bored Ape, 2021–22; the token fund of 2022", "Cheapest items 67% and 95% below the reported cost in ether (cost not verified). The token fund reached 4% of its target."]
- ],
- "note": "The thesis was the same in every cell: an overlooked community will be worth more. What differed was how much of that future was already in the price."
-}
-```
+The liking for coins was the same throughout, and the price he paid was not. In February 2022 his firm announced $500 million of new money that he said would go "[primarily](https://techcrunch.com/2022/02/01/reddit-co-founder-alexis-ohanians-776-closes-new-500m-venture-fund/)" to crypto start-ups. By the end of June ether had fallen 60%. That August the firm sought $177.6 million for a [fund that would buy tokens](https://decrypt.co/108560/reddit-co-founder-eyes-177m-crypto-fund-invest-strong-founders-discount-report). At the end of 2025 it held under $8 million.
 
-## Criticism and legal matters
+> [!evidence] The digital pictures, and an open lawsuit that names him
+> In 2021 and January 2022 he bought two well-known digital collectibles, a CryptoPunk and a [Bored Ape](https://boardroom.tv/?p=19033). Prices of 85 and 117 ether were reported and could not be confirmed. On 28 November 2026 the cheapest pieces of those collections were offered at 28.1 and 6 ether ([CoinGecko](https://www.coingecko.com/en/nft/cryptopunks)), 67% and 95% less. A particular piece can be worth more.
+>
+> **Real v. Yuga Labs.** In December 2022 buyers filed a class action in a federal court in California against the maker of Bored Ape and a list of promoters and backers. [Ohanian is a named defendant](https://fortune.com/2022/12/12/jimmy-fallon-justin-bieber-celebs-sued-bored-ape-nft-promotions/). The complaint alleges that he sat on the board of the body behind the related ApeCoin token and promoted the tokens. These are allegations. The company called the claims "opportunistic and parasitic".
+>
+> On 30 September 2025 the judge [dismissed the complaint](https://decrypt.co/342885/bored-ape-nfts-not-securities-court-rules) and allowed a new version, which was filed on 10 October and names him again. The defendants, Ohanian among them, asked the court to dismiss that one too. The [public docket](https://www.courtlistener.com/docket/66623942/adonis-real-v-yuga-labs-inc/), as last read in its copy of 24 November 2026, showed no ruling. No court has made a finding against him. No action by a regulator against him or his firm was found.
 
-**The Chelsea price.** The football finance analyst Tom Markham called recent valuations "very hard to justify" and said his own model gave the club at most just under £64m. Christina Philippou of the University of Portsmouth noted that men's clubs change hands at about four to six times revenue (City AM, 26 May 2025, above).
+## What carries over is the small slice
 
-**Angel City's structure.** Ohanian's own verdict is the harshest. He says he gave about three quarters of the equity to co-founders who put in no money, and did not ask for control of the board. He now calls structuring a team like a start-up "a terrible idea", and adds that the co-founders helped to start the club and that he is not upset (Front Office Sports, 28 Oct 2025, above). This is his account alone: Angel City did not immediately answer the publication's questions.
+At the time nobody could tell Reddit from Bebo. If anything Bebo looked better: in 2008 it fetched 85 times as much. When the rare winner cannot be named in advance, two rules cover most of the ground: take the price that is offered for most of the holding, and keep a little of everything.
 
-**NFT promotion.** In December 2022 buyers of Bored Ape tokens filed a class action (a lawsuit on behalf of a group) in a federal court in California against the issuer, Yuga Labs, and a list of promoters and backers. Ohanian is a named defendant ([Fortune, 12 Dec 2022](https://fortune.com/2022/12/12/jimmy-fallon-justin-bieber-celebs-sued-bored-ape-nft-promotions/)). The complaint alleges that he sat on the board of the body governing the related ApeCoin token and promoted the tokens; these are allegations, not findings. The celebrities named did not answer Fortune's requests for comment, and the issuer called the claims "opportunistic and parasitic". On 30 September 2025 the judge dismissed the complaint, ruling that the plaintiffs had not adequately alleged that the tokens were securities (investments covered by securities law), and allowed them to file a new version ([Decrypt, 3 Oct 2025](https://decrypt.co/342885/bored-ape-nfts-not-securities-court-rules)). They did so on 10 October 2025, again naming Ohanian ([Bloomberg Law, 22 Oct 2025](https://news.bloomberglaw.com/litigation/bored-ape-nfts-ruling-finds-a-line-between-art-and-investment)). The defendants asked the court to dismiss that version too, and Ohanian joined the request. The public copy of the docket, last updated on 24 November 2026, shows no ruling on it, so the case appears to be still open ([court docket, Real v. Yuga Labs](https://www.courtlistener.com/docket/66623942/adonis-real-v-yuga-labs-inc/)). No court has made a finding against him.
+**Day trading.** Nothing in his record is intraday. The shape of the results is familiar all the same: a target that closes every winner in full also closes the rare large one.
 
-**Regulators.** No regulatory action against him or his firm was found, and the firm's brochure reports none.
+**Swing trading.** A tenth kept here cost the middle company nothing and lifted the total by 42%, nearly all of it from one name in eighteen. Without that name the gain was 1%. Listed shares are tamer: over three years, selling at a double [did no harm](/research/peter-thiel) in the test on Peter Thiel's page. A slice is a cheap ticket, and most tickets lose.
 
-**Recent stumbles.** Digg, bought in 2025 with its founder Kevin Rose and relaunched in January 2026, laid off much of its staff and withdrew its app two months later. The company said automated accounts had overwhelmed the site and that a small team would rebuild it ([TechCrunch, 13 Mar 2026](https://techcrunch.com/2026/03/13/digg-lays-off-staff-and-shuts-down-app-as-company-retools)).
+**Investing.** The date of purchase did more than the company. Reddit's sales kept growing while most of its public buyers since late 2024 fell behind.
 
-## What carries over
+> [!test] Three things to measure
+> - **The slice.** In a trade log, take every winner closed in full at its target. Work out what a tenth, kept until the first close under the 50-day average, would have added. The number to compare: here +42% with the best name and +1% without it.
+> - **The best name.** Take the largest winner out of the year and add up again. If the sign changes, the exit rule for large winners matters more than the entry.
+> - **The late entry.** Within one theme, compare trades opened before the leading share had doubled in six months with those opened after. The claim to test: the later ones do worse.
 
-### Investing (years)
+> [!more] Seven questions asked of every name in this series
+> | Question | What the record shows |
+> |---|---|
+> | Sizing up when right, cutting when wrong | Many small first cheques, more money into the ones that work through growth funds. No [stops](def:stop): a failed company goes to zero |
+> | After a run of losses | No rule found. The token fund shrank from a $177.6m plan to under $8m |
+> | Keeping gains | Sold all of Reddit in 2006. Initialized handed Coinbase shares to its investors at the listing. Kept his Angel City stake in 2024 |
+> | Market filter | None stated. Raised the most in early 2022, near a peak |
+> | Separate books | Yes: early funds, growth funds, a token fund, vehicles for single deals, his own holdings |
+> | Records | Public reviews of the Reddit sale and of Angel City. No journal known |
+> | Preparation or execution | Not documented |
+>
+> **What cannot be copied:** seeing Y Combinator's companies first, leading a round, a name that opens doors, investors who wait ten years.
 
-- **Selling everything removes the tail.** The founders sold 100% of Reddit. Nothing known in 2006 showed it would outlast its rival, so the lesson is about how much to keep, not about foresight.
-- **A thesis is not a price.** The same idea made money at a $9m valuation cap and lost most of its value when bought near the top of the NFT market.
-- **One position can be the record.** $300,000 of a $7m fund was the main source of the only published multiple.
+> [!more] His life in ten dates
+> **1983:** born, by the commonly published date. **2005:** degree from the University of Virginia; starts Reddit with Steve Huffman on $12,000 from Y Combinator. **2006:** the sale. **2009:** leaves Reddit after three years with the new owner. **2011 and 2012:** Initialized Capital. **2013:** the book [*Without Their Permission*](https://www.hachettebookgroup.com/titles/alexis-ohanian/without-their-permission/9781455520039/). **2014:** back at Reddit as executive chairman. **2020:** leaves Reddit's board and his post at Initialized, starts Seven Seven Six, backs Angel City. **2025:** Chelsea and Digg. **2026:** three new funds on offer.
 
-### Swing trading (days to weeks)
+> [!evidence] Sources, methods and limits
+> **Calculated for this note:** the eighteen sales, the slice, Reddit by month of purchase, the marks of the forecasts. Prices are closes from Yahoo Finance to 24 December 2026, for the coins to 25 December.
+>
+> **Primary documents:** Reddit's prospectus, the firm's adviser filing and brochure, the fund notices and the court file were read for the first edition and not opened again. New here: the interviews of 31 October 2006, of his years after the sale, and of 2 May 2018; Pinboard's own notice of the Delicious purchase.
+>
+> **Read only through others:** Bloomberg on the listing day and on Advance's borrowing (headline and search summary); Reddit's 2026 proxy statement (through Revenue Memo); the Caladan report; the Wall Street Journal and Sportico.
+>
+> **Not public:** the official price of 2006 and his share of it; how many Reddit shares he holds or sold; the size of his Angel City stake; the result of any fund after the first.
 
-- **Theme and entry are separate decisions.** A swing trader who buys leading stocks in a strong theme could record, for each trade, how far the theme had already run. Ohanian's results suggest the second number matters as much as the first.
-- **Partial exits keep the tail.** Selling part of a winner and holding the rest is the nearest equivalent to keeping a slice of Reddit.
+The nearest profiles: [Marc Andreessen](/research/marc-andreessen), where three winners of seventeen did the work, and [Peter Thiel](/research/peter-thiel), who sold most of his Facebook shares early. How the series grades its evidence is in the [method note](/research/investor-styles-method).
 
-### Day trading (minutes to hours)
-
-Nothing in his method is intraday. One point transfers honestly: where a few trades produce most of the profit, a fixed target sets a ceiling on exactly those trades.
-
-### Seven questions
-
-| Question | What the record shows |
-|---|---|
-| Sizing up when right, cutting when wrong | Many small first cheques; more money into winners through growth funds. No stops: failures go to zero |
-| After a string of losses | No rule found. The crypto fund shrank from a $177.6m target to under $8m |
-| Keeping gains | Sold all of Reddit in 2006. Initialized handed Coinbase shares to investors at the listing |
-| Market-wide filter | None stated. Raised and invested most in 2021–22 |
-| Separate books by horizon | Yes, by vehicle: early-stage, growth, crypto, single-deal vehicles, personal holdings |
-| Record-keeping | Public post-mortems on Reddit and Angel City. No journal documented |
-| Preparation against execution | Not documented |
-
-> [!test] Hypotheses worth checking
-> - In a trader's own log, the best 5% of trades produce more than half of the total profit. If so, exit rules for winners matter more than entry rules.
-> - For winners closed at a fixed target, selling half at the target and trailing the rest would have produced a higher total over the whole log than selling all.
-> - Within one theme, trades entered after the theme's leaders had already doubled in six months have a lower average result than trades entered earlier.
-
-> [!take] What to take from it
-> - The best-documented fact in this profile is a loss of opportunity: a company sold whole for $10m, whose buyer's stake was worth $1.4bn at the listing.
-> - Early and cheap entries made the record. The same thesis bought late did not.
-> - Money raised and marks are public. Returns are not, and only returns count.
-
-## What cannot be copied, and what to learn first
-
-An individual does not see seed rounds of Y Combinator companies, cannot lead a round, and cannot buy 10% of a football club. His name opens doors: a broadcaster said its relationship with him was a factor in carrying Athlos (Front Office Sports, 25 Sep 2024, above). The fund structure let him hold illiquid stakes for a decade with other people's money. What an individual can copy is narrower: keep part of a winner, and separate the idea from its price.
-
-Before reading further in this group: seed round, commitment, management fee and carried interest, mark, dilution, multiple against yearly rate, and the power law. All are in the [venture capital primer](/research/venture-primer).
-
-## Sources
-
-- Primary: Reddit's [S-1](https://www.sec.gov/Archives/edgar/data/1713445/000162828024006294/reddits-1q423.htm), [final prospectus](https://www.sec.gov/Archives/edgar/data/1713445/000162828024012380/reddit-final424b4.htm) and [10-Q of October 2026](https://www.sec.gov/Archives/edgar/data/1713445/000171344526000116/rddt-20260930.htm); the [adviser record](https://adviserinfo.sec.gov/firm/summary/311918), [Form ADV](https://reports.adviserinfo.sec.gov/reports/ADV/311918/PDF/311918.pdf) and [brochure](https://files.adviserinfo.sec.gov/IAPD/Content/Common/crd_iapd_Brochure.aspx?BRCHR_VRSN_ID=1035672) of 776 Management; the Form D filings of its funds and of Initialized's on SEC EDGAR; the [court docket](https://www.courtlistener.com/docket/66623942/adonis-real-v-yuga-labs-inc/) of Real v. Yuga Labs (case 2:22-cv-08909); his [2019 interview transcript](https://finance.yahoo.com/news/influencers-transcript-alexis-ohanian-005102797.html).
-- Secondary: Fortune, Forbes, TechCrunch, CNBC, Crunchbase News, Sportico, Front Office Sports, City AM, Decrypt and Bloomberg Law as linked; [Yahoo Finance](https://finance.yahoo.com/quote/RDDT/history/) and CoinGecko for prices.
-- Limits of this research: the Forbes interview of February 2023, a [Bloomberg report of December 2021](https://www.bloomberg.com/news/articles/2021-12-14/initialized-capital-raises-700-million-launches-2-new-funds) said to give the same fund multiple, the Wall Street Journal and The Information could not be opened; the first, third and fourth were read through other outlets. His book was read only through the publisher's summary. Items marked "(not verified)" and everything in the "not public" column remain unconfirmed.
-
-This is a study of how one person invests. It is not advice.
+This is a study of how one person invests. It is not advice to buy or sell anything.
