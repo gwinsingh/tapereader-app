@@ -1,0 +1,8 @@
+const fs=require("fs");const old=fs.readFileSync(__dirname+"/before-reader-first.md","utf8");
+const grab=(re)=>old.match(re)||[];
+const figs={};grab(/^```figure[\s\S]*?^```$/gm).forEach(b=>{figs[(b.match(/"title"\s*:\s*"([^"]*)/)||[])[1]]=b});
+const folds={};grab(/^> \[!(?:more|evidence)\][^\n]*\n(?:>[^\n]*\n)*/gm).forEach(b=>{folds[b.split("\n")[0].replace(/^> \[!\w+\] /,"")]=b.trimEnd()});
+const used=new Set();
+let t=fs.readFileSync(__dirname+"/turn.tpl.md","utf8").replace(/\r/g,"").replace(/^\{\{(FIG|FOLD) (.*)\}\}$/gm,(m,k,s)=>{const o=k=="FIG"?figs:folds,key=Object.keys(o).find(x=>x.startsWith(s));if(!key)throw s;used.add(k+key);return o[key]});
+for(const [k,o] of [["FIG",figs],["FOLD",folds]])for(const x in o)if(!used.has(k+x))console.log("UNUSED",k,x);
+fs.writeFileSync(__dirname+"/../../../posts/2026-11-23-peter-lynch.md",t);

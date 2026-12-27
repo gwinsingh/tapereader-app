@@ -1,14 +1,16 @@
 ---
-title: "Peter Lynch: the miracle came before most of the money"
+title: "Peter Lynch: name the kind of stock, then buy it"
 date: 2026-11-23
-updated: 2026-12-26
+updated: 2026-12-27
 edition: 2
 short: Peter Lynch
 order: 7
 tags: [research, profile, investor-styles, value-investing]
 series: investor-styles
-summary: Peter Lynch's 29.2% a year at Fidelity Magellan is real, but two-thirds of the lead over the index came in four years when the fund was tiny. This note rebuilds the fund's prices, tests the story that its average investor lost money, and lets the reader sort companies into his six kinds.
-hook: His fund made 29.2% a year for thirteen years. Who was there to get it, and why did he name every stock's kind before he bought it?
+summary: Six kinds of company, each with its own reason to buy and to sell. The method behind 29.2% a year at Fidelity Magellan, and who was there to earn it.
+hook: He sorted companies into six kinds, each with its own reason to sell. His fund made 29.2% a year, and most of its owners arrived after the best years.
+fit: US shares · months to years · many positions, six sets of rules · stock pickers, fund managers, swing traders who hold on
+proof: Filed with the regulator for 1986 to 1990; the fund's own daily prices confirm 1981 to 1985; before that, Fidelity, Lynch and the press agree.
 accent: "#3f6b1c"
 accentDark: "#a5cb7c"
 cover: peter-lynch-cover
@@ -17,17 +19,16 @@ vault: Studies/30 Investor Styles/20 Profiles/Peter Lynch
 ---
 
 > [!short]
-> - Lynch's fund gained **29.2% a year for 13 years**, from May 1977 to May 1990. The fund's own daily prices, rebuilt for this note, confirm the published years from 1981 on.
-> - **Two-thirds of the lead over the index came in 1978 to 1981**, when the fund held $20m to about $200m and was closed to the public for most of the time.
-> - The story that his average investor lost money has no known source. This note estimates that the average dollar earned **about 19% a year** from mid-1981 until he left; the same money in the index would have made 16%. At the low of December 1987, though, about six dollars in ten stood below cost.
-> - Eighteen of the shares he recommended in January 1992 were followed for 19 years. Four rose tenfold or more, **five lost over 90%**, and the average was a little behind the index.
-> - What carries over: he decided what kind of stock it was before he bought, because the kind sets what to expect and when to sell.
+> - He decided what kind of company it was before he bought. The kind told him how much to hope for and when to sell.
+> - His fund gained **29.2% a year for 13 years**. Two-thirds of its lead over the index came in the first years, while it was small. Our [estimate](#did-his-average-investor-lose-money-for-a-few-weeks-most-were-below-cost): from mid-1981 the fund made 22.6% a year and its average dollar, which came late, about 19%.
+> - Worth copying: write the kind beside each position on the day it is bought, and let only facts about the company change it.
+> - Handle with care: buying what one knows. For him a good shop was where the work began.
 
-## On a trip to Ireland, he lost a quarter of the fund in four days
+## A quarter of the fund was gone in four days
 
-On Friday, 16 October 1987, Peter Lynch hung backwards over a drop at Blarney Castle in Ireland and kissed the famous stone. He was 43 and ran the largest stock fund in America. All he could think of, he said later, was the market ([Time, 4 January 1988](https://time.com/archive/6711236/up-up-then-doooown/)).
+On Friday, 16 October 1987, Peter Lynch hung backwards over a drop at Blarney Castle in Ireland and kissed the famous stone. He was 43 and ran Fidelity Magellan, the largest stock fund in America. All he could think of, he said later, was the market ([Time, 4 January 1988](https://time.com/archive/6711236/up-up-then-doooown/)).
 
-It was his first holiday in eight years, he said later ([Frontline, 1996](https://www.pbs.org/wgbh/pages/frontline/shows/betting/pros/lynch.html)). Before leaving he had given his deputies two lists: 100 stocks to sell if necessary, and 100 to buy if they became cheaper. That Friday investors took $265m out of the fund, about 2.5% of it. The next figure starts there.
+That day investors took $265m out. He had left his deputies two lists: 100 stocks to sell if necessary, and 100 to buy if they became cheaper.
 
 ```figure
 {
@@ -48,171 +49,50 @@ It was his first holiday in eight years, he said later ([Frontline, 1996](https:
 }
 ```
 
-He told Frontline that he had lost a third of the fund in two business days. The fund's price fell 21% in those two days, and 26% in the four from Wednesday's close. With the money that investors took out, Time put the loss of assets at 28%. A third is right for the whole fall, from August to December.
+From Wednesday to Tuesday the price fell 26%, and cash was short. He had to sell for those who left, and chose the shares that had fallen least.
 
-The week shows the method at its weakest point. Lynch made no market forecasts and kept the fund fully invested. He had worried about prices since January, and had bought anyway. "I was caught in a trap," he told Time.
+Afterwards he changed one thing: 3% to 5% of the fund would stay in cash, so that leaving investors could not choose his selling day. Then he went shopping: Chrysler, Intel, Comcast.
 
-He then did two things. He decided to keep 3% to 5% in cash, so that leaving investors would not force him to sell. And he went shopping among the wreckage: Chrysler, Intel, Toys "R" Us, Comcast.
+## The kind of company comes before the price
 
-> [!evidence] How the fund's old prices were rebuilt, and what they confirm
-> Yahoo Finance holds a daily price for Magellan from January 1980. Its record leaves out the capital-gain part of the yearly payouts from 1980 to 1986. On six spring days the fund's price drops by 3% to 32% while the index hardly moves. For this note the missing part was put back, sized only by that day's drop.
+Over many years, Lynch believed, a share follows the profits of its company. So he studied companies, some 40 of them a month. Before buying he wanted to say in two minutes why one was interesting, what had to happen and what could go wrong.
+
+He made no market forecasts and used no [stop orders](def:stop). When the reason for owning a share broke, he sold.
+
+> [!card] How he ran a position, on one card
+> | Moment | What he did |
+> |---|---|
+> | A new idea | Named the kind of company first, out of six |
+> | The price | Compared the price-to-earnings ratio with the growth of profits in percent. Equal is fair, half is attractive |
+> | First purchase | Small, so that he would keep watching |
+> | The story improves | Added to it |
+> | The price falls | Checked the story. If it was intact, a chance to buy more |
+> | When to sell | The story had played out, it broke, or a similar company had a better one |
+> | Investors leave | After 1987: a cash reserve to pay them |
 >
-> The rebuilt years were then compared with the published ones, which had no source of their own for 1978 to 1985.
->
-> | Year | Rebuilt | Published |
-> |---|---|---|
-> | 1981 | 16.6% | 16.5% |
-> | 1982 | 47.7% | 48.1% |
-> | 1983 | 38.1% | 38.6% |
-> | 1984 | 2.2% | 2.0% |
-> | 1985 | 42.9% | 43.1% |
-> | 1986 | 23.8% | 23.7% |
->
-> The two agree within half a point. 1978 to 1980 could not be checked this way. Published figures: [yearly table](https://en.wikipedia.org/wiki/Fidelity_Magellan_Fund) to 1985, then the [fund's prospectus](https://www.sec.gov/Archives/edgar/data/0000061397/000006139796000012/0000061397-96-000012.txt).
->
-> The deepest falls in these prices, from high to low: 20% in early 1980, 20% in 1981, 20% from June 1983 to July 1984, and 36% in 1987. The S&P 500, without dividends, fell 34% in 1987. In October 2025 he said the fund had fallen more than the market in every decline ([transcript](https://waterboystocks.substack.com/p/peter-lynch-interview)). In 1981 and 1982 it did better: the index lost 27% from its high.
+> From his first book, *One Up on Wall Street* (1989), through [chapter notes](https://www.manassaloi.com/booksummaries/2016/03/04/one-up-on-wallstreet-lynch.html) and a [summary by an investors' association](https://www.aaii.com/journal/article/the-peter-lynch-approach-to-investing-in-understandable-stocks). His two books were not opened for this note. The order is ours.
 
-## The miracle happened while the fund was small
+He used no borrowed money, and most positions were a small part of the fund. A large two-week trade needs its stop.
 
-Lynch took over Magellan on 31 May 1977 with about $20m. It had been closed to new investors since 1965 and stayed closed until July 1981 ([Fidelity](https://www.fidelity.com/myfidelity/InsideFidelity/NewsCenter/quickFacts/Magellan.html)). In his first three years a third of the shares were cashed in. "People didn't care," he told Frontline.
+## Each of the six kinds has its own way out
 
-They missed the best of it.
+**The slow grower** is large and old, such as an electricity company. Its profits rise little faster than the economy, and the dividend pays for the waiting. He sold after a gain of 30% to 50%, or when the business weakened.
 
-```figure
-{
- "kind": "bar",
- "title": "The lead shrank as the fund grew",
- "sub": "Return per year in percent. The fund grew from about $20m to $0.2bn, then to $4bn, then to $13bn.",
- "unit": "%",
- "x": ["1978–81", "1982–85", "1986–89"],
- "xName": "Period",
- "series": [
-  {"name": "Magellan", "values": [41.0, 31.6, 19.9]},
-  {"name": "S&P 500 with dividends", "values": [12.2, 19.7, 17.7]}
- ],
- "note": "Of the whole lead over the index in these twelve years, 67% was earned in the first block, 28% in the second and 5% in the third, measured in compound growth.",
- "source": "Computed from the fund's prospectus, the yearly table and NYU Stern index returns"
-}
-```
+**The stalwart** is the big, steady name whose profits grow 10% to 12% a year. Coca-Cola and Procter & Gamble were his examples. It is the closest he came to a [swing trade](def:swing-trade) with a target: take 30% to 50%, then buy the next one.
 
-The arithmetic is simple. When a holding doubles, it adds 1% to a $20m fund if it was worth $200,000, and to a $13bn fund if it was worth $130m. Many small companies are not worth that much altogether.
+**The fast grower** is small and adds 20% to 25% a year, often by opening branch after branch. It is the usual home of the tenfold gain and a dangerous one. He set no target, and sold when the growth was ending.
 
-Try the years of an ordinary buyer.
+**The cyclical** makes cars or steel. It looks cheapest when profits are at their peak, and that is the trap. He sold when unsold goods piled up.
 
-```figure
-{
- "kind": "growth",
- "title": "It mattered when the buyer came",
- "sub": "What $10,000 became in Magellan and in the index. Choose the first and the last year.",
- "years": [1978, 1989],
- "series": [
-  {"name": "Magellan", "values": [31.71, 51.73, 69.94, 16.45, 48.06, 38.59, 2.03, 43.11, 23.74, 1.0, 22.76, 34.58]},
-  {"name": "S&P 500", "values": [6.51, 18.52, 31.74, -4.7, 20.42, 22.34, 6.15, 31.24, 18.49, 5.81, 16.54, 31.48]}
- ],
- "from": 1983, "to": 1989,
- "presets": [["All twelve years", 1978, 1989], ["Closed to the public", 1978, 1980], ["Bought for 1983", 1983, 1989], ["Bought for 1987", 1987, 1989]],
- "note": "Full calendar years, dividends reinvested, before tax and before the fund's sales charge of 3% on each purchase.",
- "source": "SEC prospectus for 1986–89; yearly table for 1978–85; NYU Stern for the index",
- "sourceUrl": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/histretSP.html"
-}
-```
+**The turnaround** is the share everybody has given up. He sold once the rescue was complete and everybody knew it.
 
-Someone who bought at the end of 1982 had 4.2 times the money seven years later, against 3.3 times in the index. Someone who bought at the end of 1986 had 1.67 times against 1.62. The sales charge took that lead away.
+**The asset play** owns land or cash worth more than the whole company costs on the market. He waited for a buyer to arrive.
 
-The fund's prospectus says the same of his last three fiscal years. After the charge, $10,000 in Magellan became $12,894, and in the index $12,919 ([SEC, 1997](https://www.sec.gov/Archives/edgar/data/0000061397/000088019597000019/0000880195-97-000019.txt)).
+To sort a holding, ask in this order, which is ours. Could the company run out of money? A turnaround. Does it own something worth more than its whole price? An asset play. Do its profits fall hard in a recession? A cyclical. If none fits, the growth of its profits decides.
 
-> [!more] More size, less difference: how the fund came to resemble the index
-> Researchers measure how much of a fund differs from its index, and call it active share. For Magellan it fell from about 92% in 1981 to 56% in 1989. By the end nearly half of the portfolio was the index.
->
-> ```figure
-> {
->  "kind": "line",
->  "title": "How different Magellan was from the index, 1981–2003",
->  "sub": "Percent of the portfolio that differs from the S&P 500",
->  "unit": "%",
->  "x": ["1981", "1982", "1983", "1984", "1985", "1986", "1987", "1988", "1989", "1990", "1991", "1992", "1993", "1994", "1995", "1996", "1997", "1998", "1999", "2000", "2001", "2002", "2003"],
->  "series": [{"name": "Active share", "values": [92, 89, 80, 76, 74, 67, 59, 56, 56, 62, 62, 68, 75, 73, 77, 63, 46, 40, 36, 33, 33, 35, 34]}],
->  "marks": [["1990", "Lynch leaves"], ["1996", "Stansky"]],
->  "note": "Read from the published chart, so approximate. A later manager, Jeffrey Vinik, raised it again on more money: size alone does not explain it.",
->  "source": "Antti Petajisto, Yale School of Management, 15 Nov 2005",
->  "sourceUrl": "https://ww.petajisto.net/media/magellan_oped.pdf"
-> }
-> ```
->
-> William Bernstein adds a second doubt. Among many hundreds of funds, a dozen or so will beat the index by six points a year for a decade by chance ([quoted by Carlson, 2016](https://awealthofcommonsense.com/2016/07/peter-lynchs-track-record-revisited/)). Against that stands the length and evenness of this record: ahead in ten of twelve calendar years.
+A giant chip maker fits two boxes: it may grow like a fast grower, but its orders come in waves. The more dangerous box is then the safer label, in our view.
 
-> [!evidence] The yearly record, and how sure it is
-> | Year | Magellan | S&P 500 with dividends |
-> |---|---|---|
-> | 1978 | 31.7% | 6.5% |
-> | 1979 | 51.7% | 18.5% |
-> | 1980 | 69.9% | 31.7% |
-> | 1981 | 16.5% | −4.7% |
-> | 1982 | 48.1% | 20.4% |
-> | 1983 | 38.6% | 22.3% |
-> | 1984 | 2.0% | 6.2% |
-> | 1985 | 43.1% | 31.2% |
-> | 1986 | 23.7% | 18.5% |
-> | 1987 | 1.0% | 5.8% |
-> | 1988 | 22.8% | 16.5% |
-> | 1989 | 34.6% | 31.5% |
->
-> He had no losing calendar year. The fiscal year to March 1988 lost 9.6%. The years 1986 to 1990 stand in a [regulatory filing](https://www.sec.gov/Archives/edgar/data/0000061397/000006139796000012/0000061397-96-000012.txt), and 1981 to 1985 now match the fund's rebuilt prices. For 1977 to 1980 there is agreement among Fidelity, Lynch and the press, and no filing that could be opened. One summary of his second book prints other figures for 1978 to 1980; that is not resolved.
->
-> **Costs.** Returns are after yearly expenses of 1.0% to 1.1% and before the sales charge, 3% of each purchase. For a holder of all 13 years the charge turns 29.2% into about 28.9% a year. It was dropped in June 2003 ([SEC supplement](https://www.sec.gov/Archives/edgar/data/0000061397/000027530903000010/main.htm)). When it began could not be confirmed.
->
-> **Against other funds** he finished strongly: Magellan beat the average competing fund in each year from 1986 to 1990.
-
-## Did his average investor lose money? For a few weeks, most were below cost
-
-It is one of the most repeated stories in investing. Magellan made 29% a year, yet its average investor lost money, according to a study by Fidelity. A newspaper column told it again in April 2026 ([Irish News](https://www.irishnews.com/life/personal-finance/one-up-on-wall-street-tells-ordinary-investors-something-they-rarely-hear-GTXHUILLPZCO3FOQNV6ECSG5P4/)).
-
-In 1996 a Canadian columnist, Duff Young, who had told the story himself, tried to find the study. Fidelity answered that it came neither from Lynch nor from the firm, and that the firm had never made one ([Globe and Mail, 27 July 1996](https://bylo.org/magellan.html)). A consulting firm that was also named as the source denied it too. Young called it an urban myth.
-
-The fund's prices can test it. Someone who bought on any day from July 1981 to May 1987 and held for three years made money, every time. The worst such buyer gained 28%. Over single years, one period in five lost. All this is before the sales charge.
-
-What the average dollar earned depends on when it arrived. No monthly record is public, so this note estimates it from the fund's size on ten dates. The result is about 19% a year from mid-1981 to May 1990. The fund itself made 22.6%. The same money put into the index on the same dates would have made 16%.
-
-So buyers came late, and it cost them about three points a year. On this estimate they still did better than the index. The 3% sales charge lowers the 19% to about 18%.
-
-There was one moment when the legend was nearly true.
-
-```figure
-{
- "kind": "bar",
- "title": "At the low, almost all the money that came after 1985 was below cost",
- "sub": "New money in the fund by year of arrival, billions of dollars, and where it stood on 4 December 1987",
- "unit": "$bn",
- "dp": 1,
- "x": ["1981", "1982", "1983", "1984", "1985", "1986", "1987"],
- "xName": "Year of arrival",
- "series": [
-  {"name": "Still above cost", "values": [0.2, 0.3, 0.6, 0.7, 0.7, 0.2, 0]},
-  {"name": "Below cost", "values": [0, 0, 0, 0, 0, 2.1, 1.9]}
- ],
- "note": "An estimate from the fund's size on ten dates, net of withdrawals; 1981 from the middle of the year, 1987 to October. About $4.0bn of $6.6bn stood below cost.",
- "source": "Own calculation from SEC filings, press reports and the fund's prices"
-}
-```
-
-About 60% of the money that had come in was under water that day. A buyer of 1987 who left then took a loss out of one of the best funds in history. Whoever waited was whole by April 1989 at the latest, apart from the sales charge.
-
-> [!evidence] How the average dollar was estimated, and why another estimate is lower
-> Dated sizes: about $100m in mid-1981, $1bn in April 1983, $4.1bn at the start of 1986 with $2.3bn of new money that year, $9.9bn in March 1987, about $12bn before the crash, $8.4bn in March 1988, $9.6bn in March 1989, $13.2bn in March 1990 and about $14bn in May. Between two dates the net flow is spread evenly. The answer is the single yearly rate that turns those flows into the final sum.
->
-> Changing one input at a time (a smaller start, $11bn before the crash, no figure at all for September 1987, $13.3bn at the end) moves it between 19.0% and 20.0%. Net flows hide the people who came and left within a month, and nobody who traded in and out is visible here. So this is the return of the average dollar, and it cannot say how many investors lost. The sales charge is left out; with 3% taken from every purchase the answer is 18.1%.
->
-> CBS MoneyWatch gave **13.4%** in 2010 for 1981 to 1990, and concluded that the typical investor trailed the index's 16.2% ([CBS, 16 July 2010](https://www.cbsnews.com/news/lessons-from-a-great-fund-managers-record)). Its method is not described. Two things may explain the gap. Carried on to December 1990, after Lynch had left and shares had fallen, the estimate here drops to 15.1%. And the index should be weighted by the same dates: the same money in the index made 12.8% to that December.
->
-> A 2016 book by Spencer Jakab says Lynch himself calculated 7% a year for the average investor. No statement by Lynch with that figure was found.
->
-> One more figure in Young's column fits the legend better than any study: buyers of such funds held them for about 12 months on average.
-
-## He decided what a stock was before he bought it
-
-Here is the part that has lasted. Lynch put every company into one of six boxes before he paid for it. Each box had its own hopes, its own danger and its own reason to sell ([summary by the American Association of Individual Investors](https://www.aaii.com/journal/article/the-peter-lynch-approach-to-investing-in-understandable-stocks); [chapter notes on his first book](https://www.manassaloi.com/booksummaries/2016/03/04/one-up-on-wallstreet-lynch.html)).
-
-These seven companies are real. The facts are those of the time, and the names come later.
+Seven real companies, without their names:
 
 ```figure
 { "kind": "custom", "module": "peter-lynch-sort", "title": "Which kind is it?", "sub": "Seven companies as they looked at the time. Put each one in a box, then see what it was and what followed.",
@@ -242,86 +122,210 @@ These seven companies are real. The facts are those of the time, and the names c
  "source": "Chapter notes on One Up on Wall Street (1989); five-year results computed from Yahoo Finance prices with dividends" }
 ```
 
-Ford and Bristol-Myers were both famous, profitable and moderately priced. They were easy to mistake for one another. Lynch's point was that a slump can take half of the one and 80% of the other, so they need different rules.
+At the end of 1987 Ford and Bristol-Myers were both famous and profitable. Yet a slump, Lynch warned, can take half of a stalwart and 80% of a car maker. Ford lost 49% from February 1989 to January 1991.
 
-The box can change. Chrysler entered as a rescue. Once it was saved, it was a car maker like any other, and he used the rule for car makers. The label moved because the company had moved.
+## How a fund with 1,400 stocks could beat the market
 
-> [!more] The numbers he checked, and his rule for price against growth
-> Before buying he wanted to say aloud, in two minutes, why the company was interesting, what had to happen and what could go wrong. Then came the figures:
->
-> - **The profit record**, year by year, and whether it fits the box.
-> - **Price against growth.** He compared the price-to-earnings ratio (the share price divided by yearly profit per share) with the growth rate of profits. Equal is fair, half is attractive, double is unattractive. For dividend payers he added the dividend yield to the growth. This is known as the PEG ratio.
-> - **Share of sales.** L'eggs tights mattered to Hanes. A successful plastic was under 7% of General Electric.
-> - **Cash and debt**, above all for turnarounds.
-> - **Unsold goods** rising faster than sales: a warning, most of all for cyclicals.
-> - **Managers buying their own shares**, and few professional owners.
->
-> The PEG rule could not be tested here. A fair test needs the profit forecasts of the time, for companies that later failed too, and no free source has them.
+In 1989 Magellan held 1,400 stocks. In a $100,000 account built the same way, $50,000 would sit in 100 of them. Another 500 would share $1,000, about two dollars each: he owned those in order to watch them.
 
-> [!more] How he bought, added and sold
-> He started small. In 1989 the fund held 1,400 stocks. Half the money was in 100 of them and two-thirds in 200. About 500 companies shared 1% of the fund: he owned them in order to watch them ([Business Day, 2019, quoting his book](https://www.businessday.co.za/bd/opinion/columnists/2019-03-26-street-dogs-a-few-good-stocks/)).
->
-> Then he watched, and added to the best ([Deseret News, 7 January 1990](https://www.deseret.com/1990/1/7/18841992/magellan-fund-manager-hopes-to-keep-the-edge-in-90s)). He re-checked every story after a few months. A fall in price with the story intact was a reason to buy more.
->
-> He sold when the story had played out, when it broke, or when a similar company had a better one. He used no [stop orders](def:stop): ordinary swings of 10% would set them off. No rule for trading smaller after losses was found. Growth stocks were never more than half of the fund, by his own account (Huber, below).
->
-> A US fund sold as diversified may not put more than 5% into one company when it buys. Summaries of his second book say Chrysler reached that limit in 1982; this could not be confirmed. In October 1982 it was his largest position, he told Frontline.
+A few large winners then paid for the rest. Fannie Mae, which buys home loans from banks, made about $500m.
 
-## The shopping mall gave him leads, and the work came after
-
-The slogan is "invest in what you know". The story behind it is a pair of tights. In the early 1970s his wife Carolyn liked a brand called L'eggs that she had bought in the supermarket. Lynch bought 48 pairs of the rival brand and had colleagues test them. Then he studied the maker, Hanes, which became his largest position as an analyst and rose tenfold (Frontline).
-
-Retellings stop at the supermarket. In 2015 he complained about it himself. He had never said that a pleasant shop is a reason to buy the shares ([Wall Street Journal, reprint](https://www.foxbusiness.com/markets/peter-lynch-25-years-later-its-not-just-what-you-know)).
-
-What he really did was work of a kind no customer does. He sat at his desk by 6:45, worked 13-hour days, had about 15 assistants ([Time, 9 April 1990](https://time.com/archive/6714556/the-wizard-bows-out/)) and saw some 40 companies a month ([Irish America, 1994](https://www.irishamerica.com/1994/09/lynchs-law)). In the early years he replaced the whole portfolio about three times a year, by his own estimate ([Huber, 2015](https://basehitinvesting.substack.com/p/the-misunderstanding-of-peter-lynchs-investment-style)).
-
-And the largest profits came from companies that no shopper discovers.
+Size worked against him. To add 1% to a fund of $20m, a $200,000 holding has to double. At $13bn it takes a holding of $130m.
 
 ```figure
 {
- "kind": "tiles",
- "title": "A mortgage company beat every shop",
- "sub": "Profit of the Magellan fund in single stocks under Lynch, millions of dollars",
- "tiles": [
-  ["$500m", "Fannie Mae", "home loans; first of all"],
-  ["$199m", "Ford", "cars; second"],
-  ["$111m", "Philip Morris", "cigarettes; third"],
-  ["$54m", "Lowe's", "building supplies; tenth, and the only shop among the ten"]
+ "kind": "bar",
+ "title": "The lead shrank as the fund grew",
+ "sub": "Return per year in percent. The fund grew from about $20m to $0.2bn, then to $4bn, then to $13bn.",
+ "unit": "%",
+ "x": ["1978–81", "1982–85", "1986–89"],
+ "xName": "Period",
+ "series": [
+  {"name": "Magellan", "values": [41.0, 31.6, 19.9]},
+  {"name": "S&P 500 with dividends", "values": [12.2, 19.7, 17.7]}
  ],
- "note": "Dollars favour the late years, when the fund was large. The early tenfold gains were on small sums.",
- "source": "Beating the Street (1993), p. 135, as cited by Wikipedia",
- "sourceUrl": "https://en.wikipedia.org/wiki/Peter_Lynch"
+ "note": "Of the whole lead over the index in these twelve years, 67% was earned in the first block, 28% in the second and 5% in the third, measured in compound growth.",
+ "source": "Computed from the fund's prospectus, the yearly table and NYU Stern index returns"
 }
 ```
 
-Fannie Mae, which buys home loans from banks, shows how a position was built. He bought 30,000 shares in 1977 and sold them too soon. He came back in 1982, 1984, 1987 and 1988, as its profits improved ([Motley Fool, from *Beating the Street*](https://www.fool.com/investing/general/2006/11/13/do-you-have-what-it-takes-to-make-500-million.aspx)). By January 1990 it was the largest holding of all.
+## Most of the lead came before most of the money
 
-> [!evidence] Does it help to buy what one knows?
-> Norwegian investors hold 11% of their portfolios in their own industry. They earn nothing extra on it, and in some tests less ([Døskeland and Hvide, 2011](https://ideas.repec.org/a/bla/jfinan/v66y2011i3p1011-1041.html)).
+Lynch took over about $20m in May 1977. The fund was closed to new investors until July 1981. In his first three years a third of the shares were cashed in ([Frontline](https://www.pbs.org/wgbh/pages/frontline/shows/betting/pros/lynch.html), 1996). So the full 29.2% went to those who were already in and stayed.
+
+Give two people $10,000 each at the end of 1986, one for Magellan and one for the index. Three years later they had $16,700 and $16,200, and the fund's 3% sales charge took that lead away.
+
+A popular story says that his average investor lost money, but Fidelity denied making the study it rests on. This note's own estimate, from the fund's size on ten dates: the average dollar made about 19% a year from mid-1981, the fund 22.6%, and the same money in the index 16%. At the low of December 1987, though, about 60% of the money that had come since 1981 was below cost. [How it was estimated](#did-his-average-investor-lose-money-for-a-few-weeks-most-were-below-cost)
+
+## Three habits to build on, one to handle with care
+
+**Let facts change the label, and never the price alone.** He bought Chrysler as a turnaround. By mid-1987 it was saved, the share had gone from $2 to $48, and he moved it to the cyclicals.
+
+A trader with $50,000 buys 83 shares at $100 with a [stop](def:stop) at $97, to risk about $250. The price falls to $94, and the trade becomes a "long-term investment". At $80 the loss is $1,660. Only the label changed, and nothing at the company.
+
+**Not tested here.** A trade log can show whether positions relabelled below cost end worse.
+
+**Leave the winners alone.** Selling winners and keeping losers is like watering the weeds and cutting the flowers, Lynch told [Frontline](https://www.pbs.org/wgbh/pages/frontline/shows/betting/pros/lynch.html). Of 4,163 US shares followed from 2016, one in 26 rose tenfold, and those few made 45% of the whole gain. **Did not hold up as a bare rule.** Two owners put $1 in each share. One never sells; the other sells whatever is up 50% and keeps the rest. With the freed money in Treasury bills, the holder ended ahead, $2.90 to $1.75. With it in an index fund, the seller did, $4.76 to $3.81. The rule was tested by itself, his judgement was not. [The count](#is-a-fixed-gain-a-good-place-to-sell)
+
+**Go on checking after it has worked.** In January 1992 Lynch recommended Fannie Mae, his fund's greatest winner, in *Barron's*. Anyone who bought it then and never looked again had lost 96% by early 2011: the government had taken control of the company. [All eighteen picks](#what-became-of-eighteen-public-picks)
+
+**With care: buying what one knows.** He ate at Bildner's, a fine food chain in Boston, and bought its first shares at $13 in 1986. The new branches in other cities failed, and he got out with losses of 50% to 95%. His rule afterwards: wait until the idea has worked in a second place. [What knowing the shop is worth](#where-did-the-profits-come-from-and-did-shopping-help)
+
+## He slept well, and feared that his investors would leave
+
+How could he sleep, in charge of so much money? He had never had trouble sleeping in his life, he told [Irish America](https://www.irishamerica.com/1994/09/lynchs-law) in 1994. One thing concerned him: would people leave when the market fell?
+
+In October 1987 some did, with about 4% of the money in two days. About 50,000 of more than a million left completely. On the way home he had thought of paying down his mortgage, and of his mother, who had lived through 1929 and said never to own stocks.
+
+He had called the Tuesday of that crash the worst day of his career. In 1996 he told Frontline that he had not been very frightened: he called companies, and they were doing fine. The stomach matters more in shares than the brain, he said. People who cannot sit through a fall of 20% to 30% should stay out.
+
+Right six times in ten is good, he said, if the big winners are left to pay for the mistakes.
+
+In the mid-1980s critics said the fund had peaked. It hurt, and he stayed on to prove them wrong ([Time, 9 April 1990](https://time.com/archive/6714556/the-wizard-bows-out/)). He left in 1990 at 46, the age at which his father had died, to have time for his family.
+
+> [!test] Try this with the next thirty positions
+> Before each order, write its kind in one word and its reason to sell in one sentence. A swing trader may use breakout, pullback and news; an investor, the six kinds. After thirty, count two things: how many were sold for the written reason, and how many had their kind changed while the price was below cost. Then add up what each group made or lost.
+
+**Read next.** [Warren Buffett](/research/warren-buffett) wanted a few businesses, and money that nobody could withdraw. [Stan Druckenmiller](/research/stan-druckenmiller) adds only when the price agrees with him.
+
+## Under the hood
+
+What was measured: Magellan's daily prices since 1980, what its average dollar earned, eighteen of his public recommendations, and one selling rule on 4,163 US shares. His price-against-growth rule and his choice of companies were not tested.
+
+### How sure is the record?
+
+The years 1986 to 1990 are on file with the regulator. For 1981 to 1985 the fund's own daily prices, rebuilt for this note, agree with the published figures within half a point. For 1977 to 1980 there is only the agreement of Fidelity, Lynch and the press.
+
+He told Frontline that he had lost a third of the fund in two business days, on his first holiday in eight years. The fund's price fell 21% in those two days, and 26% in the four from Wednesday's close. With the money that investors took out, Time put the loss of assets at 28%. A third is right for the whole fall, from August to December. He had worried about high prices since January, but would not put his investors' new money into cash (Time, 1988).
+
+> [!evidence] How the fund's old prices were rebuilt, and what they confirm
+> Yahoo Finance holds a daily price for Magellan from January 1980. Its record leaves out the capital-gain part of the yearly payouts from 1980 to 1986. On six spring days the fund's price drops by 3% to 32% while the index hardly moves. For this note the missing part was put back, sized only by that day's drop.
 >
-> In 1993 Lynch told an audience that 62% of investment clubs had beaten the market in the 1980s ([speech in Minneapolis](https://archive.mpr.org/stories/1993/05/26/peter-lynch-on-investing-strategies-and-misconceptions)). No source for that figure was found. Two researchers looked at a later period, 166 clubs from 1991 to 1997: 60% trailed it, and the average made 14.1% a year against 17.9% ([Barber and Odean, 2000](https://ideas.repec.org/a/taf/ufajxx/v56y2000i1p17-25.html)). Their 66,465 private households averaged 16.4%, and those who traded most 11.4% ([Journal of Finance, 2000](https://ideas.repec.org/a/bla/jfinan/v55y2000i2p773-806.html)).
-
-> [!more] What he had that nobody can copy
-> - **Access.** Hundreds of private talks a year with company managers. Since 23 October 2000 a US rule, Regulation FD, bars companies from telling chosen investors important news before the public ([SEC](https://www.sec.gov/rule-release/33-7881)).
-> - **People and hours.** Fidelity's analysts, 15 assistants, and 13 years of days that began before seven.
-> - **The start.** A tiny closed fund buying small shares, in years when small shares did well.
-> - **The wrapper.** The fund could replace its portfolio three times a year. In a private account, tax and commissions of that time would have eaten much of the gain. By the late 1980s turnover was 82% to 101% a year.
-
-> [!more] The ten most profitable stocks, and the losses he told himself
-> By his own list the ten were Fannie Mae ($500m), Ford ($199m), Philip Morris ($111m), MCI ($92m), Volvo ($79m), General Electric ($76m), General Public Utilities, the owner of Three Mile Island ($69m), Student Loan Marketing ($65m), Kemper ($63m) and Lowe's ($54m). Together about $1.3bn.
+> The rebuilt years were then compared with the published ones, which had no source of their own for 1978 to 1985.
 >
-> The losses:
+> | Year | Rebuilt | Published |
+> |---|---|---|
+> | 1981 | 16.6% | 16.5% |
+> | 1982 | 47.7% | 48.1% |
+> | 1983 | 38.1% | 38.6% |
+> | 1984 | 2.2% | 2.0% |
+> | 1985 | 42.9% | 43.1% |
+> | 1986 | 23.8% | 23.7% |
 >
-> - **Long shots.** About 25 companies with an exciting story and no profits. He never broke even on one (1993 speech).
-> - **Selling too early.** Fannie Mae in 1977.
-> - **Texas Air** and other airlines: "quite a lot of money", he said in the same speech.
-> - **Missing.** More than 100 stocks rose tenfold in his time and he owned none of them (Frontline). Later he regretted Apple and Nvidia ([CNBC, 2023](https://www.cnbc.com/2023/04/25/investing-legend-peter-lynch-on-the-investments-he-regrets-not-making-in-recent-years.html)).
+> The two agree within half a point. 1978 to 1980 could not be checked this way. Published figures: [yearly table](https://en.wikipedia.org/wiki/Fidelity_Magellan_Fund) to 1985, then the [fund's prospectus](https://www.sec.gov/Archives/edgar/data/0000061397/000006139796000012/0000061397-96-000012.txt).
+>
+> The deepest falls in these prices, from high to low: 20% in early 1980, 20% in 1981, 20% from June 1983 to July 1984, and 36% in 1987. The S&P 500, without dividends, fell 34% in 1987. In October 2025 he said the fund had fallen more than the market in every decline ([transcript](https://waterboystocks.substack.com/p/peter-lynch-interview)). In 1981 and 1982 it did better: the index lost 27% from its high.
 
-## Eighteen public picks, nineteen years later
+> [!evidence] The yearly record, and how sure it is
+> | Year | Magellan | S&P 500 with dividends |
+> |---|---|---|
+> | 1978 | 31.7% | 6.5% |
+> | 1979 | 51.7% | 18.5% |
+> | 1980 | 69.9% | 31.7% |
+> | 1981 | 16.5% | −4.7% |
+> | 1982 | 48.1% | 20.4% |
+> | 1983 | 38.6% | 22.3% |
+> | 1984 | 2.0% | 6.2% |
+> | 1985 | 43.1% | 31.2% |
+> | 1986 | 23.7% | 18.5% |
+> | 1987 | 1.0% | 5.8% |
+> | 1988 | 22.8% | 16.5% |
+> | 1989 | 34.6% | 31.5% |
+>
+> He had no losing calendar year. The fiscal year to March 1988 lost 9.6%. The years 1986 to 1990 stand in a [regulatory filing](https://www.sec.gov/Archives/edgar/data/0000061397/000006139796000012/0000061397-96-000012.txt), and 1981 to 1985 now match the fund's rebuilt prices. For 1977 to 1980 there is agreement among Fidelity, Lynch and the press, and no filing that could be opened. One summary of his second book prints other figures for 1978 to 1980; that is not resolved.
+>
+> **Costs.** Returns are after yearly expenses of 1.0% to 1.1% and before the sales charge, 3% of each purchase. For a holder of all 13 years the charge turns 29.2% into about 28.9% a year. It was dropped in June 2003 ([SEC supplement](https://www.sec.gov/Archives/edgar/data/0000061397/000027530903000010/main.htm)). When it began could not be confirmed.
+>
+> **Against other funds** he finished strongly: Magellan beat the average competing fund in each year from 1986 to 1990.
 
-Books are written about the winners. One list was fixed before anyone knew. In January 1992 Lynch recommended about twenty stocks to the readers of *Barron's*, and explained each of them in his second book.
+### How much did the year of buying matter?
 
-In 2011 a reader, Charles Pennington, looked up what had become of 18 of them ([Daily Speculations, 17 February 2011](https://dailyspeculations.com/wordpress/?p=5948)).
+Magellan had been closed to new investors since 1965 ([Fidelity](https://www.fidelity.com/myfidelity/InsideFidelity/NewsCenter/quickFacts/Magellan.html)). Someone who put in $10,000 at the end of 1982 had $42,000 seven years later, against $33,000 in the index. Try other years.
+
+```figure
+{
+ "kind": "growth",
+ "title": "It mattered when the buyer came",
+ "sub": "What $10,000 became in Magellan and in the index. Choose the first and the last year.",
+ "years": [1978, 1989],
+ "series": [
+  {"name": "Magellan", "values": [31.71, 51.73, 69.94, 16.45, 48.06, 38.59, 2.03, 43.11, 23.74, 1.0, 22.76, 34.58]},
+  {"name": "S&P 500", "values": [6.51, 18.52, 31.74, -4.7, 20.42, 22.34, 6.15, 31.24, 18.49, 5.81, 16.54, 31.48]}
+ ],
+ "from": 1983, "to": 1989,
+ "presets": [["All twelve years", 1978, 1989], ["Closed to the public", 1978, 1980], ["Bought for 1983", 1983, 1989], ["Bought for 1987", 1987, 1989]],
+ "note": "Full calendar years, dividends reinvested, before tax and before the fund's sales charge of 3% on each purchase.",
+ "source": "SEC prospectus for 1986–89; yearly table for 1978–85; NYU Stern for the index",
+ "sourceUrl": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/histretSP.html"
+}
+```
+
+The fund's prospectus shows how thin the lead became. Over his last three fiscal years, after the charge, $10,000 in Magellan became $12,894, and in the index $12,919 ([SEC, 1997](https://www.sec.gov/Archives/edgar/data/0000061397/000088019597000019/0000880195-97-000019.txt)).
+
+> [!more] More size, less difference: how the fund came to resemble the index
+> Researchers measure how much of a fund differs from its index, and call it active share. For Magellan it fell from about 92% in 1981 to 56% in 1989. By the end nearly half of the portfolio was the index.
+>
+> ```figure
+> {
+>  "kind": "line",
+>  "title": "How different Magellan was from the index, 1981–2003",
+>  "sub": "Percent of the portfolio that differs from the S&P 500",
+>  "unit": "%",
+>  "x": ["1981", "1982", "1983", "1984", "1985", "1986", "1987", "1988", "1989", "1990", "1991", "1992", "1993", "1994", "1995", "1996", "1997", "1998", "1999", "2000", "2001", "2002", "2003"],
+>  "series": [{"name": "Active share", "values": [92, 89, 80, 76, 74, 67, 59, 56, 56, 62, 62, 68, 75, 73, 77, 63, 46, 40, 36, 33, 33, 35, 34]}],
+>  "marks": [["1990", "Lynch leaves"], ["1996", "Stansky"]],
+>  "note": "Read from the published chart, so approximate. A later manager, Jeffrey Vinik, raised it again on more money: size alone does not explain it.",
+>  "source": "Antti Petajisto, Yale School of Management, 15 Nov 2005",
+>  "sourceUrl": "https://ww.petajisto.net/media/magellan_oped.pdf"
+> }
+> ```
+>
+> William Bernstein adds a second doubt. Among many hundreds of funds, a dozen or so will beat the index by six points a year for a decade by chance ([quoted by Carlson, 2016](https://awealthofcommonsense.com/2016/07/peter-lynchs-track-record-revisited/)). Against that stands the length and evenness of this record: ahead in ten of twelve calendar years.
+
+### Did his average investor lose money? For a few weeks, most were below cost
+
+Magellan made 29% a year, yet its average investor lost money, according to a study by Fidelity: a newspaper column told it again in April 2026 ([Irish News](https://www.irishnews.com/life/personal-finance/one-up-on-wall-street-tells-ordinary-investors-something-they-rarely-hear-GTXHUILLPZCO3FOQNV6ECSG5P4/)).
+
+In 1996 a Canadian columnist, Duff Young, who had told the story himself, tried to find the study. Fidelity answered that it came neither from Lynch nor from the firm, and that the firm had never made one ([Globe and Mail, 27 July 1996](https://bylo.org/magellan.html)). A consulting firm that was also named as the source denied it too. Young called it an urban myth.
+
+Someone who bought on any day from July 1981 to May 1987 and held for three years made money, every time. The worst such buyer gained 28%. Over single years, one period in five lost. All this is before the sales charge.
+
+What the average dollar earned depends on when it arrived. No monthly record is public, so this note estimates it from the fund's size on ten dates: about 19% a year from mid-1981 to May 1990. The fund itself made 22.6%. Buyers came late, and it cost them about three points a year. The sales charge lowers the 19% to about 18%.
+
+```figure
+{
+ "kind": "bar",
+ "title": "At the low, almost all the money that came after 1985 was below cost",
+ "sub": "New money in the fund by year of arrival, billions of dollars, and where it stood on 4 December 1987",
+ "unit": "$bn",
+ "dp": 1,
+ "x": ["1981", "1982", "1983", "1984", "1985", "1986", "1987"],
+ "xName": "Year of arrival",
+ "series": [
+  {"name": "Still above cost", "values": [0.2, 0.3, 0.6, 0.7, 0.7, 0.2, 0]},
+  {"name": "Below cost", "values": [0, 0, 0, 0, 0, 2.1, 1.9]}
+ ],
+ "note": "An estimate from the fund's size on ten dates, net of withdrawals; 1981 from the middle of the year, 1987 to October. About $4.0bn of $6.6bn stood below cost.",
+ "source": "Own calculation from SEC filings, press reports and the fund's prices"
+}
+```
+
+A buyer of 1987 who left at that low took a loss out of one of the best funds of its time. Whoever waited was whole by April 1989 at the latest, apart from the sales charge.
+
+> [!evidence] How the average dollar was estimated, and why another estimate is lower
+> Dated sizes: about $100m in mid-1981, $1bn in April 1983, $4.1bn at the start of 1986 with $2.3bn of new money that year, $9.9bn in March 1987, about $12bn before the crash, $8.4bn in March 1988, $9.6bn in March 1989, $13.2bn in March 1990 and about $14bn in May. Between two dates the net flow is spread evenly. The answer is the single yearly rate that turns those flows into the final sum.
+>
+> Changing one input at a time (a smaller start, $11bn before the crash, no figure at all for September 1987, $13.3bn at the end) moves it between 19.0% and 20.0%. Net flows hide the people who came and left within a month, and nobody who traded in and out is visible here. So this is the return of the average dollar, and it cannot say how many investors lost. The sales charge is left out; with 3% taken from every purchase the answer is 18.1%.
+>
+> CBS MoneyWatch gave **13.4%** in 2010 for 1981 to 1990, and concluded that the typical investor trailed the index's 16.2% ([CBS, 16 July 2010](https://www.cbsnews.com/news/lessons-from-a-great-fund-managers-record)). Its method is not described. Two things may explain the gap. Carried on to December 1990, after Lynch had left and shares had fallen, the estimate here drops to 15.1%. And the index should be weighted by the same dates: the same money in the index made 12.8% to that December.
+>
+> A 2016 book by Spencer Jakab says Lynch himself calculated 7% a year for the average investor. No statement by Lynch with that figure was found.
+>
+> One more figure in Young's column fits the legend better than any study: buyers of such funds held them for about 12 months on average.
+
+### What became of eighteen public picks?
+
+Books are written about the winners. This list was fixed before anyone knew. In January 1992 Lynch recommended about twenty stocks to the readers of *Barron's*, and explained each of them in his second book. In 2011 a reader, Charles Pennington, looked up what had become of 18 of them ([Daily Speculations, 17 February 2011](https://dailyspeculations.com/wordpress/?p=5948)).
 
 ```figure
 {
@@ -356,23 +360,13 @@ In 2011 a reader, Charles Pennington, looked up what had become of 18 of them ([
 }
 ```
 
-A dollar in each became $4.24 on average. The index with dividends turned a dollar into $4.60 over the same 19 years. The middle share of the eighteen made $1.70.
+A dollar in each became $4.24 on average. The index with dividends turned a dollar into $4.60 over the same 19 years. The middle share of the eighteen made $1.70. Seven small savings banks averaged $8.26, the other eleven $1.69. The five chains that a shopper could have found, from Pier 1 to Sun TV, averaged 89 cents.
 
-Seven small savings banks averaged $8.26. The other eleven averaged $1.69. The five chains that a shopper could have found, from Pier 1 to Sun TV, averaged 89 cents.
+The government took control of Fannie Mae in September 2008 ([FHFA](https://www.fhfa.gov/conservatorship/history)). These are results for a buyer who never sells, and Lynch did not invest that way. They say nothing about what he would have done.
 
-Look at Fannie Mae. The share that had earned his fund $500m was on the list again, and a holder who never sold lost 96%. In September 2008 the government took control of the company ([FHFA](https://www.fhfa.gov/conservatorship/history)). The same name was his greatest trade and one of his worst recommendations. A long holding needs its story checked for as long as it is held.
+### Is a fixed gain a good place to sell?
 
-These are results for a buyer who never sells, and Lynch did not invest that way. They say nothing about what he would have done.
-
-## A few shares make the money, and one exit rule cuts them off
-
-Lynch warned most against selling winners and keeping losers. He called it pulling out the flowers and watering the weeds. Buffett phoned to ask whether he could quote the line (1993 speech).
-
-How much depends on the flowers? This note took every US common share that traded at $1 or more on 29 January 2016 and followed it to 24 December 2026. That makes 4,163 shares. It includes 1,952 that were taken over, failed or left the list for other reasons.
-
-The middle share gained 52% in almost eleven years. A third lost money. Only 160 rose tenfold, one in 26, and those few made 45% of the whole gain. Two in three of them had halved at some point on the way.
-
-The figure applies a single rule to all of them: sell as soon as a share has gained so much.
+This note took every US common share that traded at $1 or more on 29 January 2016 and followed it to 24 December 2026. That makes 4,163 shares, 1,952 of which were taken over, failed or left the list for other reasons. The middle share gained 52% in almost eleven years. A third lost money. Of the 160 that rose tenfold, two in three had halved at some point on the way.
 
 ```figure
 { "kind": "custom", "module": "peter-lynch-rule", "title": "One selling rule for every share", "sub": "All US common shares, January 2016 to December 2026, from the worst to the best. Move the point of sale, then change where the money goes.",
@@ -384,15 +378,11 @@ The figure applies a single rule to all of them: sell as soon as a share has gai
  "source": "Own calculation; prices from Yahoo Finance and Alpaca, bill rates and index from FRED and S&P" }
 ```
 
-With the money resting in bills, his warning holds. A rule that takes every gain at 50% left $1.75, and holding left $2.90. The rule cannot know which of the shares will be one of the 160.
+With the money resting in bills, a rule that takes every gain at 50% left $1.75, and holding left $2.90. With an index fund waiting, the early seller did better, $4.76 against $3.81. Both results move, because the holder's takeover money goes there too. With the freed money spread over the other shares of the list, the rule loses again, $2.97 against $3.31.
 
-Then change where the money goes. Both results move, because the holder's takeover money goes there too. With an index fund waiting, the early seller did better than the holder, $4.76 against $3.81.
+So in these eleven years the index was a better home than the average share. It beat six in seven of them. It does not follow that selling early is good. This was one period, a good one for the giants that lead the index, and every share counts the same here, however small.
 
-Only one thing follows: in these eleven years the index was a better home than the average share. It beat six in seven of them. It does not follow that selling early is good. Put the freed money into the other shares of the list, in equal parts, and the rule loses again, $2.97 against $3.31.
-
-This was one period, a good one for the giants that lead the index, and every share counts the same here, however small.
-
-This is close to what Lynch did. He took 30% to 50% on a stalwart because another stalwart was waiting. A fixed gain can be a good place to sell when the next place for the money is known. For a fast grower he set no such limit.
+Lynch did take 30% to 50% on a stalwart, because another stalwart was waiting. A fixed gain can be a good place to sell when the next place for the money is known. For a fast grower he set no such limit.
 
 > [!evidence] How the count was made, and what a longer study found
 > **Shares.** Every common share in the price archive that traded at $1 or more on 29 January 2016; funds, foreign receipts and preferred shares are left out. Prices for 2,211 shares still listed come from Yahoo Finance, for a few from Alpaca. The start price from one source was checked against the other.
@@ -409,22 +399,86 @@ This is close to what Lynch did. He took 30% to 50% on a stalwart because anothe
 >
 > Hendrik Bessembinder did the same for all US shares since 1926. Of nearly 26,000, 58% did worse over their life than Treasury bills. All of the wealth created above bills came from 1,092 companies, 4.3% of the list ([Arizona State University, 2018](https://wpcarey.asu.edu/sites/default/files/2021-10/do-stocks-outperform-treasury-bills.pdf)).
 
-## What carries over: name the kind first, and let only facts change it
+### Where did the profits come from, and did shopping help?
 
-**Day trading.** Lynch did not day trade, and nothing in his method fits minutes. The habit of the box does. A gap on news, a breakout from the opening range and a bounce at the low are different trades with different normal moves. The kind belongs in the plan before the open, with its own exit.
+The best-known story is about a pair of tights. In the early 1970s his wife Carolyn liked a brand called L'eggs that she had bought in the supermarket. Lynch bought 48 pairs of the rival brand and had colleagues test them. Then he studied the maker, Hanes, which became his largest position as an analyst and rose tenfold (Frontline). He bought Bildner's, too, as a customer: he thought its sandwiches the best in town. In 2015 he complained that he had never called a pleasant shop a reason to buy the shares ([Wall Street Journal, reprint](https://www.foxbusiness.com/markets/peter-lynch-25-years-later-its-not-just-what-you-know)).
 
-**Swing trading.** The box guards against one old mistake, the trade that changes its kind in silence. A two-week trade falls below its [stop](def:stop), and becomes a long-term investment that evening. Compare Chrysler. It also changed its box, for a reason that could be written down: the rescue had worked. With the new label came a new rule: expect less, and judge it like any other car maker.
+What he really did was work of a kind no customer does. He sat at his desk by 6:45, worked 13-hour days, six days a week and early on Sundays before Mass, and had about 15 assistants (Time, 1990). In the early years he replaced the whole portfolio about three times a year, by his own estimate ([Huber, 2015](https://basehitinvesting.substack.com/p/the-misunderstanding-of-peter-lynchs-investment-style)).
 
-The test is simple. If the new label makes selling less urgent, and arrived on a losing day, only the owner has changed.
+```figure
+{
+ "kind": "tiles",
+ "title": "A mortgage company beat every shop",
+ "sub": "Profit of the Magellan fund in single stocks under Lynch, millions of dollars",
+ "tiles": [
+  ["$500m", "Fannie Mae", "home loans; first of all"],
+  ["$199m", "Ford", "cars; second"],
+  ["$111m", "Philip Morris", "cigarettes; third"],
+  ["$54m", "Lowe's", "building supplies; tenth, and the only shop among the ten"]
+ ],
+ "note": "Dollars favour the late years, when the fund was large. The early tenfold gains were on small sums.",
+ "source": "Beating the Street (1993), p. 135, as cited by Wikipedia",
+ "sourceUrl": "https://en.wikipedia.org/wiki/Peter_Lynch"
+}
+```
 
-**Investing.** The day of buying matters less than people fear. Lynch gave an example himself: someone who invested the same sum every year from 1965 to 1995, always on the day of the high, made 10.6% a year. Always on the day of the low, it was 11.7% (Frontline). Thirty years of perfect timing were worth about one point.
+Fannie Mae shows how a position was built. He bought 30,000 shares in 1977 and sold them too soon. He came back in 1982, 1984, 1987 and 1988, as its profits improved ([Motley Fool, from *Beating the Street*](https://www.fool.com/investing/general/2006/11/13/do-you-have-what-it-takes-to-make-500-million.aspx)). By January 1990 it was the largest holding of all.
+
+> [!evidence] Does it help to buy what one knows?
+> Norwegian investors hold 11% of their portfolios in their own industry. They earn nothing extra on it, and in some tests less ([Døskeland and Hvide, 2011](https://ideas.repec.org/a/bla/jfinan/v66y2011i3p1011-1041.html)).
+>
+> In 1993 Lynch told an audience that 62% of investment clubs had beaten the market in the 1980s ([speech in Minneapolis](https://archive.mpr.org/stories/1993/05/26/peter-lynch-on-investing-strategies-and-misconceptions)). No source for that figure was found. Two researchers looked at a later period, 166 clubs from 1991 to 1997: 60% trailed it, and the average made 14.1% a year against 17.9% ([Barber and Odean, 2000](https://ideas.repec.org/a/taf/ufajxx/v56y2000i1p17-25.html)). Their 66,465 private households averaged 16.4%, and those who traded most 11.4% ([Journal of Finance, 2000](https://ideas.repec.org/a/bla/jfinan/v55y2000i2p773-806.html)).
+
+> [!more] The ten most profitable stocks, and the losses he told himself
+> By his own list the ten were Fannie Mae ($500m), Ford ($199m), Philip Morris ($111m), MCI ($92m), Volvo ($79m), General Electric ($76m), General Public Utilities, the owner of Three Mile Island ($69m), Student Loan Marketing ($65m), Kemper ($63m) and Lowe's ($54m). Together about $1.3bn.
+>
+> The losses:
+>
+> - **Long shots.** About 25 companies with an exciting story and no profits. He never broke even on one (1993 speech).
+> - **Selling too early.** Fannie Mae in 1977.
+> - **Texas Air** and other airlines: "quite a lot of money", he said in the same speech.
+> - **Missing.** More than 100 stocks rose tenfold in his time and he owned none of them (Frontline). Later he regretted Apple and Nvidia ([CNBC, 2023](https://www.cnbc.com/2023/04/25/investing-legend-peter-lynch-on-the-investments-he-regrets-not-making-in-recent-years.html)).
+
+> [!more] What he had that nobody can copy
+> - **Access.** Hundreds of private talks a year with company managers. Since 23 October 2000 a US rule, Regulation FD, bars companies from telling chosen investors important news before the public ([SEC](https://www.sec.gov/rule-release/33-7881)).
+> - **People and hours.** Fidelity's analysts, 15 assistants, and 13 years of days that began before seven.
+> - **The start.** A tiny closed fund buying small shares, in years when small shares did well.
+> - **The wrapper.** The fund could replace its portfolio three times a year. In a private account, tax and commissions of that time would have eaten much of the gain. By the late 1980s turnover was 82% to 101% a year.
+
+### Which numbers did he check, and how did he trade?
+
+> [!more] The numbers he checked, and his rule for price against growth
+> Before buying he wanted to say aloud, in two minutes, why the company was interesting, what had to happen and what could go wrong. Then came the figures:
+>
+> - **The profit record**, year by year, and whether it fits the box.
+> - **Price against growth.** He compared the price-to-earnings ratio (the share price divided by yearly profit per share) with the growth rate of profits. Equal is fair, half is attractive, double is unattractive. For dividend payers he added the dividend yield to the growth. This is known as the PEG ratio.
+> - **Share of sales.** L'eggs tights mattered to Hanes. A successful plastic was under 7% of General Electric.
+> - **Cash and debt**, above all for turnarounds.
+> - **Unsold goods** rising faster than sales: a warning, most of all for cyclicals.
+> - **Managers buying their own shares**, and few professional owners.
+>
+> The PEG rule could not be tested here. A fair test needs the profit forecasts of the time, for companies that later failed too, and no free source has them.
+
+> [!more] How he bought, added and sold
+> He started small. In 1989 the fund held 1,400 stocks. Half the money was in 100 of them and two-thirds in 200. About 500 companies shared 1% of the fund: he owned them in order to watch them ([Business Day, 2019, quoting his book](https://www.businessday.co.za/bd/opinion/columnists/2019-03-26-street-dogs-a-few-good-stocks/)).
+>
+> Then he watched, and added to the best ([Deseret News, 7 January 1990](https://www.deseret.com/1990/1/7/18841992/magellan-fund-manager-hopes-to-keep-the-edge-in-90s)). He re-checked every story after a few months. A fall in price with the story intact was a reason to buy more.
+>
+> He sold when the story had played out, when it broke, or when a similar company had a better one. He used no [stop orders](def:stop): ordinary swings of 10% would set them off. No rule for trading smaller after losses was found. Growth stocks were never more than half of the fund, by his own account (Huber, below).
+>
+> A US fund sold as diversified may not put more than 5% into one company when it buys. Summaries of his second book say Chrysler reached that limit in 1982; this could not be confirmed. In October 1982 it was his largest position, he told Frontline.
+
+### What is there for a day trader, and for an index investor?
+
+**Day trading.** Lynch did not day trade, and nothing in his method fits minutes. The habit of naming the kind does. A gap on news, a breakout from the opening range and a bounce at the low are different trades with different normal moves. The kind belongs in the plan before the open, with its own exit.
+
+**Investing.** The day of buying matters less than people fear. Lynch gave an example himself: someone who invested the same sum every year from 1965 to 1995, always on the day of the high, made 10.6% a year. Always on the day of the low, it was 11.7% (Frontline).
 
 He disliked index funds, and said in 2021 that the move into them was a mistake ([Bloomberg, reprint](https://www.financial-planning.com/articles/peter-lynch-says-all-in-on-passive-investing-is-all-wrong)). His own fund is the awkward example. In the ten years to 2025 it made 13.75% a year, the index 14.82% ([SEC, May 2026](https://www.sec.gov/Archives/edgar/data/0000061397/000006139726000082/filing11836.htm)).
 
-> [!test] Three tests for a trade log
-> - Write the kind of each trade before entry, then compare how far each kind runs, in multiples of the amount risked. If the kinds differ, one common exit rule is wrong for some of them. Thirty trades of a kind is a sensible minimum.
-> - List every position whose kind was changed after the purchase. Count what share of the changes were made below cost, and compare the average result with trades closed by their first plan. The claim to test is that the changed ones do worse.
-> - For winners sold at a fixed gain, note the price a year later and what the freed money earned in the same time. The comparison above says that the second number decides.
+**Two more counts for a log.** Compare how far each kind ran against the amount risked. That takes at least thirty positions of each kind; with five or ten the difference is mostly luck. For winners sold at a fixed gain, note the price a year later and what the freed money earned in the same time.
+
+### What happened to him, and to the fund?
 
 > [!more] Why he stopped at 46, and what became of the fund
 > He announced his retirement at the end of March 1990. His father had died at 46, and he wanted time with his wife and three daughters. He said the size of the fund was not the reason (Time, 1990).
