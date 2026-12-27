@@ -1,6 +1,20 @@
 {
-  "count": 45,
+  "count": 46,
   "posts": [
+    {
+      "title": "Kristjan Kullamägi: many small losses, a few huge winners",
+      "slug": "kristjan-kullamagi",
+      "date": "2026-12-27",
+      "dateText": "27 Dec 2026",
+      "summary": "Buys the strongest stocks as they leave a quiet stretch and sells mistakes the same day. His rules on one card, 742 of his entries tested, and what 2022 cost him.",
+      "tags": [
+        "research",
+        "profile",
+        "trader-styles",
+        "momentum",
+        "technical"
+      ]
+    },
     {
       "title": "2026, seen from a distance",
       "slug": "year-2026",
@@ -65,20 +79,6 @@
         "trader-styles",
         "options"
       ]
-    },
-    {
-      "title": "Linda Raschke: her Holy Grail stopped paying soon after she printed it",
-      "slug": "linda-raschke",
-      "date": "2026-11-29",
-      "dateText": "29 Nov 2026",
-      "summary": "Linda Raschke gave her short-term chart patterns away in a book in 1995 and kept trading. Run as exact rules over 64 years of prices, the best-known one gained on paper for three decades, until about that year, and has not paid since. This note tests the patterns, her own odds, the small stop and the time stop, and shows the evening routine around them.",
-      "tags": [
-        "research",
-        "profile",
-        "trader-styles",
-        "technical",
-        "momentum"
-      ]
     }
   ],
   "collections": [
@@ -118,13 +118,18 @@
       "summary": "How famous traders work: what they look for, how much they risk, and when they get out.",
       "href": "/research/series/trader-styles",
       "series": true,
-      "count": 12,
-      "updated": "29 Nov 2026",
+      "count": 13,
+      "updated": "27 Dec 2026",
       "progress": {
-        "done": 11,
+        "done": 12,
         "total": 12
       },
       "latest": [
+        {
+          "title": "Kristjan Kullamägi",
+          "slug": "kristjan-kullamagi",
+          "dateText": "27 Dec"
+        },
         {
           "title": "Ed Thorp",
           "slug": "ed-thorp",
@@ -133,11 +138,6 @@
         {
           "title": "George Soros",
           "slug": "george-soros",
-          "dateText": "29 Nov"
-        },
-        {
-          "title": "Jesse Livermore",
-          "slug": "jesse-livermore",
           "dateText": "29 Nov"
         }
       ]
