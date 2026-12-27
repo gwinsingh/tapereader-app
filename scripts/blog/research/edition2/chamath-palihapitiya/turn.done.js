@@ -1,0 +1,12 @@
+const fs=require("fs"),o=fs.readFileSync(__dirname+"/before-reader-first.md","utf8").replace(/\r\n/g,"\n");let t=fs.readFileSync(__dirname+"/new.txt","utf8").replace(/\r\n/g,"\n");
+const must=(x,n)=>{if(!x)throw Error("missing "+n);return x.trim()},between=(a,b)=>{const i=o.indexOf(a),j=o.indexOf(b,i);if(i<0||j<0)throw Error(a);return o.slice(i+a.length,j).trim()};
+const figs=o.match(/^```figure\n[\s\S]*?^```/gm),folds=o.match(/^> \[!(more|evidence)\][^\n]*\n(?:>[^\n]*\n?)*/gm);
+const put=(k,v)=>{t=t.split(k).join(v)};
+put("{{FM}}",o.match(/^accent:[\s\S]*?(?=\n---\n)/m)[0]);
+put("{{SALES}}",must((o.match(/\| Company \| Paid at[\s\S]*?\n\n/)||[])[0],"sales"));
+put("{{LAW}}",between("## Three class actions were settled for $69.5 million, and none went to trial","## Before the SPACs"));
+put("{{CALLS}}",between("## Of nine yearly calls, three came right, or four at best","## The new shell"));
+put("{{SHELL}}",between("## The new shell pays him nothing below $15, and he warns small buyers off","## What carries over"));
+put("{{TEST}}",must((o.match(/^> \[!test\][^\n]*\n(?:>[^\n]*\n?)*/m)||[])[0],"test"));
+t=t.replace(/\{\{FIG:(.*?)\}\}/g,(_,n)=>must(figs.find(f=>f.includes('"title": "'+n+'"')),n)).replace(/\{\{FOLD:(.*?)\}\}/g,(_,n)=>must(folds.find(f=>f.split("\n")[0].includes(n)),n));
+if(/\{\{/.test(t))throw Error("left");fs.writeFileSync(__dirname+"/../../../posts/2026-11-29-chamath-palihapitiya.md",t);
