@@ -1,0 +1,8 @@
+const fs=require("fs"),L=fs.readFileSync(__dirname+"/before-reader-first.md","utf8").replace(/\r/g,"").split("\n");
+let t=fs.readFileSync(__dirname+"/top.tpl.txt","utf8").replace(/\r/g,"").trimEnd()+"\n";
+t=t.replace(/^\{\{([QT]?)(\d+)-(\d+)\}\}$/gm,(_,k,a,b)=>{let x=L.slice(a-1,+b);while(x.length&&!x[x.length-1].trim())x.pop();if(k==="Q")x=x.map(l=>l?"> "+l:">");let s=x.join("\n");if(k==="T")s=s.replace("[!test]","[!more]");return s});
+const sub=(a,b)=>{if(!t.includes(a))throw Error("missing: "+a);t=t.replace(a,()=>b)};
+sub("ten large technology shares had an average correlation of 0.45","ten large technology shares had an average correlation of 0.38");
+sub("sits between the 0.4 and 0.6 settings","sits near the 0.4 to 0.6 settings");
+sub("> **Primary:** Joint","> **Primary:** Joint");
+fs.writeFileSync(__dirname+"/../../../posts/2026-11-23-ray-dalio.md",t);

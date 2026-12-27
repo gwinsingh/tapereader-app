@@ -11,7 +11,7 @@ TR.custom("ray-dalio-cover", function (el, data, api) {
   var raw = B.map(function (b) { return Math.pow((b - 1) / 7, 0.8); }), LB = soft(raw, 4), WS = W.map(function (a) { return soft(a, 3); }); // smoothed over about half a year for the eye; the number in the label is not
   for (var i0 = -4; i0 <= 4; i0++) { var a0 = (1 + Math.cos(i0 / 5 * Math.PI)) / 2; LB[lo + i0] = LB[lo + i0] * (1 - a0) + raw[lo] * a0; }
   api.loop(function (t) {
-    var g = c.g, w = el.clientWidth, h = el.clientHeight, m = w < 761, x0 = m ? -4 : w * 0.40, x1 = w + 4, y = h * (m ? 0.5 : 0.5), H = h * (m ? 0.5 : 0.56), s, k, P = m ? 200 : 420;
+    var g = c.g, w = el.clientWidth, h = el.clientHeight, m = w < 761, x0 = m ? -4 : w * (w < 1300 ? 0.46 : 0.40), x1 = w + 4, y = h * (m ? 0.5 : 0.5), H = h * (m ? 0.5 : 0.56), s, k, P = m ? 200 : 420;
     g.clearRect(0, 0, w, h); g.lineCap = "round"; g.lineJoin = "round";
     function X(p) { return x0 + (x1 - x0) * p / (N - 1); }
     function Y(q, p) { var hw = Math.max(0.05, cr(LB, p)); return y + H * (lane[q] * hw + cr(WS[q], p) / 10 * 0.06 * Math.min(1, 0.25 + hw)); }
@@ -28,7 +28,7 @@ TR.custom("ray-dalio-cover", function (el, data, api) {
     g.globalAlpha = 1; g.font = '500 ' + (m ? 14 : 15) + 'px "Segoe UI", system-ui, sans-serif'; g.textBaseline = "alphabetic";
     var lx = X(lo), ly = y + h * (m ? 0.37 : 0.355); g.strokeStyle = th.ink2; g.lineWidth = 1; g.beginPath(); g.moveTo(lx, y + H * 0.16); g.lineTo(lx, ly - 18); g.stroke();
     function word(a, x, yy, al, ink) { g.textAlign = al; g.lineWidth = 5; g.strokeStyle = th.page; g.lineJoin = "round"; g.strokeText(a, x, yy); g.fillStyle = ink; g.fillText(a, x, yy); }
-    word(m ? "Second half of 2022:" : "Second half of 2022: 15 kinds of asset,", lx, ly, "center", th.ink); word(m ? "15 assets, 1.6 bets" : "worth " + B[lo].toFixed(1) + " separate bets", lx, ly + 19, "center", th.ink);
+    word(m ? "Second half of 2022:" : "Second half of 2022: 15 kinds of asset,", m ? lx : Math.min(lx, w - 145), ly, "center", th.ink); word(m ? "15 assets, 1.6 bets" : "worth " + B[lo].toFixed(1) + " separate bets", m ? lx : Math.min(lx, w - 145), ly + 19, "center", th.ink);
     var yr = Math.floor(cr(T, q)); word(String(yr), Math.max(24, Math.min(w - 24, X(q))), y - h * (m ? 0.42 : 0.39), "center", th.ink2);
   }, 0);
 });

@@ -1,14 +1,16 @@
 ---
 title: "Stan Druckenmiller: a big bet pays only when it is a better bet"
 date: 2026-11-23
-updated: 2026-12-26
+updated: 2026-12-27
 edition: 2
 short: Stan Druckenmiller
 order: 3
 tags: [research, profile, investor-styles, global-macro]
 series: investor-styles
-summary: Stan Druckenmiller is famous for betting big. This note measures when extra size pays and when it only deepens the falls, follows his three technology trades of 1999 and 2000, scores 33 of his public calls, and shows who stands behind the famous 30% a year.
-hook: He bought $6 billion of technology shares about an hour before the top. His most famous bet was far larger, and could hardly lose.
+summary: He waits for the rare idea worth a very large bet, and usually turns fast when wrong. When extra size pays, and the purchase that cost him $3bn.
+hook: He sold his technology shares in time, then bought $6bn of them about an hour before the top. He says he learned nothing, because he already knew better.
+fit: Shares, bonds, currencies · weeks to years · few, very large bets · swing traders, macro traders, money managers
+proof: The 30% a year is his own firm's figure, reported by Bloomberg in 2010 with no table and no auditor named. The Quantum Fund's yearly results were printed at the time.
 accent: "#2c5282"
 accentDark: "#90b8e8"
 cover: stan-druckenmiller-cover
@@ -17,18 +19,16 @@ vault: Studies/30 Investor Styles/20 Profiles/Stan Druckenmiller
 ---
 
 > [!short]
-> - In January 2000 Stan Druckenmiller sold his technology shares in good time. On 10 March he bought $6bn of them back, **about an hour before the peak**, and lost $3bn in six weeks.
-> - That bet was a little over half of his fund, by our estimate. His bet against the pound in 1992 was larger than the whole fund, and by his own account **risked 1 to make 40**. Size and risk are different things.
-> - In a simulation with equal total risk, betting three times more on the trades that feel strongest lifts the middle result **only if those trades really win more often**. If the feeling is a mood, the falls get deeper and nothing is gained.
-> - We scored 33 of his dated public calls from 2013 to 2024: **12 right, 15 wrong, 6 neither**, about what a coin would do. His real positions are not public.
-> - "30% a year with no losing year" is his own firm's number, reported by the press without saying whether fees are taken off. He credits the second half to "the luck of the calendar".
-> - What carries over is the order of things: first the evidence that some trades are better, then the extra size.
+> - **How he makes money:** he pictures the economy about 18 months ahead, waits for a gap between that picture and today's prices, and puts very large sums on the few ideas that convince him.
+> - **What he achieved:** a reported 30% a year with no losing calendar year. That is his own firm's figure, and nobody has published a table behind it.
+> - **What to copy:** the quick turn. He knows what would prove him wrong, and leaves when it happens. Extra size waits until an idea has shown that it is better.
+> - **What to be careful with:** his forecasts. The listener misses the turn, and of 33 public calls we scored, 12 came right.
 
-## He sold in time, then bought it all back at the top
+## He had already sold, and then he picked up the phone
 
-On Friday, 10 March 2000 the Nasdaq closed at 5,049, its highest close of the technology bubble. Stan Druckenmiller, then 46, was running George Soros's Quantum Fund. By his own estimate he had bought $6bn of technology shares about an hour before the peak ([speech, January 2015](https://gist.github.com/timhwang21/e6a2b24e064182dd9099ad00e4f4f9a6)).
+In January 2000 Stan Druckenmiller sold every technology share he had. He was 46 and ran Quantum, the hedge fund George Soros had built, whose bet against the British pound in 1992 made him known. By his account technology had just made about $5bn in two months. He thought the prices absurd.
 
-He had owned such shares before. He had sold them all in January, because he thought the prices absurd. It was the third time in fourteen months that he took a side on the same subject.
+Two young managers he had hired kept theirs. They were making several percent a day, as he [told it in 2015](https://gist.github.com/timhwang21/e6a2b24e064182dd9099ad00e4f4f9a6), while he sat and watched. In one week of March he reached for the phone three times and told himself not to do it. Then he did it.
 
 ```figure
 {
@@ -41,7 +41,7 @@ He had owned such shares before. He had sold them all in January, because he tho
   {"at": "1999-02-01", "act": "short", "ring": "c", "say": "**First trade.** Around February 1999 he sells short $200m of internet shares that he considers poor companies."},
   {"at": "1999-03-15", "act": "cover", "ring": "c", "say": "By mid-March he has lost $600m, three times the size of the bet. The fund is about 15% down. The Nasdaq as a whole has hardly moved: {move:1999-02-01,1999-03-15}."},
   {"at": "1999-12-27", "act": "note", "ring": "c", "say": "**Second trade.** He hires two young managers who buy technology. In early November the fund is still behind. It ends 1999 up 35%, and the index closes at {c}."},
-  {"at": "2000-01-24", "act": "sell", "ring": "c", "say": "In January he sells every technology share. The two young managers keep theirs. He says they were making 3% a day.", "ask": {"q": "He is out, he is ahead for the year, and the next room gets richer daily. What now?", "options": ["Stay out", "Buy back a little", "Buy back everything"], "best": null, "after": "He held out for about six weeks. Then he bought back everything, and more."}},
+  {"at": "2000-01-24", "act": "sell", "ring": "c", "say": "In January he sells every technology share. The two young managers keep theirs. He says they were making several percent a day.", "ask": {"q": "He is out, he is ahead for the year, and the next room gets richer daily. What now?", "options": ["Stay out", "Buy back a little", "Buy back everything"], "best": null, "after": "He held out for about six weeks. Then he bought back everything, and more."}},
   {"at": "2000-03-06", "act": "buy", "ring": "h", "say": "**Third trade.** Friday, 10 March: $6bn. The index touches {h} that day and does not see it again for fifteen years."},
   {"at": "2000-03-13", "act": "note", "ring": "l", "say": "On Wednesday the 15th the fund is 2% ahead for the year. Five trading days later it is 11% behind."},
   {"at": "2000-04-10", "act": "note", "ring": "c", "say": "Friday, 14 April: {c}. The Nasdaq has lost 34% since the peak. By his account the $6bn bought at the top loses $3bn within six weeks."},
@@ -52,36 +52,38 @@ He had owned such shares before. He had sold them all in January, because he tho
 }
 ```
 
-Read the last step again. An investor who sold in January and went fishing until the end of April missed nothing. In between the Nasdaq rose 28% and gave it all back. The price of not being able to watch was $3bn.
+He bought $6bn of technology shares, by his own estimate about an hour before the peak. Six weeks later $3bn of it was gone, and so was he: he left the firm on 28 April with the fund down 22% for the year.
 
-Technology had paid him first. By his own account it made the fund about $5bn in the last two months of 1999. Bloomberg later put his gain on such bets over the two years together at $3bn ([2010](https://www.investmentnews.com/alternatives/stanley-druckenmiller-closing-up-shop/30897)).
+Asked what the trade had taught him, he said nothing: he already knew not to do it. Early that same month, colleagues recalled, he had asked them to bet less. [Where the accounts differ](#which-numbers-are-right-for-1999-and-2000)
 
-Asked what he learned, he said in 2015 that he had learned nothing: he already knew not to do it. In November 2026 he told the story again and called it the worst fear of missing out ([TomorrowX transcript](https://singjupost.com/transcript-stan-druckenmiller-interview-with-iliana-bouzali-at-tomorrowx-summit/)). He had recognised the bubble in early 1999, a year too soon, and again in January 2000. Seeing it did not help him hold still.
+## He looks 18 months ahead and lets the price object
 
-There is a second surprise. Between 15 and 22 March the fund lost 13 points while the Nasdaq **rose** 6%. The Wall Street Journal reported that the firm was also [short](def:short) "Old Economy" shares ([excerpt, May 2000](https://technically--speaking.blogspot.com/2011/04/george-soros-maybe-i-dont-understand.html)). The S&P 500 gained 8% in those five days, so the short sales may have hurt him that week too. The index may also flatter the shares he really held.
+His first teacher, the Pittsburgh banker Speros Drelles, told him never to invest in the present. What counts is the picture in about 18 months. For the market as a whole the central bank matters more than company profits. **No clear difference.** Tried as a bare rule on the S&P 500, this worked until 1989 and [has not since](#did-the-federal-reserve-tell-shares-where-to-go). By his account most of his money came from bonds and currencies, where we did not try it.
 
-> [!evidence] One story told three times, with three sets of numbers
-> | | Press in 2000 | His talk of 2009 | His speech of 2015 |
-> |---|---|---|---|
-> | Loss on the 1999 short | | about $800m in 13 days | $600m |
-> | The fund in spring 1999 | | −18% in May | −15% by mid-March |
-> | All of 1999 | +35% (Quantum) | about +42% after fees | about +35% |
-> | January 2000 | | +13%, then flat | sells everything |
-> | After buying back | −22% by 28 April | −18% in about six weeks | $3bn lost in six weeks |
+Something that really excites him comes along once or twice a year. Then he buys a part and watches how the price takes the news. If good news no longer lifts it, he goes back to the idea. In currencies and government bonds his bets have been larger than the whole fund.
+
+He refuses three things. He has never used a stop-loss order. He does not use valuation to pick the moment. And he will not raise the stakes to win back a loss.
+
+> [!card] His decisions on one card
+> | Moment | What he does |
+> |---|---|
+> | A new idea | Asks how things will look in 18 months, and what the central bank is doing |
+> | First purchase | About a third of the size he has in mind |
+> | The price agrees | Adds, and presses hard only on the rare best idea |
+> | The price disagrees | Asks what has changed. Cuts back or leaves, without a fixed stop |
+> | The reason is gone | Sells, and is ready to take the other side |
+> | How large at most | Never so large that selling out would itself cost 1 to 2% of the fund |
+> | A cold spell | Small bets until his results return |
 >
-> Sources: [Bloomberg, 28 April 2000](https://webhome.auburn.edu/~pughwi1/soros.html); [talk with Citi's Jeff Feig, 2009](https://aletteraday.substack.com/p/letter-300-stan-druckenmiller-and); the 2015 speech. He ran two funds at the time, Quantum and his own Duquesne, and does not always say which he means. That may explain part of the difference.
->
-> The $3bn can be checked roughly. Quantum had $8.2bn at the end of April, 22% down, so it began the year with about $10.5bn if nobody added or withdrew money. From +2% on 15 March to −22% is $2.5bn. From +13% in January it is $3.7bn. His figure lies between them.
->
-> He also said that the Nasdaq rose 400% in 1999. It rose 86%.
->
-> The Wall Street Journal's insiders remembered a hesitant man. In early March, they said, he told a Monday meeting that he disliked the market and that the firm should reduce its bets. His own accounts have him buying $6bn on the 10th. We could not reconcile the two.
+> From his talks of [2009](https://aletteraday.substack.com/p/letter-300-stan-druckenmiller-and) and 2015 and an [interview of 2018](https://hedgefundalpha.com/strategies/my-notes-on-the-druckenmiller-real-vision-interview/). The order is ours.
 
-## The bet that hurt him was smaller than the bet that made him
+## His next great bet broke one of his own rules
 
-Six billion dollars sounds like the reckless number in this story. Measured against the fund it was a little over half. The bet against the pound in September 1992 reached about $10bn, on a fund he puts at $7bn (Bloomberg, 2010).
+He stayed away from markets for four months. When he returned around Labor Day his own fund, Duquesne, was about 9% behind, and his rule then is to bet small.
 
-The pound was held inside a narrow band by a government promise. If the promise held, a seller lost very little. If it broke, he made perhaps 20%. Druckenmiller called it "a 40-1 one-way risk-reward bet" ([CNBC, 2022](https://www.cnbc.com/2022/09/28/cnbc-transcript-duquesne-family-office-chairman-ceo-stanley-druckenmiller-speaks-with-cnbcs-joe-kernen-live-during-the-cnbc-delivering-alpha-conference-today.html)). How that week went, and who did what, is told in the note on [George Soros](/research/george-soros).
+But oil, the dollar and interest rates had all risen while he was gone. He telephoned 50 of his clients, all owners of small businesses. Every one said that business was terrible. An economist's model had profits falling 25% in a year in which Wall Street expected a rise of 18%.
+
+So he bought US government notes of two and five years. The bet moved with interest rates like ten-year bonds worth three times the fund. By his account he ended the year 15 to 20% ahead. He says openly that he broke his rule, for a chance that comes once in a lifetime.
 
 ```figure
 {
@@ -100,26 +102,106 @@ The pound was held inside a narrow band by a government promise. If the promise 
 }
 ```
 
-The third bet followed the disaster. He took four months off and avoided the financial press. Back at work, he saw oil, the dollar and interest rates all rising and telephoned about 50 owners of small businesses. They told him that trade was terrible ([interview notes, 2018](https://hedgefundalpha.com/strategies/my-notes-on-the-druckenmiller-real-vision-interview/)). He put three times his fund, measured in ten-year bonds, into US government notes of two and five years.
+The pound bet was larger than the whole fund. Its likely loss was under 2%, by our estimate, because Britain had promised to hold the price. [George Soros](/research/george-soros) pushed for that size. The technology shares were little more than half the fund, and by his figures cost 28% of it. The 22% for the year includes his other trades.
 
-The two-year yield fell from about 6.0% in late September to 5.1% at the end of December. On a bet of that size this is worth roughly 20% of the fund, before the cost of borrowing. He recalls ending the year 15 to 20% ahead after being 9% behind in late summer, which fits.
+On an account of $50,000, a $15,000 position with a [stop](def:stop) 3% away risks $450, if no gap jumps the stop. A $5,000 position without one, in a share that halves on bad news, loses $2,500.
 
-A share can halve while everyone sleeps. A government note cannot. The useful measure of a bet is the damage it does when it is wrong, and by that measure the pound was his small bet and technology his large one.
+## Being right often and being right large are two skills
+
+He says that he was right more often than Soros, and Soros had the better result. Take ten trades with $500 at risk in each.
+
+| Trader | Ten trades | Result |
+|---|---|---|
+| Right often | 7 win $500, 3 lose $500 | +$2,000 |
+| One big winner, normal size | 3 win $500, 1 wins $1,500, 6 lose $500 | $0 |
+| The same, with that winner at triple size | the one trade wins $4,500 | +$3,000 |
+| The same, with a loser at triple size instead | one trade loses $1,500 | −$1,000 |
+
+The trader has to know which trade deserves it. In our [simulation](#when-does-a-bigger-bet-pay), sizing up on strong feelings lifted a typical gain from 46% to 76% if those trades won 50 times in 100 and not 40. If the feeling was only a mood, the gain stayed the same and the falls got deeper.
+
+## The best years were the early ones
+
+When he closed Duquesne in 2010, Bloomberg reported 30% a year since 1986 and no losing year, without saying whether fees were taken off. In 2000 he had been about 15% down before the government notes saved the year. In November 2026 he called the unbroken run "the luck of the calendar" ([transcript](https://singjupost.com/transcript-stan-druckenmiller-interview-with-iliana-bouzali-at-tomorrowx-summit/)).
+
+Quantum is better documented. It made about 40% a year from 1989 to 1993. From 1993 to 1999 it made 22%, and the S&P 500 made 21%. [Year by year](#how-good-is-the-30-a-year)
+
+One reason for closing, he wrote to his clients, was that the disappointment of every fall had added up.
+
+## He bought just before the crash of 1987 and ended the month ahead
+
+**Turn round quickly.** Asked in 2026 which trait had made him the most money, he said open-mindedness ([transcript](https://singjupost.com/transcript-stan-druckenmiller-interview-with-iliana-bouzali-at-tomorrowx-summit/)). On Friday, 16 October 1987, he thought the market had fallen enough and went from [short](def:short) to 130% long. The plan gave the trade [half an hour on Monday](https://www.investing.com/analysis/3-major-takeaways-from-the-crash-in-1987-200159395). Over the weekend he went through charts, spoke with the fund founder Jack Dreyfus and [concluded that he was wrong](https://www.investing.com/news/stock-market-news/druckenmiller-tudor-jones-michael-lewis-remember-black-monday-542099).
+
+Monday brought the largest one-day fall, in percent, in the history of the US market. He sold into a brief early rally, went short, and by his account ended October with a gain. **Not tested here.** The useful part is the deadline: a date can end a trade as well as a price. [How fast he turns](#how-fast-does-he-change-his-mind)
+
+**Buy a third and let the price ask for the rest.** In 2014 he began to sell the euro near $1.40 and became bold only near $1.35. **No clear difference.** On share breakouts, [Jesse Livermore's similar ladder](/research/jesse-livermore) did no better than one smaller purchase made at once. What the first third buys is a cheap mistake. Only the rule was tested, not his judgement.
+
+**Bet small when cold.** He reads his own results to learn whether he is seeing the market well. **No clear difference.** In 72,947 mechanical breakouts, trades after three losses did about as well as the rest. Smaller bets still make a bad stretch cheaper. [The streak test](#should-size-follow-a-streak)
+
+**With care: put all the eggs in one basket.** That was his advice in 2015, and he watches the basket all day. In May 2020 he called the risk in shares perhaps the worst of his career. Four weeks later he had changed his mind. A listener who had not heard that missed a rise of 42% in the year after the warning. [All 33 calls](#how-did-33-of-his-public-calls-turn-out)
+
+## In 1988 he worried that it had all been luck
+
+**After a great run.** He [told this in 2009](https://aletteraday.substack.com/p/letter-300-stan-druckenmiller-and). He had caught the crash, stood on magazine covers and expected a depression. Then shares kept rising. He remembers getting up two nights a week to vomit, wondering whether six good years had been chance. His advice from it: keep to a system and watch the results.
+
+**After giving in.** In 2026 he called March 2000 his worst fear of missing out. He wrote to his investors: "My head's a little screwed up." He took four months off without a financial newspaper, and one account left. He came back fresh, he says, and saw the trade in government notes.
+
+**When too large to leave.** In the Indonesian rupiah he was too big for the market, against his own rule. He froze, and lost well over $1bn. He calls it his worst memory.
+
+**After selling too early.** He sold most of his Nvidia in 2024 at about $80 to $95, because it had tripled and looked expensive, a reason he says he does not use. In October, with the share at $136, he called that "a big mistake" ([NBC](https://www.nbcchicago.com/news/business/money-report/stanley-druckenmiller-says-hes-licking-my-wounds-from-selling-nvidia-too-soon/3576080)).
+
+> [!test] Try this before betting bigger
+> Before each entry write A or B. A means "I would like to bet more on this one". Keep every trade the same size. After 150 A trades compare their average result, in multiples of the amount risked, with the B trades. A gap below about 0.3 can still be chance.
+
+**Read next.** [Ray Dalio](/research/ray-dalio) went the other way, with many small bets run by written rules. [Paul Tudor Jones](/research/paul-tudor-jones) fixes the price at which he is wrong before he trades.
+
+## Under the hood
+
+Tested: extra size in a simulation, size after streaks on 72,947 share breakouts, the Federal Reserve's direction on 66 years of the S&P 500, and 33 of his public calls. Not tested: his judgement and his own trades, because no trade log of his is public.
+
+### Which numbers are right for 1999 and 2000?
+
+Nobody can say exactly. He has told the story several times with different figures, and he ran two funds at once. The direction is the same each time, and the $3bn passes a rough check.
+
+By the Wall Street Journal's account Quantum was 2% ahead for the year on 15 March and 11% behind five trading days later. In those days the Nasdaq **rose** 6%. The firm was also short "Old Economy" shares ([excerpt, May 2000](https://technically--speaking.blogspot.com/2011/04/george-soros-maybe-i-dont-understand.html)). The S&P 500 gained 8% in the same days, so the short sales may have hurt him too. The index may also flatter the shares he really held. He puts the technology gain of late 1999 at about $5bn. Bloomberg put his gain on such bets over the two years together at $3bn ([2010](https://www.investmentnews.com/alternatives/stanley-druckenmiller-closing-up-shop/30897)).
+
+> [!evidence] One story told three times, with three sets of numbers
+> | | Press in 2000 | His talk of 2009 | His speech of 2015 |
+> |---|---|---|---|
+> | Loss on the 1999 short | | about $800m in 13 days | $600m |
+> | The fund in spring 1999 | | −18% in May | −15% by mid-March |
+> | All of 1999 | +35% (Quantum) | about +42% after fees | about +35% |
+> | January 2000 | | +13%, then sells everything | sells everything |
+> | What the young managers made | | 6 to 7% a day | 3% a day |
+> | After buying back | −22% by 28 April | −18% in about six weeks | $3bn lost in six weeks |
+>
+> Sources: [Bloomberg, 28 April 2000](https://webhome.auburn.edu/~pughwi1/soros.html); [talk with Citi's Jeff Feig, 2009](https://aletteraday.substack.com/p/letter-300-stan-druckenmiller-and); the 2015 speech. He ran two funds at the time, Quantum and his own Duquesne, and does not always say which he means. That may explain part of the difference.
+>
+> The $3bn can be checked roughly. Quantum had $8.2bn at the end of April, 22% down, so it began the year with about $10.5bn if nobody added or withdrew money. From +2% on 15 March to −22% is $2.5bn. From +13% in January it is $3.7bn. His figure lies between them.
+>
+> He also said that the Nasdaq rose 400% in 1999. It rose 86%.
+>
+> The Wall Street Journal's insiders remembered a hesitant man. In early March, they said, he told a Monday meeting that he disliked the market and that the firm should reduce its bets. His own accounts have him buying $6bn on the 10th. We could not reconcile the two.
+
+### How large were the three famous bets?
+
+About 143% of the fund against the pound, 300% in government notes, and 56% in technology shares. These are our estimates from his figures and press reports.
+
+The pound was held in a narrow band by a government promise. If the promise held, a seller lost very little. If it broke, he made perhaps 20%. Druckenmiller called it "a 40-1 one-way risk-reward bet" ([CNBC, 2022](https://www.cnbc.com/2022/09/28/cnbc-transcript-duquesne-family-office-chairman-ceo-stanley-druckenmiller-speaks-with-cnbcs-joe-kernen-live-during-the-cnbc-delivering-alpha-conference-today.html)). About $10bn was sold on a fund he puts at $7bn.
+
+The notes: the two-year yield fell from about 6.0% in late September 2000 to 5.1% at the end of December. On a bet of that size this is worth roughly 20% of the fund, before the cost of borrowing.
 
 > [!evidence] How he builds a position, in his own numbers
 > - He starts with about a third of the size he has in mind and adds when the price agrees. A mechanical version of adding at higher prices, tested in the [Jesse Livermore note](/research/jesse-livermore), did no better than one smaller purchase. In 2014 he began selling the euro near $1.40 and became bold only near $1.35 (interview notes, 2018).
-> - In 2026 he described a variant: buy on about 15% of the information, "a big enough bet to really hurt if I'm wrong", let the analysts work for two or three weeks, then add or leave (TomorrowX transcript).
+> - In 2026 he described a variant: buy on about 15% of the information, a bet large enough to hurt if it is wrong, let the analysts work for two or three weeks, then add or leave (TomorrowX transcript).
 > - In younger years: 150 to 200% of the fund in one currency, 300% in ten-year equivalents of bonds. In shares he was rarely more than 100% net long or 50% net short, and total [leverage](def:leverage) was rarely above four to one.
 > - He limits size by the exit. No position may be so large that leaving it would cost the fund 1 to 2% (all from the talk of 2009).
 > - He has never used a stop-loss order. He leaves when the price stops behaving as the idea says it should.
 > - He does not use valuation to choose the moment. It only tells him how far a move can go once it has begun (chapter summary, below).
 > - He credits the lesson on size to Soros: the number of winners matters less than what is made on them and lost on the others ([summary of Schwager's chapter, 1992](https://acquirersmultiple.com/2017/11/stanley-druckenmiller-the-greatest-lesson-i-ever-learned-from-george-soros/)). He says that he had the better hit rate and Soros the better result.
 
-## Extra size pays only if the feeling knows something
+### When does a bigger bet pay?
 
-Druckenmiller told students and investors to wait for the one or two ideas a year that truly excite them, and then to put all their eggs in one basket (speech, 2015). That advice contains an assumption: that excitement is a good judge.
-
-The assumption can be tried out. The figure simulates 200 trades that win twice the risk 40 times in 100. One trade in four comes with a strong feeling. Both plans risk the same total amount. One treats every trade alike, the other bets more when the feeling is strong.
+Only if the strong feeling knows something. The figure simulates 200 trades that win twice the risk 40 times in 100. One in four comes with a strong feeling. Both plans risk the same total amount.
 
 ```figure
 {
@@ -136,15 +218,15 @@ The assumption can be tried out. The figure simulates 200 trades that win twice 
 }
 ```
 
-If strong trades win 50 times in 100, sizing turns +46% into about +76%, with falls of the same depth. If they win 40 in 100 like all the others, the profit stays where it was and the worst fall deepens from 12% to 14%. At 30 in 100, more than half of the profit is gone.
+At 50 wins in 100 for the strong trades, sizing turns +46% into about +76%, with falls of the same depth. At 40 the profit stays where it was and the worst fall deepens from 12% to 14%. At 30 more than half of the profit is gone.
 
-So the sizing adds no skill. It multiplies whatever knowledge the feeling contains, including none.
+If strong trades win 50 in 100 and the rest 37, it takes about 150 strong trades, and so about 600 in all, to have four chances in five of seeing the gap clearly. With 45 against 38 it takes about 2,400. Until then a fixed unit gives up some profit if the feeling is good, and protects if it is not.
 
-How long until a trader knows? Suppose strong trades do win 50 in 100 and the rest 37. To have four chances in five of seeing that gap clearly takes about 150 strong trades, and so about 600 trades in all. With a smaller gap, 45 against 38, it takes about 2,400. Until then nobody can tell knowledge from mood. A fixed unit gives up some profit if the feeling is good, and protects if it is not.
+### Should size follow a streak?
 
-He also changes size by streak: small when cold, large when hot. We ran that habit by itself on 72,947 real breakouts of US shares since 2016, after costs, each with the same stop and an exit after 20 days at the latest. Such breakouts earned nothing on average. After a run of good results the next ones were no better; if anything they were slightly worse.
+Not in a mechanical signal. We took breakouts of US shares since 2016, after costs, with the same stop and an exit after 20 days at the latest. They earned nothing on average. After a run of good results the next ones were no better, if anything slightly worse.
 
-In simulated small accounts that picked from these trades, half size after three losses in a row reduced the typical worst fall from 46% to 41%. Average size had dropped by 14%, which explains the whole difference. Double size after three wins deepened the fall to 51% and earned nothing extra. A streak in a mechanical signal carries no news. A streak in a person may, because tired and angry people trade worse, and only that person's own log can show it.
+In simulated small accounts, half size after three losses in a row cut the typical worst fall from 46% to 41%. Average size had dropped by 14%, which explains the whole difference. Double size after three wins deepened the fall to 51% and earned nothing extra.
 
 > [!evidence] How the streaks were tested
 > A breakout is the first close above the highest close of 60 days, in shares above $5 with at least $20m traded a day, delisted companies included. Purchase at the next opening, stop two average daily ranges below, out after 20 sessions, 0.05% cost each way. April 2016 to November 2026.
@@ -153,11 +235,9 @@ In simulated small accounts that picked from these trades, half size after three
 >
 > The accounts: 400 random ones, at most five positions, 1% risk, about 960 trades each. All sizing plans took the same trades. The rule is run by itself; it says nothing about his judgement of when he is seeing the market well.
 
-## His compass worked when he learned to read it
+### Did the Federal Reserve tell shares where to go?
 
-Before size comes direction. His mentor at a Pittsburgh bank, Speros Drelles, taught him in the late 1970s that company earnings do not move the whole market. The Federal Reserve does. "It's liquidity that moves markets", he said in 2015: whether central banks are adding money or draining it.
-
-That can be tested in public data. We took the crudest version: is the Fed's rate no higher than a year ago, or is it higher?
+Before 1990 yes, since then no. "It's liquidity that moves markets", he said in 2015. We took the crudest version: is the Fed's rate no higher than a year ago, or is it higher?
 
 ```figure
 {
@@ -173,9 +253,9 @@ That can be tested in public data. We took the crudest version: is the Fed's rat
 }
 ```
 
-For thirty years the difference was enormous. A rule that owned shares only while the rate was level or lower would have made 13.2% a year, against 10.4% for holding, and its worst fall was 9% instead of 39%. After 1990 the same rule made 5.8% against 10.8%, and it sat through the whole fall of 2008. Both figures charge 0.1% for each switch, too little for the early decades.
+Before 1990 a rule that owned shares only while the rate was level or lower made 13.2% a year, against 10.4% for holding, with a worst fall of 9% instead of 39%. After 1990 it made 5.8% against 10.8%, and sat through the whole fall of 2008. Both figures charge 0.1% for each switch, too little for the early decades.
 
-He learned the compass in the years in which it pointed most clearly. This is the crudest rule run by itself, and he adds judgement, charts and telephone calls. Still, it fits his own complaint that his work was harder in the 2010s, when rates stayed near zero. In 2018 he said that bonds and currencies had earned about 70% of his money before that.
+He learned the compass in the years in which it pointed most clearly. In 2018 he said that bonds and currencies had earned about 70% of his money before rates went to near zero, and that his work had become harder since.
 
 > [!evidence] The test, a second version, and what he watches today
 > **Method.** Each month's return is assigned by the policy rate of the month before, compared with twelve months earlier. Prices are monthly averages, bills pay the three-month Treasury rate. Comparing with 3, 6 or 18 months earlier, or splitting the period at 1980, 1985 or 1995, gives the same picture: a large gap before, none that can be told from chance after. So does a delay of two months, or setting apart the months in which the rate had moved by less than a quarter point.
@@ -186,18 +266,11 @@ He learned the compass in the years in which it pointed most clearly. This is th
 >
 > **What else he watches.** The inside of the stock market, which he called the best economic predictor in [June 2019](https://www.domainmondo.com/2019/06/druckenmiller-on-macro-analysis-of.html). In November 2026 he named four signs: the advance-decline line peaked on 14 August although the index peaked in October; defensive shares had begun to lead; copper had turned; the extra yield on risky company debt was widening.
 
-> [!more] The boy without a business degree who was promoted over his boss
-> He studied English and economics at Bowdoin College, left a doctorate in economics after about a semester and a half, and joined Pittsburgh National Bank as a trainee in 1976. Drelles made him head of research at about 25, over older analysts. By Druckenmiller's account the reason was that he was too young and inexperienced to know that he should not charge.
->
-> He founded Duquesne Capital in February 1981 with $800,000 and two clients ([Pittsburgh Quarterly, 2025](https://pittsburghquarterly.com/articles/what-do-i-know-stanley-druckenmiller/)). Two early mistakes made two rules. In 1981 he was pessimistic, went only half to cash and lost 12% in a quarter. After that he went all the way. In 1982 a borrowed bet on Treasury-bill futures wiped out the firm's own capital in four days, and his view then proved right. He sold a quarter of the firm for $150,000 to survive ([chapter summary](https://the7circles.uk/?p=15746)).
->
-> From 1985 he also worked for Dreyfus, and in 1988 Soros hired him. He kept Duquesne throughout.
+### How did 33 of his public calls turn out?
 
-## In public he did no better than a coin
+Twelve right, fifteen wrong, six neither. A coin would do about as well, and so few calls prove neither skill nor the lack of it. The list holds the dated calls from 2013 to 2024 that we could open, and it is not complete.
 
-Druckenmiller speaks in public several times a year, and his warnings travel far. We took the dated calls on a market or the economy, 2013 to 2024, from the interviews and reports we could open. The list is not complete.
-
-One rule scores them all. What did the price do by the date he named, or after twelve months if he named none? A move of 3% his way is right, 3% against him is wrong (0.15 point for bond yields). Neither means less than that, a level he named that was not reached, or a move of 10% his way that was lost again.
+One rule scores them all. What did the price do by the date he named, or after twelve months if he named none? A move of 3% his way is right, 3% against him is wrong (0.15 point for bond yields). Less than that is neither, and so is a named level that was not reached, or a move of 10% his way that was lost again.
 
 ```figure
 {
@@ -214,11 +287,16 @@ One rule scores them all. What did the price do by the date he named, or after t
 }
 ```
 
-Twelve right, fifteen wrong, six neither. A coin would do about as well, and so few calls prove neither skill nor the lack of it. Measured after six months or after two years the balance is much the same.
+Seven calls were warnings about US shares. A year later the index was higher after five of them, by 15.6% on average over all seven. An ordinary twelve months in those years brought 12.6%. A gap of that size is chance.
 
-Seven of the calls were warnings about US shares. A year later the index was higher after five of them, by 15.6% on average over all seven. An ordinary twelve months in those years brought 12.6%. A gap of that size is chance: seven days picked at random do as well one time in four. The warnings carried no news either way.
+None of this measures his money. For 2020, the year of the warning in May, he later gave a gain of 42%.
 
-None of this measures his money. In May 2020 he called the risk in shares perhaps the worst of his career, changed his mind within four weeks, and later said that his family office had ended the year up 42% ([CNBC, 2021](https://www.cnbc.com/2021/05/11/stanley-druckenmiller-is-riding-the-raging-mania-in-stocks.html)). In June 2019 he said that he had gone from 93% invested to nothing after one tweet about tariffs in May ([CNBC](https://www.cnbc.com/2019/06/04/stan-druckenmiller-bought-treasurys-after-trumps-may-china-tweet.html)). Six months later he said he could not have been more wrong, and that his return for the year had just reached double digits ([CNBC](https://www.cnbc.com/2019/12/18/stanley-druckenmiller-says-he-couldnt-have-been-more-wrong-this-year.html)). A listener who stopped at June had half of the story.
+> [!more] Two turns, in 2019 and 2020
+> **2019.** In June he said that he had gone from 93% invested to nothing after one tweet about tariffs in May ([CNBC](https://www.cnbc.com/2019/06/04/stan-druckenmiller-bought-treasurys-after-trumps-may-china-tweet.html)). Six months later he said he could not have been more wrong, and that his return for the year had just reached double digits ([CNBC](https://www.cnbc.com/2019/12/18/stanley-druckenmiller-says-he-couldnt-have-been-more-wrong-this-year.html)). A listener who stopped at June had half of the story.
+>
+> **2020.** In May he called the risk in shares perhaps the worst of his career. Within four weeks he had changed his mind. His family office ended the year up 42%, he said later ([CNBC, 2021](https://www.cnbc.com/2021/05/11/stanley-druckenmiller-is-riding-the-raging-mania-in-stocks.html)).
+
+For someone who buys an index fund every month, this record is an argument for keeping to the schedule. In the spring of 2020 he had made 3% while the market rose 40% from its low, and said that it had humbled him ([CNBC](https://www.cnbc.com/2020/06/08/stanley-druckenmiller-said-hes-been-humbled-by-market-comeback-underestimated-the-fed.html)).
 
 > [!evidence] Every call with its source, and five that are still open
 > | When | Call | Score |
@@ -270,9 +348,9 @@ None of this measures his money. In May 2020 he called the risk in shares perhap
 > - **May 2021.** He expected to be out of shares by the end of the year. Counted to that day the call is wrong, since the index was 15% higher.
 > - **Early 2021.** The talk was recorded on 21 January and released on 3 February.
 
-## The reversal is his method, and listeners often miss it
+### How fast does he change his mind?
 
-The columnist Ben Carlson made the case against following him in 2016: the public hears the call and misses the change of mind ([A Wealth of Common Sense](https://awealthofcommonsense.com/2016/11/you-are-not-stanley-druckenmiller/)). Druckenmiller jokes that he changes his mind every three weeks. In the five cases we could date it took him between three days and ten months.
+In the five cases we could date, between three days and ten months. He jokes that it happens every three weeks. The turn of October 1987 is the best documented: he told it to Schwager within a few years and to [Bloomberg](https://www.investing.com/news/stock-market-news/druckenmiller-tudor-jones-michael-lewis-remember-black-monday-542099) for the thirtieth anniversary in 2017. The columnist Ben Carlson made the case against following him in 2016: the public hears the call and misses the change of mind ([A Wealth of Common Sense](https://awealthofcommonsense.com/2016/11/you-are-not-stanley-druckenmiller/)).
 
 ```figure
 {
@@ -293,9 +371,9 @@ The columnist Ben Carlson made the case against following him in 2016: the publi
 }
 ```
 
-October 1987 shows why the habit is worth more than the forecast. He was short and ahead, thought the fall was over, and bought on the Friday afternoon. The plan was to leave on Monday morning if the market did not bounce. Monday brought the largest one-day fall in the history of the US market. He sold into the first small recovery, went short, and by his account ended the month with a gain (Schwager summary).
+### What do his filings show about Nvidia?
 
-The same speed has a price. He bought Nvidia in late 2022 and said in June 2023 that he might own it for two or three more years ([Bloomberg](https://www.bloomberg.com/news/videos/2023-06-07/druckenmiller-sees-owning-nvidia-for-two-to-three-years-video)). His filings show the rest.
+He bought in late 2022 and said in June 2023 that he might own it for two or three more years ([Bloomberg](https://www.bloomberg.com/news/videos/2023-06-07/druckenmiller-sees-owning-nvidia-for-two-to-three-years-video)). Most of it was gone nine months later. He sold because it looked expensive. His own rule is to sell when the reason has gone, and the reason was still there.
 
 ```figure
 {
@@ -313,8 +391,6 @@ The same speed has a price. He bought Nvidia in late 2022 and said in June 2023 
 }
 ```
 
-He sold because the price had tripled in a year and looked expensive. In October 2024, with the share at $136, he called it "a big mistake" ([NBC](https://www.nbcchicago.com/news/business/money-report/stanley-druckenmiller-says-hes-licking-my-wounds-from-selling-nvidia-too-soon/3576080)). His own rule is to sell when the reason has gone. The reason was still there.
-
 He can also hold. His filings show Natera, a maker of genetic tests, from late 2022 to today. At the end of September 2026 it was 29% of the shares he reported.
 
 > [!more] The family office in September 2026, and what such a filing hides
@@ -329,9 +405,9 @@ He can also hold. His filings show Natera, a maker of genetic tests, from late 2
 >
 > He said in 2021 that he holds 15 to 20 names ([The Hustle](https://thehustle.co/stanley-druckenmiller-q-and-a-trung-phan)). The filings of 2023 to 2026 list 41 to 95 rows. A few are large and the rest are small.
 
-## The 30% a year is his own firm's number
+### How good is the 30% a year?
 
-When he announced the end of Duquesne on 18 August 2010, Bloomberg wrote that its returns had averaged 30% a year since 1986 and that it had never had a losing year. The later versions we found repeat that figure. It starts in 1986 because that is when he set up a formal fund, with fees of 1% a year and 20% of the profit. The report cites no audited table, and does not say whether the figure is before or after fees. No list of the yearly returns is public.
+It may well be true, and it cannot be checked. It starts in 1986 because that is when he set up a formal fund, with fees of 1% a year and 20% of the profit. No list of the yearly returns is public.
 
 | Claim | Who says so | What stands behind it |
 |---|---|---|
@@ -342,11 +418,10 @@ When he announced the end of Duquesne on 18 August 2010, Bloomberg wrote that it
 | 42% a year, 1981 to 1985 | He himself, 2025 | Small sums |
 | No losing year since 2010 | He himself, 2022 and 2026 | His own money, nothing published |
 
-In November 2026 he took some of the shine off himself. He had large falls within the years, he said. He "was just never down from December 31st to December 31st", and that was "the luck of the calendar" (TomorrowX transcript).
+He says himself that he had large falls within the years.
 
-A little arithmetic supports him. Take a fund that really earns 30% a year on average, with yearly results spread by about 20 points around it. It gets through 29 years without a loss in roughly one case in five, if the years do not depend on each other. With a spread of 25 points it is one in twenty. An average of 30% makes the clean sheet possible, and luck does the rest.
-
-The Quantum Fund, which he led from 1989 to April 2000, is better documented, because its results were printed at the time.
+> [!evidence] How much luck a clean sheet needs
+> Take a fund that really earns 30% a year on average, with yearly results spread by about 20 points around it. It gets through 29 years without a loss in roughly one case in five, if the years do not depend on each other. With a spread of 25 points it is one in twenty. An average of 30% makes the clean sheet possible, and luck does the rest.
 
 ```figure
 {
@@ -365,7 +440,18 @@ The Quantum Fund, which he led from 1989 to April 2000, is better documented, be
 }
 ```
 
-From 1989 to 1993 it made about 40% a year ([company history](https://www.encyclopedia.com/books/politics-and-business-magazines/soros-fund-management-llc)). From 1993 to 1999 it made 22.2% a year and the index 21.3%. It carried different risks, so the comparison is rough. The years that made the legend were the early ones.
+He led Quantum from 1989 to April 2000 ([company history](https://www.encyclopedia.com/books/politics-and-business-magazines/soros-fund-management-llc)). It carried other risks than the index, so the comparison is rough.
+
+### Where does he come from, and why did he stop?
+
+A Pittsburgh bank made him head of research at about 25. He founded Duquesne in 1981 with $800,000, and closed it in 2010 with about $12bn. We found no regulatory or legal action against him.
+
+> [!more] The boy without a business degree who was promoted over his boss
+> He studied English and economics at Bowdoin College, left a doctorate in economics after about a semester and a half, and joined Pittsburgh National Bank as a trainee in 1976. Drelles made him head of research at about 25, over older analysts. By Druckenmiller's account the reason was that he was too young and inexperienced to know that he should not charge.
+>
+> He founded Duquesne Capital in February 1981 with $800,000 and two clients ([Pittsburgh Quarterly, 2025](https://pittsburghquarterly.com/articles/what-do-i-know-stanley-druckenmiller/)). Two early mistakes made two rules. In 1981 he was pessimistic, went only half to cash and lost 12% in a quarter. After that he went all the way. In 1982 a borrowed bet on Treasury-bill futures wiped out the firm's own capital in four days, and his view then proved right. He sold a quarter of the firm for $150,000 to survive ([chapter summary](https://the7circles.uk/?p=15746)).
+>
+> From 1985 he also worked for Dreyfus, and in 1988 Soros hired him. He kept Duquesne throughout.
 
 > [!more] Why he stopped, and what critics say
 > **2010.** He closed Duquesne with about $12bn. His letter spoke of the toll of each fall and of three years below his own standard. More than $10bn was harder to manage, and ten other managers already ran about half of the money (Bloomberg, 2010).
@@ -380,26 +466,20 @@ From 1989 to 1993 it made about 40% a year ([company history](https://www.encycl
 >
 > We found no regulatory or legal action against him.
 
-## In November 2026 he is betting small, on purpose
+### What is he doing now?
 
-At a conference in Austin on 17 November 2026 he said that he could not remember having less clarity about the next twelve months. His shares, long and short, roughly cancel out. He is short copper, which he had owned in January ([report](https://pro.edgex.exchange/en-US/news/article/druckenmiller-goes-neutral-on-stocks)).
+He is betting small, on purpose. At a conference in Austin on 17 November 2026 he said that he could not remember having less clarity about the next twelve months. His shares, long and short, roughly cancel out. He is short copper, which he had owned in January ([report](https://pro.edgex.exchange/en-US/news/article/druckenmiller-goes-neutral-on-stocks)).
 
-Asked whether this was one of his cold streaks, he said no: his results had been excellent for three or four years. What he lacked was a clear view. In both cases he bets small. "When I'm cold, I try and make little bunts", he said, a term from baseball for a soft tap that only tries to reach first base (TomorrowX transcript). The man known for the largest bets describes most of his years as quiet ones of 5 to 8%, with a run of three or four strong years in between.
+Asked whether this was a cold streak, he said no: his results had been excellent for three or four years. What he lacked was a clear view. He describes most of his years as quiet ones of 5 to 8%, with a run of three or four strong years in between.
 
-That is the part of the legend that seldom gets quoted. The large bet is rare, and what surrounds it is small and patient.
-
-## What carries over is the order: evidence first, size second
-
-**Day trading.** A fixed unit is the right default until a log shows that one kind of trade is better than the others. The label has to be written down before the entry, because after the result every winner felt strong. If the labelled trades do better over some 150 cases, a larger unit has a reason, and half as much again is a gentler start than three times. His other habit needs no proof: decide before the entry what will end the trade, as he did on the Friday before the crash.
-
-**Swing trading.** Size and risk are different numbers. A position of 30% of an account with a stop 3% away puts 0.9% at risk, if the stop holds. A share can open far below it, and a company report is the usual occasion. The pound's narrow band spared him that. Technology shares did not. The second lesson is January 2000: a good exit still has to be survived. A rule such as "no return without a new entry signal" is dull and would have saved $3bn.
-
-> [!test] Three tests for a trade log
-> - Before each entry write A or B, where A means "I would like to bet more". After 150 A trades compare the average result, in multiples of the amount risked. With 150 A trades a gap below about 0.3 can still be chance.
-> - Compare trades entered right after three losses in a row with all others. In the mechanical breakouts above the difference was 0.02 of the amount risked, too small to matter. A clearly larger gap points to the trader.
-> - List every trade re-entered within a few weeks of a planned exit, without a new signal. Compare it with first entries.
-
-**Investing.** For someone who buys an index fund every month, his public record is an argument for staying with the schedule. A year after his warnings the index was usually higher. In the spring of 2020 he had made 3% while the market rose 40% from its low, and said that it had humbled him ([CNBC](https://www.cnbc.com/2020/06/08/stanley-druckenmiller-said-hes-been-humbled-by-market-comeback-underestimated-the-fed.html)). He could correct the mistake within weeks because the markets are his whole day. A listener would have had to hear the second call as well.
+> [!more] Three more exercises for a trade log
+> With few trades a month: at each planned exit, write down what would have to happen before buying back.
+>
+> Compare trades entered right after three losses in a row with all others. In the mechanical breakouts the difference was 0.02 of the amount risked, too small to matter, so a clearly larger gap points to the trader.
+>
+> List every trade re-entered within a few weeks of a planned exit, without a new signal, beside the first entries.
+>
+> If the A trades do prove better, half as much again is a gentler start than three times the size.
 
 > [!more] What cannot be copied
 > - **Deep markets.** Bets of several billion need currencies and government bonds, and the credit lines of a large fund.
@@ -424,6 +504,8 @@ That is the part of the legend that seldom gets quoted. The large bet is rare, a
 > **His own words:** talk with Jeff Feig for Citi, 2009 (transcript); speech at the Lost Tree Club, January 2015 (transcript with garbled passages); CNBC transcript, September 2022; Morgan Stanley, [early 2026](https://www.morganstanley.com/insights/videos/hard-lessons/duquesne-stan-druckenmiller-iliana-bouzali); TomorrowX, November 2026 (transcript). Transcripts made by third parties can contain errors.
 >
 > **Data:** Yahoo Finance, FRED, Shiller's monthly S&P 500 series, Forms 13F.
+>
+> **The turn of October 1987:** an article quoting his words to Schwager, and Bloomberg, October 2017, both on Investing.com.
 >
 > **Read only in summary or excerpt:** Schwager's *The New Market Wizards* (1992); the Wall Street Journal of 22 May 2000; the 2018 Real Vision interview. **Not opened:** Sebastian Mallaby's *More Money Than God* (2010). A line about earnings and the Federal Reserve is often dated to a Barron's interview of 1988. The wording that circulates is from the 2015 speech, where he credits Drelles.
 >

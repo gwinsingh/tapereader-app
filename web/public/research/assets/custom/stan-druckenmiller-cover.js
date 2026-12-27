@@ -18,7 +18,7 @@ TR.custom("stan-druckenmiller-cover", function (el, data, api) {
     }
     g.globalAlpha = 1; g.font = "500 " + (m ? 13.5 : 15) + "px \"Segoe UI\", system-ui, sans-serif"; g.textBaseline = "alphabetic"; g.fillStyle = th.ink;
     function tag(k, a, b, lift, al) { var x = X(k), y = Y(V[k]) - 6, q = y - lift; g.strokeStyle = th.ink2; g.lineWidth = 1; g.beginPath(); g.moveTo(x, y); g.lineTo(x, q); g.stroke(); g.textAlign = al; g.fillStyle = th.ink; var dx = al === "right" ? 5 : -5; g.fillText(a, x + dx, q - 22); g.fillStyle = th.ink2; g.fillText(b, x + dx, q - 5); }
-    tag(L1, "January 2000: out", "Nasdaq 3,940", m ? 50 : 74, "right"); tag(B0, m ? "10 March: back in" : "10 March 2000: back in", "Nasdaq 5,049", m ? 8 : 16, "left");
+    tag(L1, "January 2000: he sells", "Nasdaq 3,940", m ? 50 : 74, "right"); tag(B0, m ? "10 March: buys back" : "10 March 2000: he buys back", "Nasdaq 5,049", m ? 8 : 16, "left");
     g.globalAlpha = 1;
   }, 0);
 });
