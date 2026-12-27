@@ -1,0 +1,14 @@
+const fs=require("fs"),f="posts/2026-11-29-jesse-livermore.md";let t=fs.readFileSync(f,"utf8");const crlf=t.includes("\r\n");t=t.replace(/\r\n/g,"\n");
+const r=(a,b)=>{if(t.split(a).length!==2){console.log("MISS",t.split(a).length-1,a.slice(0,70));process.exit(1)}t=t.replace(a,()=>b)};
+const para=(start,b)=>{const i=t.indexOf("\n"+start);if(i<0||t.indexOf("\n"+start,i+1)>=0){console.log("PARA",start);process.exit(1)}const j=t.indexOf("\n",i+1);t=t.slice(0,i+1)+b+t.slice(j)};
+r("He was sure that cotton would rise, and had planned to buy once it passed a certain price. He could not wait. He bought 20,000 bales early, sold at a loss, could not put cotton out of his mind and went back in.","He was sure that cotton would rise, planned to buy once it passed a certain price, and could not wait. He bought 20,000 bales early, sold at a loss and went back in.");
+r("The best-known claim is weaker. Modern biographies","Modern biographies");
+r("The papers of that autumn print only rumours of millions.","The papers of that autumn print rumours of millions and no total.");
+r("He names two faults: he had not waited for his price, and he had let himself get angry with a market (ch. VI).","He names two faults: he had not waited, and he had got angry with a market (ch. VI).");
+r("From that he concluded that he could safely sell everything.","So he decided that he could safely sell everything.");
+r("a new high after a long quiet stretch, or the first trade above a round number such as 100. There he bought","a new high after a long quiet stretch, or the first trade above a round number such as 100. He bought");
+r("After that his job was to sit through ordinary dips.","Then he had to sit through ordinary dips.");
+r("Say the plan is 500 shares at 100, with a [stop](def:stop) at 97. Bought at once, a failure costs $1,500. Bought as 100 shares, with more only at 101.50, 103, 104.50 and 106, a failure at the start costs $300.","Say the plan is 500 shares at 100, with a [stop](def:stop) at 97. Bought at once, a failure costs $1,500. With 100 shares first and more only at 101.50, 103, 104.50 and 106, an early failure costs $300.");
+r("Bought every time, a one-year high ended in profit once in three times and earned less than the S&P 500 over the same days.","Bought every time, a one-year high ended in profit once in three and earned less than the S&P 500 over the same days.");
+r("That gap cannot be called the cause of 1934: no record of his trades before it was found. He also wrote that he had lost many millions outside the market, in Florida land, oil wells, aircraft and inventions (ch. IV).","That gap cannot be called the cause of 1934, because no record of those trades was found. He also wrote that he had lost many millions outside the market, in Florida land, oil wells, aircraft and inventions (ch. IV).");
+fs.writeFileSync(f,crlf?t.replace(/\n/g,"\r\n"):t);

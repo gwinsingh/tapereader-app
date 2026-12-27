@@ -1,0 +1,10 @@
+const fs=require("fs"),f="posts/2026-11-29-jesse-livermore.md";let t=fs.readFileSync(f,"utf8");const crlf=t.includes("\r\n");t=t.replace(/\r\n/g,"\n");
+const r=(a,b)=>{if(t.split(a).length!==2){console.log("MISS",t.split(a).length-1,a.slice(0,70));process.exit(1)}t=t.replace(a,()=>b)};
+const para=(start,b)=>{const i=t.indexOf("\n"+start);if(i<0||t.indexOf("\n"+start,i+1)>=0){console.log("PARA",start);process.exit(1)}const j=t.indexOf("\n",i+1);t=t.slice(0,i+1)+b+t.slice(j)};
+r("The reports can be read: [21","The reports: [21");
+r("Two news agency obituaries of 1940 count 1929 among the years he lost a fortune.","Both agency obituaries of 1940 count 1929 among the years he lost a fortune.");
+r(" No outside record of it was found.\n\n## The first","\n\n## The first");
+r("counted over $3 million in all ([","by his own count made over $3 million in all ([");
+r("Then he had to sit through ordinary dips. A sudden fall unlike anything earlier in the move, followed by a recovery that failed, was the signal to leave.","Then he had to sit through ordinary dips. A sudden fall unlike any earlier in the move, then a failed recovery, was the signal to leave.");
+r("It sets no limit for all open positions together, for borrowed money, or for size after a run of losses.","It sets no limit for all positions together, for borrowed money, or for size after a run of losses.");
+fs.writeFileSync(f,crlf?t.replace(/\n/g,"\r\n"):t);
