@@ -1,14 +1,16 @@
 ---
 title: "Making room for luck: more tries help when each one pays its way"
 date: 2026-11-24
-updated: 2026-12-26
+updated: 2026-12-27
 edition: 2
 short: Making room for luck
 tags: [reading-notes, research]
 collection: reading-notes
 vault: Studies/50 Reading Notes/Making Room for Luck
-summary: Can luck be made? Partly. Experiments show that meeting more people and making more attempts bring more lucky breaks. A replay of 46 years of real lottery draws shows the limit, because extra tries that cost more than they return only make a loss more certain.
+summary: When more tries bring luck, and when they only make a loss more certain. Shown on 46 years of real lottery draws, with uses for a trade log.
 hook: Give 1,000 people one lottery number each and replay 46 years of real draws. After 365 draws, 305 are ahead. At the end, nobody is.
+fit: Luck and track records · any holding time · traders and money managers with a log
+proof: Winning numbers published by New York State, game results from Retrosheet and FiveThirtyEight, and published studies, some of them read only as abstracts.
 accent: "#3f4a9a"
 accentDark: "#a9b4f2"
 cover: making-room-for-luck-cover
@@ -16,12 +18,10 @@ coverAlt: Four days of chart paper from a 1967 radio telescope, 384 feet of it, 
 ---
 
 > [!short]
-> - The first pulsar took up **a quarter of an inch** of chart paper on a telescope that produced 96 feet a day. A US radar operator recorded pulsars the same summer and did not know what they were.
-> - Meeting more people brings more chances. In an experiment, 90 minutes in the same room raised the odds that two scientists applied for a grant together from **0.16% to 0.28%**.
-> - Among 2,887 physicists, the best paper was equally likely to be the first, the last or any in between. Nobody could say in advance which try would count.
-> - More tries work in both directions. Replaying 46 years of New York lottery draws, 305 of 1,000 loyal numbers were ahead after 365 draws and **none** at the end.
-> - A lucky year and a skilled year look the same. The best tenth of baseball teams at mid-season kept only about half of their lead.
-> - What carries over: first find out what one try is worth after its cost. Then decide how many to make.
+> - **Luck can be fed.** The first pulsar took up a quarter of an inch in 384 feet of chart paper. The student who found it read every foot.
+> - **More tries help while each is worth more than it costs.** In the lottery replay all 1,000 numbers end behind. Had each win paid $1,200 and not $500, 815 would end ahead.
+> - **What to use:** a line in the log for whatever did not fit, an hour in the week without a plan, and the average result of one try after costs.
+> - **What to be careful with:** a good start, which is weak evidence of skill, and any single try that can end the game.
 
 ## A quarter of an inch in 384 feet of paper
 
@@ -68,6 +68,16 @@ A study published in 2026 looked at more than 750 major discoveries. About one i
 
 The question is popular. The newsletter Polymath Investor sells its subscribers a guide called "How To Manufacture Luck". Its [public page](https://www.polymathinvestor.com/p/the-luck-field-manual-rules-for-engineering) argues that habits and choices put people in the way of luck. The paid text is not used here. This note looks at the published studies instead.
 
+## A line in the log for what does not fit
+
+Bell knew the smudge again because she remembered it. A written log can do the remembering.
+
+A log of entry, exit and result has no place for an oddity. One more column is enough, for what was noticed and not looked for. A share rises on bad news. A stop is hit and the price turns at once. A trade makes money for a reason that was not in the plan. Each gets a date and one line, and no money yet. A fund manager can keep the same page for facts that do not suit the case for a holding.
+
+Once a month the lines are read together. What appears once is scruff. When it comes back in the same place, as Bell's did, it has earned a test, on prices other than those that suggested it. Anyone who collects oddities also collects accidents, and the [quant primer](/research/quant-primer) shows how good an accident can look. Whether such a column improves results was not tested here.
+
+Trades that were seen and not taken belong there too, because no broker's statement shows them. The trader [Kristjan Kullamägi](/research/kristjan-kullamagi) made about $100,000 in February 2017, then listed the month's costliest mistakes on video, missed trades included. Without the five worst, he reckoned, he would have made half as much again, or double.
+
 ## The famous studies of lucky people prove little
 
 The psychologist Richard Wiseman spent ten years with 400 people who called themselves very lucky or very unlucky. His best-known test used a newspaper. Asked to count its photographs, the unlucky took about two minutes. The lucky took seconds, because they noticed a half-page message giving the number ([Wiseman, 2003](http://www.richardwiseman.com/resources/The_Luck_Factor.pdf)).
@@ -83,7 +93,7 @@ One of his tests had a hard outcome. He asked 700 people who were about to buy l
 >
 > Feeling lucky may still help a person to try things. That is a different claim, and these experiments did not test it.
 
-## Meeting more people has been tested, and it works up to a point
+## Meeting more people helps, up to a point
 
 In 1973 the sociologist Mark Granovetter published a small survey of people who had found a new job through a contact. Few had heard of it from somebody close.
 
@@ -111,6 +121,8 @@ Chance meetings can be arranged as well. At Harvard Medical School, researchers 
 
 Both numbers matter. The room raised the odds, and most conversations led nowhere. This is what fed luck usually looks like: a small chance, made somewhat larger, many times.
 
+For somebody who works alone at a screen, the cheap version is one hour a week without a plan, spent with a person who trades or invests in another way. Most of those hours will bring nothing, and their effect on trading results was not measured here.
+
 ## Nobody knows in advance which try will count
 
 Is there an age for the big success? A team led by Roberta Sinatra lined up all the papers of 2,887 physicists in the order they were written. The most cited one was [equally likely to sit anywhere](https://doi.org/10.1126/science.aaf5239) in the line. Scientists have their hits young mainly because they publish more when they are young.
@@ -132,7 +144,7 @@ So far the advice writes itself: try more often. It leaves out one number.
 
 ## A thousand loyal players, 46 years, and nobody ahead
 
-New York has drawn a three-digit number since 1980, at first once a day and since December 2001 twice. A dollar on the right number pays [$500](https://www.lottery.net/new-york/numbers-game). There are only 1,000 possible numbers, so every loyal player there could ever be fits into one calculation.
+New York has drawn a three-digit number since 1980, at first once a day and since December 2001 twice. A dollar on the right number pays $500, according to [a results site](https://www.lottery.net/new-york/numbers-game); the state's own prize table could not be opened for this note. There are only 1,000 possible numbers, so every loyal player there could ever be fits into one calculation.
 
 Give each player one number and a dollar for every draw, 25,983 of them up to 25 December 2026. The draws are [real](https://data.ny.gov/d/hsys-3def); the players are imaginary, and today's prize is applied to all 46 years. Set the wheels to any number.
 
@@ -232,7 +244,39 @@ The thousand numbers have no skill at all, and still 305 of them had a good star
 }
 ```
 
-The same test can be run on any record: compare the first stretch with the next one of equal length. In basketball, ten games already say a good deal. In baseball, ten say almost nothing.
+The same test can be run on any record: compare the first stretch with the next one of equal length. In basketball, ten games already say a good deal. In baseball, ten say almost nothing. [Both sports, side by side](#how-quickly-does-a-record-show-skill)
+
+Games differ in how fast they reveal skill, and the slow ones produce the most convincing lucky people. Anyone who asks only the winners how they did it will hear about hard work and good habits. The losers with the same habits are not interviewed.
+
+> [!evidence] A model world in which the most talented rarely win
+> Three Italian researchers built a simulation in 2018. Its people had talent spread like height, and lucky or unlucky events hit them at random. The richest at the end were almost never the most talented. They were people of middling talent with more lucky events ([Pluchino, Biondo and Rapisarda](https://arxiv.org/abs/1802.07068)). It is a model, and its result follows from how it was built. It does show that such a world would look much like ours.
+
+## What carries over
+
+**Day trading.** Many small tries are the whole business, so the average result of one try after all costs decides everything. If the average is below zero, a second trade in the hour does what the second draw of the day did for the lottery player: the loss comes sooner. More trades cannot repair a missing edge.
+
+How many trades it takes to know is a matter of arithmetic. Suppose the average result is a tenth of the amount risked, and typical results are 1.2 times the risk either way. After about 580 trades such an edge has an even chance of passing the common test for luck. The [quant primer](/research/quant-primer) has the formula and its limits.
+
+**Swing trading.** Tries count only when they are separate. Five stocks from one industry bought in the same week are closer to one try than to five. A [stop](def:stop) keeps the cost of a failed try roughly known, and a price gap overnight can still break it. The next try also needs money that is still free: [Warren Buffett](/research/warren-buffett) had cash when prices fell in 1973, 1987 and 2008, and he bought.
+
+**Investing.** The big wins are few. From 1926 to 2016 the best 4% of US companies account for [the whole net gain](https://doi.org/10.1016/j.jfineco.2018.06.004) of the stock market over Treasury bills. A cheap [index fund](def:index-fund) is the many-tries answer: it holds the future winners without knowing them, at a cost per try close to nothing. A handful of shares needs either skill or luck, and a few good years will not show which.
+
+> [!test] Try this: is the later trade worth making?
+> Take the last 100 day trades. Mark each as the first of its day or a later one. Average the later ones after commissions, spread and slippage, as a share of the amount risked, and compare that with zero.
+>
+> With 40 later trades, and typical results of 1.2 times the risk as above, an average within about 0.4 of the risk on either side of zero can still be luck. With $500 at risk in each trade, that is $190 or so.
+>
+> Swing traders can mark the first purchase in an industry each week, and average the others.
+
+**Read next.** [Ed Thorp](/research/ed-thorp) starts where this note stops: how much to stake once a try is worth its price. The [quant primer](/research/quant-primer) shows how to test an oddity without fooling oneself. [Kristjan Kullamägi](/research/kristjan-kullamagi) spent more than 1,000 hours, by his count, building a picture archive of past winners.
+
+## Under the hood
+
+The lottery count, the team records and the curves were calculated for this note. The studies of scientists, contacts and lucky people are other researchers' work and were not repeated, and no trading rule was tested.
+
+### How quickly does a record show skill?
+
+It depends on the game. The test compares a team's first games with its next games of equal number. After ten games the link is 0.51 in basketball and 0.13 in baseball. Baseball needs 80 games to reach what basketball shows after ten.
 
 ```figure
 {
@@ -253,30 +297,14 @@ The same test can be run on any record: compare the first stretch with the next 
 }
 ```
 
-Games differ in how fast they reveal skill, and the slow ones produce the most convincing lucky people. Anyone who asks only the winners how they did it will hear about hard work and good habits. The losers with the same habits are not interviewed.
+### What else can a trade log answer?
 
-> [!evidence] A model world in which the most talented rarely win
-> Three Italian researchers built a simulation in 2018. Its people had talent spread like height, and lucky or unlucky events hit them at random. The richest at the end were almost never the most talented. They were people of middling talent with more lucky events ([Pluchino, Biondo and Rapisarda](https://arxiv.org/abs/1802.07068)). It is a model, and its result follows from how it was built. It does show that such a world would look much like ours.
+- **Is one try worth its cost?** Take the average result per trade after commissions, spread and slippage. Compare it with zero, and give the range as well.
+- **Was the good stretch skill?** Split the log into two halves by date and rank the setups in each. If the ranking of the first half says nothing about the second, treat it like the hundred lucky numbers.
 
-## What carries over
+### What was counted, and what was read?
 
-**Day trading.** Many small tries are the whole business, so the average result of one try after all costs decides everything. If the average is below zero, a second trade in the hour does what the second draw of the day did for the lottery player: the loss comes sooner. More trades cannot repair a missing edge.
-
-How many trades it takes to know is a matter of arithmetic. Suppose the average result is a tenth of the amount risked, and typical results are 1.2 times the risk either way. After about 580 trades such an edge has an even chance of passing the common test for luck. The [quant primer](/research/quant-primer) has the formula and its limits.
-
-**Swing trading.** Tries count only when they are separate. Five stocks from one industry bought in the same week are closer to one try than to five. A [stop](def:stop) keeps the cost of a failed try roughly known, and a price gap overnight can still break it. The next try also needs money that is still free: [Warren Buffett](/research/warren-buffett) had cash when prices fell in 1973, 1987 and 2008, and he bought.
-
-**Investing.** The big wins are few. From 1926 to 2016 the best 4% of US companies account for [the whole net gain](https://doi.org/10.1016/j.jfineco.2018.06.004) of the stock market over Treasury bills. A cheap [index fund](def:index-fund) is the many-tries answer: it holds the future winners without knowing them, at a cost per try close to nothing. A handful of shares needs either skill or luck, and a few good years will not show which.
-
-> [!test] Three questions for a trade log or a price history
-> - **Is one try worth its cost?** Take the average result per trade after commissions, spread and slippage. Compare it with zero, and give the range as well.
-> - **Does the extra try pay?** Sort trades by their place in the day: first, second, third and later. If later trades average less than the first ones, compare the later ones alone with zero.
-> - **Was the good stretch skill?** Split the log into two halves by date and rank the setups in each. If the ranking of the first half says nothing about the second, treat it like the hundred lucky numbers.
-
-> [!take] What to take from it
-> - Luck can be fed: more cheap tries, more people from outside the usual circle, and enough knowledge to recognise an odd result.
-> - Volume helps only while one try is worth more than it costs, and while no single try can end the game.
-> - A good start is weak evidence. How weak depends on the game.
+The draws and the game results are real. The players are imaginary, and today's lottery prize stands in for every year. Several of the studies were read only as abstracts; the list says which.
 
 > [!evidence] Sources, method and limits
 > - **Lottery:** all 25,983 evening and midday draws from 2 September 1980 to 25 December 2026, from New York's open data. The count covers a straight bet of $1 on each draw. The prize was read at a results site; the state's own rule book refused an automated download, so it was not checked there, and neither were prizes in earlier decades. A test of the draws finds them consistent with pure chance. The prizes of $1,000 and $1,200 are imagined.

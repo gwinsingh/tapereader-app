@@ -1,14 +1,16 @@
 ---
-title: "Quant primer: the best of 4,109 trading rules, and how it died"
+title: "Quant primer: why rules that look good stop working"
 date: 2026-11-23
-updated: 2026-12-26
+updated: 2026-12-27
 edition: 2
 order: 8
 tags: [research, primer, investor-styles, quant]
 series: investor-styles
 short: Quant and multi-strategy primer
-summary: How investing by tested rules works, and why most tested rules fail. A search through 4,109 filters on 9,920 real trades, 209 published market patterns before and after publication, five famous factors by decade, the firms that live from small edges, and a checklist for anyone with a back-test.
-hook: A computer tried 4,109 filters on seven years of real trades. The best one looked like a living. In the next four years it lost money, and there were signs beforehand.
+summary: What makes a trading rule pay, why the best of many tries always looks good, and what to ask of any back-test. Worked through on one day-trading rule.
+hook: Risking $500 a trade, the best of 4,109 rules made $42,200 after costs on old prices. In the next four years it lost $23,200. There were signs.
+fit: Back-tests and trade logs · day traders, swing traders, investors · judging a rule and stopping it
+proof: One-minute share prices from Alpaca for 2016 to 2026, invented prices for the luck test, and published studies of patterns, forecasters and a test platform.
 accent: "#a13a12"
 accentDark: "#f2965e"
 cover: quant-primer-cover
@@ -17,28 +19,174 @@ vault: Studies/30 Investor Styles/10 Primers/Quant and Multi-Strategy — Primer
 ---
 
 > [!short]
-> - A search through **4,109 filters on 9,920 real opening range breakouts** found one that made 0.73 times the money at risk on each trade from 2016 to 2022. From 2023 to 2026 the same filter lost 0.20 times. The hundred best filters did no better in the new years than the other four thousand.
-> - On prices made by pure chance, the best of twenty rules showed a profit in **every one of 9,589 rounds**. On new prices the winners made nothing.
-> - Professors searched too. **209 published stock-market patterns kept 45% of their return after publication**, before costs. In larger shares since 2006 almost nothing was left.
-> - Five famous factors, mixed, turned $100 into $920 between 1964 and 2006, on paper and before costs. In the twenty years since, the $920 became about $1,000.
-> - Small edges make a fortune only when there are thousands of them, they fail at different times, and trading costs less than they earn. In August 2007 they all failed in the same week.
-> - What carries over: count every version tried, take out the best day, and keep some years locked away. The last section has the checklist, and the 9,920 trades to practise on.
+> After this page a reader can:
+> - **Say what an edge is:** the average result of a trade after costs, over many trades. Winning often is not enough.
+> - **Discount a search:** in a simulation with prices made by chance, the best of twenty rules made money on the old prices every time.
+> - **Question any curve:** how many versions were tried, what the best day supplied, what costs do, and which years the rule has never seen.
+> - **Stop a rule in time:** a number written down before the first trade decides. A bad week does not, and neither does hope.
 
-## The best of 4,109 rules looked like a living, until the new years came
+## Mondays, big names, quiet mornings
 
-Take a simple day trade. At 9:00 each morning from 2016 to 24 December 2026, take the US shares that have moved at least 3% overnight and list the 25 with the most money traded. Keep those that are up 3% to 60%. Buy when the price passes the high of the first five minutes, put the [stop](def:stop) under the low, and sell before the close. That gave 9,920 trades. After costs of 0.1% on each side they lost 0.08[R](def:r) on average.
+The trade is a simple one. A scanner lists US shares that are up at least 3% before the open and among the most traded. Buy when a share passes the high of its first five minutes. Put the [stop](def:stop) under the low of those minutes, and sell before the close.
 
-Now do what every trader with a log does: look for the trades worth keeping. Thirty-three filters were ready before the search began, such as the weekday, the size of the gap, the time of entry and the state of the S&P 500. Alone, in pairs and in threes they leave 4,109 combinations with at least 100 trades between 2016 and 2022. The years from 2023 stayed locked.
+Running a rule over old prices is called a [back-test](def:back-test). This one found 9,920 trades from 2016 to 24 December 2026, and on average they lost a little. That is after costs, set at 0.1% of the price each way.
 
-The winner was easy to believe. **Buy on Mondays, in shares that trade over $1bn on a normal day, when volume before the open is less than twice the usual.** Big names, no hysteria, fresh from the weekend. It made 0.73R a trade on 116 trades and won 53% of them.
+So a computer went looking for the ones worth keeping. It had 33 filters, such as the weekday, the size of the gap and the time of entry. It tried them alone, in pairs and in threes, and saw only the years up to 2022. The later years stayed locked.
 
-Then the locked years were opened. The same filter took 232 trades, won 34% and lost 0.20R on average, give or take 0.21. The hundred best filters together went from +0.38R to −0.13R, and 86 of them lost money.
+Of 4,109 combinations this one came first: **buy on Mondays, in shares that trade over $1bn on a normal day, when volume before the open is less than twice the usual.** It won 53% of 116 trades. With $500 at risk on each, it made $42,200 on paper, after costs.
 
-That 86 needs its yardstick. The trade itself loses, so 84% of all 4,109 combinations lost money in the new years, with an average of −0.09R. **Being among the hundred best was worth nothing.** Over all combinations, the result of the first years said nothing about the later ones (the correlation was −0.03).
+The figure holds all the trades and counts in [R](def:r), where 1R is the money risked on a trade. Look for something better, then open the locked years.
 
-One look inside would have helped. Of the 84R that the winner earned, 33R came on a single morning. On Monday, 6 April 2020, the S&P 500 rose 7%, and 13 of the 116 trades were opened that day. The year 2020 as a whole supplied 77R of the 84R, and before 2020 the filter had found seven trades. The other four weekdays gave a second warning: there the same filter had lost 0.13R a trade, give or take 0.15. The other winners share the flaw. Almost three quarters of what the hundred best filters earned came in 2020.
+```figure
+{ "kind": "custom", "module": "quant-primer-hunt", "title": "Find a filter that survives",
+  "sub": "9,920 real opening range breakouts after costs, 2016 to 24 December 2026. Choose filters, then open the locked years.",
+  "height": 660, "alt": "The reader combines twelve kinds of filter on 9,920 real trades, sees the result from 2016 to 2022, the result that luck alone would hand out after that many tries, and how much of the profit one day supplied. Then the years 2023 to 2026 can be opened. The best combination, Mondays with quiet pre-market volume in the most traded shares, goes from plus 0.73R to minus 0.20R a trade.",
+  "table": { "head": ["Filter", "2016 to 2022", "2023 to 2026"], "rows": [["All trades", "−0.07R (4,905)", "−0.09R (5,015)"], ["Mondays", "+0.08R (906)", "−0.07R (1,049)"], ["Price over $100", "+0.06R (1,090)", "−0.14R (1,737)"], ["Entry after 10:00", "+0.04R (798)", "−0.13R (725)"], ["Mondays, quiet volume, over $1bn a day", "+0.73R (116)", "−0.20R (232)"]] },
+  "data": {},
+  "note": "Rules without a trader: nobody passed on a weak share. The luck figure treats all tries and all trades as independent, which is rough. The first letter of the ticker is there as a joke, and it appears in three of the ten best filters.",
+  "source": "Computed from one-minute prices (Alpaca)" }
+```
 
-This does not prove that no filter works. It shows that a search of this kind, on this trade, could not find one that lasted.
+In the locked years the Monday rule took 232 trades and lost $23,200 after the same costs, most of it in 2026.
+
+The signs had been there. On one Monday, 6 April 2020, the S&P 500 jumped 7%. Thirteen of the 116 trades were opened that day, with $6,500 at risk at once, and they brought $16,500. The year 2020 supplied $38,500 of the $42,200. Before 2020 the filter had found only seven trades. On the other four weekdays, taken together, it had lost money.
+
+**Did not hold up as a bare rule.** The hundred best filters made 0.38R a trade in the search years and lost 0.13R afterwards. [The search](#how-was-the-search-done)
+
+A rule did the buying here. No trader's judgement was tested, and one kind of trade cannot show that no filter ever works.
+
+## An edge is an average, after costs
+
+Take two traders who each risk $500 a trade. The first wins seven trades in ten, but takes $150 each time and loses the full $500 on the other three. After ten trades $450 is gone. The second wins only four in ten, makes $1,000 on each, and loses $500 six times. That leaves $1,000.
+
+The second one has an **edge**: $100 a trade on average, or 0.2R. It shows only over many trades.
+
+## The best of twenty always shines
+
+Here the prices come from a random number generator. There is no trend and nothing to find. The computer tries twenty ordinary rules, such as buying a 20-day high or trading on Tuesdays only, and keeps the best.
+
+```figure
+{ "kind": "custom", "module": "quant-primer-noise", "title": "Find a winning rule where none exists",
+  "sub": "Ten years of invented daily prices to search, five new years to check. The coloured line is the best rule so far, the grey ones are the others.",
+  "height": 520, "alt": "Twenty trading rules are tried on ten years of random prices. The best one climbs steadily. When it is continued on five new years of random prices it goes nowhere. Averaged over many rounds the best rules earn about 5% a year on the old prices and nothing on the new ones.",
+  "table": { "head": ["Rules tried", "Best rule on old prices, typical round", "Passes the usual test for skill", "Same rule on new prices, average"], "rows": [["1", "0.0% a year", "2% of rounds", "−0.1% a year"], ["20", "+4.6% a year", "20% of rounds", "0.0% a year"], ["200", "+6.7% a year", "45% of rounds", "−0.2% a year"]] },
+  "data": {},
+  "note": "A simulation: daily changes with an average of zero and a typical size of 1%. No costs. The first market was chosen because its winner is of ordinary size and then fails; all others are drawn by chance. The averages on new prices are within chance of zero. The usual test is a result two standard errors above zero.",
+  "source": "Calculated for this note, 9,589 rounds of twenty rules" }
+```
+
+In 9,589 rounds of this simulation the best of twenty made money every time on the old prices, typically 4.6% a year. On new prices the average was zero.
+
+Every rule was tested honestly. The error is to read the best as if it had been the only one. Shaping a rule until it fits the past is called [overfitting](def:overfitting). Leafing through 300 charts for a pattern does the same with the eye.
+
+Finance professors search too. Of 209 patterns printed in their journals, the average one kept 45% of its return after publication, before costs. [The 209 patterns](#did-the-professors-patterns-last)
+
+> [!card] What to ask of any back-test, and how a good answer sounds
+> | Ask | A good answer |
+> |---|---|
+> | How many versions were tried? | A count, with the rejected ones and those judged by eye |
+> | What did the best day and the best year supply? | A small part of the profit |
+> | What do the neighbours do? | Tuesday pays as well as Monday, an 18-day high as well as a 20-day high |
+> | Was every fact known at that minute? | No closing price, no full-day volume, no later correction |
+> | Are the failures in the list? | Yes, shares that have since disappeared are included |
+> | What if costs double? | Still a profit |
+> | Which years has the rule never seen? | Several, and they were opened once |
+> | What result would end it? | A number, written down before the first live trade |
+>
+> From the cases in this note. The order is ours.
+
+The Monday rule fails on the second and the third question, before any locked year is opened.
+
+## A closer stop makes every trade dearer
+
+Suppose buying and selling a share at $100 costs 0.1% each way, 20 cents together. Each trade risks $500 and earns $100 on average before costs.
+
+| Stop at | Shares | Cost of the trade | Left of $100 earned before costs |
+|---|---|---|---|
+| $98.00 | 250 | $50 | $50 |
+| $99.00 | 500 | $100 | $0 |
+| $99.50 | 1,000 | $200 | −$100 |
+
+A back-test without costs flatters the closest stop most. Size costs as well, because a large order pushes the price. [How much money an edge can hold](#how-much-money-can-an-edge-hold)
+
+## Fifty screenshots, done honestly
+
+1. **Write the rule first,** so exactly that a stranger would take the same trades: entry, stop, exit, and the costs to deduct. Add the result that would end it. Being behind after fifty trades is a fair one for a first look.
+2. **Let the calendar choose the charts.** Fix the dates first, spread over several years, and check that the charts go back that far. A rule for an index fund such as SPY can be tested on every date. A rule for the shares on a scanner needs the list as it stood that morning. If the scanner cannot show old lists, save today's first name every morning from now on. Today's favourites and charts saved for their good looks are winners of an earlier search.
+3. **Cover the right side.** Uncover one bar at a time, and write the decision down before the next. If one bar touches both the stop and the target, count the stop.
+4. **Log everything:** the result after costs, and also the setups passed on and the dates without a trade. Then go to the next date, until there are fifty trades.
+5. **Count the versions.** A changed rule needs fifty new charts. The old ones have already been seen.
+
+Say the target is twice as far away as the stop, and the fifty trades bring 20 winners of $1,000 and 30 losers of $500 after costs: $5,000 ahead. With that target one winner pays for two losers, so a worthless rule wins about one trade in three. By luck alone it still gets 20 winners or more about **one time in five**. After five different versions, the chance that at least one worthless rule looks this good is about two in three.
+
+So fifty charts can expose a poor rule. They cannot prove a modest one. With 200 charts and the same share of winners, luck manages it about three times in a hundred.
+
+```figure
+{
+ "kind": "bar",
+ "title": "What luck alone hands to somebody who tries several versions",
+ "sub": "Typical average result per trade of the best version, in R, when every version is worth exactly nothing",
+ "unit": "R", "dp": 2,
+ "x": ["30 trades each", "100 trades", "300 trades", "1,000 trades"],
+ "series": [
+  {"name": "Best of 5", "values": [0.30, 0.17, 0.10, 0.05]},
+  {"name": "Best of 20", "values": [0.56, 0.29, 0.17, 0.09]},
+  {"name": "Best of 100", "values": [0.82, 0.40, 0.23, 0.12]}
+ ],
+ "labels": "all",
+ "note": "Results drawn at random from the 9,920 real breakouts after their average was set to zero; 2,000 repeats, middle value. It assumes that the versions are independent. Versions that resemble each other give luck fewer chances.",
+ "source": "Calculated for this note"
+}
+```
+
+## The number that ends it
+
+A rule should be stopped by a number fixed beforehand. The Monday rule shows how to find one. Here it was worked out afterwards, with the outcome known.
+
+1. **What was promised.** The search years made $364 a trade, so 50 trades should bring about $18,200.
+2. **What bad luck can take away.** A spreadsheet's STDEV function shows how widely the single results are spread: here $1,106. For 50 trades, multiply it by 14.1. That gives about $15,600, a common allowance for bad luck.
+3. **The number.** $18,200 less $15,600 is $2,600. The note would have read: *less than $2,600 after 50 trades, stop.*
+
+The first 50 new trades took until 2025 and lost about $550. Stopping there would have avoided the other $22,600. [The arithmetic](#how-many-trades-separate-an-edge-from-luck)
+
+For a modest rule the number is much looser. The trader with four winners in ten expects $5,000 from 50 trades, and is still behind after 50 about one time in six. The same allowance for luck puts the limit near a loss of $5,400, and most worthless rules would get past it. Hence small stakes, and a second look after 200 trades.
+
+## Three ways to spoil a fair test
+
+**Falling for the curve.** The makers of a website for testing trading rules compared 888 of them with what came later. According to [a summary of their paper](https://quantpedia.com/quantopians-academic-paper-about-in-vs-out-of-sample-performance-of-trading-alg/), the more back-tests an author had run on a rule, the further its new results fell short of the old. A running count beside the curve keeps that in view.
+
+**Changing the rule after a loss.** In [more than 20,000 NBA games](https://behavioralscientist.org/blame-game-outcome-bias-fools-nba-coaches-bosses/), the authors report, coaches changed their starting players more often after a narrow loss than after a narrow win. Yet teams that lost by one point did almost as well as teams that won by one, in the five games before and after. The trader's version is a new filter against yesterday's loss. It can wait on a list until trade 50.
+
+**Leaving in a normal bad stretch.** In [five experiments](https://faculty.wharton.upenn.edu/wp-content/uploads/2016/11/20-Dietvorst-Simmons-Massey-2015.pdf) people could bet on a computer model's forecasts or on a person's. The model was better. Those who had watched it make mistakes chose it less often, mostly even after seeing it beat the person. They were forecasting the success of business students and the number of air passengers from each state, so the step to trading is ours. A rule that wins four times in ten will typically lose seven in a row somewhere in 100 trades.
+
+## A log, a chart book, a brochure
+
+**Day trading.** Trades opened on the same morning win and lose together, so a log of 100 trades may hold only 30 separate days. Take out the best day, not the best trade. The setups passed on show whether the trader's own choosing adds anything.
+
+**Swing trading.** At 25 trades a year, 50 trades take two years. Old charts have to do more of the work. Buying recent winners has a long record as a [factor](def:factor), a trait that went with higher returns. Since 2000 its result has been too uncertain to tell from zero. [The factors](#did-the-famous-factors-keep-paying)
+
+**Investing.** A fund built on tested rules has two records: the years its makers searched, and the years since its launch. Only the second counts as new.
+
+> [!test] The first letter of the ticker
+> Take the last 100 trades of a log and write down the favourite filter, such as the time of day. Compare the average result with and without it. Then sort the same trades by something silly: tickers from A to M against N to Z, then odd against even dates.
+>
+> Is the favourite's gap clearly wider than the widest silly one? In the search above, the first letter of the ticker appeared in three of the ten best filters.
+>
+> With a short log, use charts chosen by the calendar.
+
+**Read next.** [Jim Simons](/research/jim-simons) lived from very small edges, on a huge number of trades. [Ed Thorp](/research/ed-thorp) asks the next question, how much to bet once an edge is real, and has a calculator for a trade log. [Ken Griffin](/research/ken-griffin) shows rules applied to people: teams that lose too much are cut. Before any test comes the [trading styles primer](/research/trading-styles-primer).
+
+## Under the hood
+
+Tested: filters on one kind of day trade, rules on invented prices, 209 published patterns and five factors. Not tested: anyone's judgement, short selling, or rules that need a person's eye.
+
+### How was the search done?
+
+Each morning at 9:00 the scanner took the US shares that had moved at least 3% overnight, listed the 25 with the most money traded, and kept those up 3% to 60%. After costs of 0.1% on each side the trades lost 0.08R on average. The winner made 0.73R a trade in the search years. In the new ones it won 34% and lost 0.20R, give or take 0.21.
+
+Of the hundred best filters, 86 lost money in the new years. That needs its yardstick: the trade itself loses, so 84% of all 4,109 combinations did too, with an average of −0.09R. **Being among the hundred best was worth nothing.** Over all combinations, the first years said nothing about the later ones (the correlation was −0.03).
+
+Of the 84R that the winner earned, 33R came on 6 April 2020 and 77R in the year 2020. Before 2020 it had found seven trades. On the other four weekdays the same filter had lost 0.13R a trade, give or take 0.15. Almost three quarters of what the hundred best earned also came in 2020.
 
 > [!evidence] How the search was done, and what happens when it is done differently
 > The trades are the ones used in the note on [Jesse Livermore](/research/jesse-livermore): one-minute prices from Alpaca, shares that have since disappeared included, a last price of at least $5 and at least $5m traded before the open, entries up to 10:59, and trades with a stop closer than 0.5% left out. Inside a minute the stop is assumed to come first. Everything is mechanical: no trader read the news or passed on a weak share, so the result says nothing about anyone's judgement.
@@ -59,45 +207,29 @@ This does not prove that no filter works. It shows that a search of this kind, o
 >
 > **What was known when.** Gap, price, volume and range are taken at 9:00, the index at the previous close, the stop and the time at the entry. The result of the bare trade over all eleven years was already known from an earlier note. The results of the filters were not.
 
-## On prices made by chance, the best of twenty rules always made money
+### How many trades separate an edge from luck?
 
-The trades above were real, so perhaps something was there and went away. This machine removes the doubt. Its prices come from a random number generator. There is no trend, no pattern and nothing to discover.
+An edge of 0.2R, with four winners of 2R in ten, needs 216 trades to pass the usual test, and even then it passes only about half the time. After a search the bar is higher. In the random prices above, the best of twenty passed that test in one round out of five.
 
-```figure
-{ "kind": "custom", "module": "quant-primer-noise", "title": "Find a winning rule where none exists",
-  "sub": "Ten years of invented daily prices to search, five new years to check. The coloured line is the best rule so far, the grey ones are the others.",
-  "height": 520, "alt": "Twenty trading rules are tried on ten years of random prices. The best one climbs steadily. When it is continued on five new years of random prices it goes nowhere. Averaged over many rounds the best rules earn about 5% a year on the old prices and nothing on the new ones.",
-  "table": { "head": ["Rules tried", "Best rule on old prices, typical round", "Passes the usual test for skill", "Same rule on new prices, average"], "rows": [["1", "0.0% a year", "2% of rounds", "−0.1% a year"], ["20", "+4.6% a year", "20% of rounds", "0.0% a year"], ["200", "+6.7% a year", "45% of rounds", "−0.2% a year"]] },
-  "data": {},
-  "note": "A simulation: daily changes with an average of zero and a typical size of 1%. No costs. The first market was chosen because its winner is of ordinary size and then fails; all others are drawn by chance. The averages on new prices are within chance of zero. The usual test is a result two standard errors above zero.",
-  "source": "Calculated for this note, 9,589 rounds of twenty rules" }
-```
+The search years are called **in-sample**. Years the rule has never seen are [out-of-sample](def:out-of-sample).
 
-The rules are ordinary: buy a 20-day high, sell after three rising days, trade on Tuesdays only. In 9,589 rounds the best of twenty made money every time, typically 4.6% a year. In one round out of five it also passed the statistical test that is meant to separate skill from luck. On new prices the average was zero, and half of the winners lost.
-
-Nobody cheated. Each rule was tested honestly. The error lies in choosing the best and then reading its result as if it had been the only one. Shaping a rule until it fits the past is called **overfitting**. The search years are **in-sample**, and years the rule has never seen are **out-of-sample**.
-
-A trader who scans 300 charts for a pattern is doing the same thing with the eye, and usually keeps no count. So how good does a worthless setup look after some searching?
-
-```figure
-{
- "kind": "bar",
- "title": "What luck alone hands to somebody who tries several versions",
- "sub": "Typical average result per trade of the best version, in R, when every version is worth exactly nothing",
- "unit": "R", "dp": 2,
- "x": ["30 trades each", "100 trades", "300 trades", "1,000 trades"],
- "series": [
-  {"name": "Best of 5", "values": [0.30, 0.17, 0.10, 0.05]},
-  {"name": "Best of 20", "values": [0.56, 0.29, 0.17, 0.09]},
-  {"name": "Best of 100", "values": [0.82, 0.40, 0.23, 0.12]}
- ],
- "labels": "all",
- "note": "Results drawn at random from the 9,920 real breakouts after their average was set to zero; 2,000 repeats, middle value. It assumes that the versions are independent. Versions that resemble each other give luck fewer chances.",
- "source": "Calculated for this note"
-}
-```
-
-Somebody who tries twenty variants on 100 trades each should expect to find one at +0.29R. That is a handsome number, and it is what nothing looks like.
+> [!evidence] The hand test and the stopping number: the arithmetic
+> **Fifty charts.** A rule that aims for 2R and risks 1R breaks even with one winner in three, before costs. The chance that it wins 20 or more of 50 is 19.6%. For the best of five independent versions that makes 66%. For 80 or more winners in 200 the chance is 2.8%.
+>
+> **The stopping number** is the promised total minus twice the luck expected in it: trades × average − 2 × s × √trades, where s is the spread of single results (the standard deviation, STDEV in a spreadsheet). For 50 trades 2 × √50 is 14.1. It was worked out for this note after the new results were known.
+>
+> | Rule | Promised by 50 trades | Stop below | What came |
+> |---|---|---|---|
+> | Monday rule: 0.73R a trade, s 2.21R | +36.4R | +5.1R | −1.1R |
+> | Four winners of 2R in ten: 0.2R, s 1.47R | +10R | −10.8R | an example |
+>
+> At $500 for each R these are the dollars in the text. After 20 and after 30 trades the Monday rule was still above its number (+1.8R against −5.2R, +2.1R against −2.4R). After 100 it was far below (−2.2R against +28.6R). The new trades came slowly at first: number 50 fell in 2025.
+>
+> A worthless rule with the second pattern gets past −10.8R after 50 trades in 83 of 100 cases. After 200 trades the limit is −1.6R, and about half get past. The rule with the real edge would be stopped by mistake in about 3 cases of 100 at either point.
+>
+> **Losing runs.** With 40% winners the longest run of losses in 100 trades is typically 7, and in one case out of twenty 12 or more. The deepest fall is typically 10R, in one case out of twenty 19R or more (20,000 simulated records).
+>
+> All of this treats trades as independent. Trades opened on the same morning are not, so real limits are wider.
 
 > [!evidence] How many trades it takes to tell an edge from luck: the formula and the table
 > The **t-statistic** is the average result divided by the luck expected in an average of that many trades. At 2, a result this good arises by chance about once in 44 tries if there is no edge. It is the usual pass mark for one rule tested once.
@@ -148,7 +280,7 @@ Somebody who tries twenty variants on 100 trades each should expect to find one 
 > - **Crowding:** many funds holding the same positions.
 > - **Pod:** a small team with its own capital and its own loss limit inside a **multi-manager** firm. **Pass-through fees** charge all of the firm's costs to its investors.
 
-## Professors searched as well, and about half of what they found survived
+### Did the professors' patterns last?
 
 Finance has tested itself in public. For fifty years its journals have printed traits that went with higher returns: cheap shares, small companies, last year's winners, firms that invest little. In 2016 David McLean and Jeffrey Pontiff [went back to 97 of them](https://ideas.repec.org/a/bla/jfinan/v71y2016i1p5-32.html). In data after the original study returns were 26% lower. After publication they were 58% lower.
 
@@ -173,7 +305,7 @@ The trouble starts when somebody has to trade them. In July 2026 Chen and Ivo We
 >
 > **How the 209 were counted.** Long-short returns as built in the original papers, equal weight for each pattern, before costs. "Give or take" is 1.96 standard errors from the monthly average of all patterns, because they move together. The best fifth in the original studies went from 1.43% to 0.70% a month, the worst fifth from 0.22% to 0.12%, so a stronger result did mean something. 28 patterns did better after publication than before. Most original studies gave every share the same weight, which leans on tiny companies.
 
-## Five famous factors made ninefold in 43 years, then stood still for twenty
+### Did the famous factors keep paying?
 
 The best known of these patterns became products. Kenneth French publishes their returns free of charge, month by month. Mix five of them in equal parts: small companies, cheap ones, last year's winners, profitable firms and firms that invest little. Each buys the shares with the trait and sells short the shares without it, so the stock market's own rise is not in the figures.
 
@@ -189,11 +321,12 @@ The best known of these patterns became products. Kenneth French publishes their
   "source": "Computed from the Kenneth R. French data library, files to October 2026", "sourceUrl": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/data_library.html" }
 ```
 
-Nobody saw exactly this line in 2006. Two of its five parts, investment and profitability, became famous through papers of 2008 and 2013, and the evidence in those papers includes years on this line. Part of its beauty was therefore selected afterwards. Size, value and momentum were known by then. A mix of those three alone made $1,410 of $100 by the end of 2006, and in October 2026 it stood at $1,318.
-
-The factors have since had good stretches. Value gained 22% in 2021 and 32% in 2022. Yet no single decade since 2000 has proved any of the five except one: from 2000 to 2009, investment earned 6.6 points a year, give or take 5.1.
-
 Ranges matter more here than averages. Momentum earned 7.3 points a year over the century, give or take 3.2, which is hard to call luck. Since 2000 it has earned 2.2, give or take 6.7. That is consistent with a dead factor, and also with one as healthy as ever. **A quarter of a century was not enough to tell.** A trade log of six months should be read with that in mind.
+
+> [!more] Could anyone have seen this in 2006, and what came after
+> Nobody saw exactly this line in 2006. Two of its five parts, investment and profitability, became famous through papers of 2008 and 2013, and the evidence in those papers includes years on this line. Part of its beauty was therefore selected afterwards. Size, value and momentum were known by then. A mix of those three alone made $1,410 of $100 by the end of 2006, and in October 2026 it stood at $1,318.
+>
+> The factors have since had good stretches. Value gained 22% in 2021 and 32% in 2022. Yet no single decade since 2000 has proved any of the five except one: from 2000 to 2009, investment earned 6.6 points a year, give or take 5.1.
 
 > [!evidence] The factors decade by decade, with their ranges
 > Points a year, 12 times the average month, before costs; the range is 1.96 standard errors. "Market" is US shares minus cash. Computed from French's files.
@@ -216,7 +349,7 @@ Ranges matter more here than averages. Momentum earned 7.3 points a year over th
 >
 > **Momentum has the worst accidents.** It lost 34% in April 2009 alone, when the most beaten-down shares jumped and the short side soared. In July 2026 it lost 12.3%, the worst month since January 2023.
 
-## A small edge needs thousands of bets that fail at different times
+### Why do firms want thousands of small bets?
 
 Suppose the edge is real and small: an even bet that wins 51 times in 100. After 100 bets the chance of being ahead is 54%. After 10,000 it is 98%. That arithmetic is the whole business of a quant firm, and the note on [Jim Simons](/research/jim-simons) shows one firm living from it.
 
@@ -240,6 +373,8 @@ It rests on one word. The bets must be independent. If they all need the same th
 ```
 
 With a [correlation](def:correlation) of only 0.2, a hundred bets are worth no more than owning the index. Such a link is easy to miss, because in quiet years it does not show. It shows when somebody has to sell.
+
+### What happened to the quant funds in August 2007?
 
 From Monday to Wednesday, 6 to 8 August 2007, the S&P 500 rose every day. Underneath, hedge funds that held hundreds of shares long and hundreds short began to lose money day after day. Amir Khandani and Andrew Lo [rebuilt the week](https://web.mit.edu/Alo/www/Papers/august07.pdf) with a simple rule of the same family: buy yesterday's losers, sell short yesterday's winners.
 
@@ -278,7 +413,7 @@ Their reading is that one large holder sold in a hurry, probably to raise cash f
 >
 > In most of these the idea was sound on paper. Borrowing set the size of the loss, and the crowd set the date.
 
-## Every order moves the price, so an edge can hold only so much money
+### How much money can an edge hold?
 
 A back-test buys at the price on the screen. A real order pushes that price away, and a larger one pushes further. The push grows roughly with [the square root of the order's share of the day's trading](https://arxiv.org/abs/1105.1694).
 
@@ -338,7 +473,7 @@ The other cost, turnover, spares nobody. Researchers with access to AQR's own tr
 >
 > The largest of these firms, Citadel Securities, has its place in the note on [Ken Griffin](/research/ken-griffin).
 
-## A multi-manager firm spreads its bets and cuts losers by rule
+### How does a multi-manager firm work?
 
 If one hedged team has a small edge and strangers make the best portfolio, the next step is clear: hire two hundred teams, give each a slice, and borrow against the calm of the whole. That is a **multi-manager** firm. Its teams are called pods.
 
@@ -392,7 +527,7 @@ How such a firm looks from the inside, with its worst year included, is in the n
 >
 > These are press reports of figures sent to investors ([2025](https://finance.yahoo.com/news/2025-returns-hedge-funds-rolling-234728986.html); [2026](https://hedgeweek.com/news/point72-millennium-and-citadel-post-gains-amid-november-market-selloff)). The funds aim at steadiness and take little market risk, so trailing the index in a strong year is no failure by their own measure. None is open to the public.
 
-## The average product trailed a plain index fund, and paid off when little else did
+### What did outsiders earn with quant funds?
 
 The famous records belong to a few firms that are closed. What could an outsider buy? AQR, one of the largest quant houses, has offered a trend fund since 2010 and a market-neutral share fund since late 2014. Pick any years.
 
@@ -402,9 +537,10 @@ The famous records belong to a few firms that are closed. What could an outsider
 
 From 2015 to 2025 the index fund made 13.4% a year, the market-neutral fund 7.9% and the trend fund 3.6%. The path of the middle one is the lesson. It lost 37% in three years, and then made 22.7% a year for five. Investors who left at the bottom, after the kind of stretch that makes people leave, paid for the drought and missed the harvest.
 
-The wider averages agree. Over ten years to December 2025 [HFR's index of trend funds](https://www.ubs.com/global/en/assetmanagement/insights/asset-class-perspectives/hedge-funds/articles/uga-hf-bulletin-dec-2025.html) made 2.1% a year, and world shares 12.2%. A study of 5,917 hedge funds of all kinds from 1995 to 2016 found that investors kept [36 cents of each dollar](https://www.nber.org/digest/oct20/bottom-line-hedge-fund-performance-fees) earned above cash.
-
 What these funds do sell is a different calendar. In 2022, when shares and bonds fell together, the trend fund gained 35% and the market-neutral one 27%.
+
+> [!more] Longer averages of trend funds and hedge funds
+> The wider averages agree. Over ten years to December 2025 [HFR's index of trend funds](https://www.ubs.com/global/en/assetmanagement/insights/asset-class-perspectives/hedge-funds/articles/uga-hf-bulletin-dec-2025.html) made 2.1% a year, and world shares 12.2%. A study of 5,917 hedge funds of all kinds from 1995 to 2016 found that investors kept [36 cents of each dollar](https://www.nber.org/digest/oct20/bottom-line-hedge-fund-performance-fees) earned above cash.
 
 > [!evidence] The cheap version: five factor funds since 2013
 > Since July 2013 anyone can buy US shares tilted to one trait, with no short side. Total return a year after fees, 22 July 2013 to 24 December 2026 ([data](https://totalrealreturns.com/n/SPY,MTUM,VLUE,QUAL,USMV,SIZE)):
@@ -420,43 +556,26 @@ What these funds do sell is a different calendar. In 2022, when shares and bonds
 >
 > The gaps are average months times twelve, computed here. None of the five can be told from zero, after thirteen years. All six funds fell between 33% and 39% in early 2020.
 
-## What carries over: audit the good-looking result before trusting it
+### What else can a trade log answer?
 
-Here are the 9,920 breakouts again. The left part of the chart is open for searching and the right part is locked. The middle number shows what luck usually hands to somebody who has tried as often as the reader has.
+The bare breakout has no edge here. Of the 69 filters that looked clearly good in the search years, none was clearly good afterwards. Three more checks fit any log.
 
-```figure
-{ "kind": "custom", "module": "quant-primer-hunt", "title": "Find a filter that survives",
-  "sub": "9,920 real opening range breakouts after costs, 2016 to 24 December 2026. Choose filters, then open the locked years.",
-  "height": 660, "alt": "The reader combines twelve kinds of filter on 9,920 real trades, sees the result from 2016 to 2022, the result that luck alone would hand out after that many tries, and how much of the profit one day supplied. Then the years 2023 to 2026 can be opened. The best combination, Mondays with quiet pre-market volume in the most traded shares, goes from plus 0.73R to minus 0.20R a trade.",
-  "table": { "head": ["Filter", "2016 to 2022", "2023 to 2026"], "rows": [["All trades", "−0.07R (4,905)", "−0.09R (5,015)"], ["Mondays", "+0.08R (906)", "−0.07R (1,049)"], ["Price over $100", "+0.06R (1,090)", "−0.14R (1,737)"], ["Entry after 10:00", "+0.04R (798)", "−0.13R (725)"], ["Mondays, quiet volume, over $1bn a day", "+0.73R (116)", "−0.20R (232)"]] },
-  "data": {},
-  "note": "Rules without a trader: nobody passed on a weak share. The luck figure treats all tries and all trades as independent, which is rough. The first letter of the ticker is there as a joke, and it appears in three of the ten best filters.",
-  "source": "Computed from one-minute prices (Alpaca)" }
-```
-
-Nine questions for any back-test or trade log, the most useful first:
-
-1. **How many versions were tried?** Count the ones judged by eye. Then look up the result in the luck figure above.
-2. **What is left without the best day?** One day, not one trade: trades opened on the same morning win and lose together.
-3. **Do the neighbours work?** If Monday pays and Tuesday loses, or a 20-day high pays and an 18-day high does not, it is probably an accident.
-4. **Was every fact known at that minute?** The day's volume, the close and a later correction of the data were not.
-5. **Are the dead included?** A list of today's shares leaves out those that failed.
-6. **Does it survive double the cost?** If not, the result belongs to the spread.
-7. **Was there a reason before there was a result?** A reason found afterwards always fits.
-8. **Is some of the data still unseen?** Locked years can be opened once. After a second look they are search years.
-9. **What result would end the experiment?** Write the number down before the first live trade.
-
-**Day trading.** The bare breakout has no edge here. Of the 69 filters that looked clearly good in the search years, none was clearly good afterwards. If a trader's own choosing adds something, a log can show it, and the log must also hold the setups passed on.
-
-**Swing trading.** Buying leaders is the momentum factor by hand. It earned well for seventy years and has been uncertain for 25, and its worst months come when many holders leave together.
-
-**Investing.** The index fund already holds hundreds of small bets at almost no cost. A tilt or a trend fund is a purchase of patience: a drought of ten years is normal and says little about whether the idea is dead.
-
-> [!test] Four things to test on a trade log or on price history
-> - **Lock first.** Before the next review of a log, set aside its last third. Pick the best setup on the rest, then open the third. Here the hundred best filters went from +0.38R to −0.13R. The published patterns above kept about half.
-> - **The best day.** For each setup, recompute the average without its best day. The winner here fell from 0.73R to 0.50R, and to 0.23R without its best five days.
-> - **Nonsense as a yardstick.** Sort the same trades by the first letter of the ticker and by odd or even date. If the favourite setup does not beat the best nonsense filter by a wide margin, it has not been shown to work.
+> [!more] Three more checks, and the reasons behind the card
+> - **Lock first.** Before the next review of a log, set aside its last third. Pick the best setup on the rest, then open the third.
+> - **The best day.** For each setup, recompute the average without its best day. The Monday rule fell from 0.73R to 0.50R, and to 0.23R without its best five days.
 > - **Two real edges or one?** Correlate the weekly results of two setups. At 0.2 or more, running both adds far less than it seems.
+>
+> **Was there a reason before there was a result?** A reason found afterwards always fits.
+>
+> **Neighbours.** If Monday pays and Tuesday loses, or a 20-day high pays and an 18-day high does not, it is probably an accident.
+>
+> **Double the cost.** A result that does not survive it belongs to the spread.
+>
+> **Locked years** can be opened once. After a second look they are search years.
+>
+> **Buying leaders** is the momentum factor by hand. It earned well for seventy years and has been uncertain for 25, and its worst months come when many holders leave together.
+>
+> **The index fund** already holds hundreds of small bets at almost no cost. A tilt or a trend fund is a purchase of patience: a drought of ten years is normal and says little about whether the idea is dead.
 
 > [!more] What to read next
 > - Gregory Zuckerman, *The Man Who Solved the Market* (2019): the history of Renaissance.

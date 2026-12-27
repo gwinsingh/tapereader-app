@@ -1,0 +1,5 @@
+const fs=require("fs"),o=fs.readFileSync(__dirname+"/before-reader-first.md","utf8").replace(/\r\n/g,"\n"),P=__dirname+"/../../../posts/2026-11-23-quant-primer.md";
+const figs=o.match(/```figure[\s\S]*?```/g),cal=o.match(/^> \[!(?:more|evidence)\][^\n]*\n(?:>[^\n]*\n?)*/gm).map(x=>x.trimEnd()),par=o.replace(/```figure[\s\S]*?```/g,"").split(/\n\n+/),one=(a,f,k)=>{const r=a.filter(f);if(r.length!==1)throw k+" "+r.length;return r[0]};
+const fm=o.split("\n---\n")[0].split("\n").filter(l=>/^(accent|accentDark|cover|coverAlt|vault):/.test(l)).join("\n");
+const t=fs.readFileSync(__dirname+"/new.tpl.md","utf8").replace("{{FM}}",()=>fm).replace(/\{\{([FCS]):(.*)\}\}/g,(m,k,v)=>k==="F"?one(figs,x=>x.includes('"title": "'+v+'"')||x.includes('"title":"'+v+'"'),v):k==="C"?one(cal,x=>x.split("\n")[0].endsWith("] "+v),v):one(par,x=>x.startsWith(v),v));
+fs.writeFileSync(P,t);

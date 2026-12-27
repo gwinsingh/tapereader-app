@@ -1,0 +1,9 @@
+// Sums, best days and yearly results of the winning filter in R, from the packed data. node win-sum.js
+const s=require("fs").readFileSync(__dirname+"/../../../interactive/quant-primer-hunt.js","utf8"),S=eval(/var S = ("(?:[^"\\]|\\.)*")/.exec(s)[1]),G=eval(/G = (\[\[.*?\]\]\]), WIN/.exec(s)[1]),Y=eval(/YR = (\[\[.*?\]\])/.exec(s)[1]),n=S.length/5;
+const code=i=>{const c=S.charCodeAt(i)-35;return c>56?c-1:c},o={};for(let i=0;i<n;i++){const r=(code(5*i)*90+code(5*i+1))/100-20;let v=(code(5*i+2)*90+code(5*i+3))*90+code(5*i+4)>>1;const a=[];for(let j=11;j>=0;j--){a[j]=v%G[j][1].length;v=Math.floor(v/G[j][1].length)}if(a[0]===0&&a[3]===0&&a[4]===2){const y=Y.filter(q=>q[1]<=i).pop()[0];(o[y]=o[y]||[]).push(r)}}
+let A=0,B=0;for(const y in o){const t=o[y].reduce((p,q)=>p+q,0);if(+y<2023)A+=t;else B+=t;console.log(y,o[y].length,t.toFixed(1),"$"+Math.round(t*500))}console.log("search",A.toFixed(1),A*500,"later",B.toFixed(1),B*500);
+// The stopping number for the winner: promised total minus two typical errors, against what the first new trades brought (order in the data = by date)
+const a=[],b=[];for(const y in o)(+y<2023?a:b).push(...o[y]);const m=a.reduce((p,q)=>p+q,0)/a.length,sd=Math.sqrt(a.reduce((p,q)=>p+(q-m)**2,0)/(a.length-1));console.log("mean",m,"sd",sd);
+for(const k of[20,30,50,100])console.log(k,"promised",(k*m).toFixed(1),"floor 2 s.e.",(k*m-2*sd*Math.sqrt(k)).toFixed(1),"came",b.slice(0,k).reduce((p,q)=>p+q,0).toFixed(1));
+let e=0,p=0,d=0;b.forEach(x=>{e+=x;p=Math.max(p,e);d=Math.max(d,p-e)});console.log("later deepest fall",d.toFixed(1));
+console.log("first 50 later",b.slice(0,50).reduce((p,q)=>p+q,0).toFixed(3),"$ after",(500*b.slice(50).reduce((p,q)=>p+q,0)).toFixed(0),"of the first 50 in 2025",50-o[2023].length-o[2024].length,"dollar floor",500*(50*m-2*sd*Math.sqrt(50)))
