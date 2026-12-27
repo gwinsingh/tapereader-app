@@ -1,0 +1,7 @@
+const fs=require("fs"),d=__dirname,o=fs.readFileSync(d+"/before-reader-first.md","utf8").replace(/\r\n/g,"\n");let t=fs.readFileSync(d+"/rf.tpl.md","utf8").replace(/\r\n/g,"\n");
+const figs=o.match(/```figure[\s\S]*?```/g),folds=o.match(/^> \[!(?:more|evidence)\][^\n]*\n(?:>[^\n]*\n?)*/gm).map(x=>x.trimEnd()),used=new Set();
+const one=(l,k,f)=>{const m=l.filter(x=>f(x).startsWith(k));if(m.length!==1)throw Error(k+" "+m.length);used.add(m[0]);return m[0]};
+t=t.replace(/@@FIG:(.*?)@@/g,(_,k)=>one(figs,k,x=>x.match(/"title"\s*:\s*"([^"]*)/)[1])).replace(/@@FOLD:(.*?)@@/g,(_,k)=>one(folds,k,x=>x.replace(/^> \[!\w+\] /,"")));
+t=t.replace("@@KEEP@@",()=>o.match(/^(accent|accentDark|cover|coverAlt|vault): .*$/gm).join("\n"));
+t=t.replace("the SEC case, described below.","the SEC case, described on this page.");
+fs.writeFileSync(d+"/../../../posts/2026-11-29-karen-bruton.md",t);[...figs,...folds].filter(x=>!used.has(x)).forEach(x=>console.log("UNUSED",x.slice(0,120)));
