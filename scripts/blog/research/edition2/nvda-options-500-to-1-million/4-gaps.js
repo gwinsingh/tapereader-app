@@ -1,0 +1,15 @@
+// Did the chart of the day before point to the gap? Nights of 7% and more in the 300 most traded shares, 2016 to 2026, and in NVDA alone.
+const fs=require("fs"),L=require("./lib"),D=process.argv[2],A=L.load(D);
+const {R}=JSON.parse(fs.readFileSync(D+"/bets.json")),b=fs.readFileSync(D+"/bets.bin"),h=new Uint16Array(b.buffer.slice(b.byteOffset,b.byteOffset+R*4));
+const by={};for(let r=0;r<R;r++)(by[h[r*2]]=by[h[r*2]]||[]).push(h[r*2+1]);
+const T={};const add=(g,k,hit)=>{const t=T[g]=T[g]||{};const x=t[k]=t[k]||[0,0];x[1]++;if(hit)x[0]++};let nights=0;const nv=[],days={};let maxrun={};
+for(const k in by){const q=A.get(+k),pos=new Map();for(let i=0;i<q.N;i++)pos.set(q.d[i],i);
+ for(const d of by[k]){const i=pos.get(d);if(i+1>=q.N||q.d[i+1]!==d+1||L.action(q.s,A.days[d+1]))continue;nights++;const x=(j,f)=>q.x[j*5+f],c=x(i,3),g=x(i+1,0)/c-1,ch=c/x(i-1,3)-1,can=c/x(i,0)-1,loc=(c-x(i,2))/(x(i,1)-x(i,2)||1),c5=c/x(i-5,3)-1;
+  for(const lim of [.03,.07])if(Math.abs(g)>=lim){const G="gap>="+lim*100+"%";add(G,"day change",g*ch>0);add(G,"candle",g*can>0);if(loc<.2||loc>.8)add(G,"close in outer fifth",(loc>.8)===(g>0));if(Math.abs(ch)>=.05)add(G,"day of 5% or more",g*ch>0);add(G,"five days",g*c5>0);add(G,"up",g>0);if(lim===.07){(days[d]=days[d]||0);days[d]++;if(q.s==="NVDA")nv.push([A.days[d+1],(100*g).toFixed(1)])}}}}
+console.log("nights",nights);for(const g in T)for(const k in T[g]){const [a,n]=T[g][k];console.log(g,k,a,"of",n,(100*a/n).toFixed(1)+"%")}
+const top=Object.entries(days).sort((a,b)=>b[1]-a[1]);console.log("dates with a gap",top.length,"ten busiest",top.slice(0,10).map(x=>A.days[x[0]]+" "+x[1]).join(", "));
+console.log("NVDA nights of 7%+:",nv.length,nv.map(x=>x.join(" ")).join("; "));
+// without the 20 busiest dates (market-wide)
+const busy=new Set(top.slice(0,20).map(x=>+x[0]));let a=0,n=0;for(const k in by){const q=A.get(+k),pos=new Map();for(let i=0;i<q.N;i++)pos.set(q.d[i],i);for(const d of by[k]){if(busy.has(d))continue;const i=pos.get(d);if(i+1>=q.N||q.d[i+1]!==d+1||L.action(q.s,A.days[d+1]))continue;const c=q.x[i*5+3],g=q.x[i*5+5]/c-1,ch=c/q.x[i*5-2]-1;if(Math.abs(g)>=.07){n++;if(g*ch>0)a++}}}console.log("without the 20 busiest dates: same way as the day",a,"of",n,(100*a/n).toFixed(1)+"%");
+// NVDA: how the growth splits into nights and sessions
+{const q=A.get(A.I.findIndex(e=>e[0]==="NVDA"));let on=1,id=1,n=0;for(let i=1;i<q.N;i++){if(A.days[q.d[i]]<"2016-01-01")continue;on*=q.x[i*5]/q.x[(i-1)*5+3];id*=q.x[i*5+3]/q.x[i*5];n++}console.log("NVDA since 2016: nights x",on.toFixed(1),"sessions x",id.toFixed(1),"days",n);for(const d of ["2026-11-11","2026-11-20","2026-11-23","2026-11-24"]){const i=[...q.d].findIndex(z=>A.days[z]===d);console.log(d,"change",(100*(q.x[i*5+3]/q.x[i*5-2]-1)).toFixed(1),"candle",(100*(q.x[i*5+3]/q.x[i*5]-1)).toFixed(1),"loc",((q.x[i*5+3]-q.x[i*5+2])/(q.x[i*5+1]-q.x[i*5+2])).toFixed(2),"next gap",(100*(q.x[i*5+5]/q.x[i*5+3]-1)).toFixed(1),"o",q.x[i*5].toFixed(2),"c",q.x[i*5+3].toFixed(2),"next o",q.x[i*5+5].toFixed(2))}}
