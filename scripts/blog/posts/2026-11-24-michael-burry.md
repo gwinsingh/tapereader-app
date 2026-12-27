@@ -1,14 +1,16 @@
 ---
-title: "Michael Burry: right about the loans, two years before anyone paid"
+title: "Michael Burry: right, early, and able to wait"
 date: 2026-11-24
-updated: 2026-12-26
+updated: 2026-12-27
 edition: 2
 short: Michael Burry
 order: 13
 tags: [research, profile, investor-styles, short-selling]
 series: investor-styles
-summary: Michael Burry's bet against American mortgages in 2005 is remembered as a forecast. It was mostly a design, a bet whose loss was small and known and whose wait was cheap. This note follows the wait month by month, counts 19 public warnings about the stock market since 2019, and asks what a trader who is often early can use.
-hook: His most famous bet cost about 2% a year and could pay 100%. The people whose money it was could hardly wait two years.
+summary: He bet against American mortgages at a small, known cost, then waited two years while clients rebelled. How to price the wait before a trade against the crowd.
+hook: The loans he had bet against were failing, and his fund was down 18.16% for the year. The question was who could make him stop.
+fit: Shares, credit, options · months to years · contrarian, often early · traders against the crowd, managers with clients
+proof: Fund results for 2000 to 2008 come from the firm's own letters, not audited. No return has been published since.
 accent: "#5b5a14"
 accentDark: "#cfc76a"
 cover: michael-burry-cover
@@ -17,37 +19,20 @@ vault: Studies/30 Investor Styles/20 Profiles/Michael Burry
 ---
 
 > [!short]
-> - From May 2005 Michael Burry bought insurance against bonds made of weak American home loans. On the riskiest slices it cost about **2% a year** of the amount insured, and could pay 100%.
-> - The loans began to fail on his timetable. The fund still lost **18.16% in 2006**, a year in which the index gained 15.79%, and investors asked for their money. In 2007 it made **138.27%**.
-> - By September 2006 the list of US shares his fund reported had shrunk from **$295m to one company worth $747,000**.
-> - Since 2019 he has warned in public of a falling stock market **19 times**, by the count in this note. A year later the index was lower in 4 of the 14 cases that can be judged. The difference from ordinary days is within chance. This scores his words. The results of his own trades are not public.
-> - The billion-dollar bets in the headlines are the value of the shares an option covers. The $912m bet against Palantir in 2025 cost **$9.2m**, by his own account.
-> - What carries over is one question to answer before any trade against the crowd: **what does each month of being early cost, and who can make me stop?**
+> - He looks for things others avoid or trust too much. For his largest bets he prefers a contract that can lose only what it costs.
+> - His insurance against risky American home loans cost about **2% a year** and could pay 100%. The fund lost 18.16% in the worst year of the wait and made **138.27%** in the next.
+> - Worth copying: before a trade against the crowd, write down what a month of waiting costs, whether the loss can grow, and who can end it.
+> - With care: his public warnings. A year after 14 of them the index was lower four times, no clear difference from ordinary days. His results since 2008 are not public.
 
-## In September 2006 his list of US shares had one name left
+## He was being proved right, and his clients wanted to leave
 
-On 14 November 2006 the hedge fund Scion Capital sent the regulator its quarterly list of US-listed shares. There was one: 93,911 shares of Quipp, a small machinery company, worth $747,000. The only other line was an option on eBay ([SEC filing](https://www.sec.gov/Archives/edgar/data/1182422/0001085146-06-000729.txt)).
+In December 2006 Michael Burry thought about closing his hedge fund. A former doctor who had made his name picking unloved shares, he had spent a year and a half on something else: insurance on bonds built from risky American home loans. The book and film *The Big Short* made the bet famous.
 
-Nine months earlier the same list had held nine companies and $295m. The manager, Michael Burry, was a former doctor who had made his name choosing unloved shares. He now owned almost none that he had to report. The filings do not say why, and neither does any other source found for this note.
+It was coming true. More than one in ten of the risky adjustable-rate loans was now three months late or in foreclosure, up from 7% a year before. Yet his fund, Scion Capital, ended the year down 18.16%, while the S&P 500 gained 15.79%. An angry crowd of investors was asking for its money, he said later ([talk at Vanderbilt, 2011](https://news.vanderbilt.edu/2011/04/13/michael-burry-transcript)).
 
-```figure
-{
- "kind": "bar",
- "title": "The stock picker's list of shares, quarter by quarter",
- "sub": "US-listed shares reported by Scion Capital at each quarter end, millions of dollars, options left out",
- "unit": "$m",
- "x": ["1Q05", "2Q05", "3Q05", "4Q05", "1Q06", "2Q06", "3Q06", "4Q06", "1Q07", "2Q07", "3Q07", "4Q07", "1Q08", "2Q08"],
- "xName": "Quarter",
- "series": [{"name": "Shares", "values": [149.2, 106.8, 244.7, 295.0, 213.5, 73.4, 0.7, 24.3, 87.2, 146.3, 212.7, 108.4, 222.1, 319.1]}],
- "note": "The form leaves out shares listed abroad, short sales, bonds, cash and swaps, and says nothing about money clients took out. It shows one part of the fund. At 30 September 2008 the list was empty.",
- "source": "Computed from 14 Form 13F filings of Scion Capital, 2005 to 2008",
- "sourceUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001182422&type=13F"
-}
-```
+He cut pay, closed an office and sold other bets for almost nothing. He kept this one. Six months later the banks at last began to price it fairly.
 
-His largest bet was not on the list, because the form does not ask for it. Since May 2005 he had been buying insurance against bonds built from American home loans. He expected the loans to fail in 2007, when their low opening interest rates ran out. He told his investors to be patient. Many of them asked for their money.
-
-Here is the wait, stop by stop, with one or two facts that came out only later. Stay, or ask for the money back.
+Here is that wait as a client lived it.
 
 ```figure
 {
@@ -80,20 +65,145 @@ Here is the wait, stop by stop, with one or two facts that came out only later. 
 }
 ```
 
-The cruel stop is the sixth. At the end of 2006 more of the loans were failing every month, the thesis was visibly coming true, and the account showed the worst year in the fund's life. Being right and being paid were still six months apart.
+Someone with $100,000 in the fund at the end of 2004 who stayed had $208,000 three years later. Someone who left at the end of 2006 and bought the index had $92,000 by the same sum. In fact part of that money was locked in, and did better.
 
-> [!more] How a hospital doctor came to manage $600m
-> He studied economics alongside the courses for medical school at UCLA, trained at Vanderbilt, and by 1996 owned more investment books than medical ones ([his MSN page, archived](https://web.archive.org/web/20020526064815/http://moneycentral.msn.com/articles/invest/stratlab/bio2.asp?Strategy=2)). As a resident in neurology at Stanford he wrote about shares between midnight and three in the morning, around 16-hour shifts. He has said in public that he lost an eye to cancer at the age of two and that he has Asperger's syndrome ([Vanderbilt, 2011](https://news.vanderbilt.edu/2011/04/13/michael-burry-transcript)).
+## He wants a bet that can lose only its price
+
+Burry looks where others would rather not. As a stock picker he liked companies that disgusted people at first sight. In 2005 he looked behind the mortgage bonds. Their price followed their credit rating. The loans inside carried a low rate for two years, and he expected trouble in 2007, when it ran out. So he had a reason, and a date.
+
+The banks sold him a [credit default swap](def:cds), an insurance contract on a bond. It cost a fixed premium each year. If the bond failed, it paid the amount insured. If he was wrong, only the premiums were gone.
+
+He refused things too. In 2001 he would not keep a share that broke to a new low, with rare exceptions.
+
+> [!card] How he bets against a crowd
+> | Moment | What he does |
+> |---|---|
+> | A new idea | Reads the documents himself, in places other people avoid |
+> | Choosing the bet | Prefers a contract whose largest loss is known on the first day |
+> | How much | Large in what it covers, small in what it costs: in 2025, puts on $912m of Palantir shares for $9.2m |
+> | The date | Says what should happen and by when. The nearer he thinks it is, the more he pays |
+> | The price goes against him | Sold a share at a new low. Keeps a contract that is paid for, and has added to one |
+> | It begins to pay | Sells in pieces while others are frightened |
+> | Who can force him out | In 2006 clients and banks could. Now he trades his own money |
 >
-> He left medicine on 30 June 2000 with $40,000 of assets and $145,000 of student loans. Two readers of his website changed the scale. Joel Greenblatt's Gotham Capital paid $1m, after tax, for about a quarter of the new firm. The insurer White Mountains paid $600,000 for a smaller part ([Vanity Fair](https://www.vanityfair.com/news/2010/04/wall-street-excerpt-201004)).
->
-> Scion Capital opened on 1 November 2000. It charged its actual costs and a share of any profit above 6%, at a time when most hedge funds took 2% of the money every year whatever the result.
+> From his [strategy page of 2001](https://web.archive.org/web/20010614173649/http://moneycentral.msn.com/articles/invest/stratlab/strat2.asp?Strategy=2), his talk of 2011 and his posts of 2025 and 2026. The order is ours.
 
-## The bet was cheap to hold. Its owners could hardly wait
+## Three questions on a $50,000 account
 
-A [credit default swap](def:cds) is an insurance contract on a bond. One side pays a premium every year. The other side pays out if the bond fails. Nobody had to own the bond. That mattered, because these bonds could hardly be borrowed, so they could not be sold short.
+What does a month cost? Can the loss grow? Who can end it? At full size his fund paid about $3m a month, or $5,000 for each $1m a client had invested.
 
-The bonds were cut into slices. The bottom ones took the first losses. A slice rated BBB would be worth nothing once about 7% of the money lent was lost, and insuring it cost about 2% a year. The price followed the rating. The banks did not ask why he wanted these bonds and no others ([Vanity Fair](https://www.vanityfair.com/news/2010/04/wall-street-excerpt-201004)).
+On 10 April 2026 the chip maker Nvidia closed at $188.63, and Burry reported buying puts, the right to sell at $115 until January 2027, for $3.30 a share. As an example, not his own position, take one such contract, or 100 shares sold short.
+
+| | 100 shares sold short | One put |
+|---|---|---|
+| A month of waiting | a borrowing fee, often small | $36, if spread evenly |
+| Can the loss grow? | yes, without limit | no, $330 is all of it |
+| Who can end it? | the broker, or the trader's own limit | the calendar |
+| At the record close of 6 October | $5,061 lost | at most $330 lost |
+| At the low close of 15 December | $6,941 gained, if still there | $115 not reached, a month left; its price that day was not checked |
+
+Fees and dividends are left out. A short seller who had capped the loss at $5,000, a tenth of the account, was out on 5 October. The record close came the next day. Ten weeks later the share had lost half its value.
+
+The put risked less than 1% of the account and could be kept. But it asked for more: a fall of 39% by its last day, or a buyer who feared one before then. What Burry made on his is not published.
+
+```figure
+{
+ "kind": "replay",
+ "title": "Early again: Nvidia, September 2025 to December 2026",
+ "sub": "Weekly bars. The rings and the prices in the text are closes of the day named. His moves as he reported them; his results are not published.",
+ "symbol": "NVDA", "name": "Nvidia", "from": "2025-05-05", "to": "2026-12-24", "interval": "1wk", "start": "2025-09-29",
+ "ma": ["sma10", "sma40"], "volume": false,
+ "steps": [
+  {"at":"2025-09-29","act":"note","ring":186.58,"say":"30 September 2025, the last list of his firm: puts on a million Nvidia shares, which close at **$186.58**. He says later that the position cost about $10m."},
+  {"at":"2026-04-06","act":"note","ring":188.63,"say":"10 April 2026, $188.63. He holds puts with a strike of $100 and buys more with a strike of $115, for $3.30 a share. They run to January 2027.","ask":{"q":"The share would have to fall 39% to reach the strike, and the older puts are losing. What would you do?","options":["Add, as he did","Hold what I have","Sell and wait for a sign"],"best":null,"after":"The share rose. Five months later it closed at $223.67, and the puts that ended in December had little time left."}},
+  {"at":"2026-09-08","act":"note","ring":223.67,"say":"9 September, $223.67. He sells the puts that expire in December, so as not to hold them while time runs out."},
+  {"at":"2026-09-28","act":"note","ring":228.86,"say":"28 September, $228.86. He says the fall may come sooner than he thought, and swaps his short sales for new puts. A nearer date, he argues, makes leverage easier to bear."},
+  {"at":"2026-10-05","act":"note","ring":239.24,"say":"6 October: a record close, **$239.24**. Since the first list the share has gained 28%."},
+  {"at":"2026-11-16","act":"note","ring":125.53,"say":"Friday, 20 November: down 14% in one day, to **$125.53**, on news of an SEC investigation. He sells half of his puts."},
+  {"at":"2026-11-23","act":"note","ring":165.05,"say":"Monday, 23 November: up 31.5%, to $165.05. The board has brought back the chief executive who resigned 11 days before. He reports having sold another quarter."},
+  {"at":"2026-12-14","act":"note","ring":119.22,"say":"15 December: **$119.22**, the lowest close since May 2025. He closes the last quarter. From the record the share has lost half in ten weeks."}
+ ],
+ "note": "The blue line is the average of 10 weeks, the grey one of 40.",
+ "source": "Yahoo Finance; his posts as reported by TheStreet, IBTimes UK, CNBC and AIStockWire",
+ "sourceUrl": "https://aistockwire.com/blog/michael-burry-closes-nvidia-nvda-puts-owns-calls-december-2026"
+}
+```
+
+## The bet was his. The money was not
+
+Clients who had hired a stock picker now owned insurance on $1.8bn of mortgage bonds, three times the size of the fund. The banks that had sold it decided each month what it was worth.
+
+If too many clients left, the bet would have to go too. He moved it into a [side pocket](/research/hedge-fund-equity-primer), a separate account that nobody can leave until the position is sold. He was forced to, he said in 2011, in the middle of a quarrel with the banks over their marks. Some clients threatened to sue.
+
+It ended well because he was right. A manager who may need such a lock should explain it before the first client signs.
+
+## One astonishing year in a good record
+
+From November 2000 to June 2008 his clients made 489.34% after fees. The index returned little more than 2%. The figures come from the firm's letters and are not audited.
+
+```figure
+{
+ "kind": "bar",
+ "title": "Three good years, three years of waiting, one year that paid",
+ "sub": "Return after fees and return of the S&P 500 with dividends, percent. 2000 is two months, 1Q08 is three.",
+ "unit": "%",
+ "x": ["2000", "2001", "2002", "2003", "2004", "2005", "2006", "2007", "1Q08"],
+ "xName": "Year",
+ "series": [
+  {"name": "Scion Capital", "values": [6.61, 44.67, 13.10, 40.81, 8.86, 6.49, -18.16, 138.27, 3.09]},
+  {"name": "S&P 500", "values": [-7.45, -11.88, -22.10, 28.69, 10.88, 4.91, 15.79, 5.49, -9.45]}
+ ],
+ "source": "Table attributed to Scion Capital's letters, via hedgefundalpha.com; not audited",
+ "sourceUrl": "https://hedgefundalpha.com/michael-burry-bio"
+}
+```
+
+Without 2007 he still made 14.6% a year, mostly by picking shares in the first years. The wait stands in the middle: from 2004 to 2006 clients lost 5% in all, while the index gained 35%.
+
+His second firm ran from 2013 to 2025 and never published a return.
+
+## What he told his clients, and what he kept from them
+
+In August 2005 he offered clients a separate fund for the mortgage bet. They declined. In October his letter told them that the main fund held at least $1bn of it ([Vanity Fair, 2010](https://www.vanityfair.com/news/2010/04/wall-street-excerpt-201004)).
+
+"I never gave my investors much transparency," he said in 2011, because he suspected that it would frighten them unnecessarily. A manager can say before the trade what a bad year in it would look like.
+
+He also disliked discussing ideas with investors. It made him the idea's defender, he told the writer Michael Lewis, and changing his mind got harder.
+
+By late 2005 he was "still alone" in this bet and wanted, he told Lewis, to sleep until 2007.
+
+In October 2025 he gave up outside money once more. His view of value, he wrote, had for some time not been "in sync with the markets" ([Irish Times](https://www.irishtimes.com/business/2025/11/14/big-short-investor-michael-burry-to-close-hedge-fund-as-he-warns-on-valuations)). He told Lewis that he expected a long fall in shares and did not want to go through one again with clients ([Motley Fool](https://www.fool.com/investing/2025/12/11/big-short-michael-burry-warn-wall-street-warn/)).
+
+He admits errors in public. In December 2026, after the toy retailer Build-A-Bear, which he owned, fell 33% in a day: "Early is wrong sometimes, and this is one of those times" ([Business Insider](https://www.aol.com/articles/why-big-short-investor-michael-101936275.html)). He bought more of it.
+
+## Three habits to borrow
+
+**Choose the instrument by its worst case.** A share at a new low can keep falling. A contract that is paid for cannot cost more, so he could keep it. A capped loss is still a loss: at full size the mortgage premiums cost 6% of the fund a year.
+
+**Give the idea a date, and hold the reason loosely.** His date was right. His reason was half right: falling house prices did more damage than the jump in the loan rate. The date still told him how long he might have to pay. [What broke the loans](#did-the-loans-fail-for-the-reason-he-gave)
+
+**Sell in pieces when it finally moves.** On 20 November 2026 Nvidia fell 14% in a day, and he sold half his puts. The next trading day it jumped 31.5%, and he reported having sold another quarter. The last went on 15 December, the day of the lowest close. **Not tested here.** A trade log can show whether it beats one exit.
+
+## Handle with care: his warnings about the market
+
+Since 2019 he has warned of a falling US stock market 19 times, by our count. A year after the warning of November 2021 the index was 14% lower. A year after "Sell." in January 2023, which he took back within two months, it was 19% higher.
+
+**No clear difference.** A year after 14 warnings the S&P 500 was lower four times; 14 ordinary days would give about two. The gap can be luck: the same pattern of dates, moved along the calendar, did as well three times in ten. [The count](#did-the-market-fall-after-his-warnings)
+
+This scores his sentences, not his trades. A warning can still be a reason to check what a portfolio would lose in a fall. Acting on it costs money: three-month index puts bought after each warning would have returned about 37 cents on the dollar, by a standard formula.
+
+> [!test] Try this on the next ten trades against the crowd
+> Before each entry write four things: the cost of one month in dollars, the most the trade can lose, who could end it, and the date by which something should have happened. After ten, compare those that had a real date with those that had none.
+
+**Read next.** [Mark Spitznagel](/research/mark-spitznagel) pays for crash insurance every year, without timing it. [David Tepper](/research/david-tepper) bought what others were fleeing, with a government plan as his reason. [Bill Ackman](/research/bill-ackman) argues his cases in public.
+
+## Under the hood
+
+Checked here: the Federal Reserve's figures on the loans, 32 of his quarterly filings, and 19 public warnings against the S&P 500. Not tested: his judgement and his own trades, whose results since 2008 he has not published.
+
+### How did the insurance on the loans work?
+
+The bonds were cut into slices, and the bottom ones took the first losses. A slice rated BBB would be worth nothing once about 7% of the money lent was lost. Insuring it cost about 2% a year, because the price followed the rating. Nobody had to own the bond, which mattered: these bonds could hardly be borrowed, so they could not be sold short ([Vanity Fair](https://www.vanityfair.com/news/2010/04/wall-street-excerpt-201004)).
 
 ```figure
 {
@@ -128,22 +238,9 @@ The bonds were cut into slices. The bottom ones took the first losses. A slice r
 }
 ```
 
-Set the premium against the prize. An index of such BBB slices fell from almost 100 at the start of 2007 to about 5 by mid-2008 ([Federal Reserve, 2008](https://www.federalreserve.gov/monetarypolicy/mpr_20080715_part2_accessible.htm)). At 2% a year it would take more than 40 years of premiums to use up a payout of 95. No such contract lasts that long: it shrinks as the loans are repaid and ends with the bond. But over the few years it did last, the premium was small against the prize.
+An index of such slices fell from almost 100 at the start of 2007 to about 5 by mid-2008 ([Federal Reserve](https://www.federalreserve.gov/monetarypolicy/mpr_20080715_part2_accessible.htm)). A payout of 95 equals more than 40 years of premiums at 2%. No contract lasts that long: it shrinks as loans are repaid and ends with the bond.
 
-For the fund it was not small. He had insured about $1.8bn of mortgage bonds, three times the money he managed ([Vanderbilt, 2011](https://news.vanderbilt.edu/2011/04/13/michael-burry-transcript)). Two per cent of that is $36m, or 6% of a $600m fund, every year. On top came the monthly value set by the banks. It decided the result that clients saw, and how much cash had to be pledged.
-
-So he paid for time with everything else he had. He cut pay, closed the Hong Kong office and laid off staff. He had also insured about $6.6bn of company debt, of names such as AIG and Countrywide. He sold billions of those contracts in a hurry. For many of them, he said later, the fund received less than a tenth of a penny on the dollar. Some of these companies failed or were rescued within two years.
-
-Last, he locked the door. The mortgage swaps went into a side pocket, a separate account that investors must stay in until it is sold. They had hired a stock picker, and some threatened to sue. The famous trade was carried by people who no longer wanted to be in it, and it ended well for them because he was right.
-
-> [!evidence] The squeeze of May 2007, a month before it paid
-> A Senate inquiry published Goldman Sachs emails from that month. The head of one trading desk wrote on 25 May 2007 about offering protection on such bonds cheaply "to cause maximum pain". A trader's own review described encouraging a squeeze, so that holders of these bets would give up and sell.
->
-> The report concluded that there was a plan and an attempt, that it did not succeed, and that it was dropped in June. Both men denied to the inquiry that a squeeze was intended. The report said it knew of no enforcement case applying the rules on manipulation to this market ([Senate Permanent Subcommittee on Investigations, 2011, pages 425 to 430](https://www.hsgac.senate.gov/wp-content/uploads/imo/media/doc/PSI%20REPORT%20-%20Wall%20Street%20&%20the%20Financial%20Crisis-Anatomy%20of%20a%20Financial%20Collapse%20(FINAL%205-10-11).pdf)).
->
-> Burry has said that his fund's largest positions were with Goldman and that all nine of his banks marked the contracts against him. Anyone who gave up in May sold four weeks early.
->
-> One line for the collector of ironies: on 30 June 2008 the fund's list of shares held 250,000 shares of Goldman Sachs, worth $43.7m ([SEC filing](https://www.sec.gov/Archives/edgar/data/1182422/0001085146-08-001016.txt)).
+For the fund the premium was heavy. Two per cent of $1.8bn is $36m, or 6% of $600m, every year. He had also insured about $6.6bn of company debt, of names such as AIG and Countrywide, and sold billions of it in a hurry in late 2006. For many contracts the fund received less than a tenth of a penny on the dollar. Some of these companies failed or were rescued within two years.
 
 > [!evidence] The position in dates, sizes and prices
 > | Date | What happened |
@@ -165,11 +262,18 @@ Last, he locked the door. The mortgage swaps went into a side pocket, a separate
 >
 > **The result.** $725m for investors and $100m for Burry, by Lewis's account.
 
-## The date was right, and the reason was only half right
+> [!evidence] The squeeze of May 2007, a month before it paid
+> A Senate inquiry published Goldman Sachs emails from that month. The head of one trading desk wrote on 25 May 2007 about offering protection on such bonds cheaply "to cause maximum pain". A trader's own review described encouraging a squeeze, so that holders of these bets would give up and sell.
+>
+> The report concluded that there was a plan and an attempt, that it did not succeed, and that it was dropped in June. Both men denied to the inquiry that a squeeze was intended. The report said it knew of no enforcement case applying the rules on manipulation to this market ([Senate Permanent Subcommittee on Investigations, 2011, pages 425 to 430](https://www.hsgac.senate.gov/wp-content/uploads/imo/media/doc/PSI%20REPORT%20-%20Wall%20Street%20&%20the%20Financial%20Crisis-Anatomy%20of%20a%20Financial%20Collapse%20(FINAL%205-10-11).pdf)).
+>
+> Burry has said that his fund's largest positions were with Goldman and that all nine of his banks marked the contracts against him. Anyone who gave up in May sold four weeks early.
+>
+> One line for the collector of ironies: on 30 June 2008 the fund's list of shares held 250,000 shares of Goldman Sachs, worth $43.7m ([SEC filing](https://www.sec.gov/Archives/edgar/data/1182422/0001085146-08-001016.txt)).
 
-His case had a clock in it. A loan made in 2005 carried a low rate for two years. When it jumped, for example from 6% to 11%, weak borrowers would stop paying.
+### Did the loans fail for the reason he gave?
 
-The Federal Reserve later published how the loans of each year aged. If the jump in the rate had been the main cause, the lines would lie together until month 24 and then turn up.
+Only in part. If the jump in the rate had been the main cause, the lines below would lie together until month 24 and then turn up.
 
 ```figure
 {
@@ -191,9 +295,30 @@ The Federal Reserve later published how the loans of each year aged. If the jump
 }
 ```
 
-The loans of 2005 do bend at month 24, a little. The loans of 2006 never got that far. One in ten had failed within a year, at the low rate. Three economists, two of them at the Fed, concluded that falling house prices and careless lending were the main causes and that low opening rates were not a significant one up to the middle of 2008 ([Mayer, Pence and Sherlund, 2008](https://www.federalreserve.gov/pubs/feds/2008/200859/200859abs.html)).
+The loans of 2005 bend a little at month 24. Of the loans of 2006, one in ten had failed within a year, at the low rate. Three economists, two of them at the Fed, named falling house prices and careless lending as the main causes up to mid-2008 ([Mayer, Pence and Sherlund](https://www.federalreserve.gov/pubs/feds/2008/200859/200859abs.html)). In fairness, he had expected house prices to fall once easy loans dried up.
 
-In fairness, he had named the other cause too. He expected house prices to fall once easy loans dried up. The point for a trader is different. A dated reason told him when to look and how long to pay. It did not have to be the reason that finally moved the price.
+### What happened to his list of shares in 2006?
+
+It almost vanished. At the end of 2005 the fund reported nine companies worth $295m. On 30 September 2006 it reported one, Quipp, a small machinery company, worth $747,000, and an option on eBay ([SEC filing](https://www.sec.gov/Archives/edgar/data/1182422/0001085146-06-000729.txt)). The filings do not say why, and no other source found does.
+
+```figure
+{
+ "kind": "bar",
+ "title": "The stock picker's list of shares, quarter by quarter",
+ "sub": "US-listed shares reported by Scion Capital at each quarter end, millions of dollars, options left out",
+ "unit": "$m",
+ "x": ["1Q05", "2Q05", "3Q05", "4Q05", "1Q06", "2Q06", "3Q06", "4Q06", "1Q07", "2Q07", "3Q07", "4Q07", "1Q08", "2Q08"],
+ "xName": "Quarter",
+ "series": [{"name": "Shares", "values": [149.2, 106.8, 244.7, 295.0, 213.5, 73.4, 0.7, 24.3, 87.2, 146.3, 212.7, 108.4, 222.1, 319.1]}],
+ "note": "The form leaves out shares listed abroad, short sales, bonds, cash and swaps, and says nothing about money clients took out. It shows one part of the fund. At 30 September 2008 the list was empty.",
+ "source": "Computed from 14 Form 13F filings of Scion Capital, 2005 to 2008",
+ "sourceUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001182422&type=13F"
+}
+```
+
+### How did he pick shares before the famous trade?
+
+He screened industries that others avoided for companies that were cheap with their debts included, read everything, and held 12 to 18 of them.
 
 > [!more] The method before the famous trade
 > In 2000 and 2001 he ran a public model portfolio on MSN and explained every trade ([archived copies](https://gist.github.com/vr2004/6bd61629f8541b1aa94911c8afd84b8c)). The rules, from his [strategy page](https://web.archive.org/web/20010614173649/http://moneycentral.msn.com/articles/invest/stratlab/strat2.asp?Strategy=2):
@@ -210,30 +335,14 @@ In fairness, he had named the other cause too. He expected house prices to fall 
 >
 > **What changed.** With shares he cut at a new low. With swaps he held, and with Nvidia puts in 2026 he added while they were losing. The instrument explains the difference: a share at a new low can keep falling, while a contract that is paid for cannot cost more.
 
-## The record has one astonishing year, and it was good without it
+> [!more] How a hospital doctor came to manage $600m
+> He studied economics alongside the courses for medical school at UCLA, trained at Vanderbilt, and by 1996 owned more investment books than medical ones ([his MSN page, archived](https://web.archive.org/web/20020526064815/http://moneycentral.msn.com/articles/invest/stratlab/bio2.asp?Strategy=2)). As a resident in neurology at Stanford he wrote about shares between midnight and three in the morning, around 16-hour shifts. He has said in public that he lost an eye to cancer at the age of two and that he has Asperger's syndrome ([Vanderbilt, 2011](https://news.vanderbilt.edu/2011/04/13/michael-burry-transcript)).
+>
+> He left medicine on 30 June 2000 with $40,000 of assets and $145,000 of student loans. Two readers of his website changed the scale. Joel Greenblatt's Gotham Capital paid $1m, after tax, for about a quarter of the new firm. The insurer White Mountains paid $600,000 for a smaller part ([Vanity Fair](https://www.vanityfair.com/news/2010/04/wall-street-excerpt-201004)).
+>
+> Scion Capital opened on 1 November 2000. It charged its actual costs and a share of any profit above 6%, at a time when most hedge funds took 2% of the money every year whatever the result.
 
-From November 2000 to June 2008 investors in the first fund made 489.34% after fees, about 26% a year. The S&P 500 returned a little over 2% in all ([Vanity Fair](https://www.vanityfair.com/news/2010/04/wall-street-excerpt-201004)). The figures come from the firm's letters. No audited version is public.
-
-```figure
-{
- "kind": "bar",
- "title": "Three good years, three years of waiting, one year that paid",
- "sub": "Return after fees and return of the S&P 500 with dividends, percent. 2000 is two months, 1Q08 is three.",
- "unit": "%",
- "x": ["2000", "2001", "2002", "2003", "2004", "2005", "2006", "2007", "1Q08"],
- "xName": "Year",
- "series": [
-  {"name": "Scion Capital", "values": [6.61, 44.67, 13.10, 40.81, 8.86, 6.49, -18.16, 138.27, 3.09]},
-  {"name": "S&P 500", "values": [-7.45, -11.88, -22.10, 28.69, 10.88, 4.91, 15.79, 5.49, -9.45]}
- ],
- "source": "Table attributed to Scion Capital's letters, via hedgefundalpha.com; not audited",
- "sourceUrl": "https://hedgefundalpha.com/michael-burry-bio"
-}
-```
-
-Remove 2007 from the table and he still made 14.6% a year, while the index made nothing. That is the stock picking of the first years, in a market where cheap small companies did well as the technology bubble burst. From 2004 to 2006 the same investor lost 5% in all, and the index gained 35%.
-
-After 2008 the record stops. His second firm, Scion Asset Management, ran from 2013 to 2025 and never published a return. Whether he was a good investor in those years cannot be known from outside.
+### How much can the numbers carry?
 
 > [!warn] How much the numbers can carry
 > - **2000 to mid-2008:** consistent across several good sources, all of which go back to one, the firm.
@@ -247,11 +356,17 @@ After 2008 the record stops. His second firm, Scion Asset Management, ran from 2
 >
 > A profit of about $100m is often quoted. The filings do not support it. If every sale is put at the lowest and then at the highest close of its quarter, the gain was between about $8m and $43m (computed). He said in September 2021 that the regulator had sent him a subpoena in its GameStop inquiry ([CNBC](https://www.cnbc.com/2021/09/27/michael-burry-says-he-was-subpoenaed-by-the-sec-as-gamestop-saga-drags-on.html)). No action against him was found, and the [adviser record](https://adviserinfo.sec.gov/firm/summary/167772) shows none.
 
-## His 19 warnings did no better than chance can explain
+> [!more] Six things usually said of him, against the sources
+> - **"He predicted the crash of 2008."** He predicted that loans made in 2005 and 2006 would fail from 2007, and bet on named bonds. He closed the bet by about March 2008, before the worst of the fall in shares.
+> - **"He made 489%."** In seven and a half years, with one losing year.
+> - **"All his trading is in water."** That is the closing card of the film. In 2015 he said that he does not buy water rights and invests in food grown where water is plentiful ([Water Online](https://www.wateronline.com/doc/investing-in-water-from-big-short-to-hot-commodity-0001)).
+> - **"He bet $1.6bn against the market in 2023."** That was the value of the shares under the options. The cost is unknown.
+> - **"He made $100m on GameStop."** The filings allow $8m to $43m.
+> - **"His warnings are always wrong."** Four of 14 were followed by a lower index a year later. After ordinary days the share is 16%, and chance can explain the difference.
 
-Since 2019 he has also been a public voice, and most of what he says about the stock market is a warning. Lists of his calls circulate, usually with the famous misses. For this note the rules were fixed first: only his own words, only about the US stock market as a whole, one per 30 days, measured on the S&P 500 from the first close.
+### Did the market fall after his warnings?
 
-That gives 19 warnings, from "index funds are a bubble" in August 2019 to an "extended bear market" on 16 December 2026. The count rests on press reports: he deleted many of the posts, and the newsletter is for subscribers.
+A little more often than after ordinary days, by a margin that chance can explain. The rules were fixed first: only his own words, only about the US stock market as a whole, one per 30 days, measured on the S&P 500 from the first close.
 
 | Time after the warning | Index lower | Any day since August 2019 |
 |---|---|---|
@@ -259,36 +374,9 @@ That gives 19 warnings, from "index funds are a bubble" in August 2019 to an "ex
 | 3 months | 5 of 17 | 26% |
 | 12 months | 4 of 14 | 16% |
 
-The difference is within chance. Sliding the same pattern of dates along the calendar gives a result as good for him in 30% to 49% of cases. Other horizons, from 6 months to 24, say the same, and many of the periods overlap, so 14 cases are less evidence than they look. He had a good run too: the index was lower a year after each of the four warnings from June 2021 to April 2022.
+Sliding the same pattern of dates along the calendar gives a result as good for him in 30% to 49% of cases. Many of the periods overlap, so 14 cases are less evidence than they look. The count rests on press reports: he deleted many posts, and the newsletter is for subscribers. He had a good run too: the index was lower a year after each of the four warnings from June 2021 to April 2022. The average change over all 14 was +8%, against +16% after ordinary days, also within chance.
 
-This is a score of public sentences about the index. It does not measure his trades, their sizes or their exits, which are not public, or what he said about single companies.
-
-Then there is the count that should worry every trader who is "usually right". **After all 14 warnings with a full year behind them, the index closed below the level of the warning at some point in that year.** Anyone looking back could call all 14 right. The same is true of 92% of ordinary days.
-
-Direction, with no date attached, is almost free. What costs money is the path. Treat each warning as a short sale and set the exits.
-
-```figure
-{
- "kind": "custom",
- "module": "michael-burry-calls",
- "title": "Fourteen warnings, and where you put the exits",
- "sub": "Fourteen warnings, each treated as a short sale of the S&P 500 at that day's close and held for up to a year",
- "height": 560,
- "alt": "Fourteen small charts of the S&P 500 in the year after each warning. With a stop at plus 10% and a target at minus 10%, four reach the target first, nine are stopped and one does neither.",
- "data": {},
- "table": {
-  "head": ["Stop, target", "Target first", "Stop first", "Average result", "Any day, average"],
-  "rows": [["10%, 10%","4 of 14","9","−0.38 R","−0.38 R"],["3%, 15%","3 of 14","11","+0.28 R","−0.47 R"],["20%, 5%","12 of 14","2","+0.11 R","−0.24 R"],["10%, 20%","1 of 14","10","−0.61 R","−0.56 R"]]
- },
- "note": "The rule run by itself, not a test of his trading. Daily closes; no dividends, interest or costs. Several warnings overlap, so 14 is less evidence than it looks. R is the amount risked.",
- "source": "Computed from S&P 500 closes, Yahoo Finance; calls as listed in the fold below",
- "sourceUrl": "https://finance.yahoo.com/quote/%5EGSPC/history/"
-}
-```
-
-Two kinds of setting look good. With a wide stop and a small target 12 of 14 are "right", and each risks four times what it can win. With a tight stop and a far target 11 of 14 fail, and three large gains pay for them: March 2020, April 2022 and August 2022. The first kind feels better. The second is at least built for someone who is often early.
-
-Neither is a result to trade on. About 250 of the 324 settings that the dials allow lose money, and for ordinary days all of them do. The index rises over time, so a short sale starts behind. An option does not remove the problem. A three-month put on the index bought after each warning, at a price from a standard formula, would have returned 37 cents for each dollar of [premium](def:premium). Bought on any day it returned 39.
+**After all 14 the index closed below the level of the warning at some point in the next year.** Anyone looking back could call all 14 right. The same is true of 92% of ordinary days.
 
 > [!evidence] All 19 warnings, with what the index did
 > | Date | What he said, in short | 1 month | 3 months | 12 months | Highest and lowest close within a year |
@@ -327,11 +415,36 @@ Neither is a result to trade on. About 250 of the 324 settings that the dials al
 >
 > Others have scored him with other lists. Charlie Bilello found in 2023 that buying the index after each of a set of warnings made money every time ([Finbold](https://finbold.com/sp-500-investors-vs-michael-burry-who-performs-better/)).
 
-## The billion-dollar bets cost about ten million
+### What if each warning had been a short sale?
 
-In November 2025 newspapers reported that Burry had bet $912m against the software company Palantir. His answer was arithmetic. He had bought 50,000 option contracts at $1.84, each covering 100 shares: $9.2m ([Stocktwits](https://stocktwits.com/news-articles/markets/equity/big-short-investor-michael-burry-mocks-media-over-his-palantir-short-bet/cLPBq3CREdv)).
+The result depends on where the exits stand more than on the warning.
 
-Both numbers are true. The form that large managers file each quarter, the 13F, asks for the value of the shares that an option covers. It does not ask what the option cost, its strike price or its expiry.
+```figure
+{
+ "kind": "custom",
+ "module": "michael-burry-calls",
+ "title": "Fourteen warnings, and where you put the exits",
+ "sub": "Fourteen warnings, each treated as a short sale of the S&P 500 at that day's close and held for up to a year",
+ "height": 560,
+ "alt": "Fourteen small charts of the S&P 500 in the year after each warning. With a stop at plus 10% and a target at minus 10%, four reach the target first, nine are stopped and one does neither.",
+ "data": {},
+ "table": {
+  "head": ["Stop, target", "Target first", "Stop first", "Average result", "Any day, average"],
+  "rows": [["10%, 10%","4 of 14","9","−0.38 R","−0.38 R"],["3%, 15%","3 of 14","11","+0.28 R","−0.47 R"],["20%, 5%","12 of 14","2","+0.11 R","−0.24 R"],["10%, 20%","1 of 14","10","−0.61 R","−0.56 R"]]
+ },
+ "note": "The rule run by itself, not a test of his trading. Daily closes; no dividends, interest or costs. Several warnings overlap, so 14 is less evidence than it looks. R is the amount risked.",
+ "source": "Computed from S&P 500 closes, Yahoo Finance; calls as listed in the fold below",
+ "sourceUrl": "https://finance.yahoo.com/quote/%5EGSPC/history/"
+}
+```
+
+With a wide stop and a small target 12 of 14 are "right", and each risks four times what it can win. With a tight stop and a far target 11 of 14 fail, and three large gains pay for them: March 2020, April 2022 and August 2022. The second kind is at least built for someone who is often early.
+
+Neither is a result to trade on. About 250 of the 324 settings that the dials allow lose money, and for ordinary days all of them do. The puts in the top half returned 39 cents when bought on any day.
+
+### What did the $912m bet against Palantir cost?
+
+It cost $9.2m, by his own account: 50,000 contracts at $1.84, each covering 100 shares ([Stocktwits](https://stocktwits.com/news-articles/markets/equity/big-short-investor-michael-burry-mocks-media-over-his-palantir-short-bet/cLPBq3CREdv)). The quarterly form, the 13F, asks for the value of the shares an option covers. It does not ask for the cost, the strike or the expiry.
 
 ```figure
 {
@@ -351,11 +464,9 @@ Both numbers are true. The form that large managers file each quarter, the 13F, 
 }
 ```
 
-It is the shape of 2005 again: a large amount covered, a small amount paid. At $9.2m it was also about 6% of the firm's capital on one idea.
+That was still about 6% of the firm's capital on one idea. Palantir closed at $207.18 on the day the puts became public. It almost halved, and on 24 December 2026 it closed at $208.16. He still reported puts on it in mid-December.
 
-The form is late as well as loud. It appears up to 45 days after the quarter ends. His 32 quarterly lists show puts on 13 US-listed names that did not first appear as a hedge for the same share. In the quarter after the date on the list, seven of the 13 fell. For someone who acted on the day the list became public, only two were lower three months later.
-
-Thirteen cases prove nothing about skill. They do show what a copy of a famous investor's bet is: the same idea, six weeks later, without the price, the strike or the exit.
+Copying him from the form is late: it appears up to 45 days after the quarter. His lists show puts on 13 US-listed names that did not first appear as a hedge. Seven fell in the quarter after the date of the list. Three months after publication only two were lower. Thirteen cases prove nothing about skill.
 
 > [!evidence] Every put line in 32 filings, and what the asset did next
 > | Puts on | Date of the list | Next quarter | Made public | 3 months later | 12 months later |
@@ -380,44 +491,13 @@ Thirteen cases prove nothing about skill. They do show what a copy of a famous i
 >
 > Source: [SEC EDGAR](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001649339&type=13F-HR&dateb=&owner=include&count=40), all 32 quarterly reports and one amendment; prices from Yahoo Finance.
 
-## In 2026 he was a year early again, and this time nobody could withdraw
+### Was his argument about artificial intelligence right?
 
-On 10 November 2025 his firm's registration with the regulator ended. A letter to investors said that his view of value had been out of step with the market for some time ([Financial Times, via the Irish Times](https://www.irishtimes.com/business/2025/11/14/big-short-investor-michael-burry-to-close-hedge-fund-as-he-warns-on-valuations)). Two weeks later he started a newsletter. It opened with a warning about a bubble in artificial intelligence. His main argument was that the largest technology companies spread the cost of their chips over too many years, and so report too much profit.
+It is open. In November 2025 he started a newsletter with a warning about a bubble in artificial intelligence. The largest technology companies, he argued, spread the cost of their chips over too many years and so report too much profit.
 
-He now bet his own money and published the trades. No filing checks them. The clearest case is the chip maker Nvidia.
+What broke Nvidia's share a year later was a string of events around the company: a chief executive's resignation, reports of an SEC investigation into its accounts ([Seeking Alpha](https://seekingalpha.com/news/4675991-michael-burry-cuts-nvidia-puts-by-75-exits-semiconductor-etf-puts)), a fall in the whole market. The reports read for this note did not name his argument as a cause.
 
-```figure
-{
- "kind": "replay",
- "title": "Early again: Nvidia, September 2025 to December 2026",
- "sub": "Weekly bars. The rings and the prices in the text are closes of the day named. His moves as he reported them; his results are not published.",
- "symbol": "NVDA", "name": "Nvidia", "from": "2025-05-05", "to": "2026-12-24", "interval": "1wk", "start": "2025-09-29",
- "ma": ["sma10", "sma40"], "volume": false,
- "steps": [
-  {"at":"2025-09-29","act":"note","ring":186.58,"say":"30 September 2025, the last list of his firm: puts on a million Nvidia shares, which close at **$186.58**. He says later that the position cost about $10m."},
-  {"at":"2026-04-06","act":"note","ring":188.63,"say":"10 April 2026, $188.63. He holds puts with a strike of $100 and buys more with a strike of $115, for $3.30 a share. They run to January 2027.","ask":{"q":"The share would have to fall 39% to reach the strike, and the older puts are losing. What would you do?","options":["Add, as he did","Hold what I have","Sell and wait for a sign"],"best":null,"after":"The share rose. Five months later it closed at $223.67, and the puts that ended in December had little time left."}},
-  {"at":"2026-09-08","act":"note","ring":223.67,"say":"9 September, $223.67. He sells the puts that expire in December, so as not to hold them while time runs out."},
-  {"at":"2026-09-28","act":"note","ring":228.86,"say":"28 September, $228.86. He says the fall may come sooner than he thought, and swaps his short sales for new puts. A nearer date, he argues, makes leverage easier to bear."},
-  {"at":"2026-10-05","act":"note","ring":239.24,"say":"6 October: a record close, **$239.24**. Since the first list the share has gained 28%."},
-  {"at":"2026-11-16","act":"note","ring":125.53,"say":"Friday, 20 November: down 14% in one day, to **$125.53**, on news of an SEC investigation. He sells half of his puts."},
-  {"at":"2026-11-23","act":"note","ring":165.05,"say":"Monday, 23 November: up 31.5%, to $165.05. The board has brought back the chief executive who resigned 11 days before. He sells another quarter."},
-  {"at":"2026-12-14","act":"note","ring":119.22,"say":"15 December: **$119.22**, the lowest close since May 2025. He closes the last quarter. From the record the share has lost half in ten weeks."}
- ],
- "note": "The blue line is the average of 10 weeks, the grey one of 40.",
- "source": "Yahoo Finance; his posts as reported by TheStreet, IBTimes UK, CNBC and AIStockWire",
- "sourceUrl": "https://aistockwire.com/blog/michael-burry-closes-nvidia-nvda-puts-owns-calls-december-2026"
-}
-```
-
-The puts he had bought in April had a strike of $115, and the share has not closed that low. Such an option can still be sold at a profit while time remains and others are afraid. What he made or lost on each of them is not published.
-
-What broke the share was a string of events around the company: a chief executive's resignation, reports of an SEC investigation into its accounts ([Seeking Alpha](https://seekingalpha.com/news/4675991-michael-burry-cuts-nvidia-puts-by-75-exits-semiconductor-etf-puts)), a fall in the whole market. His own argument was about the accounts of Nvidia's customers, and the reports read for this note did not name it as a cause. As in 2007, the idea was close and the trigger was another one.
-
-He repeated the pattern of 2005 with one change. When the date was far away he kept the bets small or sold them. When he thought it was close he paid for more. "Better timelines make leverage more palatable," he wrote ([CNBC, 28 September 2026](https://www.cnbc.com/2026/09/28/michael-burry-believes-the-ai-bubble-may-burst-sooner-than-he-first-believed.html)).
-
-It did not work everywhere. Palantir closed at $207.18 on the day his puts became public. On 24 December 2026 it closed at $208.16. In between it had almost halved. He still reported puts on it in mid-December.
-
-And he has now met the problem from the other side. In August he wrote that the toy retailer Build-A-Bear could be a cheap turnaround. On 3 December it fell 33% in a day. "Early is wrong sometimes," he wrote, "and this is one of those times" ([Business Insider](https://www.aol.com/articles/why-big-short-investor-michael-101936275.html)). By then he had sold his index puts and called himself long, in undervalued shares ([Stocktwits](https://finance.yahoo.com/markets/options/articles/michael-burry-sells-remaining-nasdaq-100940553.html)). In mid-December he was also short ten very large companies.
+When he thought the fall was closer, he paid for more. "Better timelines make leverage more palatable," he wrote ([CNBC, 28 September 2026](https://www.cnbc.com/2026/09/28/michael-burry-believes-the-ai-bubble-may-burst-sooner-than-he-first-believed.html)). On 1 October he told subscribers that the strain in credit was "creating a 2006", a year in which everyone who wanted to join would get the chance ([Stocktwits](https://stocktwits.com/news-articles/markets/equity/big-short-michael-burry-says-infrastructure-for-ai-buildout-is-crumbling-sees-2006-style-setup-and-wants-more-leverage/cZDSCCcRB0s)). By late November he had sold his index puts and called himself long, in undervalued shares ([Stocktwits](https://finance.yahoo.com/markets/options/articles/michael-burry-sells-remaining-nasdaq-100940553.html)). In mid-December he was also short ten very large companies.
 
 > [!evidence] The argument about chips, and the answers to it
 > **The claim.** Depreciation spreads the cost of equipment over its useful life. The large cloud companies have lengthened the assumed life of servers. He estimated that this would understate their costs by $176bn over 2026 to 2028, and overstate profits by 26.9% at Oracle and 20.8% at Meta ([Fortune](https://fortune.com/2025/11/13/the-big-short-investor-closing-scion-ai-bubble-depreciation-explained/)).
@@ -430,38 +510,24 @@ And he has now met the problem from the other side. In August he wrote that the 
 >
 > **The newsletter.** It showed more than 342,000 subscribers in October 2026, free and paid together, and new readers pay $679 a year from November ([Stocktwits](https://stocktwits.com/news-articles/markets/equity/michael-burry-bumps-up-substack-subscription-price-4-busted-bear-market-havens/cZxyIwoRBxR)). The paid share is not disclosed. He says that the rules for a registered adviser had kept him from explaining his positions ([about page](https://michaeljburry.substack.com/about)). He earns money by writing about securities he holds, which a reader should know.
 
-> [!more] Six things usually said of him, against the sources
-> - **"He predicted the crash of 2008."** He predicted that loans made in 2005 and 2006 would fail from 2007, and bet on named bonds. He closed the bet by about March 2008, before the worst of the fall in shares.
-> - **"He made 489%."** In seven and a half years, with one losing year.
-> - **"All his trading is in water."** That is the closing card of the film. In 2015 he said that he does not buy water rights and invests in food grown where water is plentiful ([Water Online](https://www.wateronline.com/doc/investing-in-water-from-big-short-to-hot-commodity-0001)).
-> - **"He bet $1.6bn against the market in 2023."** That was the value of the shares under the options. The cost is unknown.
-> - **"He made $100m on GameStop."** The filings allow $8m to $43m.
-> - **"His warnings are always wrong."** Four of 14 were followed by a lower index a year later. After ordinary days the share is 16%.
+### How does this carry over to shorter trades?
 
-## What carries over: price the wait before the trade
+**Day trading.** A fade of a strong move is this trade in minutes. Write down two exits: a price, and a time. If the expected event has not come by then, the idea may still be right and the trade is over.
 
-Three things carried him through 2006. The cost of each month was known. The loss could not grow. In the end, nobody could make him stop. Someone who is often right about direction and wrong about time usually lacks all three.
+**Swing trading.** If the idea needs four attempts to catch the turn, each has to risk a quarter of what the idea deserves. Four stops of 1% are a cost. Four stops of 3% are a bad month, and a reason to be out when the move comes.
 
-**Day trading.** A fade of a strong move is this trade in minutes. The useful habit is to write down two exits: a price, and a time. If the expected event has not come by the time written, the idea may still be right and the trade is over.
-
-**Swing trading.** Price the wait in units of risk. A short sale costs nothing to hold until it costs a great deal. An option costs a little every day. If the idea needs four attempts to catch the turn, each attempt has to risk a quarter of what the idea deserves. Four stops of 1% are a cost. Four stops of 3% are a bad month, and a reason to be out when the move comes.
-
-A deadline also belongs in the plan. He could say in 2005 what should happen, and by when. "It is too expensive" has no deadline, and most of his later warnings had none.
+**Investing.** Money that may be needed in two years does not belong in an idea that may need three. The people who left Scion at the end of 2006 were not foolish. They had put short money into a long bet.
 
 > [!test] Two tests for a trade log
 > - Mark every losing trade in which the price reached the original target within ten days after the stop. Compare that share with the same count for entries on random days. The claim to test: "right idea, wrong time" happens about as often by chance. For the index over a year, chance was 92%.
 > - Split the trades against the trend into those with a dated event and those without. Compare the average result in units of risk. The claim to test: the undated ones do worse.
-
-**Investing.** A warning from a famous name is not a reason to sell. The index was higher a year after 10 of 14. The average change over all 14 was +8%, against +16% after ordinary days, and that gap too is within chance. The second lesson concerns the investor's own patience. Money that may be needed in two years does not belong in an idea that may need three, however good the idea is. The people who left Scion at the end of 2006 were not foolish. They had put short money into a long bet.
-
-On 1 October 2026 he told subscribers that the strain in credit was "creating a 2006", a whole year in which everyone who wanted to join the bet would get the chance ([Stocktwits](https://stocktwits.com/news-articles/markets/equity/big-short-michael-burry-says-infrastructure-for-ai-buildout-is-crumbling-sees-2006-style-setup-and-wants-more-leverage/cZDSCCcRB0s)). The first 2006 cost his investors 18%.
 
 > [!more] Seven questions asked of every name in this series
 > | Question | What the record shows |
 > |---|---|
 > | Sizing | Early: 12 to 18 shares. Later: large ideas through contracts with a known maximum loss. About 6% of capital in the Palantir puts |
 > | After losses | In 2006 he cut costs and sold other positions to keep the main one. In 2025 he returned clients' money |
-> | Keeping gains | Sells into strength: quick gains of 40% to 50% in 2000, swaps in 2007 and 2008, Nvidia puts in thirds and halves in 2026 |
+> | Keeping gains | Sells into strength: quick gains of 40% to 50% in 2000, swaps in 2007 and 2008, Nvidia puts in three parts in 2026 |
 > | Market filter | None in 2001, by his own words. Since 2019 strong views on bubbles, acted on with puts |
 > | Separate books | A side pocket for the swaps in 2006 |
 > | Records | A public journal with reasons in 2000 and 2001, long letters at the first fund, a newsletter since 2025 |
@@ -476,6 +542,6 @@ On 1 October 2026 he told subscribers that the strain in credit was "creating a 
 >
 > **Accounts:** Michael Lewis in [Vanity Fair](https://www.vanityfair.com/news/2010/04/wall-street-excerpt-201004), April 2010, an extract of *The Big Short*. Everything about the investors' letters comes from there.
 >
-> **Not opened:** Lewis's book beyond the extract, Gregory Zuckerman's *The Greatest Trade Ever* (2009), Burry's article in the New York Times of 3 April 2010, and the paid part of the newsletter. The transcript of his inquiry interview was read in a copy, in part, for the first edition; that page could not be opened again in December 2026. The film was not used.
+> **Not opened:** Lewis's book beyond the extract, Gregory Zuckerman's *The Greatest Trade Ever* (2009), Burry's article in the New York Times of 3 April 2010, and the paid part of the newsletter. The transcript of his inquiry interview was read in a copy, in part, for the first edition; that page could not be opened again in December 2026. The film was not used. Of Lewis's podcast interview with Burry, 2 December 2025, only a press report was read; the recording was not heard.
 
 This is a study of how one person invests. It is not advice.
