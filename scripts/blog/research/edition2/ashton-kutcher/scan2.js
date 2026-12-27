@@ -1,0 +1,4 @@
+// Daily bars of the few names the venture-primer scan did not keep (Ooma, Bird), from the local Alpaca archive. Output: data/scan2.json
+const fs=require("fs"),z=require("zlib"),p=require("path");const R="D:/workspace/historical-data/alpaca/1d";const W=new Set(["OOMA","BRDS","BRDSQ","SWBK"]),o={};
+for(let y=2016;y<=2026;y++){const d=p.join(R,""+y);for(const f of fs.readdirSync(d).sort()){if(!/^\d{4}-\d\d-\d\d\.csv\.gz$/.test(f))continue;const t=z.gunzipSync(fs.readFileSync(p.join(d,f))).toString();for(const s of W){const i=t.indexOf("\n"+s+",");if(i<0)continue;const c=t.slice(i+1,t.indexOf("\n",i+1)).split(",");(o[s]=o[s]||[]).push([f.slice(0,10),+c[1],+c[4],+c[5]]);}}}
+fs.writeFileSync(p.join(__dirname,"data/scan2.json"),JSON.stringify(o));for(const s in o)console.log(s,o[s].length,o[s][0],o[s][o[s].length-1]);

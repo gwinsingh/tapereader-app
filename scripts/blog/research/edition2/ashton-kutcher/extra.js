@@ -1,0 +1,6 @@
+// Extras for the text: the index since the Forbes cover; how soon each name fell below its first close; the list by listing year.
+const fs=require("fs"),p=require("path");const j=JSON.parse(fs.readFileSync(p.join(__dirname,"data/y_SPY.json"))).chart.result[0],s={};j.timestamp.forEach((t,i)=>s[new Date(t*1000).toISOString().slice(0,10)]=j.indicators.adjclose[0].adjclose[i]);
+console.log("SPY 2016-03-23 to 2026-12-24 x",(s["2026-12-24"]/s["2016-03-23"]).toFixed(2),"Uber mark to now x",(61.67/48.77).toFixed(2),"Airbnb x",(184.62/46.55).toFixed(2));
+const N=JSON.parse(fs.readFileSync(p.join(__dirname,"data/names.json"))).filter(o=>o.core&&o.s!=="ANT");console.log("lowest close vs first close, best to worst:",N.map(o=>[o.n,((o.low-1)*100).toFixed(1)]).sort((a,b)=>b[1]-a[1]).join(" | "));
+console.log("listed in 2021:",N.filter(o=>o.d.startsWith("2021")).length,"of",N.length,"| below first close after 1y",N.filter(o=>o.y1<1).length,"| half or more lost after 3y",N.filter(o=>o.y3<=.5).length,"| lost >40% 3y",N.filter(o=>o.y3<.6).length);
+const non=N.filter(o=>!/^202[01]/.test(o.d));console.log("without 2020-21: n",non.length,"beat 1y",non.filter(o=>o.y1>o.sy1).length,"beat 3y",non.filter(o=>o.y3>o.sy3).length,non.map(o=>o.n+" "+o.y3).join(", "));

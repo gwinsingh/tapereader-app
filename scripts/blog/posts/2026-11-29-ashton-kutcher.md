@@ -1,342 +1,326 @@
 ---
-title: "Ashton Kutcher: the edge was the invitation"
+title: "Ashton Kutcher: the gain came before the listing"
 date: 2026-11-29
+updated: 2026-12-26
+edition: 2
 order: 30
 tags: [research, profile, investor-styles, venture-capital]
 series: investor-styles
-summary: Kutcher's only published return is a mostly paper figure from 2016 (about $30m reported as $250m, from the partners' own books), and it and the later filings show the same pattern, a few companies making nearly all the gain, reached through access that fame gave him and that an individual does not have.
+summary: Ashton Kutcher's first fund was reported to have turned $30 million into $250 million. This note estimates what price his Uber cheque paid, follows the Uber and Airbnb stakes to Christmas 2026, and buys 15 of the companies he backed on their first day on the exchange.
+hook: In 2016 his fund's Uber stake was shown at 120 times its cost. Of 14 listed companies he backed, none beat the index in its first year on the exchange.
+accent: "#b02a4c"
+accentDark: "#f08ba3"
+cover: ashton-kutcher-cover
+coverAlt: The price of one Uber share on a scale where each step up is a multiple. In a shaded room on the left it climbs in seven private steps from $0.009 in 2010 to $48.77 and back to $32.96. A black line marks the first day on the exchange in May 2019, at $41.57. To the right of it the public years run almost level, to $61.67 in December 2026.
 vault: Studies/30 Investor Styles/20 Profiles/Ashton Kutcher
 ---
 
-Ashton Kutcher is an American actor who has put money into young technology companies since about 2009. He did it first with his own and friends' money through A-Grade Investments, and from 2015 with outside money through Sound Ventures, which he left as a partner in July 2026. The style is venture capital (buying stakes in private start-ups, most of which return little while a few pay for the rest). His published record is one mostly paper figure from 2016 and a set of regulatory filings. Both show that a handful of companies made nearly all the gain, and that he was in them because founders wanted him there. The one thing worth taking is the question to ask of any famous investor: whether the edge is analysis, which others can repeat, or access, which they cannot.
+> [!short]
+> - In 2016 Forbes reported that Kutcher's first fund had turned **$30 million into $250 million**. The number came from the partners' own books. Most of it was paper, and two companies made 60% of it.
+> - His Uber cheque of $500,000 was shown at more than $60 million. This note estimates that it bought at 28 to 41 cents a share, close to the price of late 2011. At the very first price the same cheque would have shown $2.7 billion.
+> - From the day of that cover to Christmas 2026 an S&P 500 fund grew 4.3 times. A held Airbnb stake grew 4.0 times and a held Uber stake 1.3 times.
+> - Fourteen companies backed by him or his firms have been listed for at least a year. Bought at the first close, **none beat the index in that year**. After three years two had. Other venture-backed listings of the same years did about as badly.
+> - No published figure was found for the cash his funds have paid out.
+> - What carries over: before following a famous name into a share, find the price that name paid.
 
-The vocabulary used here is explained in the [venture primer](/research/venture-primer). How profiles are researched and graded is in the [method post](/research/investor-styles-method).
+## In March 2016 his books showed $250 million, and most of it was paper
 
-## At a glance
+On 23 March 2016 [Forbes](https://www.forbes.com/sites/zackomalleygreenburg/2016/03/23/how-ashton-kutcher-and-guy-oseary-built-a-250-million-portfolio-with-startups-like-uber-and-airbnb/) put the actor Ashton Kutcher on its cover. He and his partner, the music manager Guy Oseary, had opened their books to the magazine. In six years their fund, A-Grade Investments, had put about $30 million into young companies. The stakes were now worth about $250 million.
 
-| What | Detail |
-|---|---|
-| Style | Venture capital: early cheques in consumer internet companies, later large stakes in a few artificial-intelligence companies |
-| Instruments | Shares of private companies, held directly, through funds and through single-deal vehicles. No borrowing reported |
-| Holding period | Years. Uber: 2011 to its listing in 2019 or later |
-| Vehicles | A-Grade Investments (2010, with Guy Oseary and Ron Burkle); Sound Ventures (2015, with Oseary; Effie Epstein joined in 2017) |
-| Assets | Gross assets in the March 2026 filings: A-Grade $68m, Sound Ventures funds $3.6bn. These are the managers' own valuations before fees and debts, not money raised and not profit |
-| Headline record | About $30m reported as about $250m between 2010 and March 2016, from the partners' own books (not audited in public, mostly paper) |
-| Status, November 2026 | Actor and producer. Adviser to Sound Ventures since July 2026; reported to be starting a new early-stage firm with Morgan Beller |
+That is 8.3 times the money. The venture investor Marc Andreessen told the magazine that three times, done repeatedly, puts a person among the best.
 
-Sources: the Forbes cover story of March 2016 ([Forbes, 23 Mar 2016](https://www.forbes.com/sites/zackomalleygreenburg/2016/03/23/how-ashton-kutcher-and-guy-oseary-built-a-250-million-portfolio-with-startups-like-uber-and-airbnb/), read in an [archived copy](https://web.archive.org/web/20160329010909/http://www.forbes.com/sites/zackomalleygreenburg/2016/03/23/how-ashton-kutcher-and-guy-oseary-built-a-250-million-portfolio-with-startups-like-uber-and-airbnb/)), the two advisers' regulatory forms ([A-Grade, Form ADV, 31 Mar 2026](https://reports.adviserinfo.sec.gov/reports/ADV/168124/PDF/168124.pdf); [Sound Ventures, Form ADV, 30 Mar 2026](https://reports.adviserinfo.sec.gov/reports/ADV/283211/PDF/283211.pdf)) and the reports of his departure ([TechCrunch, 1 Jul 2026](https://techcrunch.com/2026/07/01/ashton-kutcher-leaving-sound-ventures-to-launch-new-VC-firm-with-Morgan-Beller/); [Newsweek, 20 Nov 2026](https://www.newsweek.com/ashton-kutchers-anthropic-investment-pushes-him-toward-billionaire-status-12730209)).
+Two early purchases carried it: Airbnb in 2011, and Uber at about the same time.
 
 ```figure
 {
- "kind": "timeline",
- "title": "Kutcher as an investor, 2009–2026",
- "note": "Two bursts made the record: consumer internet companies bought in 2009–2012, and artificial-intelligence companies bought from 2023.",
- "events": [
-  ["By 2008", "First ventures do not work out", "A spell at an internet telephone company and a web show."],
-  ["17 April 2009", "First Twitter account with one million followers", "About half an hour ahead of CNN's news account."],
-  ["2009", "Skype", "About $1m of his own money, at Marc Andreessen's invitation."],
-  ["2010", "A-Grade Investments", "With Guy Oseary and Ron Burkle, starting with $10m."],
-  ["2011", "Uber and Airbnb", "$0.5m and $2.5m."],
-  ["August 2011", "Details magazine episode", "He praises companies he has stakes in. The FTC says it will not investigate."],
-  ["March 2015", "Sound Ventures", "Outside money, larger cheques, any stage."],
-  ["March 2016", "Forbes cover", "About $30m reported as about $250m."],
-  ["May 2023", "Sound Ventures AI Fund", "OpenAI, Anthropic and Stability AI at launch."],
-  ["July 2026", "Reported to leave Sound Ventures as a partner", "Stays an adviser."],
-  ["19 November 2026", "Anthropic lists on Nasdaq", "Press estimates put Sound's stake at about $7bn."]
- ]
-}
-```
-
-## How he got started
-
-Kutcher studied biochemical engineering at the University of Iowa before acting ([Milken Institute biography, 2024](https://milkeninstitute.org/events/global-conference-2024/speakers/ashton-kutcher)). His first technology ventures did not work out: a spell at an internet telephone company, Ooma, which he left in 2008, and a web show, Blah Girls ([CBS News](https://www.cbsnews.com/news/celebrity-tech-investors-ashton-kutcher/)), and he later called such failures "expensive educations" ([TechCrunch, 24 May 2011](https://techcrunch.com/2011/05/24/what-investor-ashton-kutcher-looks-for-in-tech-companies/)). In the same interview he named the people he had learned to listen to: the angel investor Ron Conway (an angel is an individual who backs companies at the very start), Paul Graham and [Marc Andreessen](/research/marc-andreessen).
-
-His digital director, a former TechCrunch employee, introduced him to Conway, and by his own account he spent nine-tenths of his time in those years listening (Forbes 2016, above). In 2009 Andreessen invited him into the investor group that bought control of Skype. He put in about $1m. Microsoft agreed to buy Skype for $8.5bn in May 2011 ([Microsoft, 10 May 2011](https://news.microsoft.com/2011/05/10/microsoft-to-acquire-skype/)). Forbes says his stake quadrupled; CBS News says the group made about three times its cost.
-
-In April 2009 he also became the first person on Twitter with one million followers, beating CNN's news account in a public race ([CBS News/AP, 17 Apr 2009](https://www.cbsnews.com/news/kutcher-wins-twitter-race)). From then on a founder who took his money also got his audience.
-
-In 2010 he formed A-Grade Investments with the music manager Guy Oseary and the billionaire Ron Burkle. It began with $10m: $8m from Burkle and $1m from each of the others (Forbes 2016, above).
-
-## Where the edge came from
-
-| Edge | Evidence | Open to an individual? |
-|---|---|---|
-| Access: being let into rounds that are full | Skype by invitation; Uber first through another investor's fund; OpenAI through a long friendship with its chief executive | No |
-| Distribution: an audience a start-up can use | One of his three stated tests is a business that his involvement can lift | No |
-| Analysis: judging a product as its user | He says he reads a product as he reads a script: what the user wants, and how badly | Yes, with limits |
-| Era | First cheques in 2009–2012; second wave in the AI financings of 2023 | No |
-| Behaviour: many small cheques, losses accepted | For the new fund in 2016, Kutcher expected 4 big winners at best in 60 to 70 companies, and a quarter to fail | Partly |
-
-Access is the clearest. The rounds that made the record were ones many investors wanted to join, and Kutcher got an allocation (a share of the round). Uber came first through Chris Sacca's fund and then directly (Forbes 2016, above). OpenAI came through Sam Altman, whom he had known since Altman's first company ([TechCrunch, 29 Oct 2024](https://techcrunch.com/2024/10/29/ashton-kutcher-explains-why-hes-betting-on-ai-but-not-trying-to-pick-a-winner)). Anthropic followed a meeting between its chief executive, Kutcher and Oseary at Oseary's house in 2023 ([Ynet, Nov 2026](https://www.ynetnews.com/business/article/bjzsdaqcml)).
-
-Sound's partner Effie Epstein told TechCrunch that founders welcomed the firm for help with narrative, branding and marketing ([TechCrunch, 9 May 2023](https://techcrunch.com/2023/05/09/sound-ventures-has-already-plugged-half-its-new-240-million-ai-fund-into-three-companies)). The founder is buying attention and paying for it with a place in the round. Fame was not all of it: Sacca said Kutcher, unlike celebrities who only pass through, had worked at technology daily for at least eight years (Forbes 2016, above).
-
-That exchange carries a conflict of interest, and it showed once. In August 2011 Kutcher guest-edited an online issue of Details magazine that praised a dozen technology companies. By one count he had business ties to ten of them, and the only disclosure was a line saying he backs many of the companies he champions. A Federal Trade Commission official told the New York Times that a specific investment in a promoted product has to be disclosed. The agency then said on Twitter that it "is not and has no plans to investigate Ashton Kutcher". The magazine's editor defended the coverage ([iMediaEthics, 23 Aug 2011](https://www.imediaethics.org/ashton-kutchers-thin-disclosure-of-investments-wont-be-investigated-by-ftc/)). No charge followed, and the report records no reply from Kutcher.
-
-## The process and the risk
-
-**Finding ideas.** He starts from a problem that many people have and then looks for the company solving it (TechCrunch, 24 May 2011, above). Forbes recorded three tests: founders the partners want to work with, a mission that saves or enriches people's time, and a business their involvement can help.
-
-**Judging founders.** In an undated article under his own name he lists knowledge of the field from the inside, persistence, a personal tie to the company's purpose, and charisma. Warning signs are founders who do not know their own numbers ([LTSE Insights](https://ltse.com/insights/ashton-kutcher-how-and-why-i-invest-in-startups)). On stage in 2024 he said the partners could not remember OpenAI's presentation; they had judged the people and the idea (TechCrunch, 29 Oct 2024, above).
-
-**Sizing.** A-Grade's first cheques were $50,000 to $100,000 and later reached seven figures (Forbes 2016, above), mostly at seed and Series A (the first rounds of outside money) ([TechCrunch, 1 May 2013](https://techcrunch.com/2013/05/01/ashton-kuchers-a-grade-fund-raising-at-100-million-valuation/)). Sound Ventures was built to write larger cheques at any stage ([TechCrunch, 14 Mar 2015](https://techcrunch.com/?p=1132298)). Its AI fund of 2023 was the opposite of the early habit: six or seven positions, half the money in three companies at once, nothing held back for later rounds (TechCrunch, 9 May 2023, above).
-
-**Adding and exiting.** He adds to winners, heavily. Sound's first cheque into Anthropic was $35m; later rounds took the total to a reported $435m (Ynet, above). There are no stops: a start-up that fails goes to zero. Sound had sold none of its OpenAI stake by October 2024 (TechCrunch, 29 Oct 2024, above).
-
-**Risk.** The only stated control is spread: about 70 companies by 2016, about 300 by 2024 (Forbes 2016 and Milken biography, above). After 2023 the spread narrowed. In the firm's March 2026 filing, the AI fund and its three co-investment vehicles hold 62% of gross assets. No fund has published a fall in value. Private stakes are valued by the manager, usually at the price of the last funding round, so a fall shows late.
-
-## The record
-
-### A-Grade, 2010 to March 2016
-
-The headline comes from one article. Forbes reported in March 2016 that A-Grade had turned about $30m into about $250m in six years, almost eight and a half times (Forbes 2016, above); 250/30 is 8.3. Kutcher's own undated article gives the same range, a first fund showing 8 to 9 times (LTSE Insights, above). Forbes does not say how much was cash. The five largest stakes it names were in companies still private in March 2016, so most of the total was paper.
-
-```figure
-{
- "kind": "compare",
- "title": "What the $250m figure is, and what it is not",
- "cols": [
-  {
-   "title": "What it is",
-   "tag": "Forbes, March 2016",
-   "items": [
-    "A total from the partners' own books, which they showed to the magazine.",
-    "Mostly the partners' own value for stakes in companies that were still private.",
-    "Not said to be after fees or profit share.",
-    "A snapshot on one date."
-   ]
-  },
-  {
-   "title": "What it is not",
-   "tag": "not published",
-   "items": [
-    "An audited figure made public.",
-    "A statement of cash paid back to the people who put the money in.",
-    "A yearly return: the $30m went in over six years.",
-    "A figure anyone outside has been able to check since."
-   ]
-  }
+ "kind": "stack",
+ "title": "A tenth of the money made six tenths of the value",
+ "unit": "$m",
+ "bars": [
+  {"name": "Money put in ($30m)", "parts": [["Uber", 0.5], ["Airbnb", 2.5], ["All other companies", 27]]},
+  {"name": "Value, March 2016 ($250m)", "parts": [["Uber", 60], ["Airbnb", 90], ["All other companies", 100]]}
  ],
- "note": "A mark is an estimate of what a stake would fetch. Cash returned is the only number that cannot be revised."
-}
-```
-
-The named positions show where it came from.
-
-```figure
-{
- "kind": "hbar",
- "title": "The named positions: value in March 2016 as a multiple of cost",
- "sub": "Times the money put in",
- "unit": "x",
- "rows": [
-  ["Uber, 2011", 120, "$0.5m, valued above $60m"],
-  ["Airbnb, 2011", 36, "$2.5m, valued about $90m"],
-  ["Warby Parker, 2012", 7, "$0.3m, about $2.1m"],
-  ["Houzz, 2014", 6, "$1.5m, about $9m"],
-  ["Skype, 2009", 4, "his own $1m; sold to Microsoft in 2011"],
-  ["Spotify, 2010", 3, "$3m, $9m or more"],
-  ["Everything except Uber and Airbnb", 3.7, "$27m, about $100m"]
- ],
- "highlight": ["Uber, 2011", "Airbnb, 2011"],
- "dp": 1,
- "note": "From Forbes, which had the partners' books. For Uber and Airbnb Forbes gives cost and value, and the multiple is own arithmetic. For Warby Parker, Houzz, Spotify and Skype it gives cost and multiple, and the dollar value is own arithmetic. Skype was a personal investment and a completed sale; the rest are marks. The last row is $100m on $27m; Forbes's own figure for the portfolio without Uber and Airbnb is about 3.3 times, which matches $100m on the full $30m.",
+ "note": "The $100m is the remainder. Forbes itself says the fund made 3.3 times without Uber and Airbnb. It showed Uber at more than $60m.",
  "source": "Forbes, 23 March 2016; own calculation",
  "sourceUrl": "https://www.forbes.com/sites/zackomalleygreenburg/2016/03/23/how-ashton-kutcher-and-guy-oseary-built-a-250-million-portfolio-with-startups-like-uber-and-airbnb/"
 }
 ```
 
+The article does not say that the books were audited, how much had already been turned into cash, or what the outside investors kept after fees. The five largest stakes it names, about $170 million together, were in companies that had not yet listed. Their value was an estimate. The [venture primer](/research/venture-primer) shows how far such estimates can be from money.
+
+> [!more] How an actor came to hold these stakes, and the other positions with a known cost
+> In April 2009 he became the first person on Twitter with a million followers, half an hour ahead of [CNN's news account](https://www.cbsnews.com/news/kutcher-wins-twitter-race). His earlier ventures, a spell at the internet telephone company Ooma and a web show, [had not worked out](https://www.cbsnews.com/news/celebrity-tech-investors-ashton-kutcher/) while he was involved. He later called failures "expensive educations" ([TechCrunch, 24 May 2011](https://techcrunch.com/2011/05/24/what-investor-ashton-kutcher-looks-for-in-tech-companies/)).
+>
+> In 2009 Andreessen invited him to put $1 million into Skype. Microsoft agreed to buy it [for $8.5 billion](https://news.microsoft.com/2011/05/10/microsoft-to-acquire-skype/) in May 2011. Forbes says his money quadrupled; CBS News says the group made about three times its cost.
+>
+> A-Grade began in 2010 with $10 million: $8 million from the billionaire Ron Burkle and $1 million each from Kutcher and Oseary. Eric Schmidt, Mark Cuban, David Geffen and Marc Benioff added money later.
+>
+> | Position | Paid | Value, March 2016 | Multiple |
+> |---|---|---|---|
+> | Uber, about 2011 | $0.5m | above $60m | 120 |
+> | Airbnb, 2011 | $2.5m | about $90m | 36 |
+> | Warby Parker, 2012 | $0.3m | $2.1m | 7 |
+> | Houzz, 2014 | $1.5m | $9m | 6 |
+> | Spotify, 2010 | $3m | $9m or more | 3 or more |
+>
+> All from Forbes, which names no year for Uber. For Uber and Airbnb the multiple is this note's arithmetic, for the others the dollar value is.
+>
+> **Companies sold to larger ones:** [GroupMe and Katango in 2011, Socialcam in 2012, Summly in 2013, Nest, SmartThings and Gyft in 2014](https://en.wikipedia.org/wiki/A-Grade_Investments). What A-Grade received was not published.
+>
+> **Losses.** The shopping site Fab.com was valued at $1 billion and then sold for a rumoured $15 million. Forbes also names Ooma, which fell after its listing, and BlackJet, a service for private flights.
+
+## His Uber cheque seems to have bought at the prices of late 2011
+
+Uber's newest private shares cost [$48.77](https://techcrunch.com/2017/11/28/softbank-confirms-that-benchmark-and-menlo-will-be-selling-uber-shares) in 2016. Divide $60 million by that and the fund had about 1.23 million shares, bought for some 41 cents each. The first outside investors, in 2010, had paid nine tenths of a cent. In the round at the end of 2011 the price was 35 cents.
+
+This is an estimate. Forbes does not say which share price it used, or on what day he bought. With the prices of the two rounds before, about $33 and $40, the answer is 28 or 33 cents. All prices are after later share splits.
+
+So the cheque behaved like one written around the end of 2011. Forbes says part of it went in at the first stage, through another investor's fund, and the rest later. If nothing had been sold by 2016, that early part can hardly have been more than about $15,000. The whole $500,000 at the first price would have shown $2.7 billion.
+
+Now hold both stakes to any day since.
+
 ```figure
 {
- "kind": "stack",
- "title": "Two companies: a tenth of the money, six-tenths of the value",
- "unit": "$m",
- "bars": [
-  {"name": "Money put in ($30m)", "parts": [["Uber", 0.5], ["Airbnb", 2.5], ["All other companies", 27]]},
-  {"name": "Paper value, March 2016 ($250m)", "parts": [["Uber", 60], ["Airbnb", 90], ["All other companies", 100]]}
- ],
- "note": "Uber and Airbnb took $3m of the $30m and made about $150m of the $250m. About 70 other investments shared the rest. The $100m for all other companies is the remainder, not a figure Forbes gives.",
- "source": "Forbes, 23 March 2016; own calculation"
+ "kind": "custom",
+ "module": "ashton-kutcher-stake",
+ "title": "Hold his cheque to any day",
+ "sub": "Value of the stake, log scale. Drag the handle. This assumes that nothing was ever sold.",
+ "height": 640,
+ "alt": "The Uber stake cost $0.5m, stood at $60m in March 2016, $51m at the first public close in May 2019, $18m in March 2020 and $76m at Christmas 2026. The Airbnb stake cost $2.5m, stood at $90m in March 2016, $280m at the first public close in December 2020, $160m in December 2022 and $357m at Christmas 2026.",
+ "table": {"head": ["Day", "Uber stake ($0.5m)", "Airbnb stake ($2.5m)"], "rows": [["Forbes cover, March 2016", "$60m", "$90m"], ["First day on the exchange", "$51m", "$280m"], ["Lowest close since", "$18m, 18 March 2020", "$160m, 28 December 2022"], ["Worst fall on the way", "−69%", "−62%"], ["24 December 2026", "$76m, 152 times", "$357m, 143 times"], ["Same sum at the first close, December 2026", "$0.74m", "$3.2m"]]},
+ "data": {},
+ "note": "A calculation, and no account of what the fund did: its sales are not public. Number of shares: the value Forbes gave, divided by the newest private price ($48.77 for Uber, $46.55 for Airbnb). That link is an assumption of this note. **The Airbnb line is the less certain one**: at the known price of July 2011 his $2.5m would have come to $35m in 2016 and $139m at Christmas 2026. Later rounds made the percentage smaller, never the number of shares. Before fees and tax.",
+ "source": "Forbes, 2016; Airbnb prospectus; Uber listing documents and TechCrunch; Alpaca daily closes",
+ "sourceUrl": "https://pages.stern.nyu.edu/~adamodar/pc/blog/AirbnbProspectus.pdf"
 }
 ```
 
-This is the usual shape of venture returns. In one large data set, 6% of deals made about 60% of all the gains ([Benedict Evans on Horsley Bridge data, 2016](https://www.ben-evans.com/benedictevans/2016/4/28/winning-and-losing)). The [venture primer](/research/venture-primer) has the base rates for whole funds and for angels; a multiple above eight would sit at the top of them if it were cash. Had all $30m gone in on the first day, it would equal about 42% a year for six years; the money went in gradually, so the rate on money at work was higher.
+Uber listed in May 2019 below the price behind the Forbes figure. It first closed above $48.77 on 16 November 2020, more than four and a half years after the cover. Airbnb went the other way: its first public close was three times the old mark.
 
-### Since 2016
+The size of the Airbnb stake is a puzzle. The large round of 2011 was sold at $3.31 a share. At that price $2.5 million would have become $35 million by 2016, and Forbes showed $90 million. No document found for this note explains the gap. The growth from 2016 on does not depend on it.
 
-Uber listed its shares in 2019, Airbnb in 2020 and Spotify in 2018. What A-Grade sold, when and for how much has never been published. One outlet says Kutcher told WIRED in February 2023 that he no longer held Uber shares (not verified) ([Forbes Argentina, 19 Nov 2026](https://www.forbesargentina.com/money/el-negocio-millonario-ashton-kutcher-invirtio-temprano-uber-airbnb-spotify-ahora-podria-ganar-una-fortuna-anthropic-n102934)). The one hard number is in a filing: A-Grade's single fund reported gross assets of $68,270,006 in March 2026, with 31 owners (A-Grade Form ADV, above). That is 27% of the 2016 figure. A fund that has sold its winners and paid the cash out looks like this. So does a fund whose marks fell. The filing does not say which, nor whether this fund holds everything the 2016 figure counted.
+Both stakes would have been fortunes at any date. Even so, from the day of the cover to Christmas 2026 Airbnb grew 4.0 times, Uber 1.3 times, and an S&P 500 fund with dividends 4.3 times. The great gain lay before the cover.
 
-### Sound Ventures
+> [!evidence] The share prices used, how sure they are, and an oddity in the Airbnb number
+> **Uber**, per share after all later splits: $0.0091 in the first round of 2010, $0.073 in the next in early 2011, $0.354 at the end of 2011, $3.56 in August 2013 ([exhibit to the listing document](https://www.sec.gov/Archives/edgar/data/1543151/000119312519103850/d647752dex1011.htm)). A second source agrees: [The Information](https://feature.theinformation.com/articles/the-math-behind-ubers-18-billion-valuation) worked out in 2014 that at $62.05, today's $15.51, first-round shares had returned 1,712 times and those of late 2011 44 times. Both give the same prices for 2010 and late 2011. Neither document could be opened in full for this note; the figures come from search extracts. The same filing prints prices of $33.32, $39.64 and $48.77 for the rounds from late 2014 to 2016.
+>
+> **The range.** At $48.77 a value of $60 million means 41 cents a share, at $39.64 it means 33 cents, at $33.32 it means 28 cents. Forbes wrote "north of $60 million", so each could be a little lower. Shares sold before 2016 would lower it further.
+>
+> **The cap on the early part.** If the rest of the cheque had been paid at the price of 2013, about $9,900 at the first price would be enough to reach 1.23 million shares, and about $15,000 to reach the 1.8 million shares of the lowest estimate. If the rest was paid earlier and cheaper, less.
+>
+> **Airbnb's** [prospectus](https://pages.stern.nyu.edu/~adamodar/pc/blog/AirbnbProspectus.pdf) (note 12) prints every price: $0.01, $0.21, $3.31 in the round agreed on 22 July 2011, $5.90, $20.36, $46.55, $52.50. The oddity: $2.5 million that became $90 million at $46.55 means about 1.9 million shares at $1.29. That is well under half the price of the July round, which came two months after his [investment was announced](https://www.travolution.com/news/ashton-kutcher-invests-in-airbnb/). At $3.31 the stake would have shown $35 million. Either he got in more cheaply or the Forbes figure counts something it does not explain. A small class of shares was sold at $1.11, but all of it together raised only $1.6 million. No document found settles the point.
+>
+> **Dilution.** Working with share prices takes care of it. A person who starts from the value of the whole company has to guess it. The primer cites a loss of 53% to 66% of the percentage from the first round to the fourth.
 
-No Sound Ventures fund has published a return. A speaker biography calls its funds top-quartile, with no figures and no source (Milken biography, above). Press reports put the firm at a little over $1bn ([The Next Web, 1 Jul 2026](https://thenextweb.com/news/ashton-kutcher-morgan-beller-new-vc-firm-ai-energy-deep-tech)). The filings show $3.6bn of gross assets (holdings at the manager's values).
+## Of the cash, only the edges are known
+
+No public record was found of what A-Grade sold, when or for how much. One outlet says that Kutcher told WIRED in February 2023 he [no longer had Uber shares](https://www.forbesargentina.com/money/el-negocio-millonario-ashton-kutcher-invirtio-temprano-uber-airbnb-spotify-ahora-podria-ganar-una-fortuna-anthropic-n102934). He named no price, and the interview itself could not be found.
+
+One hard number exists. In March 2026 A-Grade's single fund reported [gross assets of $68,270,006](https://reports.adviserinfo.sec.gov/reports/ADV/168124/PDF/168124.pdf) and 31 owners. That is 27% of the figure of 2016. A fund that sold its winners and paid the money out would look like this. So would a fund whose holdings had shrunk. The form does not say which, or whether this fund holds everything the magazine counted.
+
+An undated article under his own name says the first fund was "showing 8-9x returns" ([LTSE](https://ltse.com/insights/ashton-kutcher-how-and-why-i-invest-in-startups)). Showing is the right word.
+
+## He was invited in, and founders got an audience in return
+
+Many investors wanted into these rounds, and somebody decided who got a place. Skype came by invitation. Uber came first through Chris Sacca's fund. OpenAI came through Sam Altman, whom he had known [since Altman's first company](https://techcrunch.com/2024/10/29/ashton-kutcher-explains-why-hes-betting-on-ai-but-not-trying-to-pick-a-winner). His partner Effie Epstein said in 2023 that founders took the firm's money for its help with [story, brand and marketing](https://techcrunch.com/2023/05/09/sound-ventures-has-already-plugged-half-its-new-240-million-ai-fund-into-three-companies).
+
+```figure
+{
+ "kind": "machine",
+ "title": "What a famous investor brings, and who pays which price",
+ "sub": "The trade behind the cheque, in four scenes",
+ "nodes": [
+  {"id": "star", "x": 8, "y": 14, "title": "Famous investor", "text": "money and an audience"},
+  {"id": "co", "x": 50, "y": 86, "title": "Young company", "text": "chooses its owners"},
+  {"id": "pub", "x": 92, "y": 14, "title": "The public", "text": "users, later buyers"}
+ ],
+ "links": [
+  {"from": "star", "to": "co", "label": "cheque", "size": 2},
+  {"from": "star", "to": "pub", "label": "attention", "size": 3},
+  {"from": "pub", "to": "co", "label": "new users", "size": 3},
+  {"from": "co", "to": "pub", "label": "shares", "size": 3}
+ ],
+ "scenes": [
+  {"name": "The round", "say": "Many want in, and the founder picks. The cheque can be small. It bought Uber at an estimated 28 to 41 cents a share.", "on": [0], "hot": ["star"], "values": {"star": "pays 28 to 41 cents"}},
+  {"name": "The return favour", "say": "He talks, people listen, some become customers. In a study of 2,900 ventures from television pitches, better-known backers went with more sales and fewer failures.", "on": [1, 2], "hot": ["co"]},
+  {"name": "The listing", "say": "Years later anyone may buy. By then the growth of the private years is in the price.", "on": [3], "hot": ["pub"], "values": {"star": "paid 28 to 41 cents", "pub": "pays $41.57"}},
+  {"name": "The conflict", "say": "Praise from an owner reaches the public like any other praise. In 2011 he promoted a dozen companies in a magazine. By one count he had ties to ten.", "on": [1], "hot": ["pub"], "values": {"star": "has a stake", "pub": "may not know"}}
+ ],
+ "note": "Uber's prices, after all share splits. The 28 to 41 cents are this note's estimate.",
+ "source": "Forbes, 2016; Blaseg and Hornuf, 2024; iMediaEthics, 23 August 2011",
+ "sourceUrl": "https://www.imediaethics.org/ashton-kutchers-thin-disclosure-of-investments-wont-be-investigated-by-ftc/"
+}
+```
+
+Fame does not explain everything. Sacca told Forbes that Kutcher had worked at technology every day for at least eight years. The magazine presented him as the celebrity who manages other people's money instead of lending his face for shares.
+
+> [!more] How he chooses, in his own words, and what one rule of his can be used by anyone
+> **Ideas.** He starts from a problem many people have and looks for the company that solves it. He reads a product as he reads a script: what does the user want, and how badly ([CBS News](https://www.cbsnews.com/news/celebrity-tech-investors-ashton-kutcher/)). Anyone can do that. It says nothing about the price.
+>
+> **Tests**, as Forbes recorded them: founders the partners want to work with, a product that saves people time or makes it richer, and a business that their own involvement can lift. The third is closed to everyone else.
+>
+> **Founders.** He wants knowledge from the inside, persistence and a personal reason. A warning sign is a founder who does not know the company's numbers (LTSE article).
+>
+> **Listening.** In his first years around the start-up world he spent 90% of the time listening, he told Forbes.
+>
+> **Size.** Early cheques were $50,000 to $100,000. For the fund that followed A-Grade he expected 60 to 70 companies: four great winners with luck, half breaking even, a quarter failing.
+>
+> **A miss.** He has said that he passed on Snapchat three times (Forbes Argentina).
+
+> [!evidence] The magazine episode, the Stoner Cats order, and what the regulators did and did not say
+> **Details, August 2011.** He was guest editor of an online issue that praised technology companies. By Gawker's count he had business ties to ten of the twelve. The only disclosure was a line saying that he backs many of the companies he champions. An official of the Federal Trade Commission told the New York Times that a specific investment in a promoted product has to be disclosed. The agency then said that it "is not and has no plans to investigate Ashton Kutcher". The magazine's editor defended the coverage. The [report](https://www.imediaethics.org/ashton-kutchers-thin-disclosure-of-investments-wont-be-investigated-by-ftc/) records no reply from Kutcher.
+>
+> **Stoner Cats, 2023.** He was listed in the cast of this animated web series, and members of the Sound Ventures team among its staff ([Fortune](https://fortune.com/crypto/2023/09/13/sec-stoner-cats-mila-kunis-ashton-kutcher-jane-fonda-chris-rock-michael-buble-vitalik-buterin/)). In a settled order the Securities and Exchange Commission (SEC) found that the company behind it, Stoner Cats 2 LLC, had raised about $8 million by selling digital tokens in an unregistered offering of securities. The company agreed to a cease-and-desist order and a $1 million civil penalty without admitting or denying the findings. It is the only respondent. Neither [the release](https://www.sec.gov/news/press-release/2023-178) nor the order names Kutcher or Sound Ventures. Two of the five commissioners [dissented](https://www.sec.gov/news/statement/peirce-uyeda-statement-stonercats-091323).
+>
+> **Otherwise.** No charge, sanction or lawsuit against Kutcher over his investing was found, and no disciplinary disclosures in the forms of his two firms.
+
+## The public that bought on the first day had another result
+
+Suppose a person sees his name behind a company, waits for the listing, and buys at the close of the first day. The list below takes every company that is named as a holding of his or his firms in the articles read for this note or in a speaker biography of his, and that has since come to an American exchange.
+
+That gives fifteen names. Anthropic listed only on 19 November 2026, so fourteen have a first year behind them. Two weaknesses belong beside every number that follows. The rule was written down after some of the prices had been seen. And the press does not name every holding, so the list has gaps.
+
+```figure
+{
+ "kind": "check",
+ "title": "First, a guess",
+ "items": [
+  {"q": "Fourteen of these companies have been listed for at least a year. How many beat the S&P 500 fund in their first year?", "min": 0, "max": 14, "step": 1, "unit": "", "answer": 0, "why": "None. Thirteen of the fourteen stood below their first close. Airbnb was up 25%, and the index over the same year 30%."}
+ ],
+ "source": "Alpaca and Yahoo Finance daily prices; own calculation"
+}
+```
+
+Here is each of them, over three stretches of time.
+
+```figure
+{
+ "kind": "custom",
+ "module": "ashton-kutcher-names",
+ "title": "$1,000 at the first close, in every one of them",
+ "sub": "Companies he or his firms had backed, against the S&P 500 fund with dividends",
+ "height": 740,
+ "alt": "After one year none of 14 beat the index, the typical one was down 36% and the index was up 4%. After three years two of 14, Ooma and Spotify, had beaten it, the typical one was down 45% and the index up 39%. By Christmas 2026 three of 15 were ahead: Spotify, Robinhood and Anthropic, which had listed five weeks earlier.",
+ "table": {"head": ["Held for", "Companies", "Beat the index", "Typical", "Average", "Index"], "rows": [["One year", "14", "0", "−36%", "−41%", "+4%"], ["Three years", "14", "2", "−45%", "−29%", "+39%"], ["To 24 December 2026", "15", "3", "−10%", "+24%", "+128%"]]},
+ "data": {"start": 1},
+ "note": "Before costs and tax. Typical: the one in the middle. Casper was bought by a private company in 2022 and Bird went bankrupt in 2023; from their last day on the exchange the money is counted in the index. The holding times to Christmas 2026 run from five weeks to eleven years.",
+ "source": "Alpaca and Yahoo Finance daily prices; own calculation"
+}
+```
+
+The small number has to be said plainly: fourteen companies, half of them listed in 2021, when new listings of every kind did badly. For the thirteen that listed from 2018 on, chance can be measured. Draw thirteen other venture-backed listings of the same years at random, 20,000 times.
+
+In the first year 2.7 of the thirteen beat the index on average, with a usual range of 0 to 5. His had none, which happened in 3 draws out of 100. Over three years the average is 1.4, the range 0 to 4, and his had one. His typical loss was no worse than in the draws, over one year or over three. One unusual count among four measures proves little. The famous name shows no clear effect in either direction.
+
+What the list does show is the size of the falls. Every one of the fourteen closed at least 43% below its first close at some point. Holding for the good ending meant holding through that.
+
+> [!evidence] The rule, the two companies left out, and other ways to count
+> **How firm the rule is.** It is mechanical, but it was not fixed in advance. The names come from Forbes, TechCrunch, TheWrap, Variety, the Los Angeles Business Journal and the biography for the Milken Institute, a firm's own text. Such lists favour well-known companies. One data site counts 15 listings for Sound Ventures alone (seen only in a search extract), so some are missing here. The two companies that were a matter of judgement are named below, with the result if they are counted where that can be done.
+>
+> **Bought** at the first daily close under the company's own name, $1,000 each. One year is 252 trading days, three years 756. Share splits were undone. Dividends count for the index fund, SPY. For Ooma, listed in July 2015, the first available price is from 20 July.
+>
+> **Listing by merger.** Bird came through a merger with a listed shell in November 2021. Its shares left the New York exchange in September 2023, and it [filed for bankruptcy](https://www.sec.gov/Archives/edgar/data/1861449/000186144923000220/brds-20231220.htm) in December.
+>
+> **Left out.** Chegg, because no source says that the stake was older than its listing of 2013. Lemonade, because only data sites name it. With Lemonade, 1 of 15 beat the index in the first year and 2 of 15 over three.
+>
+> **Without 2020 and 2021** four are left: Ooma, Spotify, Pinterest and Uber. None beat the index in a year. Two did over three.
+>
+> **To Christmas 2026** the average gain is 24%. Without Spotify, the best, it is 3%.
+>
+> **The random draw** uses the 549 listings of the [venture primer](/research/venture-primer) without his own, with the same number from each listing year. That pool holds no listings by merger, and Bird was one. After one year the typical company of the thirteen had lost 39%, in the draws 47% on average (usual range 10% to 69%). After three years it had lost 48%, in the draws 67% (34% to 88%).
+
+## Famous names raise more money, and no clear extra return was found
+
+Researchers have asked the same question about blank-cheque companies, the listed shells that look for a private company to merge with. In 2020 and 2021 many had a sportsman, a musician or an actor on board.
+
+Three accounting professors at the University of Colorado found that shells with celebrities [raised more money](https://www.colorado.edu/today/2024/05/21/celebrity-backed-spacs-smart-investments-or-star-studded-flops) and performed no differently. A student thesis on [339 mergers](https://scholarcommons.sc.edu/senior_theses/565/) from late 2017 to March 2022 found no significant difference at any of four dates. One finance professor [disagrees](https://clsbluesky.law.columbia.edu/2024/01/04/are-celebrity-spacs-advantageous-or-just-gimmicky/). In his data entertainers went with better returns over the first three months.
+
+The American regulator's advice of March 2021 was short: it is "[never a good idea](https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-alerts/celebrity-involvement-spacs-investor-alert)" to buy one just because somebody famous is involved.
+
+> [!evidence] The studies one by one, with their samples and what they cannot say
+> **Pawliczek, Skinner and Zechman**, The Accounting Review, March 2024 ([free abstract](https://doi.org/10.2139/ssrn.3933259)). Experience with earlier shells, experience as a chief executive, and fame all went with more capital raised. The remark on performance is from the university's summary. The shells went public from 2019 to 2021 ([authors’ summary](https://clsbluesky.law.columbia.edu/2021/10/25/spacs-the-roles-of-reputation-and-disclosure-when-information-is-limited/)). Their number was not found in a free source.
+>
+> **Boyar**, honours thesis, University of South Carolina, 2022. 339 mergers closed from 30 November 2017 to 17 March 2022, measured at the merger, after one day, three months and one year. No significant difference at the 90% level. A student's work, not reviewed by a journal, and the last mergers had hardly any time.
+>
+> **Kuvvet**, Nova Southeastern University, January 2024 ([author’s summary](https://clsbluesky.law.columbia.edu/2024/01/04/are-celebrity-spacs-advantageous-or-just-gimmicky/)). Shells with celebrities raised 40% more and closed their mergers 44 days sooner. With entertainers the three-month return after the merger was much higher. Three months is a short time. The summary gives neither the number of shells nor the years.
+>
+> **Blaseg and Hornuf**, Entrepreneurship Theory and Practice, 2024 ([free abstract](https://doi.org/10.1177/10422587231153603)). More than 2,900 ventures that pitched on television in four countries. The better known the investor, the higher the survival, web traffic and sales, most of all when the investor's field matched the product. This is the best case for the famous backer. It measures the company's sales, not the return of anyone who bought its shares.
+>
+> **Bloomberg, December 2021** ([in Fortune](https://fortune.com/2021/12/16/celebrity-spac-jay-z-martha-stewart-donald-trump-investors-2021/)): 21 of 33 celebrity-linked shells were down for the year to 13 December. One year, and a count by a news agency of shells worth more than $150 million.
+
+## Since 2023 a few very large holdings have replaced many small ones
+
+In March 2015 Kutcher and Oseary started [Sound Ventures](https://techcrunch.com/?p=1132298), with other people's money and larger cheques. Its fund for artificial intelligence (AI) of May 2023 turned the old habit round: about $240 million at the announcement, six or seven companies, half the money placed at once. OpenAI, Anthropic and Stability AI were the [first three](https://techcrunch.com/2023/05/09/sound-ventures-has-already-plugged-half-its-new-240-million-ai-fund-into-three-companies).
 
 ```figure
 {
  "kind": "hbar",
- "title": "Sound Ventures: gross asset value by fund",
- "sub": "Millions of US dollars, from the adviser's form filed 30 March 2026 (financial year ending December 2025). Two feeder funds are left out to avoid counting twice.",
+ "title": "Where Sound Ventures' $3.6 billion sits",
+ "sub": "Gross assets at the end of 2025, in millions of dollars, at the manager's own values",
  "unit": "$m",
  "rows": [
-  ["AI Fund (2023)", 1549.0, "60 owners"],
-  ["Co-Investment B (2024–25)", 508.4, "single-purpose vehicle"],
-  ["AI Co-Investment A (2024)", 362.5, "single-purpose vehicle"],
+  ["AI Fund and three AI side vehicles", 2234.6, "62% of the total"],
+  ["Co-Investment B", 508.4, "contents not public"],
   ["Fund IV (2023–24)", 326.1],
   ["Fund II (2018)", 245.3],
-  ["AI Co-Investment A-II (2025)", 231.0, "single-purpose vehicle"],
   ["Fund III (2020)", 196.0],
-  ["AI Co-Investment A-III (2025)", 92.1, "single-purpose vehicle"],
   ["Blockchain Fund (2021)", 52.1],
-  ["LIC Sound, LLC", 43.4, "two owners"],
-  ["Two small co-investments (2022)", 7.4]
+  ["Three small vehicles", 50.8]
  ],
- "highlight": ["AI Fund (2023)"],
- "dp": 1,
- "note": "Total: $3,613m. The AI Fund and the three AI vehicles are 62% of it; with Co-Investment B, 76%. Gross assets are what the funds hold, at values set by the manager, before fees, the manager's profit share and any debts. They are not money raised and not gains. What each vehicle holds is not public.",
+ "highlight": ["AI Fund and three AI side vehicles"],
+ "dp": 0,
+ "note": "Before fees, the manager's share of profits and any debts. This is neither the money raised nor the gain. Two feeder funds are left out so that nothing is counted twice.",
  "source": "Sound Development, LLC, Form ADV, 30 March 2026; own calculation",
  "sourceUrl": "https://reports.adviserinfo.sec.gov/reports/ADV/283211/PDF/283211.pdf"
 }
 ```
 
-For six vehicles the amount sold to investors is also on file, in notices on [SEC EDGAR](https://efts.sec.gov/LATEST/search-index?q=%22Sound%20Ventures%22&forms=D). Dividing gross assets by that amount gives a rough ratio. It is this profile's own arithmetic and not a return: what investors paid in, got back and keep after fees is unpublished.
+No return of any Sound fund has been published. A speaker's biography credits him and his partners with six [top-quartile](https://milkeninstitute.org/events/global-conference-2024/speakers/ashton-kutcher) funds, without a figure.
 
-```figure
-{
- "kind": "hbar",
- "title": "Gross asset value against the amount sold to investors, where both are on file",
- "sub": "Own rough ratio of two filed numbers. Not a return",
- "unit": "x",
- "rows": [
-  ["AI Fund", 5.83, "$1,549.0m on $265.8m sold by October 2023"],
-  ["Co-Investment B", 3.70, "$508.4m on $137.6m"],
-  ["AI Co-Investment A-III", 1.83, "$92.1m on $50.3m"],
-  ["Fund IV", 1.24, "$326.1m on $262.4m"],
-  ["Co-Investment ES", 0.99, "$5.6m on $5.7m"],
-  ["Co-Investment Vendr", 0.30, "$1.7m on $5.7m"]
- ],
- "highlight": ["AI Fund"],
- "dp": 2,
- "note": "These are not returns to investors. Asset values are the manager's, at the end of 2025, before fees, profit share and any debts. Cash already paid out is missing from the value. The amount sold is what investors had signed up for when each notice was filed (2022 to 2025): part may not have been paid in, and money raised later is missing, which would make a ratio look too high. The Fund IV notice also covers its feeder fund. One vehicle stands at less than a third of the amount it sold.",
- "source": "Form D notices and Form ADV on SEC records; own calculation",
- "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1966096/000196609623000002/primary_doc.xml"
-}
-```
+Anthropic listed on 19 November 2026. Bloomberg, as relayed by [other outlets](https://www.newsweek.com/ashton-kutchers-anthropic-investment-pushes-him-toward-billionaire-status-12730209), estimates that Sound had put in $435 million since 2023 and held about 0.5%, worth some $7 billion at the $1.4 trillion hoped for before the listing. The [prospectus](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm) does not name Sound. The stake belongs to its funds and their investors, and most holders may not sell for up to 180 days.
 
-### The Anthropic position
+How much Sound put into OpenAI is not settled. Bloomberg, relayed by Newsweek, reported more than $400 million. An unofficial table of owners went round the internet in April 2026. The press report on it calls it [reconstructed](https://www.trendingtopics.eu/openai-cap-table-leak/), with estimated costs, and puts Sound's cost at $20 to $30 million and the stake at about $1.3 billion. It is no official disclosure by OpenAI.
 
-Sound's AI fund held OpenAI, Anthropic and Stability AI at launch. Bloomberg, as relayed by several outlets, estimates that Sound put $435m into Anthropic from 2023 and owns about 0.5% (Ynet, above; [TheWrap, 19 Nov 2026](https://www.thewrap.com/industry-news/business/ashton-kutcher-celebrates-anthropic-ipo/)). Sound is also reported to have put more than $400m into OpenAI (Newsweek, above).
+Kutcher is no longer a partner. In July 2026 it was reported that he was [leaving to start a firm](https://techcrunch.com/2026/07/01/ashton-kutcher-leaving-sound-ventures-to-launch-new-VC-firm-with-Morgan-Beller/) with the investor Morgan Beller, for very young companies, partly because Sound had moved towards larger ones. He stays an adviser. In October Sound and RedBird Capital announced a plan to invest [up to $1 billion](https://thewrap.com/industry-news/business/redbird-capital-sound-ventures-billion-dollar-ai-media-deal/) in technology and media.
 
-The press value of about $7bn is 0.5% of the $1.4tn valuation targeted before pricing, which counts shares not yet issued. On the 13.2bn shares the prospectus shows outstanding after the offering, 0.5% at $83 is about $5.5bn (own calculation).
+> [!evidence] What each fund raised, a rough ratio that is no return, and the grade of the record
+> | Vehicle | Sold to investors | Gross assets, end of 2025 | Ratio |
+> |---|---|---|---|
+> | AI Fund | $265.8m by October 2023 | $1,549.0m | 5.83 |
+> | Co-Investment B | $137.6m | $508.4m | 3.70 |
+> | AI Co-Investment A-III | $50.3m | $92.1m | 1.83 |
+> | Fund IV and its feeder | $262.4m | $326.1m | 1.24 |
+> | Co-Investment ES | $5.7m | $5.6m | 0.99 |
+> | Co-Investment Vendr | $5.7m | $1.7m | 0.30 |
+>
+> From the funds' notices to the SEC ([the AI Fund's](https://www.sec.gov/Archives/edgar/data/1966096/000196609623000002/primary_doc.xml)) and the adviser's form. **These are not returns.** Values are the manager's, before fees and profit share. Money raised after a notice is missing, which makes a ratio look too high. Cash already paid out is missing too, which makes it look too low. Funds II and III each set out to raise $150 million.
+>
+> **The Anthropic sum.** 0.5% of $1.4 trillion is $7 billion, 16 times $435 million. On the 13.2 billion shares outstanding after the offering, 0.5% at the offer price of $83 is $5.5 billion. The first cheque is reported as $35 million in 2023. On 24 December the share closed at $157.05.
+>
+> **Rivals in one house.** Kutcher reportedly asked Altman before investing in Anthropic (Newsweek). He says the firm passes no information between its companies (TechCrunch, October 2024).
+>
+> **The new firm.** One notice, for [Decimal Capital Fund I](https://www.sec.gov/Archives/edgar/data/2153288/000215328826000001/primary_doc.xml), was filed in September 2026. It names only Beller and gives no amount. Press reports speak of a $500 million target.
+>
+> **Assets.** Press reports of 2026 say one or two billion dollars. The $3.6 billion is what the form shows, and it counts gains on paper.
+>
+> **Grade of the record** on this series' [scale](/research/investor-styles-method). A-Grade to 2016: C, one article from the partners' own books, mostly paper. Since then: no return published. Six Sound funds name KPMG as auditor, but the accounts go to investors only.
 
-```figure
-{
- "kind": "tiles",
- "title": "Sound Ventures and Anthropic, as reported",
- "tiles": [
-  ["$35m", "First cheque, 2023", "At a company valuation of about $5bn."],
-  ["$435m", "Total put in, 2023–2026", "Bloomberg's figure, as relayed. Not confirmed by the firm in any filing."],
-  ["About 0.5%", "Stake", "Bloomberg's estimate, as relayed. The prospectus does not name Sound Ventures."],
-  ["About $7bn", "Value at the $1.4tn valuation targeted before pricing", "About 16 times the money put in. A press figure, on paper."],
-  ["$83.00", "Offer price, 18 November 2026", "First trade on 19 November at $111.50."],
-  ["Up to 180 or 365 days", "Lock-up", "Most existing holders cannot sell for up to 180 days; founders and some large holders for up to 365."]
- ],
- "note": "The stake belongs to the funds and their investors. Kutcher's own share is not public, and his departure as a partner was reported more than four months before the listing. He posted: \"Kind of cool when that works out.\"",
- "source": "Anthropic prospectus, 18 November 2026; Bloomberg via Ynet, TheWrap and Newsweek",
- "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm"
-}
-```
+## What carries over is one question: at what price did the name get in?
 
-Stanford's Ilya Strebulaev wrote in July 2026 that Kutcher and his fund consistently rank among the top backers of unicorns (private companies valued above $1bn) (TechCrunch, 1 Jul 2026, above). A count of winners held is not a return on money.
+**Day trading.** Nothing in his method is intraday. A celebrity's post about a company is attention, and it may come from an owner. It can move volume for a morning. It says nothing about value.
 
-> [!warn] Record confidence
-> - A-Grade, 2010 to March 2016: grade C. One outlet, the partners' own books, paper values. The cash result has never been published.
-> - Sound Ventures, 2015 to 2026: no return published. Gross asset values and amounts sold are in regulatory filings. Six funds name KPMG as auditor, but the audited accounts go to investors only.
-> - The Anthropic and OpenAI stakes: press estimates. Shares under a lock-up are still paper.
+**Swing trading.** A famous backer is no reason to hold a new listing. In this list the first year was poor, as it was for most venture-backed listings, and the deep falls came to all.
 
-## Losses, criticism and regulators
+**Investing.** Gains like his come from the price of entry, and the entry was by invitation. A listed share is offered to all at the same price, whoever else owns it. His habit of judging a product as its user is open to anyone, and [Peter Lynch](/research/peter-lynch) shows how far it goes when the price is checked as well.
 
-**Losses.** Fab.com was valued at $1bn on paper and then sold for a rumoured $15m. Ooma's shares fell after it listed, and he lost money on BlackJet, a private-flight service (Forbes 2016, above). Bird, a scooter company Sound backed ([TechCrunch, 19 Nov 2020](https://techcrunch.com/2020/11/19/ashton-kutchers-sound-ventures-targets-150m-for-third-fund)), filed for bankruptcy protection on 20 December 2023 ([Bird Global, Form 8-K](https://www.sec.gov/Archives/edgar/data/1861449/000186144923000220/brds-20231220.htm)). Chegg, described by TechCrunch as a Sound portfolio company (9 May 2023, above), fell 49% in a week in May 2023 after saying ChatGPT was hurting its business ([Fortune, 3 May 2023](https://fortune.com/2023/05/03/ashton-kutcher-artificilal-intelligence-fund-sound-ventures-launch/)). He has said he passed on Snapchat three times (Forbes Argentina, above).
+> [!test] Three things to measure
+> - In a trade log, mark every trade that began with a well-known person's name. Compare the average result in R with all other trades. The number to beat is the log's own average.
+> - For any famous holding, write down the price the name paid and today's price. Buying now earns only what comes after. For Uber since the cover of 2016 that was 1.3 times, against 4.3 for the index.
+> - Take new listings with a famous backer and measure the return from the first close after 252 trading days. Here 0 of 14 beat the index. Of other venture-backed listings of the same years about one in five did.
 
-**Rivals in one fund.** Sound holds OpenAI and Anthropic, which compete. Kutcher reportedly asked Altman before investing in Anthropic (Newsweek, above), and he says the firm passes no information between its companies (TechCrunch, 29 Oct 2024, above).
-
-**Regulators.** No charge, sanction or lawsuit against Kutcher over his investing was found. Two matters touch him. The first is the 2011 disclosure episode above, which the FTC said it would not investigate. The second concerns Stoner Cats, an animated web series. He was listed in its cast and members of the Sound Ventures team among its staff; the firm did not immediately answer the magazine's request for comment ([Fortune, 13 Sep 2023](https://fortune.com/crypto/2023/09/13/sec-stoner-cats-mila-kunis-ashton-kutcher-jane-fonda-chris-rock-michael-buble-vitalik-buterin/)). In a settled order of 13 September 2023 the SEC found that the company behind the series, Stoner Cats 2 LLC, had raised about $8m in July 2021 by selling digital tokens in an unregistered offering of securities. The company agreed to a cease-and-desist order and a $1m civil penalty without admitting or denying the findings. It is the only respondent: neither the release nor the order names Kutcher, Sound Ventures or any other person ([SEC, 13 Sep 2023](https://www.sec.gov/news/press-release/2023-178)). Two of the five commissioners [dissented](https://www.sec.gov/news/statement/peirce-uyeda-statement-stonercats-091323).
-
-**The departure.** The Wall Street Journal reported on about 1 July 2026 that he was leaving, partly over stage: Sound had moved towards established companies and he wanted to back very young ones. He remains an adviser (TechCrunch, 1 Jul 2026, above). The filings agree: fund notices up to May 2026 list him, and those of September and October [do not](https://www.sec.gov/Archives/edgar/data/2140437/000214043726000001/primary_doc.xml). The new firm, unnamed in July, is called Decimal Capital by one outlet, with a $500m target (not verified) (Forbes Argentina, above). A fund notice under that name, filed in September 2026, lists only Beller and no amount ([Form D, 18 Sep 2026](https://www.sec.gov/Archives/edgar/data/2153288/000215328826000001/primary_doc.xml)).
-
-## What carries over
-
-```figure
-{
- "kind": "quadrant",
- "title": "Two questions before copying a famous investor",
- "xAxis": ["Open to anyone at the same price", "By invitation, at an earlier price"],
- "yAxis": ["Edge from judging the product", "Edge from who the investor is"],
- "cells": [
-  ["A listed company whose product the buyer uses heavily", "The Lynch case. The judgement can be repeated; the price is the public one."],
-  ["Uber, 2011", "He saw what the product changed. Part of the cheque still went in through another investor's fund."],
-  ["Buying a listed share because a celebrity owns it", "His gain came from the entry price. That price is gone."],
-  ["Skype 2009, OpenAI and Anthropic 2023", "A place in a full round. The record was made here."]
- ],
- "note": "Most of Kutcher's gains sit in the right-hand column. The two left-hand cells are open to an individual, and neither holds any of his record."
-}
-```
-
-### Investing (years)
-
-- **An edge can be access.** His two best A-Grade stakes and the AI positions were allocations. That is the first thing to establish about any well-known investor.
-- **Being a user is a source of ideas, with limits.** He reads products as a user, as [Peter Lynch](/research/peter-lynch) advised. But a user's judgement says nothing about price. Kutcher bought Uber at early private prices; a buyer at the 2019 listing bought the same product at a very different one.
-- **Paper is not cash.** The $250m was mostly a mark. Ten years on, the cash result is unpublished and the fund reports $68m of gross assets.
-
-### Swing trading (days to weeks)
-
-Little transfers. One observation does: the first days of a famous listing are when attention is highest and early holders are locked up. The primer has the figures on how new listings have done after the first day.
-
-### Day trading (minutes to hours)
-
-Nothing in the method is intraday. A celebrity's post about a company he holds is attention, and may be promotion. It is not information.
-
-### Seven questions
-
-| Question | What the record shows |
-|---|---|
-| Sizing up when right, cutting when wrong | Small first cheques, then far more into the few that work ($35m, then $400m). No cutting; failures go to zero |
-| Keeping gains | Holds for years. No target or trailing exit found |
-| Separate books by horizon | Yes, by vehicle: early-stage funds, an AI fund, single-deal vehicles |
-| After a string of losses; market-wide filter; record-keeping; preparation against execution | Not found. Investing ran beside an acting career |
-
-> [!test] Hypotheses worth checking
-> - In a trader's own log, a small number of trades account for most of the profit. If so, the average trade says little, and the rules for holding winners matter more than the rate of winners.
-> - Shares bought because a well-known investor disclosed a holding do worse, from the disclosure date, than that investor's own result from the original entry.
-> - Listed shares of products a buyer uses heavily do no better than the index once the price paid is taken into account.
-
-> [!take] What to take from it
-> - Two companies made 60% of the 2016 figure. The AI fund and its three vehicles are 62% of the gross assets in the 2026 filing.
-> - The entry came by invitation. Fame and relationships won the allocation, and the allocation made the paper gain.
-> - The only published return is a mostly paper figure from the partners' own books.
-> - A famous investor's praise of a company can be an advertisement for a holding.
-
-## What cannot be copied
-
-- **The invitation.** Rounds like Skype in 2009 or Anthropic in 2023 are not offered to the public.
-- **The audience.** Founders gave up part of a round for it.
-- **The follow-on money.** Sound is reported to have put $400m more into one winner. Its AI fund and Fund IV ask a minimum of $1m (Sound Ventures Form ADV, above).
-- **The timing.** Both bursts fell at the start of a boom.
-
-Reading a product as a user can be copied. It made none of the record on its own.
-
-## What to learn first
-
-- **The power law:** a few investments make most of the return.
-- **Rounds and stages:** seed, Series A, later rounds.
-- **Funds:** limited partners (the outside investors), fees, the manager's profit share.
-- **Marks and multiples:** paper value against cash returned.
-- **Single-purpose vehicles and lock-ups.**
-
-All are in the [venture primer](/research/venture-primer). [Peter Thiel](/research/peter-thiel) and [Marc Andreessen](/research/marc-andreessen) are professional versions of the style.
-
-## Sources
-
-- Primary: the Form ADV of [Sound Development, LLC](https://reports.adviserinfo.sec.gov/reports/ADV/283211/PDF/283211.pdf) (30 March 2026) and [A-Grade Management LLC](https://reports.adviserinfo.sec.gov/reports/ADV/168124/PDF/168124.pdf) (31 March 2026); Form D notices of the Sound Ventures funds on [SEC EDGAR](https://efts.sec.gov/LATEST/search-index?q=%22Sound%20Ventures%22&forms=D), 2018 to 2026; the [Anthropic prospectus](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm) of 18 November 2026; the SEC's [release](https://www.sec.gov/news/press-release/2023-178) and [order](https://www.sec.gov/files/litigation/admin/2023/33-11233.pdf) on Stoner Cats 2 LLC; Kutcher's own [article](https://ltse.com/insights/ashton-kutcher-how-and-why-i-invest-in-startups).
-- Secondary: the Forbes cover story of 23 March 2016 by Zack O'Malley Greenburg, read in the Internet Archive's [copy](https://web.archive.org/web/20160329010909/http://www.forbes.com/sites/zackomalleygreenburg/2016/03/23/how-ashton-kutcher-and-guy-oseary-built-a-250-million-portfolio-with-startups-like-uber-and-airbnb/); Forbes Argentina, TechCrunch, Fortune, CBS News, Ynet, TheWrap, Newsweek and iMediaEthics.
-- Limits: the New York Times, the Wall Street Journal and Bloomberg were read through other outlets. The adviser forms' yes-or-no boxes could not be read; neither form attaches a disciplinary disclosure page, which a "yes" answer would require. Bloomberg's figures for the Anthropic and OpenAI stakes, the new firm's name and size, and the statement about Uber shares are unconfirmed.
-
-This is a study of how one person invests. It is not advice.
+> [!evidence] Sources, and what could not be checked
+> **Read for this edition:** Airbnb's prospectus (prices of every private round), the abstracts and summaries of five studies, the investor alert of March 2021, Newsweek and TheWrap of November 2026. **Carried over from the first edition:** the Forbes article, read in English in an [archived copy](https://web.archive.org/web/20160329010909/http://www.forbes.com/sites/zackomalleygreenburg/2016/03/23/how-ashton-kutcher-and-guy-oseary-built-a-250-million-portfolio-with-startups-like-uber-and-airbnb/); the forms of [A-Grade](https://reports.adviserinfo.sec.gov/reports/ADV/168124/PDF/168124.pdf) and [Sound](https://reports.adviserinfo.sec.gov/reports/ADV/283211/PDF/283211.pdf); the fund notices at the SEC.
+>
+> **Not checked or not public:** the cash A-Grade paid out; whether and when it sold Uber and Airbnb; the net return of any fund; Kutcher's own share of anything; the Bloomberg estimates at their source; the unofficial OpenAI table, known here only through press reports; the WIRED interview.
+>
+> **Related notes:** the [venture primer](/research/venture-primer) for rounds, marks and lock-ups, [Marc Andreessen](/research/marc-andreessen), who invited him into Skype, and [Peter Thiel](/research/peter-thiel) for a cheque followed share by share.
