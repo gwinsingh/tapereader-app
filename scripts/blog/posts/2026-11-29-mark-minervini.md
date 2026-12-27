@@ -537,7 +537,7 @@ Whether these averages hold for one person. Bought without judgement, two trades
 >
 > **Misread:** the template is a list to watch, not a signal to buy. The pattern counts only inside a rising trend. The 10% stop is his limit; his average is meant to be about half of it.
 >
-> The [trading styles primer](/research/trading-styles-primer) explains the terms, and [Ten traders, one page](/research/trader-styles-synthesis) compares him with the others in this series.
+> The [trading styles primer](/research/trading-styles-primer) explains the terms, and [The traders on one page](/research/trader-styles-synthesis) compares him with the others in this series.
 
 ### Where does all this come from?
 

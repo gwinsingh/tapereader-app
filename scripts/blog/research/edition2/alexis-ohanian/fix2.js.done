@@ -1,0 +1,17 @@
+const fs=require("fs"),f="posts/2026-11-29-alexis-ohanian.md";let t=fs.readFileSync(f,"utf8");const nl=t.includes("\r\n");if(nl)t=t.replace(/\r\n/g,"\n");
+const r=(a,b)=>{const n=t.split(a).length-1;if(n!==1)throw Error(n+"x: "+a.slice(0,70));t=t.replace(a,()=>b)};
+r(" and fetched less than $10 million two years later."," and fetched under $10 million two years later.");
+r(" A slice is a cheap ticket, and most tickets lose. ["," Most slices lose. [");
+r("One such winner pays for ten failures.\n\nSuch winners are scarce: of the strong shares in the note on [Peter Thiel](/research/peter-thiel), 7% tripled within three years.","One such winner pays for ten failures, and such winners are scarce: of the strong shares in the note on [Peter Thiel](/research/peter-thiel), 7% tripled within three years.");
+r("The slice is for someone who would otherwise sell everything. It is no reason to sell a trade that is still working. In a simulation","The slice is for someone who would otherwise sell everything. A trade that still works needs no early sale. In a simulation");
+r("Late buyers did worse. Coinbase shares bought at the close of the first day had lost 69% by Christmas 2026. His own fund for digital tokens","Shares bought at the close of Coinbase's first day had lost 69% by Christmas 2026. His own fund for digital tokens");
+r(" Selling still suits someone who needs the money. The rule was tested by itself; his judgement was not."," Selling still suits someone who needs the money. That tests the rule, and says nothing about his judgement.");
+r("\n\nHe returned to Reddit in 2014 and was paid in shares. In 2024 he [still owned some](https://fortune.com/2024/02/23/alexis-ohanian-excluded-reddit-ipo-filing-steve-huffman/).\n\n> [!test]","\n\n> [!test]");
+r("He measured the offer against what his family had earned. That says nothing about what the company might become. A trader who compares an open gain with a month's pay makes the same comparison.","The sum was measured against past earnings, which say nothing about what the company might become. A trader who compares an open gain with a month's pay does the same.");
+r("In November 2020, on the anniversary, he recalled [thinking","In November 2020 he recalled [thinking");
+r(" In his golf team he wants control from the start. ["," [");
+r("In the interviews read here he never says he regrets it.\n\nThe sum","In the interviews read here he never says he regrets it. The sum");
+r("He calls the ownership structure he designed \"a terrible idea\".","He calls the ownership structure he designed \"a terrible idea\", and in his golf team he wants control from the start.");
+r(" The [venture primer](/research/venture-primer) explains first cheques and funds.\n"," The [venture primer](/research/venture-primer) explains the funds.\n");
+r("The Washington Post had looked at it that year and [passed because of the price](https://thenextweb.com/news/the-washington-post-almost-bought-reddit-in-2006), by Ohanian's account. Then the magazine publisher Condé Nast wanted the whole company. On 31 October 2006 the founders sold.","The Washington Post had [passed because of the price](https://thenextweb.com/news/the-washington-post-almost-bought-reddit-in-2006), by Ohanian's account. On 31 October 2006 the founders sold the whole company to the magazine publisher Condé Nast.");
+fs.writeFileSync(f,nl?t.replace(/\n/g,"\r\n"):t);

@@ -4,36 +4,146 @@ date: 2026-11-29
 order: 34
 tags: [research, profile, investor-styles, venture-capital]
 series: investor-styles
-summary: Kevin O'Leary tells investors to own only shares that pay a dividend. Ninety-nine years of prices are kind to that rule, eleven years are unkind to the fund he built on it, and his own largest paydays came from another rule, which is to be paid before the result is known.
+summary: He wants to be paid while he waits, by dividend, royalty or fee. When that protects an investor, and when it costs more than it pays.
+fit: US dividend shares, private deals · years · paid along the way · income investors, swing traders, founders
+proof: The fund's prices and Mattel's filings can be checked by anyone. Results of the television deals are his own word or press estimates.
 vault: Studies/30 Investor Styles/20 Profiles/Kevin O'Leary
 edition: 2
-updated: 2026-12-26
-hook: On $100,000, his dividend fund paid $35,500 to wait. An index fund could have paid the same and left $82,000 more.
+updated: 2026-12-27
+hook: $100,000 put into his dividend fund in 2015 has paid $35,500. An S&P 500 fund, sold bit by bit for the same cash, kept $82,000 more.
 accent: "#6b5200"
 accentDark: "#e0bd5a"
 cover: kevin-oleary-cover
 coverAlt: Two lines from $100,000 in July 2015. The index fund whose owner took the same cash ends at $337,000, his dividend fund at $255,000. Under them, discs of $500 show the cash paid each year, about the same number since 2018.
 ---
 
-Kevin O'Leary, a Canadian businessman born in 1954, has played the blunt investor on television since 2006, first on Dragons' Den and then on Shark Tank. He sells one idea in public: be paid while you wait. This note tests that idea, and then looks at how he is paid himself.
-
 > [!short]
-> - $100,000 put into his dividend fund in July 2015 had paid $35,500 in cash by November 2026 and was worth $255,000. An S&P 500 fund whose owner sold shares to take the same cash was worth $337,000. Eleven years are too few to rule out chance.
-> - The rule behind it has a better record than the fund. From 1928 to October 2026 American shares that pay a dividend made 10.5% a year, those that pay none 9.3%, with large companies counting for more. That gap is within chance too.
-> - On television he often asks for a royalty in place of shares. The founder of a doorbell company refused his terms for $700,000. On the sales the founder later stated for 2015 to 2017, those terms add up to about $48m. That is arithmetic: nobody paid it.
-> - He was president of the software company that Mattel bought with $3.5bn of its own shares in 1999. Seventeen months later Mattel handed it to a buyout firm for no cash up front. His own proceeds were about $11m, by the Globe and Mail's account of a court document.
-> - The crypto exchange FTX paid him about $15m to speak for it and about $3m toward the tax, by his testimony to the Senate. About $11m of it sat in FTX shares and tokens. He wrote that off to zero.
-> - What carries over: a dividend comes out of the share that pays it. Ask what the payment costs, and who is paid before the result is known.
+> - **How the money is made:** he wants cash along the way: dividends from listed shares, royalties on founders' sales, fees for his name.
+> - **What was achieved:** he helped to build a software company that Mattel bought for $3.5bn in shares. His main dividend fund has been calmer than the index since 2015, and has made less.
+> - **What to copy:** ask when the money comes back, and set the largest allowed position before it grows.
+> - **What to be careful with:** a dividend comes out of the share that pays it. Income can feel safe while the capital falls behind.
 
-## The fund paid $35,500 and ended $82,000 behind
+## He will not own a share that pays nothing
 
-On 14 July 2015 a fund with his company's name behind it began trading at about $25 a share. Six weeks later he explained its idea. His mother had taught him to own what pays, and to "never spend the principal, only the dividends" ([his blog, 25 Aug 2015](https://www.huffpost.com/entry/the-truth-pays-dividends_b_8038098.html)).
+Kevin O'Leary co-founded the software company SoftKey in the 1980s and helped it grow by takeovers. Since 2006 he has been the blunt investor on Dragons' Den and then on Shark Tank.
 
-The fund is the O'Shares U.S. Quality Dividend ETF, ticker OUSA. It is an [ETF](def:etf) that follows an index: large American companies, screened for quality, calm prices and dividends. He picks no shares. It charges 0.48% a year and held $709m in September 2026 ([fact sheet](https://www.alpsfunds.com/hubfs/alps-docs/lit/fs/alps-oshares-us-quality-dividend-etf-ousa-fs.pdf)).
+On 14 July 2015 a fund built on his favourite rule began trading: OUSA, large American companies that pay a dividend. His mother had told him to "never spend the principal, only the dividends", [he wrote that August](https://www.huffpost.com/entry/the-truth-pays-dividends_b_8038098.html). Waiting for the price of any other share to rise was speculation, he said.
 
-Suppose one person obeyed the mother's rule to the letter and spent every payment. A neighbour bought a plain S&P 500 fund on the same day and took out exactly the same dollars, selling a few shares whenever the index fund's own dividend was too small. The picture at the top of this page shows both. After eleven years the neighbour still had 97% of the shares bought on the first day.
+Suppose someone put in $100,000 on the first day and spent every payment. By November 2026 that person had received $35,500 and still owned $255,000. A neighbour took the same dollars out of an S&P 500 fund, selling shares when needed, and still owned $337,000. His fund was the calmer: in 2022 it lost 9%, the index fund 18%. Eleven years are too few to call the rule wrong.
 
-Left untouched, with dividends reinvested, the gap looks like this.
+## One dividend, followed for one day
+
+Take $10,000 in a share that costs $100 and is about to pay $1.
+
+| | Evening before | Next morning |
+|---|---:|---:|
+| 100 shares | $10,000 | about $9,900 |
+| Cash on its way | $0 | $100 |
+| Together | $10,000 | about $10,000 |
+
+The owner has been paid with the owner's own money. (The market moves too, so the drop is seldom exact.)
+
+Then comes tax. In an ordinary US account, on shares held long enough for the lower rate, here 15%, the $100 costs $15. The neighbour who sells one share pays only on the gain: $3, if that share had cost $80.
+
+A swing trader who buys the evening before gets $1 a share and a price about $1 lower. After a few days' holding the dividend is taxed at the [ordinary, higher rate](https://www.fidelity.com/learning-center/trading-investing/qualified-dividends). A stop at $99.20 can be reached by the dividend alone. Brokers [lower many resting stop orders](https://www.finra.org/rules-guidance/rulebooks/finra-rules/5330) by the amount paid. A stop kept in the head stays put.
+
+> [!card] How he arranges to be paid
+> | Moment | What he does |
+> |---|---|
+> | Buying a listed share | Wants a dividend. Calls gold the one exception; holds bitcoin too |
+> | A founder needs money | Often asks for a royalty: a slice of every sale |
+> | A position passes 5% | Sells it down |
+> | One sector passes 20% | Too much, by his rule. Crypto reached 24%, he said in 2026 |
+> | A start-up earns nothing | Allows 36 months. With no path to profit, he calls it a hobby |
+> | A view proves wrong | Has changed sides in public, as on bitcoin |
+>
+> From his [2015 article](https://www.huffpost.com/entry/the-truth-pays-dividends_b_8038098.html), a [2021 talk](https://finance.yahoo.com/markets/stocks/articles/kevin-oleary-once-explained-exactly-023116135.html), [remarks printed in 2022](https://fool.com/the-ascent/buying-stocks/articles/investing-has-its-ups-and-downs-heres-how-kevin-oleary-knows-when-its-time-to-cut-losses/) and later reports. The order is ours.
+
+## The wage that stopped growing
+
+A wage should at least keep up with prices.
+
+```figure
+{
+ "kind": "draw",
+ "title": "Draw his fund's pay",
+ "sub": "Cash paid in each full year on $100,000 invested on 14 July 2015, all of it spent",
+ "x": ["2016", "2017", "2018", "2019", "2020", "2021", "2022", "2023", "2024", "2025"],
+ "values": [2541, 2740, 3666, 3371, 3095, 2900, 3171, 3323, 3171, 3203],
+ "known": 3, "unit": "$", "min": 0, "max": 8000, "xName": "Year", "yName": "Cash paid",
+ "prompt": "By 2018 the yearly cash had grown by 44% in two years. Take the point and draw the next seven.",
+ "reveal": "You ended at {guess}. The fund paid **{truth}** in 2025, 13% less than in 2018. Over the same seven years consumer prices rose 28%.",
+ "marks": [["2018", "The best year"]],
+ "source": "Yahoo Finance, distributions of OUSA; consumer prices from the US Bureau of Labor Statistics; own calculation",
+ "sourceUrl": "https://finance.yahoo.com/quote/OUSA/history/"
+}
+```
+
+In 2025 the cash was 13% below that of 2018, the best year. Consumer prices had risen 28%.
+
+A payout can even be the owner's own money handed back. In his first Canadian fund that was 17% of the cash paid by its own count, 25% by a critic's. [Those funds](#what-happened-to-his-canadian-funds)
+
+Owning only dividend payers: **No clear difference.** Since 1928 all US dividend payers made 10.5% a year and the whole market 10.1%, a gap within chance. Payers did swing less than non-payers. [The 99 years](#do-dividend-payers-beat-the-rest) This tests the rule alone, and not his judgement.
+
+## From two bakers he took 45 cents a jar
+
+On Shark Tank two bakers of cupcakes in jars offered a fifth of their company for $75,000. He left them every share and took $1 a jar until he had his money back, then 45 cents a jar without end.
+
+This is his strength: he finds where the cash comes in, and is paid there. He was [repaid in six weeks](https://www.bostonglobe.com/metro/regionals/south/2015/05/16/family-finds-wicked-good-way-make-money-and-stay-together/WF0H43hq5N4jgC0Dk1Wt8J/story.html). "We get so much for our 45 cents a jar," one baker said.
+
+Such terms can also cost him the deal. In 2013 he offered $700,000 to Jamie Siminoff, who sold a video doorbell: 10% of sales until the money was back, then 7%, and 5% of the shares.
+
+If sales of $1m earn $100,000, the 7% leaves only $30,000. Siminoff refused. His company became Ring. Amazon paid about $1bn for it. [The doorbell sum](#what-would-the-doorbell-terms-have-paid)
+
+```figure
+{ "kind": "custom", "module": "kevin-oleary-royalty", "title": "Borrow $700,000 on the doorbell terms", "sub": "10% of sales until the loan is back, then 7% of sales without end. The 5% stake is left out.", "height": 620,
+  "alt": "Sliders for sales, growth and profit margin show how fast the lender has the $700,000 back, the yearly rate it cost, and what the founder keeps. With $1m of sales a year and no growth the loan is not back after five years. With the doorbell company's reported sales of 2015 to 2017 the lender receives $47.8m.",
+  "data": {},
+  "table": { "head": ["Sales", "Money back", "Received by the lender"], "rows": [["$1m a year, no growth", "Not within five years", "$0.5m in five years"], ["$1m, then +40% a year", "Month 48", "$0.98m in five years"], ["$1m, then doubling each year", "Month 36", "$2.38m in five years"], ["Ring's stated sales, 2015 to 2017", "Month 3", "$47.8m in three years"]] },
+  "note": "Own arithmetic on the reported terms. The profit slider is the reader's assumption; the company's real margin is not known here.",
+  "source": "Terms: Fortune, 17 Jul 2025. Sales of 2015 to 2017: Jamie Siminoff in Entrepreneur", "sourceUrl": "https://www.entrepreneur.com/business-news/business-rejected-on-shark-tank-then-sold-to-amazon-for-1-billion-ring" }
+```
+
+## Mattel paid $3.5bn, and 17 months later let it go
+
+In 1999 Mattel bought SoftKey, by then The Learning Company, with new Mattel shares. O'Leary was its president. His own proceeds were about $11m, by a newspaper's account of a court document.
+
+Ten months after the merger those shares had lost two thirds. Mattel then gave up the business for no cash up front. Shareholders alleged that results had been overstated; Mattel and its insurers settled for $122m. O'Leary, a named defendant, denied the allegations, and Time reported that he settled too. [The sale from every chair](#who-came-out-ahead-when-mattel-bought-his-company)
+
+## Three habits, one of them for the listener
+
+**Ask when the money comes back.** For a trade, write a price or a date beside the entry. An early exit also shrinks the best outcomes. **Not tested here.**
+
+**Draw the line before the position grows.** He said in 2021 that he sells down what passes 5%. In an account of $50,000 a holding that has grown to $3,000 is cut by $500. That trims winners too. **Not tested here.**
+
+**With care: a forecast from someone who is paid to be heard.** Of five with a number and a date, one was right and one half right: too few to judge skill. [The five](#how-good-were-his-forecasts)
+
+## The second cheque went to a friend
+
+His losers, he says, he does not dwell on. One he has not forgotten. He had put $250,000 into a telecoms start-up. Four months later it was gone, and the founder, a friend, asked for as much again. O'Leary's gut said no. He paid. Two months later that was gone too. "I ignored it, and it cost me half a million bucks," [he said in 2022](https://www.cnbc.com/2022/08/31/kevin-oleary-worst-shark-tank-investment-ever-lost-half-a-million.html).
+
+His lesson: instinct is experience, so listen to it. A trader can decide before the first purchase what would earn a second.
+
+In May 2019 he called bitcoin garbage, because large sums could not be moved in and out of it; he had put $100 into crypto for a class. In August 2021 the crypto exchange FTX hired him as spokesman, for about $15m. In December 2022, after its collapse, he [said on CNBC](https://www.nbcboston.com/news/business/money-report/ftx-spokesman-kevin-oleary-says-he-lost-his-15-million-payday-from-crypto-firm/2914778/) that he had fallen for groupthink. He told the Senate that he had written off about $11m. His two accounts [differ in the details](#what-did-ftx-pay-him-and-what-was-left).
+
+Asked whether the fee had changed his mind, he said no: he had been investing since 2018, long before. Reminded of the remark of 2019, he answered: "Then I'm wrong about that."
+
+FTX customers sued him and other promoters. In May 2025 a judge dismissed 12 of 14 claims, finding no showing that the promoters knew of the fraud, and let two go on. In December 2026 a site that follows such cases listed him as not having settled. [The case](#which-court-cases-touch-him)
+
+> [!test] Ask this before buying for the income
+> How much cash did one share pay in the last full year, and how much seven years earlier?
+>
+> Consumer prices rose 28% from 2018 to 2025.
+
+**Read next.** [Warren Buffett](/research/warren-buffett) built a company that has paid one cash dividend in 60 years. The [credit primer](/research/credit-primer) shows who is paid first in a failure.
+
+## Under the hood
+
+What was tested: his main fund against an index fund, the dividend rule on 99 years of US shares, one royalty offer, and five dated forecasts. His private deals were not tested: their results are not public.
+
+### Did the fund pay for the waiting?
+
+Not so far. With dividends reinvested it made 10.8% a year, the S&P 500 fund 13.4%. The fund follows an index of companies screened for quality, calm prices and dividends; he picks no shares. It charges 0.48% a year and held $709m in September 2026 ([fact sheet](https://www.alpsfunds.com/hubfs/alps-docs/lit/fs/alps-oshares-us-quality-dividend-etf-ousa-fs.pdf)).
 
 ```figure
 {
@@ -53,27 +163,9 @@ Left untouched, with dividends reinvested, the gap looks like this.
 }
 ```
 
-The fund was the calmer of the two. In 2022 it lost 9% and the index 18%. It also fell by a third in the spring of 2020, like everything else. And eleven years are a short trial: by a rough test, a gap of 2.6 points a year between two such funds is within chance. The record shows no reward for the rule here. It does not prove a fault.
+By a rough test, a gap of 2.6 points a year over eleven years is within chance. The neighbour still had 97% of the first day's shares.
 
-The part an owner might notice first is the income.
-
-```figure
-{
- "kind": "draw",
- "title": "Draw his fund's pay",
- "sub": "Cash paid in each full year on $100,000 invested on 14 July 2015, all of it spent",
- "x": ["2016", "2017", "2018", "2019", "2020", "2021", "2022", "2023", "2024", "2025"],
- "values": [2541, 2740, 3666, 3371, 3095, 2900, 3171, 3323, 3171, 3203],
- "known": 3, "unit": "$", "min": 0, "max": 8000, "xName": "Year", "yName": "Cash paid",
- "prompt": "By 2018 the yearly cash had grown by 44% in two years. Take the point and draw the next seven.",
- "reveal": "You ended at {guess}. The fund paid **{truth}** in 2025, 13% less than in 2018. Over the same seven years consumer prices rose 28%.",
- "marks": [["2018", "The best year"]],
- "source": "Yahoo Finance, distributions of OUSA; consumer prices from the US Bureau of Labor Statistics; own calculation",
- "sourceUrl": "https://finance.yahoo.com/quote/OUSA/history/"
-}
-```
-
-Being paid to wait sounds like a wage. This one fell 13% in seven years while prices rose 28%. 2018 was its best year, so that is the harshest start. The other starts agree: counted from any year since 2016, the cash of 2025 had risen less than prices. From 2016 it was 26% against 34%.
+From 2016, the first full year, the cash rose 26% and prices 34%.
 
 > [!evidence] Year by year, other dividend funds, and how the comparison was made
 > | Year | OUSA | S&P 500 fund |
@@ -99,13 +191,11 @@ Being paid to wait sounds like a wage. This one fell 13% in seven years while pr
 >
 > **Another start, another neighbour.** With the whole US market in place of the S&P 500 the neighbour ends with $317,000. Starts in July 2016, January 2018, January 2020 and January 2022 also leave the S&P 500 owner ahead. From July 2015 to the end of 2019 the two were nearly level, $146,000 against $149,000. A neighbour in the ProShares fund would have ended behind, with $240,000.
 >
-> **The range.** Drawing the 136 months again 4,000 times, in blocks of 12, puts the true yearly gap between −7.0 and +2.5 points. That is too wide to call.
+> **The range.** Drawing the 136 months again 4,000 times, in blocks of 12, puts the true yearly gap between −7.0 and +2.5 points. Too wide to call.
 
-## Ninety-nine years of prices are kind to the rule behind the fund
+### Do dividend payers beat the rest?
 
-A single fund is a poor judge of a rule. Kenneth French of Dartmouth keeps monthly returns of all US shares sorted by dividend since 1927 ([data library](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/data_library.html)). They allow the same contest from any starting year. Large companies weigh more in these returns, as they do in an index fund.
-
-Ann follows the mother's rule. She owns every company that pays a dividend and spends only the dividends. Ben owns the whole market and sells whatever he must to spend the same dollars on the same day. It opens at 1965. Move it to 2006, and then let Ben own Ann's shares.
+A little, perhaps by chance. Kenneth French of Dartmouth keeps returns of all US shares sorted by dividend since 1927 ([data library](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/data_library.html)). Ann owns every payer and spends only the dividends. Ben owns the whole market and sells what he must to spend the same dollars.
 
 ```figure
 { "kind": "custom", "module": "kevin-oleary-wait", "title": "Spend the dividend, or sell a few shares?", "sub": "Two owners, $100,000 each, the same cash taken every month, US shares 1928 to October 2026", "height": 790,
@@ -116,17 +206,13 @@ Ann follows the mother's rule. She owns every company that pays a dividend and s
   "source": "Computed from the Kenneth French data library and consumer prices of the US Bureau of Labor Statistics", "sourceUrl": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/data_library.html" }
 ```
 
-Ann usually won. Her shares did a little better than the market: 10.5% a year against 10.1% since 1928, with smaller swings. The advantage could be chance. The likely range runs from 0.2 points behind to 1.2 points ahead.
+Ann usually won, because her companies did slightly better: 10.5% a year against 10.1%, with a likely range from 0.2 points behind to 1.2 ahead. When Ben owns the same companies as Ann, the two lines are one: the form in which the cash arrived did nothing.
 
-The button "Ann's shares" holds the main lesson. When Ben owns the same companies and sells enough to match her dividends, the two lines are one. On the day a share begins to trade without its next dividend, its price falls by about that amount. What separated Ann from Ben was the choice of companies. The form in which the cash arrived did nothing.
+Two researchers call it the free dividends fallacy to treat the dividend as income and the price as a separate matter ([Chicago Booth](https://www.chicagobooth.edu/review/dividends-are-not-free-money-though-lots-investors-seem-think-they-are)). If the habit stops people from selling in a panic it is worth something, which this test cannot measure.
 
-Two researchers found that many investors do not see it this way. They treat the dividend as income and the price as a separate matter, which the authors call the free dividends fallacy ([Hartzmark and Solomon, summarised by Chicago Booth](https://www.chicagobooth.edu/review/dividends-are-not-free-money-though-lots-investors-seem-think-they-are)). In fairness, a habit that stops people from selling in a panic may be worth something. This test cannot measure it.
+Tax is left out. In an ordinary US account a dividend is taxable in the year it is paid ([IRS](https://www.irs.gov/taxtopics/tc404)), a sale only on the gain ([IRS](https://www.irs.gov/taxtopics/tc409)). At equal rates that helps Ben. Payers also cut: from 1929 to 1933 their cash fell 58%.
 
-Tax is left out of the contest, and it can change the result. In an ordinary US account a dividend is taxable in the year it is paid ([IRS on dividends](https://www.irs.gov/taxtopics/tc404)). A sale is taxed only on the gain in the shares sold ([IRS on gains](https://www.irs.gov/taxtopics/tc409)). At equal rates that helps Ben. In an account that pays no tax, neither has the advantage.
-
-The rule also leaves out the bad case. Payers cut. From 1929 to 1933 the cash from all dividend payers fell 58%. An owner who started that September and never sold a share waited until 1954 to see the capital back in dollars.
-
-As far as eleven years can show, the rule was not what held his fund back. From August 2015 to October 2026 all US payers together made 14.4% a year and the whole market 13.7%, which is no clear difference. The fund made 10.9%. The difference came from which payers it held, how much of each, and the fee.
+From August 2015 to October 2026 all payers made 14.4% a year, the market 13.7% and his fund 10.9%. The fund's shortfall came from which payers it held, how much of each, and the fee.
 
 > [!evidence] Payers, non-payers and the highest payers, by period
 > ```figure
@@ -144,17 +230,19 @@ As far as eleven years can show, the rule was not what held his fund back. From 
 >
 > **The two owners.** Ann's capital grows with the price return of her group. Ben's grows with the market's full return, less the dollars Ann receives that month. Checked month by month against the yearly formula in the figure: equal to 0.1. With 947 possible twenty-year starts, one for each month, Ben ended ahead in 16%, and his final capital was 8% below hers in the middle case. For the highest payers he ended ahead in 10%, and in 48 cases he ran out of money.
 >
+> **The worst start.** An owner of all payers from September 1929 saw the capital back in dollars in 1954.
+>
 > Scripts: `research/edition2/kevin-oleary/`, files 1, 2 and 4.
 
-The words behind this comparison, [total return](def:total-return) above all, are explained in the [funds and ETFs primer](/research/funds-and-etfs-primer).
+The [funds and ETFs primer](/research/funds-and-etfs-primer) explains [total return](def:total-return) and the other words used here.
 
-## His first funds paid their income partly from the owners' own money
+### What happened to his Canadian funds?
 
-Seven years before the ETF there were the O'Leary Funds. They started in Canada in July 2008, promised 5% a year paid monthly, and raised about C$1bn in two years. He chose none of the holdings. The prospectus gave him a consulting role, and Connor O'Brien's firm managed the money ([Globe and Mail, 2010](https://www.theglobeandmail.com/globe-investor/funds-and-etfs/funds/the-kevin-oleary-machine/article4085244/)).
+They were sold after seven years. The first started in July 2008, promised 5% a year paid monthly, and raised about C$1bn in two years. Connor O'Brien's firm managed the money; the prospectus gave O'Leary a consulting role ([Globe and Mail, 2010](https://www.theglobeandmail.com/globe-investor/funds-and-etfs/funds/the-kevin-oleary-machine/article4085244/)).
 
-He told investors to look at the monthly cheque and to ignore the unit price. The analyst Dan Hallett looked at the cheque. By his count a quarter of what the first fund paid out was return of capital, the owners' own money handed back. The firm put it at 17%. O'Leary said that nobody wants this but that it sometimes has to be done ([Globe and Mail, 2012](https://www.theglobeandmail.com/report-on-business/rob-magazine/kevin-oleary-hes-not-a-billionaire-he-just-plays-one-on-tv/article4564334/)).
+He told investors to look at the monthly cheque, not the unit price. By the analyst Dan Hallett's count, a quarter of what the first fund paid out was the owners' own money handed back. The firm said 17%. Nobody wants this, O'Leary said, but it has to be done ([Globe and Mail, 2012](https://www.theglobeandmail.com/report-on-business/rob-magazine/kevin-oleary-hes-not-a-billionaire-he-just-plays-one-on-tv/article4564334/)).
 
-In October 2015, three months after the American fund began, the firm agreed to sell the business to Canoe Financial for cash and the prospect of a stake of less than 10% in the buyer ([Ontario regulator's order, 2016](https://www.osc.gov.on.ca/en/SecuritiesLaw_ord_20160303_211_oleary-funds.htm)). His name came off the funds.
+In October 2015 the firm agreed to sell to Canoe Financial for cash and perhaps a stake below 10% in the buyer ([regulator's order, 2016](https://www.osc.gov.on.ca/en/SecuritiesLaw_ord_20160303_211_oleary-funds.htm)). His name came off the funds.
 
 > [!evidence] What became of every fund that carried his name
 > | Funds | What happened |
@@ -177,28 +265,15 @@ In October 2015, three months after the American fund began, the firm agreed to 
 >
 > **Since June 2022** ALPS Advisors has run the American funds. O'Shares supplies the indexes and the marketing ([fund filing, 4 Jan 2022](https://www.sec.gov/Archives/edgar/data/1672826/000168035922000007/osietftrustdefa14a01062022.htm)).
 
-## A royalty pays the lender first and moves the risk to the founder
+### What would the doorbell terms have paid?
 
-For his own private deals he prefers another form of being paid to wait. A royalty is a payment on every sale. The founder keeps the shares, and the investor needs no buyer for the company.
+About $47.8m in three years, the $700,000 included. That is arithmetic on the sales Siminoff later stated: $30m in 2015, $170m in 2016 and $480m in 2017. The offer was [reported by Fortune](https://fortune.com/2025/07/17/amazon-ring-founder-jamie-siminoff-shark-tank-success/).
 
-His best-known royalty from Shark Tank was agreed in 2013. Two bakers in Boston sold cupcakes in jars. He put in $75,000 for no shares: $1 on every jar until the money was back, then 45 cents a jar for as long as the company sold them. By 2016 they were close to their millionth cupcake, with more than $10m of sales since the show ([Mashed, citing ABC](https://www.mashed.com/987633/what-happened-to-wicked-good-cupcakes-after-shark-tank/)). If a jar counts as one, a million of them is worth $491,000 to the lender. What he really received is not public.
+"There's no way a small company could make it," Siminoff said of such terms ([IBTimes UK](https://www.ibtimes.co.uk/kevin-oleary-ring-missed-opportunity-1804948)). O'Leary puts the miss at around $800m, without showing the sum.
 
-In another episode that year he offered harder terms to a man with a video doorbell. Jamie Siminoff wanted $700,000 for a tenth of his company. O'Leary offered to lend it, take 10% of sales until it was repaid and 7% of sales after that without end, and have 5% of the shares as well ([Fortune, 2025](https://fortune.com/2025/07/17/amazon-ring-founder-jamie-siminoff-shark-tank-success/)). Siminoff refused. Take either chair.
+Owning shares in start-ups is the reverse: about two bets in three return less than was paid in, and a rare winner pays for all ([venture primer](/research/venture-primer)).
 
-```figure
-{ "kind": "custom", "module": "kevin-oleary-royalty", "title": "Borrow $700,000 on the doorbell terms", "sub": "10% of sales until the loan is back, then 7% of sales without end. The 5% stake is left out.", "height": 620,
-  "alt": "Sliders for sales, growth and profit margin show how fast the lender has the $700,000 back, the yearly rate it cost, and what the founder keeps. With $1m of sales a year and no growth the loan is not back after five years. With the doorbell company's reported sales of 2015 to 2017 the lender receives $47.8m.",
-  "data": {},
-  "table": { "head": ["Sales", "Money back", "Received by the lender"], "rows": [["$1m a year, no growth", "Not within five years", "$0.5m in five years"], ["$1m, then +40% a year", "Month 48", "$0.98m in five years"], ["$1m, then doubling each year", "Month 36", "$2.38m in five years"], ["Ring's stated sales, 2015 to 2017", "Month 3", "$47.8m in three years"]] },
-  "note": "Own arithmetic on the reported terms. The profit slider is the reader's assumption; the company's real margin is not known here.",
-  "source": "Terms: Fortune, 17 Jul 2025. Sales of 2015 to 2017: Jamie Siminoff in Entrepreneur", "sourceUrl": "https://www.entrepreneur.com/business-news/business-rejected-on-shark-tank-then-sold-to-amazon-for-1-billion-ring" }
-```
-
-The dial that matters is profit. A royalty is taken from sales, before the founder knows whether there was any profit. At a margin of 10%, 7% of sales is 70% of the profit. "There's no way a small company could make it," Siminoff said of such terms ([IBTimes UK](https://www.ibtimes.co.uk/kevin-oleary-ring-missed-opportunity-1804948)).
-
-His company became Ring. By his account it sold $30m in 2015, $170m in 2016 and $480m in 2017, and Amazon then bought it for about $1bn. On those three years alone the arithmetic gives the lender $47.8m, the $700,000 included. O'Leary puts what he missed at around $800m, without showing the sum. Both men may be right about their own side: under those terms the doorbell might never have reached those sales.
-
-A royalty is cheap for a founder whose sales stall, and very dear for one who succeeds. For the lender it is the reverse of owning shares, where about two bets in three return less than was paid in and a rare winner has to pay for all ([venture primer](/research/venture-primer)). A loan has an end; how lenders rank and what they recover is in the [credit primer](/research/credit-primer).
+A million cupcake jars would have brought him $491,000: $75,000 from the first 75,000 jars, then 45 cents on each of the rest. By 2016 the bakers were close to their millionth cupcake ([Mashed, citing ABC](https://www.mashed.com/987633/what-happened-to-wicked-good-cupcakes-after-shark-tank/)); the sum counts a jar as one. What he received in all is not public. They [sold the company](https://finance.yahoo.com/news/hickory-farms-acquires-wicked-good-172800311.html) in 2021. The fate of the royalty was not found.
 
 > [!more] Groovebook, Basepaws, Breathometer, and the few numbers behind the television deals
 > No audited count of his deals exists, and results are covered by confidentiality agreements. One report gives about 40 companies and at least $8.5m over 16 years ([GOBankingRates, 21 Jul 2025](https://www.aol.com/finance/kevin-o-leary-put-8-180215657.html), not verified). He told the Globe in 2012 that about a third of his Dragons' Den deals closed and about one in 17 made money.
@@ -209,11 +284,9 @@ A royalty is cheap for a founder whose sales stall, and very dear for one who su
 > - **Breathometer, 2013.** The five panel members put in $1m together ([CNBC](https://www.cnbc.com/2022/07/22/mark-cuban-worst-shark-tank-investment-ever-was-breathometer.html)). In 2017 the Federal Trade Commission alleged that its accuracy claims were unsupported, and the company agreed to refund buyers ([FTC](https://www.ftc.gov/news-events/news/press-releases/2017/01/breathometer-marketers-settle-ftc-charges-misrepresenting-ability-accurately-measure-users-blood)). The investors were not defendants.
 > - **StorageNow**, away from television: about $500,000 in 2003, a gain of about $4.5m when it was sold in 2007 (Globe, 2012).
 
-## Mattel paid $3.5bn in shares, then let the business go for no cash up front
+### Who came out ahead when Mattel bought his company?
 
-His best-known sale came long before the funds. In the 1980s he co-founded SoftKey, which sold cheap software and grew by buying rivals. In 1995 it agreed to buy The Learning Company, maker of Reader Rabbit, and then took its name. He was its president; Michael Perik was the chairman.
-
-On 14 December 1998 the toy maker Mattel announced that it would buy the company with its own shares. Follow what the sellers received.
+Those who sold their Mattel shares early. The deal was announced on 14 December 1998 and completed on 13 May 1999.
 
 ```figure
 {
@@ -237,7 +310,7 @@ On 14 December 1998 the toy maker Mattel announced that it would buy the company
 }
 ```
 
-The software division lost $205.5m before tax in 1999 ([Mattel's report for 1999](https://www.sec.gov/Archives/edgar/data/63276/0000898430-00-000746.txt)). A year later the business was gone.
+The division lost $205.5m before tax in 1999 ([report](https://www.sec.gov/Archives/edgar/data/63276/0000898430-00-000746.txt)).
 
 ```figure
 {
@@ -261,9 +334,7 @@ The software division lost $205.5m before tax in 1999 ([Mattel's report for 1999
 }
 ```
 
-Shareholders sued, alleging that results had been overstated. The case ended with a settlement of $122m, paid by Mattel and its insurers ([report for 2002](https://www.sec.gov/Archives/edgar/data/63276/000089843003002040/0000898430-03-002040.txt)). O'Leary was a named defendant and denied the allegations. Time reported that he settled too, and gave no amount. He blames Mattel's management for what followed and says he remains proud of the company.
-
-In his own telling he sold a company for $4.2bn. The sum was paid in paper worth $3.5bn on the day, to all its shareholders.
+The $122m settlement is in Mattel's [report for 2002](https://www.sec.gov/Archives/edgar/data/63276/000089843003002040/0000898430-03-002040.txt). Time gave no amount for O'Leary's own. He blames Mattel's management and remains proud of the company. In his own telling he sold it for $4.2bn; the shares were worth $3.5bn on the day.
 
 > [!evidence] Why the price of the deal is quoted at anything from $2.8bn to $4.2bn
 > The agreement of 13 December 1998 promised $33 of Mattel stock for each share, but not less than 1.0 and not more than 1.2 Mattel shares ([Learning Company report](https://www.sec.gov/Archives/edgar/data/719612/0001047469-99-013451.txt)). After Mattel's fall the upper limit applied.
@@ -283,9 +354,9 @@ In his own telling he sold a company for $4.2bn. The sum was paid in paper worth
 >
 > Bernard Stolar, hired by Mattel to run the division afterwards, told Time: "It was an ugly mess."
 
-## FTX paid him in the thing he was praising
+### What did FTX pay him, and what was left?
 
-In May 2019 he called bitcoin garbage on CNBC. In August 2021 he became a paid spokesman for the crypto exchange FTX. Sixteen months later he explained the contract to the US Senate ([written testimony, 14 Dec 2022](https://www.banking.senate.gov/imo/media/doc/O'Leary%20Testimony%2012-14-22.pdf)).
+He explained the contract to the US Senate ([written testimony, 14 Dec 2022](https://www.banking.senate.gov/imo/media/doc/O'Leary%20Testimony%2012-14-22.pdf)).
 
 ```figure
 {
@@ -303,11 +374,11 @@ In May 2019 he called bitcoin garbage on CNBC. In August 2021 he became a paid s
 }
 ```
 
-He told the senators that no partner's money was lost, because the money came from a company that he owned alone. What he wrote off was part of his fee. The exchange's customers had put in their own money. By March 2026 the bankrupt estate had announced payments of about $10bn to them and to other creditors ([Cointelegraph](https://cointelegraph.com/news/ftx-recovery-trust-to-distribute-2-2b-to-creditors-in-march)). Whether any of it went to him was not found.
+On CNBC on 8 December he had put the whole deal at just under $15m: about $9.7m in crypto, more than $1m in shares, a little over $4m for taxes and agents. In the Senate text of 14 December the money toward tax comes on top of the $15m. Which is exact was not found.
 
-Some customers sued the celebrity promoters. On 7 May 2025 a federal judge in Florida dismissed 12 of 14 claims, finding no showing that the promoters knew of the fraud. One Florida and one Oklahoma securities claim were allowed to go on ([Reuters](https://www.insurancejournal.com/news/national/2025/05/09/823174.htm)). O'Leary was among the defendants. No later ruling, judgment or settlement that names him was found up to 26 December 2026; the court's own docket could not be read.
+No partner's money was lost, he said: it came from a company that he owned alone. By March 2026 the bankrupt estate had announced payments of about $10bn to customers and other creditors ([Cointelegraph](https://cointelegraph.com/news/ftx-recovery-trust-to-distribute-2-2b-to-creditors-in-march)). Whether any of it went to him was not found.
 
-His view of bitcoin has turned more than once.
+His public statements on bitcoin, in order:
 
 ```figure
 { "kind": "story", "title": "Seven years of opinions on one price", "sub": "Bitcoin in US dollars, monthly bars; his statements in order",
@@ -324,11 +395,11 @@ His view of bitcoin has turned more than once.
   ] }
 ```
 
-He told the Senate plainly that he had reversed his position. Asked on CNBC whether the FTX money had brought the change, he said no: he had begun to invest in it in 2018. Reminded of his remark of 2019, he answered: "Then I'm wrong about that" ([CNBC, 16 Dec 2022](https://www.cnbc.com/2022/12/16/former-ftx-spokesman-kevin-oleary-defends-endorsement-of-crypto-firm.html)). Changing one's mind is no fault. A listener who acted on each statement would still have needed to know when the next one was coming.
+The dates, in his own words. In the [interview of May 2019](https://www.cnbc.com/2019/05/14/mr-wonderful-kevin-oleary-calls-bitcoin-garbage.html) he said that he had put $100 into crypto for a class at Harvard 18 months before, and had $30 left. He told the Senate that he was a critic in 2017, then reversed his position, and had begun to invest nearly three years before August 2021. [On CNBC](https://www.cnbc.com/2022/12/16/former-ftx-spokesman-kevin-oleary-defends-endorsement-of-crypto-firm.html) two days later he gave the year as 2018.
 
-## Of five forecasts with a date, one was right and one half right
+### How good were his forecasts?
 
-The rule: count only statements with a number or an event, a date that has passed, and a published figure to check against. A few press searches found five. The rule was written after most of them had been read, and the sample is small and chosen by what editors printed. The score describes five statements and is no measure of skill.
+One of five was right and one half right. Counted were only statements with a number or an event, a date that has passed, and a published figure to check. The rule was written after most had been read, and editors chose what was printed.
 
 | When | What he said | What happened |
 |---|---|---|
@@ -338,30 +409,40 @@ The rule: count only statements with a number or an event, a date that has passe
 | Nov 2024 | Bitcoin at $100,000 before the holidays ([24/7 Wall St](https://247wallst.com/personal-finance/2024/11/20/kevin-oleary-prediction/)) | Above it in early December. **Right** |
 | Nov 2025 | No Fed cut in December, against odds of 89% ([Cointelegraph](https://www.tradingview.com/news/cointelegraph:43c433825094b:0-december-fed-cut-unlikely-but-bitcoin-will-be-fine-kevin-o-leary/)) | Cut on 10 December. **Wrong** |
 
-A vague warning cannot be scored at all. In September 2023 he said that regional banks "are going to fail", without saying how many or when ([Fortune](https://fortune.com/2023/10/16/commercial-real-estate-outlook-correction-kevin-oleary-office-buildings/)). In the interview of November 2025 he also expected bitcoin to stay within 5% of its price, without saying for how long.
+Vague warnings were left out, such as that of September 2023 that regional banks "are going to fail" ([Fortune](https://fortune.com/2023/10/16/commercial-real-estate-outlook-correction-kevin-oleary-office-buildings/)).
 
-## In 2026 the announcements run ahead of the permits
+### How far are the data centres?
 
-His latest venture is power and land for artificial intelligence. A site called Stratos in Utah was announced in April 2026 at about 40,000 acres and up to nine gigawatts. A second, Wonder Valley in Alberta, had been announced in December 2024.
+Behind the announcements. His latest venture is power and land for artificial intelligence: Wonder Valley in Alberta, announced in December 2024, and Stratos in Utah, April 2026, at about 40,000 acres and up to nine gigawatts.
 
-After protests the Utah plan was cut to about half its area, and the governor said the first phase would be capped at 1.5 gigawatts on less than 2,000 acres, with 7.5 the most for the whole site ([Deseret, 8 Nov 2026](https://www.deseret.com/magazine/2026/11/08/kevin-oleary-meets-resistance-on-data-center/)). On 22 December 2026 a judge heard whether residents may vote on the county's approval. He hopes to rule within 60 days ([Salt Lake Tribune](https://sltrib.com/news/2026/12/22/box-elder-county-data-center/)).
+After protests the Utah plan was cut to about half its area, and the governor said the first phase would be capped at 1.5 gigawatts ([Deseret, 8 Nov 2026](https://www.deseret.com/magazine/2026/11/08/kevin-oleary-meets-resistance-on-data-center/)). On 22 December 2026 a judge heard whether residents may vote on the county's approval. He hopes to rule within 60 days ([Salt Lake Tribune](https://sltrib.com/news/2026/12/22/box-elder-county-data-center/)).
 
-In Alberta the Court of Appeal refused in December to stop a First Nation's challenge to the site's water licence. It will be heard in January, and O'Leary's company may take part ([CTV, 14 Dec 2026](https://www.ctvnews.ca/edmonton/article/judge-dismisses-appeal-by-oleary-digital-to-quash-judicial-review-of-wonder-valley-ai-data-centre/)).
+In Alberta the Court of Appeal refused in December to stop a First Nation's challenge to the site's water licence. It will be heard in January ([CTV, 14 Dec 2026](https://www.ctvnews.ca/edmonton/article/judge-dismisses-appeal-by-oleary-digital-to-quash-judicial-review-of-wonder-valley-ai-data-centre/)).
 
 > [!evidence] Announced against committed: TikTok, Alberta and Utah
 > | Project | Announced | Committed, as far as sources show |
 > |---|---|---|
 > | TikTok's US business | He joined a group that made an offer in January 2025, price not disclosed ([Fortune](https://fortune.com/2025/01/10/frank-mccourt-kevin-oleary-tiktok-offer-investors-debt-financing-trump-biden-approval/)) | Nothing. It went to other buyers on 22 January 2026 ([ABC News](https://abcnews.com/Business/tiktok-finalizes-deal-operating-us/story?id=129475609)) |
 > | Wonder Valley, Alberta | December 2024: 7.5 gigawatts, more than 7,000 acres | Three court challenges by Sturgeon Lake Cree Nation. The company planned to apply to the utilities regulator by the end of 2026 and hoped to start power construction in 2027 ([BNN Bloomberg, 3 Nov 2026](https://www.bnnbloomberg.ca/business/technology/2026/11/03/kevin-oleary-backed-data-centre-campus-facing-3-judicial-reviews-by-first-nation/)). Whether it has applied was not found. In December 2025 a municipal official had said that the land purchase was not final and hoped for a start in late 2028 ([Salt Lake Tribune, 13 May 2026](https://www.sltrib.com/news/2026/05/13/kevin-olearys-other-wonder-valley/)) |
-> | Stratos, Utah | April 2026: about 40,000 acres, up to 9 gigawatts | County approval on 4 May ([KSL](https://www.ksl.com/article/51492962/box-elder-county-commissioners-ok-controversial-data-center-proposal)). Cut to about 20,000 acres in summer ([Salt Lake Tribune](https://sltrib.com/news/2026/07/29/oleary-box-elder-county-data)). The state agency has paused its work during the lawsuits; O'Leary said in July that his own side was "full steam ahead". The company says it is applying for water and air permits. No tenant has been named (Deseret) |
+> | Stratos, Utah | April 2026: about 40,000 acres, up to 9 gigawatts | County approval on 4 May ([KSL](https://www.ksl.com/article/51492962/box-elder-county-commissioners-ok-controversial-data-center-proposal)). Cut to about 20,000 acres in summer; the first phase to stay under 2,000 acres, the whole site under 7.5 gigawatts ([Salt Lake Tribune](https://sltrib.com/news/2026/07/29/oleary-box-elder-county-data)). The state agency has paused its work during the lawsuits; O'Leary said in July that his own side was "full steam ahead". The company says it is applying for water and air permits. No tenant has been named (Deseret) |
 >
 > The company said in February 2026 that it had paid for both projects up to the permits and had hired banks to raise the building money ([release](https://tools.prnewswire.com/en-us/live/20823/release/20260217EN90212)).
 
+### Which court cases touch him?
+
+Two groups are open: the FTX promoters' case and two defamation suits in Utah.
+
+On 7 May 2025 a federal judge in Florida dismissed 12 of 14 claims against the FTX promoters, finding no showing that they knew of the fraud. One Florida and one Oklahoma securities claim were allowed to go on ([Reuters](https://www.insurancejournal.com/news/national/2025/05/09/823174.htm)). O'Leary was among the defendants. A [class-action information site](https://openclassactions.com/settlements/ftx-class-action-settlement.php) listed him on 9 December 2026 among those who had not settled. No later ruling, judgment or settlement that names him was found in the press up to 27 December 2026. The court's own docket was not read: it could not be opened.
+
 > [!evidence] Lawsuits, by exact status
-> - **Defamation, as defendant.** On 15 July 2026 two Utah organisations and a founder of each sued him and Fox News, alleging that he had called them proxies of China's government without evidence. He had posted in June that he had none ([Courthouse News](https://www.courthousenews.com/kevin-oleary-fox-news-sued-over-claims-data-center-critics-had-china-ties/)). His lawyers moved to dismiss, arguing that no reasonable viewer would take the remarks as fact ([Salt Lake Tribune, 11 Oct 2026](https://www.sltrib.com/news/2026/10/11/kevin-oleary-box-elder-county-data/)). A former director of one group filed a second suit on 14 October ([KSL](https://www.ksl.com/article/51637004/another-utahn-sues-kevin-oleary-fox-news-over-defamation-claims)). No ruling was found.
+> - **Defamation, as defendant.** On 15 July 2026 two Utah organisations and a founder of each sued him and Fox News, alleging that he had called them proxies of China's government without evidence. He had posted in June that he had none ([Courthouse News](https://www.courthousenews.com/kevin-oleary-fox-news-sued-over-claims-data-center-critics-had-china-ties/)). His lawyers moved to dismiss, arguing that no reasonable viewer would take the remarks as fact ([Salt Lake Tribune, 11 Oct 2026](https://www.sltrib.com/news/2026/10/11/kevin-oleary-box-elder-county-data/)). A former director of one group filed a second suit on 14 October ([KSL](https://www.ksl.com/article/51637004/another-utahn-sues-kevin-oleary-fox-news-over-defamation-claims)). He asked on 18 December for that one to be dismissed too ([KSL, 23 Dec 2026](https://www.ksl.com/article/51654192/kevin-oleary-seeks-dismissal-of-second-defamation-lawsuit-stemming-from-data-center-debate)). No ruling in either was found up to 27 December 2026.
 > - **Defamation, as plaintiff.** In February 2026 a federal judge awarded him about $2.8m against a crypto influencer over false statements about him. The influencer had not defended the case, so this was a judgment by default ([Reason](https://reason.com/volokh/2026/02/13/mr-wonderful-v-bitboy-crypto-shark-tanks-kevin-oleary-awarded-2-8m-in-defamation-suit/)).
 > - **FTX promoters' case.** Settlements filed in May 2026 covered a law firm, an auditor and one former athlete ([The Block](https://www.theblock.co/news/business/2026-05-23-ftxs-former-law-firm-auditor-agree-to-pay-66-million-to-settle-customer-claims-over-fraud-402425)). The judge gave them a first approval in December ([Bloomberg, 8 Dec 2026](https://news.bgov.com/crypto/fenwick-prager-metis-ftx-collapse-deals-earn-initial-court-nod)). O'Leary was not named in either report. In February 2026 the plaintiffs had been given more time to file a "global settlement" with promoters and insiders; the part of that report that can be read names nobody ([Bloomberg Law](https://news.bloomberglaw.com/financial-accounting/ftx-victims-obtain-more-time-to-submit-global-settlement-papers)).
 > - **Regulators.** No sanction against him personally by a securities regulator was found. Beanstox, the investing app he chairs, reports $14.9m in 20,295 accounts and no disciplinary events ([Form ADV, 6 Aug 2026](https://reports.adviserinfo.sec.gov/reports/ADV/291957/PDF/291957.pdf)).
+
+### How is he paid himself?
+
+Mostly before the result is known.
 
 > [!more] Who pays him, and whether they pay before the result
 > **Paid whatever the investment does:** a television fee, reported at about $30,000 an episode in 2014; the FTX contract; 45% of the firm that managed about C$1bn in Canada; index licences and marketing for the American funds, whose main fund earns about $3.4m a year in fees for all parties together; royalties and loans, taken from sales; books and speeches.
@@ -370,21 +451,25 @@ In Alberta the Court of Appeal refused in December to stop a First Nation's chal
 >
 > He has said that nobody gets rich on television and that the point is the brand ([Fortune, 2015](https://fortune.com/2015/06/29/kevin-oleary-quotes-for-entrepreneurs)). The brand brings founders to him, sells the funds and sets the price of an endorsement. None of this can be copied.
 
-## What carries over is one question: who is paid before the result is known?
+### What carries over to other kinds of trading?
 
-**Day trading.** Nothing in his method applies to minutes and hours. The forecast table does. A confident voice on a screen can be logged like any other signal, with the date, the number and the outcome.
+The question of who is paid first. Nothing in his method applies to minutes and hours.
 
-**Swing trading.** A royalty is a trader's first target: some of the money comes back early, and the best outcomes shrink. Selling part of a position at a first target makes the results smoother and costs something in the large winners. Whether that is a good exchange can be read from a log.
-
-Mattel offers a second habit. When a company pays for another with its own shares, the sellers receive a position. It carries a price, a chart and a risk, and the question of holding it starts afresh on the first day.
-
-**Investing.** A dividend is taken out of the share that pays it. An owner who needs cash can get the same amount by selling a sliver of a broad [index fund](def:index-fund), and in a taxed account the tax may decide which way is cheaper. The old rule never to touch the principal protects a person from spending too much, which is worth having. It says nothing about which companies to own.
-
-> [!test] Four things to measure
+> [!more] Notes for each style, and four things to measure in a log
+> **Day trading.** The forecast table carries over. A confident voice on a screen can be logged like any other signal, with the date, the number and the outcome.
+>
+> **Swing trading.** A royalty is a trader's first target: some money comes back early, and the best outcomes shrink. Whether that is a good exchange can be read from a log. When a company pays for another with its own shares, the sellers receive a position, and the question of holding it starts afresh on the first day.
+>
+> **Investing.** An owner who needs cash can sell a sliver of a broad [index fund](def:index-fund); in a taxed account the tax may decide which way is cheaper. Never touching the principal protects a person from spending too much. It says nothing about which companies to own.
+>
 > - **First targets.** For every trade closed in parts, compare the average result in units of risk with the result of holding the whole position to the final exit. The claim to test: selling early gives a lower average and a smoother curve.
 > - **Income after inflation.** For any fund bought for income, divide the cash paid per share in the last full year by the figure seven years earlier. The number to beat is the rise in consumer prices, 28% from 2018 to 2025. His fund: minus 13%, counted from its best year.
 > - **Whose money is it?** Look up how much of a payout is return of capital. In the first O'Leary fund it was 17% by the firm's count and 25% by the critic's.
 > - **Shares as payment.** Collect takeovers paid in the buyer's shares and measure the buyer's price from completion to six months later, against the index. Mattel alone proves nothing.
+
+### How sure is all this?
+
+The fund and the Mattel filings are solid; the television deals are his word or press estimates.
 
 > [!more] His rules beside his record
 > | What he says | What the record shows |
@@ -392,6 +477,7 @@ Mattel offers a second habit. When a company pays for another with its own share
 > | Never own a share that pays no dividend | The ETF holds only payers. He himself holds bitcoin, gold and young companies; he calls gold the one exception |
 > | No more than 5% in one position | Kept by the fund's index; largest holding 5.27% in September 2026. His own portfolio is not public |
 > | No more than 20% in one sector ([CoinDesk, 2025](https://www.coindesk.com/consensus-toronto-2025-coverage/2025/05/02/kevin-oleary-crypto-will-be-the-12th-sector-of-the-economy)) | Crypto reached 24% of his portfolio by his own account ([Stocktwits, 2 Aug 2026](https://stocktwits.com/news-articles/markets/cryptocurrency/kevin-oleary-sells-all-altcoins-backs-bitcoin-ethereum-usdc/cZ86IZTRJ5K)). The fund held 22.78% in technology |
+> | Money is [soldiers](https://www.gobankingrates.com/money/wealth/kevin-oleary-grows-wealth-think-money-as-soldiers/) sent to war each day to bring back prisoners | Royalties and dividends do that; the start-up stakes wait |
 > | Never spend the principal | The first Canadian fund paid out some of its owners' capital |
 >
 > The 5% limit is written into the fund's index, and it held to within a fraction. The 20% limit was passed twice, by the person in crypto and by the fund in technology.
