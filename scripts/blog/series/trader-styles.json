@@ -4,10 +4,11 @@
   "intro": ["How each of them trades, what they did best, what they got wrong, and what a trader can use."],
   "also": {"text":"Also useful to traders, in the series on investors:","posts":["stan-druckenmiller","michael-burry","david-tepper","ken-griffin","jim-simons"]},
   "vault": "Studies/35 Trader Styles",
+  "start": ["trading-styles-primer", "trader-styles-synthesis"],
   "groups": [
-    { "id": "trend", "title": "Buying strength, holding for weeks", "blurb": "Buying strength out of a base, adding as the trend proves itself, and cutting losses small.", "primer": "trading-styles-primer",
+    { "id": "trend", "title": "Buying strength, holding for weeks", "blurb": "Buying strength out of a base, adding as the trend proves itself, and cutting losses small.",
       "members": [ { "name": "Jesse Livermore", "post": "jesse-livermore", "line": "tested with a small bet, added as it worked", "depth": "full" }, { "name": "William O'Neil", "post": "william-oneil", "line": "buys leaders, cuts every loss at 7 or 8%", "depth": "full" }, { "name": "Mark Minervini", "post": "mark-minervini", "line": "waits for a strong stock to go quiet", "depth": "full" }, { "name": "Kristjan Kullamägi", "post": "kristjan-kullamagi", "line": "many small losses, a few huge winners", "depth": "full" } ] },
-    { "id": "discretionary", "title": "Reading the market day by day", "blurb": "Reading the tape and the news, trading around a view for hours to weeks, and defending capital first.", "background": "trading-styles-primer",
+    { "id": "discretionary", "title": "Reading the market day by day", "blurb": "Reading the tape and the news, trading around a view for hours to weeks, and defending capital first.",
       "members": [ { "name": "Paul Tudor Jones", "post": "paul-tudor-jones", "line": "decides the loss before the trade", "depth": "full" }, { "name": "Linda Raschke", "post": "linda-raschke", "line": "short trades with a time limit", "depth": "full" }, { "name": "Steve Cohen", "post": "steve-cohen", "line": "sells half when it goes wrong", "depth": "full" }, { "name": "George Soros", "post": "george-soros", "line": "bets big when there is little to lose", "depth": "full" } ] },
     { "id": "options", "title": "Options and volatility", "blurb": "Mispriced options, bet sizing by formula, buying crash insurance and the hidden risk in selling it.", "background": "options-primer",
       "members": [ { "name": "Ed Thorp", "post": "ed-thorp", "line": "works out how much to bet", "depth": "full" }, { "name": "Mark Spitznagel", "post": "mark-spitznagel", "line": "pays a little every month for the crash", "depth": "full" }, { "name": "Karen Bruton", "post": "karen-bruton", "line": "sold far-off options, until one fast fall", "depth": "full" } ] }

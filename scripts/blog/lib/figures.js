@@ -391,7 +391,7 @@ function scatter(s) {
   const groups = s.groups || [""];
   const dots = s.points.map((p) => `<i class="pt s${(p[2] || 0) + 1}" style="left:${r2(px(p[0]))}%;bottom:${r2(py(p[1]))}%" data-tip="${esc(`${p[3] ? p[3] + " · " : ""}${s.xShort || s.xName || "x"} ${fmt(p[0], xu, false, s.xDp == null ? 2 : s.xDp)} · ${s.yShort || s.yName || "y"} ${fmt(p[1], yu, false, s.yDp == null ? 2 : s.yDp)}`)}"></i>`).join("");
   const notes = (s.notes || []).map((q) => `<span class="snote${q[3] === "l" ? " l" : ""}" style="left:${r2(px(q[0]))}%;bottom:${r2(py(q[1]))}%">${inl(q[2])}</span>`).join("");
-  const xs = sx.ticks.map((t) => `<span style="left:${r2(px(t))}%">${fmt(t, xu, false)}</span>`).join("");
+  const xs = sx.ticks.map((t) => `<span${px(t) > 97 ? ' class="a1"' : ""} style="left:${r2(px(t))}%">${fmt(t, xu, false)}</span>`).join("");
   const leg = groups.length > 1 ? `<div class="legend">${groups.map((g, i) => `<span><i class="sw dotsw s${i + 1}"></i>${esc(g)}</span>`).join("")}</div>` : "";
   return `${leg}<div class="chart sc" style="--h:${s.height || 340}px"><div class="yn">${esc(s.yName || "")}</div><div class="plot">${grid}${dots}${notes}</div><div class="xaxis">${xs}</div><div class="xn">${esc(s.xName || "")}</div></div>`;
 }

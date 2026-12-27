@@ -703,7 +703,8 @@ label.find { max-width: 560px; margin: 0 0 16px; }
 
 /* reader-first notes (December 2026): the line under the title, the rule card, a few words per name */
 .cover .fit { display: flex; flex-wrap: wrap; gap: 6px 0; margin: 20px 0 0 -20px; clip-path: inset(0 0 0 20px); /* a dot at the start of a row is cut off */ font: 550 14px/1.4 var(--sans); color: var(--ink); }
-.cover .fit span::before { content: "·"; display: inline-block; width: 20px; text-align: center; color: var(--note, var(--accent)); font-weight: 700; }
+.cover .fit span { position: relative; padding-left: 20px; }
+.cover .fit span::before { content: "·"; position: absolute; left: 0; width: 20px; text-align: center; color: var(--note, var(--accent)); font-weight: 700; }
 .cover .fit + .cmeta2 { margin-top: 12px; }
 @media (min-width: 761px) and (max-width: 1300px) { .cover .ctext { max-width: min(560px, calc(50vw - 84px)); } }
 .callout.card { border: 1px solid var(--line); border-top: 4px solid var(--note, var(--accent)); border-radius: 10px; background: var(--surface); padding: 18px 20px 14px; }
@@ -719,3 +720,8 @@ label.find { max-width: 560px; margin: 0 0 16px; }
 .group li em { flex: 1 0 100%; font: 400 13.5px/1.4 var(--sans); color: var(--ink2); }
 .clist li span { font: 400 13px/1.35 var(--sans); color: var(--ink2); text-align: right; }
 .also { max-width: 720px; margin: 18px 0 4px; font-size: 15px; line-height: 1.55; color: var(--ink2); }
+.start { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 14px; margin: 18px 0 30px; }
+.start a { display: block; padding: 18px 20px; border-radius: 10px; background: var(--wash); color: var(--ink); text-decoration: none; }
+.start a:hover b { text-decoration: underline; }
+.start b { display: block; font: 650 18px/1.3 var(--sans); letter-spacing: -0.012em; margin-bottom: 6px; }
+.start span { font-size: 15px; line-height: 1.5; color: var(--ink2); }

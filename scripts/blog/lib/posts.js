@@ -87,7 +87,7 @@ function loadPosts(opts) {
 
 // The reading order inside a series: each group's primer, then its members, in the order of the series file.
 function seriesOrder(series) {
-  const out = [];
+  const out = (series.start || []).slice(); // the front door of the series comes first
   series.groups.forEach((g) => {
     if (g.primer && out.indexOf(g.primer) < 0) out.push(g.primer);
     g.members.forEach((m) => { if (out.indexOf(m.post) < 0) out.push(m.post); });

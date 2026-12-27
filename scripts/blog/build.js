@@ -403,8 +403,10 @@ Object.keys(site.series).forEach((id) => {
   <h1>${esc(s.title)}</h1>
   ${(SHOW_PLANNED && s.introPlanned ? s.introPlanned : s.intro).map((t, i) => `<p class="${i ? "" : "lede"}">${esc(t)}</p>`).join("")}
   ${SHOW_PLANNED ? `<div class="prog wide" role="img" aria-label="${st.done.length} of ${st.total} parts published"><i style="width:${Math.max(1, (st.done.length / st.total) * 100).toFixed(1)}%"></i></div>
-  <p class="progtext">${st.done.length} of ${st.total} parts published: ${st.membersDone} of ${st.members} profiles and ${st.done.length - st.membersDone} of ${st.total - st.members} primers.${s.method && bySlug[s.method] ? ` <a href="${url(s.method)}">How each profile is researched</a>.` : ""}</p>` : `<p class="progtext">${plural(st.membersDone, "profile")} and ${plural(st.done.length - st.membersDone, "primer")}.${s.method && bySlug[s.method] ? ` <a href="${url(s.method)}">How each profile is researched</a>.` : ""}</p>`}
+  <p class="progtext">${st.done.length} of ${st.total} parts published: ${st.membersDone} of ${st.members} profiles and ${st.done.length - st.membersDone} of ${st.total - st.members} primers.${s.method && bySlug[s.method] ? ` <a href="${url(s.method)}">How each profile is researched</a>.` : ""}</p>` : `<p class="progtext">${plural(st.membersDone, "profile")}${s.start ? " and a guide" : ` and ${plural(st.done.length - st.membersDone, "primer")}`}.${s.method && bySlug[s.method] ? ` <a href="${url(s.method)}">How each profile is researched</a>.` : ""}</p>`}
 </section>
+${s.start ? `<h2 class="sect">Start here</h2>
+<div class="start">${s.start.filter((x) => bySlug[x]).map((x) => `<a href="${url(x)}"><b>${esc(bySlug[x].title)}</b><span>${esc(bySlug[x].summary)}</span></a>`).join("")}</div>` : ""}
 <h2 class="sect">The map: ${SHOW_PLANNED ? st.members : st.membersDone} names by style</h2>
 <div class="groups">${groups}</div>
 ${s.also ? `<p class="also">${esc(s.also.text)} ${s.also.posts.filter((x) => bySlug[x]).map((x) => `<a href="${url(x)}">${esc(shortTitle(bySlug[x]))}</a>${lineOf[x] ? ` (${esc(lineOf[x])})` : ""}`).join(", ")}.</p>` : ""}
@@ -422,7 +424,7 @@ posts.forEach((p) => {
   if (s) {
     const order = seriesOrder(s).filter((slug) => bySlug[slug]);
     const i = order.indexOf(p.slug);
-    const group = s.groups.filter((g) => g.primer === p.slug || g.members.some((m) => m.post === p.slug))[0];
+    const group = (s.start || []).indexOf(p.slug) >= 0 ? null : s.groups.filter((g) => g.primer === p.slug || g.members.some((m) => m.post === p.slug))[0];
     kicker = `<a href="${url("series/" + s.id)}">${esc(s.title)}</a>${group ? ` <span>›</span> <a href="${url("series/" + s.id)}#${group.id}">${esc(group.title)}</a>` : ""}`;
     const prev = i > 0 ? bySlug[order[i - 1]] : null, next = i >= 0 && i < order.length - 1 ? bySlug[order[i + 1]] : null;
     seriesNav = `<nav class="pn" aria-label="In this series">${prev ? `<a class="prev" href="${url(prev.slug)}"><small>Previous in the series</small><b>${esc(prev.title)}</b></a>` : "<span></span>"}${next ? `<a class="next" href="${url(next.slug)}"><small>Next in the series</small><b>${esc(next.title)}</b></a>` : `<a class="next" href="${url("series/" + s.id)}"><small>The whole series</small><b>${esc(s.title)}: the map</b></a>`}</nav>`;

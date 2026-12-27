@@ -53,13 +53,14 @@ function seriesMap(s) {
   let md = `---\ntags: [study, ${s.id}, home]\n---\n\n# ${s.title} — Map\n\n> ${s.summary}\n\n`;
   md += `On the web: ${site.url}${site.base}/series/${s.id} · ${done.length} of ${order.length} parts written.\n\n`;
   md += s.intro.join("\n\n") + "\n\n";
+  if (s.start) md += `## Start here\n\n${s.start.map((x) => bySlug[x]).filter((p) => p && p.vault).map((p) => `- [[${noteName(p)}]]: ${p.title}`).join("\n")}\n\n`;
   s.groups.forEach((g) => {
     const primer = bySlug[g.primer];
     md += `## ${g.title}\n\n${g.blurb}\n\n`;
-    md += `- Primer: ${primer && primer.vault ? `[[${noteName(primer)}]]` : "planned"}\n`;
+    if (g.primer) md += `- Primer: ${primer && primer.vault ? `[[${noteName(primer)}]]` : "planned"}\n`;
     g.members.forEach((m) => {
       const p = bySlug[m.post];
-      md += `- ${p && p.vault ? `[[${noteName(p)}|${m.name}]] (${p.dateText})` : `${m.name}: planned, ${m.depth} profile`}\n`;
+      md += `- ${p && p.vault ? `[[${noteName(p)}|${m.name}]] ${m.line ? `: ${m.line}` : ""}` : `${m.name}: planned, ${m.depth} profile`}\n`;
     });
     md += "\n";
   });
