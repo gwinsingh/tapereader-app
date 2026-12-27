@@ -1,0 +1,6 @@
+// Daily closes with dividends (adjusted) for the forecast score and the index. Raw rows stay in the scratch folder.
+const https=require("https"),fs=require("fs"),p=require("path");const out=process.argv[2];
+const get=u=>new Promise((r,j)=>https.get(u,{headers:{"User-Agent":"research-notes helper"}},s=>{let b="";s.on("data",d=>b+=d);s.on("end",()=>r([s.statusCode,b]))}).on("error",j));
+(async()=>{const o={};for(const s of ["SPY","SHY","BIL","XLE","HYG","XLK","QQQ","IGV","CPER","COPX","REMX","USO","CL=F","BTC-USD","SPCE","OPEN","CLOV","SOFI","PROK","AEXA","HG=F","LIT","BATT","SETM"]){const [c,b]=await get("https://query1.finance.yahoo.com/v8/finance/chart/"+encodeURIComponent(s)+"?period1=1483228800&period2=1798243200&interval=1d&events=split");
+ if(c!==200){console.log(s,c);continue}const q=JSON.parse(b).chart.result[0],m=q.meta.gmtoffset||0;o[s]=q.timestamp.map((t,i)=>[new Date((t+m)*1000).toISOString().slice(0,10),q.indicators.quote[0].close[i],(q.indicators.adjclose||[{adjclose:q.indicators.quote[0].close}])[0].adjclose[i]]).filter(r=>r[1]!=null);console.log(s,o[s].length,o[s][0],o[s][o[s].length-1]);await new Promise(r=>setTimeout(r,700));}
+fs.writeFileSync(p.join(out,"yahoo.json"),JSON.stringify(o));})();
