@@ -1,0 +1,4 @@
+.ptc-read { min-height: 142px; } .ptc-read .ptc-d { display: block; font: 600 15.5px/1.4 var(--sans); color: var(--ink2); } .ptc-read b { display: inline-block; font: 700 34px/1.2 var(--sans); letter-spacing: -0.02em; color: var(--note, var(--accent)); font-variant-numeric: tabular-nums; margin-right: 10px; } .ptc-read em { font: 500 16px/1.4 var(--sans); color: var(--ink2); font-style: normal; } .ptc-read p { font: 400 16px/1.5 var(--sans); color: var(--ink); margin: 6px 0 0; max-width: 62ch; }
+.ptc-pic { position: relative; height: 250px; margin: 8px 0 14px; } .ptc-pic canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.ptc-b { display: flex; gap: 10px; flex-wrap: wrap; } .ptc-b .ibtn { min-width: 120px; } .ptc-b .ibtn[hidden] { display: none; }
+@media (max-width: 760px) { .ptc-read { min-height: 216px; } .ptc-pic { height: 220px; } .ptc-b .ibtn { flex: 1; } }

@@ -1,593 +1,434 @@
 ---
-title: "Peter Thiel: a few huge winners and one costly lesson in timing"
+title: "Peter Thiel: right about what, often wrong about when"
 date: 2026-11-29
+updated: 2026-12-26
+edition: 2
 order: 26
 tags: [research, profile, investor-styles, venture-capital]
 series: investor-styles
-summary: Thiel's venture record rests on a handful of very large winners that he kept adding to (Facebook, Palantir, SpaceX), while his macro hedge fund Clarium grew from $10m to about $7bn and then lost 65% for those who stayed, which shows a view that was right in the long run failing on timing and size.
+summary: Peter Thiel found Facebook, SpaceX and Palantir early, and ran a macro fund that grew to $7 billion and then lost 65%. This note follows one $500,000 cheque share by share, tests his rule that competition is for losers on 63 years of prices, and marks six dated forecasts.
+hook: In August 2012 he and his funds sold 20 million Facebook shares at $19.73. At Christmas 2026 each one cost $737.
+accent: "#3b4cb8"
+accentDark: "#a3b0ff"
+cover: peter-thiel-cover
+coverAlt: The price of one Facebook share from its listing in May 2012 to December 2026, a line that starts near the ground at the left and climbs to $737 at the right. Under its first weeks lie 37 small discs, one for each million shares that Thiel and the funds reported with him sold in 2012.
 vault: Studies/30 Investor Styles/20 Profiles/Peter Thiel
 ---
 
-Peter Thiel is a co-founder of PayPal and Palantir, the first outside investor in Facebook, and the founding partner of Founders Fund, a venture capital firm (a firm that buys shares in young private companies). From 2002 to 2011 he also ran Clarium Capital, a global macro hedge fund (a private fund that bets with borrowed money on currencies, bonds, commodities and stock indexes). The venture record is among the best reported for any firm, and it rests on a handful of very large winners that he kept adding to. The macro record is the opposite case: assets rose from $10m to about $7bn, and investors who stayed then lost 65%. The thing worth taking is the pair. A few positions make the whole result, and a view that is right in the long run can still lose most of the money when the timing and the size are wrong.
+> [!short]
+> - In 2004 Thiel lent Facebook **$500,000**. By this note's estimate that bought about 109 million of today's shares. They would be worth **$80 billion** at Christmas 2026. He did not keep them: most were gone before or soon after the listing of 2012.
+> - His hedge fund Clarium turned $100 into $254 in nine years. Most of the money arrived shortly before the worst years, so its investors together **probably lost money**.
+> - He says competition is for losers. Since 1963 the most profitable US shares did beat the market, by 1.3 points a year before costs. For shares in the most concentrated industries there was **no clear reward**.
+> - Everyone who bought Palantir at a month's end since its listing was ahead at Christmas 2026. The typical buyer of 2020 or 2021 first watched a loss of 74%.
+> - Of six dated forecasts, one was right from the start and one plainly wrong. Two were wrong first and right later.
+> - What carries over: judge the idea and the clock separately. A correct idea needs a size that can survive being early.
 
-The vocabulary of venture capital (funds, fees, rounds, how returns are measured, the power law of outcomes) is explained in the [venture primer](/research/venture-primer). Macro trading is explained in the [global macro primer](/research/global-macro-primer). How each profile in the series is researched and graded is in the [method post](/research/investor-styles-method).
+## In August 2008 his firm backed a company whose rockets had all failed
 
-## At a glance
+On 2 August 2008 the third rocket built by SpaceX was lost, like the first two. Two days later the company announced [$20 million](https://www.space.com/5701-paypal-founders-invest-20-million-spacex.html) from Founders Fund, Thiel's venture firm. Its founder, Elon Musk, called the money a precaution, taken in case that flight failed. In September the fourth rocket reached orbit.
 
-| What | Detail |
-|---|---|
-| Style | Few, large, long-held stakes in private technology companies. Earlier, a macro fund run with borrowed money |
-| Instruments | Private shares from the first cheque to late rounds, bitcoin, listed shares after a flotation. At Clarium: currencies, bonds, oil, stock indexes |
-| Holding period | Venture: 10 to 18 years. Macro: months |
-| Assets | Clarium: about $7bn at the mid-2008 peak. Founders Fund: roughly $11bn in March 2022; since then a $4.6bn fund (2025) and a $6bn fund (2026) |
-| Headline record | Founders Fund's 2007, 2010 and 2011 funds: 26.5, 15.2 and 15 times the money invested, before fees (one outlet). Clarium: about 11% a year from 2002 to 2010, ending with a 65% fall |
-| Status, November 2026 | Age 59. Chairman of Palantir, partner at Founders Fund, president of his family office, Thiel Capital. Net worth $34.1bn |
+That same summer he ran a second business, more than 300 times the size of the cheque. Clarium Capital was a macro fund: it bet on currencies, bonds and oil, with borrowed money. It had gained [58% by the end of June](https://techcrunch.com/2008/11/06/peter-thiels-hedge-fund-enters-negative-territory-in-october/), and its assets peaked at [about $7.2 billion](https://www.institutionalinvestor.com/article/2btgaxyaqoml1h36an2tc/portfolio/is-time-running-out-for-peter-thiel).
 
-Sources for the table: the fund multiples ([The Generalist, 12 Jun 2025](https://www.generalist.com/p/founders-fund-1)), Clarium's assets ([Bloomberg via BusinessWeek, 6 Dec 2010](https://web.archive.org/web/20110101180259/http://www.businessweek.com/news/2010-12-06/peter-thiel-s-clarium-hedge-fund-falls-23-this-year.html)), Founders Fund's assets ([TechCrunch, 4 Mar 2022](https://techcrunch.com/2022/03/04/a-peek-inside-founders-fund-as-it-closes-on-5-billion-across-two-new-funds)) and its 2025 fund ([CNBC, 11 Apr 2025](https://www.cnbc.com/2025/04/11/peter-thiels-founders-fund-closes-4point6-billion-growth-fund.html)), his roles ([Palantir proxy statement, 24 Apr 2026](https://www.sec.gov/Archives/edgar/data/1321655/000132165526000019/pltr-20260423.htm)) and his net worth, a live estimate ([Forbes, 29 Nov 2026](https://www.forbes.com/profile/peter-thiel/)). The Clarium yearly rate is computed in the record section.
+One of the two became the best investment in his firm's history; his partner Luke Nosek led it. The other became his best-known loss. Both came from a taste for views that others reject. Draw what you think happened to Clarium.
 
 ```figure
 {
- "kind": "timeline",
- "title": "Thiel's career, 1967–2026",
- "note": "Three careers overlap: company founder, macro fund manager and venture investor. Only the third is still running with outside money.",
- "events": [
-  ["1967", "Born in October in Frankfurt", "The family moves often and settles near San Francisco in 1977."],
-  ["1989, 1992", "Stanford: a philosophy degree, then a law degree"],
-  ["1993–1996", "Sullivan & Cromwell, then Credit Suisse", "A lawyer for seven months, then a derivatives trader."],
-  ["1996", "Thiel Capital Management", "$1m from friends and family."],
-  ["1998–2002", "PayPal", "Co-founder and chief executive. Sold to eBay for $1.5bn; his share was about $55m."],
-  ["2002", "Clarium Capital", "A macro hedge fund started with $10m."],
-  ["2003", "Palantir incorporated", "Chairman ever since."],
-  ["August 2004", "$500,000 into Facebook", "The first outside money."],
-  ["2005", "Founders Fund", "A first fund of $50m, of which $38m was his own."],
-  ["August 2008", "$20m into SpaceX", "Days after its third failed launch."],
-  ["Mid-2008", "Clarium peaks near $7bn", "Up 57.9% for the year at the end of June."],
-  ["2009–2011", "Clarium shrinks to $350m", "Three losing years. Outside investors leave."],
-  ["2012", "Facebook floats", "He and funds reported with him sell $1.03bn of shares in the year."],
-  ["2020", "Palantir lists at $10 a share"],
-  ["March 2022", "Founders Fund sells most of its crypto", "About $1.8bn, before prices fell."],
-  ["2024", "Sells $1.5bn of Palantir shares"],
-  ["2025", "A $4.6bn growth fund; $1bn into Anduril", "His personal fund, Thiel Macro, sells all its Nvidia shares in the third quarter."],
-  ["2026", "A $6bn growth fund; SpaceX floats on 12 June", "The firm's stake is worth $55bn at the offer price. By the end of September it holds 27% fewer shares."]
- ]
+ "kind": "draw",
+ "title": "$100 in Clarium from the first day",
+ "sub": "Value at each year end, with one extra point at the end of June 2008",
+ "x": ["Start", "2002", "2003", "2004", "2005", "2006", "2007", "Jun 08", "2008", "2009", "2010"],
+ "values": [100, 129.4, 214.3, 226.3, 355.5, 327.8, 459.9, 726.1, 439.2, 329.4, 253.6],
+ "known": 8, "unit": "$", "min": 0, "max": 1400, "yName": "Dollars", "xName": "Year end",
+ "prompt": "June 2008: $726. He expects a deep crisis, and one is coming. Draw the next two and a half years.",
+ "reveal": "Your line ends at {guess}; the real one ended at **{truth}**. The crisis came as he had expected, and the fund lost 65% from its peak.",
+ "marks": [["Jun 08", "The peak"], ["2010", "Third losing year"]],
+ "note": "Compounded from reported yearly returns. Those of 2002, 2004 and the size of the loss in 2006 rest on one later summary; no source says whether the figures are before or after fees.",
+ "source": "Institutional Investor, TechCrunch, Bloomberg through Spear's, The Generalist, HedgeThink; own calculation",
+ "sourceUrl": "https://www.institutionalinvestor.com/article/2btgaxyaqoml1h36an2tc/portfolio/is-time-running-out-for-peter-thiel"
 }
 ```
 
-## How he got started
+He had expected trouble in writing. In [January 2008](https://www.hoover.org/research/optimistic-thought-experiment) he described the housing boom as a bubble larger and worse than the one in internet shares. So the view was good. The positions were another matter.
 
-Thiel studied philosophy and then law at Stanford ([Palantir prospectus, 30 Sep 2020](https://www.sec.gov/Archives/edgar/data/1321655/000119312520258493/d904406d424b4.htm)), and founded a student newspaper there, the Stanford Review ([The New Yorker, 28 Nov 2011](https://www.newyorker.com/magazine/2011/11/28/no-death-no-taxes)). He joined the New York law firm Sullivan & Cromwell and left after seven months, then traded derivatives (contracts whose value depends on the price of something else, such as a currency) at a unit of Credit Suisse. He returned to California in early 1996 ([Fortune, 4 Sep 2014](https://fortune.com/2014/09/04/peter-thiels-contrarian-strategy/)).
+> [!more] His life in twelve dates, and what he does now
+> - **1967:** born in Frankfurt. **1989 and 1992:** degrees in philosophy and law at Stanford.
+> - **1990s:** a lawyer in New York for seven months, then a trader of derivatives at a unit of Credit Suisse ([Fortune, 2014](https://fortune.com/2014/09/04/peter-thiels-contrarian-strategy/)). **1996:** back in California with $1 million from friends and family.
+> - **1998 to 2002:** co-founder and chief executive of PayPal, sold to eBay for $1.5 billion. His share was [about $55 million](https://www.newyorker.com/magazine/2011/11/28/no-death-no-taxes).
+> - **2002:** Clarium. **2003:** Palantir, a data company, with Thiel as chairman ever since. **2004:** the Facebook cheque. **2005:** Founders Fund, whose first $50 million included $38 million of his own.
+> - **2011:** Clarium becomes, in effect, a family fund. **2014:** the book *Zero to One*, from a course at Stanford.
+> - **2020:** Palantir lists. **2026:** SpaceX lists.
+>
+> In December 2026 he is 59, chairman of Palantir and a partner at Founders Fund. He also helped to found two other venture firms, Valar and Mithril, and has a personal fund for listed markets, Thiel Macro. Forbes put his fortune at [$34.1 billion](https://www.forbes.com/profile/peter-thiel/) in late November, about half of it in Palantir shares.
 
-In early 1996 he raised $1m from friends and family and started a small fund, Thiel Capital Management. One of its first private investments was $100,000 in a web calendar company started by a friend, Luke Nosek. It failed (Fortune 2014, above). The friendship lasted. In 1998 Thiel, Nosek and the programmer Max Levchin started the company that became PayPal.
+## Clarium did well for its first investors, and probably lost money for all of them together
 
-PayPal supplied three things: money, a network and a lesson about timing. In March 2000 the company closed a $100m financing round a few days before the technology market fell, and a colleague later credited Thiel's insistence on closing quickly with saving it (Fortune, above). He then proposed using part of that money to bet against the stock market, and the board refused ([The Generalist, 12 Jun 2025](https://www.generalist.com/p/founders-fund-1)). PayPal floated in February 2002 and was sold to eBay that October for $1.5bn. His share was about $55m ([The New Yorker, 28 Nov 2011](https://www.newyorker.com/magazine/2011/11/28/no-death-no-taxes)); one later account gives $60m on $240,000 invested (The Generalist, above).
+In October 2008 the fund held positions [4.4 times its capital](https://techcrunch.com/2008/11/06/peter-thiels-hedge-fund-enters-negative-territory-in-october/). About 81% of the fund depended on one thing: that the gap between the yields of different bonds would widen. It narrowed, and the fund lost 18% in the month. Then he bought shares, expecting governments to act together, and shares went on falling. In 2009 he bet against shares, and they rose ([New Yorker, 2011](https://www.newyorker.com/magazine/2011/11/28/no-death-no-taxes)).
 
-He was 35. Within three years he had started a hedge fund (Clarium, 2002), a company (Palantir, 2003) and a venture firm (Founders Fund, 2005), and had made the Facebook investment (2004). Later he co-founded two more venture firms that he does not run day to day, Valar Ventures (2010, for companies outside the United States) and Mithril Capital (2012, for later-stage companies), and set up Thiel Capital (2011) as his family office (an office that manages one family's money). The former PayPal staff, later nicknamed the PayPal Mafia, went on to found or fund SpaceX, LinkedIn, YouTube and Yelp ([Fortune, Nov 2007](https://money.cnn.com/2007/11/13/magazines/fortune/paypal_mafia.fortune/index.htm)). They became his main source of deals.
+Thiel's own explanation came six years later: "We didn't fully believe our own theories about how bad things were" ([Fortune](https://fortune.com/2014/09/04/peter-thiels-contrarian-strategy/)). His investors put it another way. They told the New Yorker that he had brilliant ideas and could not time trades or manage risk.
 
-## Where the edge came from
+Somebody who was there from the first day still did well. $100 became $254 in nine years, against $131 in the S&P 500 with dividends. Few were there. The fund began with $10 million, and most of the money came after the best years.
 
-| Edge | Evidence | Open to an individual? |
-|---|---|---|
-| Network and deal access | Facebook came through two friends, Reid Hoffman and Sean Parker. SpaceX was founded by a PayPal co-founder. Palantir and Anduril were started by Thiel or his partners | No |
-| Analysis: a stated theory of which companies to own | Monopoly, "secrets" and durability, set out in his 2014 book | The ideas yes, the deals no |
-| Behaviour: concentration and long holding | $20m into SpaceX after three failed launches, a reported $600m in total over 18 years; $1.4bn into Anduril | Partly |
-| Structure: capital that cannot leave, his own money first | Venture funds are locked for about ten years. He supplied $38m of the first $50m fund | No |
-| Structure: tax | A retirement account funded with about $1,700 of founder shares in 1999 was worth $5bn in 2019 | No |
-| Luck or era | 2004 to 2021 was an exceptional period for American technology companies | No |
+So count dollars instead of percentages. The early gains were large and earned on small sums. The losses fell on billions.
 
-The first row matters most. The New Yorker reports that Hoffman and Parker introduced him to Mark Zuckerberg in the summer of 2004 (above). No screen or public document would have found Facebook that year. The analysis explains why he said yes and why he held; the network explains why he was asked.
+By this note's estimate the spring of 2008 earned about $1.4 billion, and the two and a half years after it lost between $3.2 and $4.1 billion. To make up the difference, the fund had to earn at least $1.8 billion before April 2008, when all its assets came to $3.8 billion. So a loss for all investors together is likely. Its size cannot be known, because the assets are reported only at some dates.
 
-The clearest evidence that the edge was not general skill at markets is Clarium. The same person, with the same habit of independent thinking, applied to liquid markets with borrowed money, produced a record that ended badly. Structure is part of the difference. Money in a venture fund cannot be withdrawn when the manager looks wrong. Money in a hedge fund can.
+> [!evidence] The yearly returns, the assets, and how the dollars were estimated
+> | Year | Clarium | S&P 500 with dividends |
+> |---|---|---|
+> | 2002 | +29.4% (one weak source) | −22.1% |
+> | 2003 | +65.6% | +28.7% |
+> | 2004 | +5.6% (one weak source) | +10.9% |
+> | 2005 | +57.1% | +4.9% |
+> | 2006 | −7.8% (size from one weak source) | +15.8% |
+> | 2007 | +40.3% | +5.5% |
+> | 2008 | −4.5% (+57.9% to June) | −37.0% |
+> | 2009 | −25% | +26.5% |
+> | 2010 | −23% | +15.1% |
+>
+> That is 10.9% a year. Without the single-source figure for 2002 it is 8.8%. A study of the firm gives [12%](https://www.generalist.com/p/founders-fund-2). The fund charged no yearly fee and took 25% of profits.
+>
+> **Assets reported:** $10 million at the start; about $1.1 billion within three years; $3.8 billion in March 2008; $6.4 billion in June 2008; a peak of about $7.2 billion; $5.2 billion after October 2008; under $1 billion in May 2010; $0.68 billion in December 2010; $0.35 billion in 2011, two thirds of it his own.
+>
+> **The estimate.** Each stretch: assets at its start times its return. No source says whether the returns are after fees, and part of the assets lay outside the main fund; both are ignored. Months of 2008 come from Reuters (9 July 2008) and TechCrunch. For example $3.8 billion growing by 37% from April to June is a gain of $1.4 billion, and 25% lost on about $7 billion in the third quarter is $1.7 billion. Unknown asset levels were drawn at random within wide bounds: $1.1 to $2.5 billion at the start of 2006, $1.8 to $3.6 billion at the start of 2008, $1.5 to $4.5 billion at the start of 2009. The bounds are this note's judgement. The middle result is a loss of $0.8 billion. With every unknown at the end that hurts the fund it is $2.1 billion, and with every unknown in its favour a gain of $0.4 billion.
+>
+> **A source that disagrees.** The Generalist has the firm entering 2008 with [more than $7 billion](https://www.generalist.com/p/founders-fund-2). Reuters had $3.8 billion at the end of March, and this note follows Reuters. If the higher figure were right, the investors together would have made money.
+>
+> **The three themes** had been a rise in long US government bonds, a rise in the dollar against the euro, and a rise in oil. Oil went from about $40 in 2002 to nearly $140 in mid-2008 and back to $40 by February 2009.
+>
+> **What outsiders said.** The hedge fund consultant Don Steinbrugge: being right in the long term [does not help](https://spearswms.com/wealth/bberg-thiel-reels-from-90-aum-slump/) a manager who mistimes the market or cannot control the swings. George Packer in the New Yorker thought Thiel too ready to assume that the unpopular view must be the correct one. The [global macro primer](/research/global-macro-primer) explains the trade.
 
-## The process
+## His most famous cheque kept offering him a chance to sell
+
+In August 2004 Facebook was a website for students. Thiel lent it $500,000, on terms that turned the loan into [10.2% of the company](https://fortune.com/2014/09/04/peter-thiels-contrarian-strategy/). How many shares was that? No account found for this note says. The listing document of 2012 allows an estimate, because it prints the price of that first class of shares: $0.0046 on today's count. That makes about 109 million. The New Yorker gives a smaller stake, 7%, which would make it about 75 million.
+
+Now hold them. The prices are real, and at each one somebody was buying. The figure begins in October 2007, with $805 million on the table.
 
 ```figure
 {
- "kind": "flow",
- "title": "From first cheque to very large position",
- "note": "The pattern at Founders Fund. The first cheque is small against the fund. The money that follows a proven company can be 30 times larger or more.",
- "steps": [
-  ["Meet founders through people already trusted", "Former colleagues, earlier founders, his fellowship for people who leave university."],
-  ["Ask whether the company can own a market", "Small at first, with a reason others cannot copy it."],
-  ["Write a first cheque that the fund can afford to lose", "SpaceX: $20m from a fund of $227m, in 2008."],
-  ["Leave the founder in charge", "The firm's founding promise."],
-  ["Add far more money as the company proves itself", "SpaceX: a reported $600m in total. Anduril: $1.4bn, including $1bn in one round in 2025."],
-  ["Hold for a decade or more", "Then hand the shares to the fund's investors after a flotation."]
- ]
+ "kind": "custom",
+ "module": "peter-thiel-cheque",
+ "title": "Own the cheque of 2004",
+ "sub": "What the estimated 108.6 million shares were worth, log scale. Hold, or sell them all? These are not his results.",
+ "height": 500,
+ "alt": "The first shares were worth $500,000 in August 2004, $6.2m in May 2005, $31m in April 2006, $805m in October 2007, $493m in May 2009, $2.3bn in January 2011, $4.1bn at the listing in May 2012, $1.9bn in September 2012, $41.5bn in September 2021, $9.7bn in November 2022 and $80bn in December 2026.",
+ "table": {"head": ["Date", "Price of a share", "The first 108.6m shares"], "rows": [["August 2004", "$0.0046", "$0.5m"], ["May 2005", "$0.057", "$6.2m"], ["April 2006", "$0.287", "$31m"], ["October 2007", "$7.41", "$805m"], ["May 2009", "$4.54", "$493m"], ["January 2011", "$20.85", "$2.3bn"], ["May 2012, listing", "$38", "$4.1bn"], ["September 2012", "$17.73", "$1.9bn"], ["September 2021", "$382.18", "$41.5bn"], ["November 2022", "$88.91", "$9.7bn"], ["December 2026", "$736.89", "$80bn"]]},
+ "data": {"shares": 108.578, "start": 3, "stages": [
+  ["August 2004", 0.004605, "The loan has become shares. Press Hold to see the next price anyone paid.", ""],
+  ["May 2005", 0.0570025, "Accel, a venture firm, leads a round of $12.7m.", ""],
+  ["April 2006", 0.2871668, "Several venture firms pay five times Accel's price.", ""],
+  ["October 2007", 7.412454, "Microsoft buys 1.6% at a value of $15bn.", "Nineteen months later the shares cost 39% less."],
+  ["May 2009", 4.54158, "The financial crisis. A Russian internet company pays 39% less than Microsoft did.", "Thiel sold some of his own shares privately in this year, according to press reports."],
+  ["January 2011", 20.85, "Clients of Goldman Sachs are among the buyers.", ""],
+  ["May 2012", 38, "The listing. Thiel and the funds reported with him sell 16.8m shares.", "He sold here too, 16.8m shares, together with funds reported with him."],
+  ["September 2012", 17.73, "The lowest close ever, under half the listing price. Three weeks earlier Thiel and his funds had sold 20.1m shares at $19.73.", "No close has ever been lower. Thiel and his funds had sold three weeks earlier, at $19.73."],
+  ["September 2021", 382.18, "Nine years of rising profits.", "Fourteen months later the shares had lost 77%."],
+  ["November 2022", 88.91, "Down 77% in fourteen months.", ""],
+  ["December 2026", 736.89, "You held through falls of 39%, 53% and 77%. Each time it was fair to ask whether the best was over.", ""]
+ ]},
+ "note": "Before tax. The number of shares is an estimate. Prices to January 2011 come from the listing document; the later ones are the offer price and daily closes. The steps are not evenly spaced in time.",
+ "source": "Facebook, listing document of 1 February 2012; Yahoo Finance; own calculation",
+ "sourceUrl": "https://pages.stern.nyu.edu/~adamodar/pc/blog/FacebookS1.pdf"
 }
 ```
 
-### Finding ideas
+New shares for later investors shrank the slice from 10.2% to about 5.8% by the end of 2011. That is ordinary [dilution](def:dilution), and it cost him nothing while each share grew dearer.
 
-Ideas come through people. Before the first fund, the part-time angel investments (personal investments in very young companies) that Thiel and his colleague Ken Howery made had done well enough for Howery to propose a formal fund (The Generalist, above). Since 2010 the Thiel Fellowship has paid young people to leave university and start something: $100,000 over two years at first, $200,000 from the 2025 class ([BusinessWire, 22 May 2025](https://www.businesswire.com/news/home/20250522267532/en/Thiel-Foundation-Announces-2025-Class-of-Thiel-Fellows)). It also works as a source of founders.
+The rest is a matter of shares that left. Just before the listing, the companies through which he held his own shares had 38 million ([listing document](https://pages.stern.nyu.edu/~adamodar/pc/blog/FacebookS1.pdf)). If the estimate is right, about two thirds had gone by then; with the stake of 7% it was half. One private sale, in 2009, [was reported](https://www.dailymaverick.co.za/article/2012-08-22-facebooks-director-in-spotlight-after-cashing-out/), without its size. Another 6.8 million shares lay in his venture funds. In May and August 2012 all of them together sold 36.9 million, for $1.03 billion. The August batch went at $19.73, on the first days insiders were free to sell.
 
-### Forming a thesis
+Those 36.9 million shares were worth $27 billion on 24 December 2026.
 
-His book *Zero to One* (2014, with Blake Masters) sets out what he looks for ([book site](http://www.zerotoonebook.com)). Four ideas carry most of the weight.
+Nobody should read this as foolishness. A gain of more than four thousand times the money, taken when the shares had just lost almost half, is a hard thing to refuse. Letting this winner run meant sitting through seven falls of a third or more, one of them of 77%, with nobody to say which was the last.
 
-- **Monopoly against competition.** A company is worth owning if it can dominate a market, starting with a small one. Competition removes profit. He made the argument in a 2014 essay ([Wall Street Journal, 12 Sep 2014](https://www.wsj.com/articles/peter-thiel-competition-is-for-losers-1410535536)).
-- **Secrets.** A good investment starts from something true that few people believe. His standard interview question asks for exactly that: one true thing on which very few people agree with the person answering ([Conversations with Bill Kristol, taped 29 Jul 2014](https://conversationswithbillkristol.org/transcript/peter-thiel-transcript/)). The question carries a condition that is often dropped when he is quoted: the answer has to be true, not only unpopular. He told Kristol that most answers he hears are either a conventional view stated more strongly, or unusual but unimportant.
-- **Durability.** Most of a technology company's value lies far ahead. He says a 2001 model of PayPal put about 80% of its value in profits from 2011 onward (Kristol conversation, above).
-- **The power law** (a pattern in which a few results are far larger than all the rest together). In the 2012 Stanford class that became the book, he said that the best investment in Founders Fund's 2005 fund ended up worth about as much as all the rest together, and the second best about as much as the third and all below it ([class notes by Blake Masters, 2012, archived copy](https://web.archive.org/web/20191117041355/https://blakemasters.com/post/21869934240/peter-thiels-cs183-startup-class-7-notes-essay)). The book names the two as Facebook and Palantir (book not re-opened for this profile; not verified). His conclusion is to invest only where the stake could come to be worth more than the whole fund. The general numbers behind this pattern are in the [venture primer](/research/venture-primer).
+> [!evidence] How the 109 million was worked out, and what could be wrong with it
+> Note 8 of the accounts in Facebook's listing document says at what prices the preferred shares were sold. The lowest, that of the first class, is **$0.004605** on the count after later splits. Each share of that class turned into one ordinary share. $500,000 divided by the price is 108.6 million shares.
+>
+> Two checks fit. All 133 million shares of the first class together cost $613,000, a little more than his loan. That is also the ceiling: he cannot have had more than 133 million. And if 108.6 million was 10.2%, the company had 1,064 million shares in 2004, which agrees with a founder who still had 534 million in 2011.
+>
+> What could be wrong: the document does not name the buyers, so the link between his loan and this class is this note's inference. Interest on the loan would raise the number a little. The New Yorker gives [7%](https://www.newyorker.com/magazine/2011/11/28/no-death-no-taxes) for the stake after conversion. On the same count that is about 75 million shares, worth $55 billion at Christmas 2026.
+>
+> **Later purchases.** Fortune's [timeline](https://fortune.com/2011/01/11/timeline-where-facebook-got-its-funding/) names Thiel among the investors of 2005 and 2006 too. In 2014 he called not joining the Series B round his [biggest mistake](https://www.businessinsider.in/peter-thiel-reveals-the-worst-investment-decision-hes-ever-made/articleshow/42301532.cms). The document does not show which shares came from which round. If some of the 38 million were bought later, more than two thirds of the first ones had gone.
+>
+> **The seven falls.** 39% from October 2007 to May 2009, at private prices. Then, from close to close or from the offer price: 53% in 2012, 43% in 2018, 35% in early 2020, 77% in 2021 and 2022, 34% in early 2025 and 33.5% from August 2025 to March 2026.
+>
+> **The sales, from his filings.** May 2012: 16.8 million shares, $633 million. August 2012: 20.1 million, $396 million. 2014 to 2020: 3.1 million, $324 million. Total $1.35 billion. All sales include vehicles reported with him. The sale of August 2012 was made under a plan [set before the listing](https://techcrunch.com/2012/08/20/peter-thiel-sells-majority-of-his-facebook-shares). What he did with the money is not known. In an S&P 500 fund it would have grown 6.7 times.
 
-### Timing the entry
+## Competition is for losers, if the profits are real
 
-He does not use price charts. In private markets the entry is set by the financing round. What he does use is a view of the whole market to decide how much risk to carry. Founders Fund sold most of its cryptocurrency in March 2022, cut its eighth fund roughly in half, to about $900m, in March 2023, by Axios's account on his proposal ([Axios, 3 Mar 2023](https://www.axios.com/2023/03/03/founders-fund-slashes-vc-peter-thiel); the page could not be opened, so not verified), and bought bitcoin again later that year.
+Why did he say yes in 2004? His answer became a book and a slogan: [competition is for losers](https://www.wsj.com/articles/peter-thiel-competition-is-for-losers-1410535536). A good company owns a market, starts with a small one, and has a reason why others cannot copy it. Where many firms do the same thing, their profits disappear.
 
-### Sizing
-
-Positions are few and uneven. In 2022 the firm described cheques from $1m to $300m, a few dozen companies in a fund, and a handful receiving $100m to $300m more as they grew ([TechCrunch, 4 Mar 2022](https://techcrunch.com/2022/03/04/a-peek-inside-founders-fund-as-it-closes-on-5-billion-across-two-new-funds)). The bets have since become larger. The $4.6bn growth fund (a fund for later rounds in companies that are already large) raised in April 2025 was spent in under twelve months on seven companies, at an average the report puts at roughly $600m each ([The Next Web, 1 May 2026](https://thenextweb.com/news/founders-fund-6-billion-ai-venture)). He adds to winners, on evidence that the company is working.
-
-### Managing and the founder rule
-
-Founders Fund launched in 2005 with a promise to "never remove entrepreneurs from their own companies" ([The Generalist, 19 Jun 2025](https://www.generalist.com/p/founders-fund-2)). Venture firms of the time often replaced founders with hired managers. The promise is usually retold as never voting against a founder; that wording could not be traced to a document (not verified).
-
-Decisions in the partnership scale with the size of the cheque. In 2020 a deal under $1.5m needed any two members of the investment team, and a deal over $10m needed two partners plus the agreement of all three senior partners: Thiel, Brian Singerman and Keith Rabois ([TechCrunch, 19 Feb 2020](https://techcrunch.com/2020/02/19/founders-fund-confirms-3-billion-in-new-capital-across-two-funds)). The team has changed since. Of the co-founders, Nosek left in 2017 and Howery became a diplomat. Rabois left in January 2024, and Singerman stepped back to an advisory role in December 2024 ([TechCrunch, 3 Dec 2024](https://techcrunch.com/2024/12/03/brian-singerman-to-take-a-step-back-from-founders-fund/)). By April 2025 the directors were Thiel, Napoleon Ta and Trae Stephens ([Tech in Asia, 12 Apr 2025](https://www.techinasia.com/news/founders-fund-closes-4-6b-late-stage-venture-fund)). Stephens also co-founded Anduril, the defence company in which the firm has invested more than in any other. In 2025 another partner, Scott Nolan, became chief executive of General Matter, a nuclear fuel company started inside the firm ([World Nuclear News, 23 Apr 2025](https://www.world-nuclear-news.org/articles/us-uranium-enrichment-startup-emerges-from-stealth)), and in July 2026 a former OpenAI executive, Ryan Beiermeister, joined as a partner ([TechCrunch, 16 Jul 2026](https://techcrunch.com/2026/07/16/founders-fund-hires-former-openai-exec-ryan-beiermeister-and-not-because-of-her-mafia-skills/)).
-
-### Exiting
-
-The funds mostly do not sell. After a flotation they hand shares to their investors: about $10bn in 2020 and 2021 (TechCrunch 2022, above). For his own listed shares he sells in batches under trading plans set in advance. The exception is crypto, which the firm sold outright in 2022 on a judgement about price.
-
-## Risk and drawdowns
-
-No written risk rules are public for either business. What can be seen is how much risk was carried.
-
-**Clarium.** The fund used borrowed money. In October 2008 it ran at 4.4 times its capital, with about 81% of the fund in positions that gain when the gap between yields on different bonds widens. The gap narrowed and the fund lost 18% in the month ([TechCrunch, 6 Nov 2008](https://techcrunch.com/2008/11/06/peter-thiels-hedge-fund-enters-negative-territory-in-october/)). From the end of June 2008 to the end of 2010 an investor lost 65%. By 2011 two-thirds of the $350m left in the fund was Thiel's own, and the New Yorker described it as all of his liquid wealth (above). That is the nearest he came to ruin, and in total wealth it was not near: his Facebook stake, still private and unsellable, was valued at $1.5bn or more at the time.
-
-**Venture.** A venture fund publishes no monthly prices, so its drawdowns (falls from a peak) are hidden. The listed holdings show what they would look like. Palantir fell 84.6% from a closing high of $39.00 on 27 January 2021 to $6.00 on 27 December 2022, and has since risen to $172.17 ([Yahoo Finance](https://finance.yahoo.com/quote/PLTR/history/), daily closes).
-
-**Concentration.** At $172.17 a share, his roughly 98.9 million Palantir shares are worth about $17.0bn, half of the fortune Forbes estimates. The company's proxy statement says 10.6 million of the shares are pledged as security for personal borrowing (proxy, above).
-
-## The record
-
-The record has three parts, and they deserve separate grades. The grades (A to D) measure how well a record can be checked, not how good it is.
+That is advice for founders. Does it also pick shares? Sort the listed US companies each year by what it earns on its owners' money, buy the best fifth, and repeat since 1963. Then sort again, by how few companies share each industry's sales.
 
 ```figure
 {
- "kind": "tiles",
- "title": "Three records, three grades",
- "tiles": [
-  ["B", "Angel investing", "$0.5m into Facebook in 2004; $1.03bn of shares sold in 2012. The proceeds are in SEC filings. Other angel stakes are not documented."],
-  ["C", "Founders Fund", "2007, 2010 and 2011 funds at 26.5, 15.2 and 15 times invested money before fees: one outlet, the firm's own figures."],
-  ["B", "Clarium Capital", "About 11% a year from 2002 to 2010, and a 65% fall from mid-2008. Press reports of the fund's notes to investors."]
+ "kind": "line",
+ "title": "High profits paid. Few rivals did not.",
+ "sub": "What $1 invested in July 1963 had become at each year end, dividends included, log scale",
+ "unit": "$", "log": true,
+ "x": ["1963", "1970", "1975", "1980", "1985", "1990", "1995", "2000", "2005", "2010", "2015", "2020", "2025"],
+ "xName": "Year end",
+ "series": [
+  {"name": "Most profitable fifth", "values": [1.12, 2.06, 2.31, 5.06, 10.01, 18.77, 44.23, 106.82, 108.72, 147.65, 269.15, 658.74, 1268.15]},
+  {"name": "Least profitable fifth", "values": [1.04, 2.09, 2.32, 4.77, 8.61, 10.56, 24.42, 40.56, 32.09, 30.8, 48.57, 91.18, 126.84]},
+  {"name": "Fewest rivals", "values": [1.13, 1.58, 1.8, 3.55, 7.63, 14.01, 32.15, 64.96, 82.84, 99.38, 183.18, 392.43, 799.26]},
+  {"name": "Most rivals", "values": [1.06, 1.8, 2.06, 5.68, 13.27, 23.06, 65.65, 200.38, 189.62, 236.95, 442.65, 947.57, 2504.37]}
  ],
- "note": "Overall grade B. The individual wins are well documented because the companies listed. Fund-level returns after fees have not been published.",
- "source": "SEC EDGAR; The Generalist, 2025; Reuters and Bloomberg, 2008–2011"
+ "note": "The whole market made $610. Large companies weigh more than small ones; no trading costs. First point: half a year. Rivals are counted among listed companies in the same narrow industry, a crude measure of the monopoly Thiel means.",
+ "source": "Kenneth R. French data library; Open Source Asset Pricing (Chen and Zimmermann), October 2026; own calculation",
+ "sourceUrl": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/data_library.html"
 }
 ```
 
-### Angel investing
+**Profits paid.** To October 2026 the most profitable fifth made 12.1% a year, the market 10.8% and the least profitable fifth 8.4%. The lead over the market has a likely range of 0.3 to 2.2 points. In each third of the period taken alone, the range includes zero or touches it. It is a small edge, before costs, that needed decades to show. The [quant primer](/research/quant-primer) finds the same with another measure, profitable shares minus unprofitable ones: a gain clear of chance over all the years, and in only one of the seven decades taken alone.
 
-In August 2004 Thiel lent Facebook $500,000 through a convertible note (a loan that turns into shares on agreed terms). Fortune puts the stake it bought at 10.2% of the company (Fortune 2014, above), which values Facebook at $4.9m (own calculation). The New Yorker gives the stake after conversion as 7% (above). David Kirkpatrick's book *The Facebook Effect* (2010) is the source of an often repeated detail: the note was to convert only if Facebook reached 1.5 million users by the end of 2004, and he converted although the target was narrowly missed. The book was not opened (not verified).
+**Fewer rivals did not, as far as this can tell.** Companies in the most concentrated fifth made 11.3% a year to 2025, those with the most rivals 13.3%. The likely range of that gap runs from 4.8 points behind to 0.5 ahead. Against the whole market the concentrated fifth was 0.5 points ahead, with a range of −0.4 to 1.3. Neither gap is clear of chance, so this is no proof that crowded industries are better. It is also no support for buying a share because its industry is empty.
 
-The proceeds are on file, because he was a director. Form 4 (the report insiders file after each trade) shows two sales in 2012 and smaller ones later. The filings cover Thiel and investment vehicles reported with him, including Founders Fund entities. Together they held 44.7 million shares at the flotation. They sold 36.9 million of them, 83%, within three months, and handed another 2.2 million to fund investors (own sums from the filings).
+**Steady profits** look better than jumpy ones, by 3.9 points since 1970. The range is so wide, from −2.2 to 9.7, that it proves nothing.
+
+A useful reading joins the first two. The money is in the profit itself, and a lack of competitors is only one possible reason for it. An industry can also be empty because nobody wants it.
+
+> [!evidence] The method, and three teams of professors who disagree
+> **Profit** is Kenneth French's operating profitability: sales minus costs and interest, divided by the owners' equity. Groups are formed each June with accounts from the year before. **Concentration** is the Herfindahl index of sales in three-digit industries, averaged over three years, from the free data set of Andrew Chen and Tom Zimmermann. **Steadiness** is the variation of quarterly return on assets over four years; that test weighs all companies equally.
+>
+> **Ranges** hold nine in ten of 4,000 redrawn histories, built from blocks of 24 months. Over every ten-year stretch, the profitable fifth beat the market in 87% of cases; the stretches overlap, so that number looks firmer than it is. With gross profit divided by assets instead, the lead over the market was 2.5 points (0.8 to 4.2), to 2025.
+>
+> **The dispute.** Hou and Robinson found in 2006 that concentrated industries [earn lower returns](https://ideas.repec.org/a/bla/jfinan/v61y2006i4p1927-1956.html), perhaps because they are safer or invent less. Ali, Klasa and Yeung answered in 2009 that a count of listed companies alone is a [poor measure](https://ideas.repec.org/a/oup/rfinst/v22y2009i10p3839-3871.html): it agrees with the census of all firms only 13%, and it partly picks up dying industries. Grullon, Larkin and Michaely reported in 2019 that where concentration rose, [margins and shareholder returns rose too](https://ideas.repec.org/a/oup/revfin/v23y2019i4p697-743..html). The last one is the best academic support for Thiel. Novy-Marx showed the reward for [gross profits](https://ideas.repec.org/a/eee/jfinec/v108y2013i1p1-28.html) in 2013.
+>
+> **His other questions.** Is there a truth here that few people accept? He insists that the answer must be [true as well as unpopular](https://conversationswithbillkristol.org/transcript/peter-thiel-transcript/). Will the company still be there in ten years? He says that in 2001 about 80% of PayPal's value lay in profits from 2011 on.
+
+## One company is worth more than the rest of his winners together
+
+In the first Founders Fund, of 2005, Facebook "returned more than all the others combined". Palantir, second, was heading for more than the sum of the rest without Facebook. So he writes in *Zero to One* ([a reader's extract](https://www.goodreads.com/notes/37653154-zero-to-one/58834063-matthew/472a688f-3e0d-4957-b776-031afe64aa27)). The general shape is called a [power law](def:power-law), and the [venture primer](/research/venture-primer) has the numbers for the whole field.
+
+Twenty years on, his firm shows it again.
 
 ```figure
 {
  "kind": "hbar",
- "title": "Facebook: money in and shares sold",
- "sub": "Millions of US dollars. Sales by Thiel and funds reported with him, from Form 4 filings",
- "unit": "$m",
- "rows": [
-  ["Invested, August 2004", 0.5],
-  ["Sold at the flotation, May 2012", 633.0, "16.8 million shares at $37.58"],
-  ["Sold in August 2012", 395.8, "20.1 million shares at $19.73, when insiders were first free to sell"],
-  ["Sold 2014 to 2020", 324.0, "3.1 million shares"]
- ],
- "highlight": ["Sold in August 2012"],
- "note": "Total sold: $1.35bn. The 20.1 million shares sold in August 2012 would have been worth $12.6bn at Meta's close of $628.96 on 27 November 2026, 32 times what they fetched. Own sums from the filings.",
- "source": "SEC EDGAR, Form 4 filings of Peter Thiel; Yahoo Finance",
- "sourceUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001211060&type=4&dateb=&owner=include&count=40"
-}
-```
-
-He is also listed as an early backer of LinkedIn, Yelp, Quora, Stripe and DeepMind. The amounts and results of those personal stakes are not public. Palantir is the other documented case. He co-founded it in 2003 and, by one account, he and his fund supplied most of its first $30m ([Wall Street Journal, 4 Sep 2009](https://www.wsj.com/articles/SB125200842406984303); the page could not be opened, so not verified). At the 2020 listing his own entities held about 170 million shares (prospectus, above).
-
-### Founders Fund
-
-| Fund | Year | Size | Reported result |
-|---|---|---|---|
-| I | 2005 | $50m | Facebook the best investment, Palantir the second |
-| II | 2007 | about $227m | 26.5 times, before fees |
-| III | 2010 | $250m | 15.2 times, before fees |
-| IV | 2011 | $625m | 15 times, before fees |
-| V and VI | 2014, 2016 | about $1bn, $1.3bn | not found |
-| VII and Growth I | 2019–20 | $1.2bn and $1.5bn | not found |
-| VIII and Growth II | 2022 | $1.9bn (later cut to about $900m) and $3.4bn | not found |
-| Growth III | 2025 | $4.6bn | seven companies in under a year |
-| Growth IV | 2026 | $6bn, of which $1.5bn from partners and staff | – |
-
-Sizes from The Generalist (above), TechCrunch (2020 and 2022, above), Axios (above), CNBC (above) and [Bloomberg, 1 May 2026](https://news.bgov.com/artificial-intelligence/thiels-founders-fund-raises-6-billion-in-its-largest-ever-haul).
-
-The multiples for 2007, 2010 and 2011 come from one publication, which says it studied the firm for more than a year. They were published on 12 June 2025 as gross multiples (value divided by money invested, before the firm's fees and profit share). The date of measurement is not given, and such figures normally include holdings not yet sold. An older comparison uses a different measure: the 2011 fund had turned each dollar committed into $4.60, against an industry average of $2.11, and the 2010 fund into $3.80, as the Wall Street Journal reported (TechCrunch, 19 Feb 2020, above). An investor quoted without name in 2014 put the funds in the top quarter or top tenth of their years (Fortune 2014, above). Returns after fees for each fund have not been published. How such figures are built, and why gross and net differ, is in the [venture primer](/research/venture-primer).
-
-```figure
-{
- "kind": "hbar",
- "title": "Founders Fund: the largest positions",
+ "title": "Founders Fund: six of its largest winners",
  "sub": "Billions of US dollars: value of the holding, or money returned to the funds",
  "unit": "$bn",
  "rows": [
-  ["SpaceX, at the flotation price", 55.3, "409.9 million shares on 30 June 2026 at $135; partly sold or handed out since"],
-  ["Anduril, 2017–2025", 5.3, "value of the stake in mid-2025; $1.4bn invested; not sold"],
-  ["Stripe", 3.9, "value of the stake"],
-  ["Airbnb", 3.75, "returned on $150m invested: 25 times"],
-  ["Palantir", 3.1, "handed to fund investors: 18.5 times"],
+  ["SpaceX", 55.3, "409.9m shares at the listing price of June 2026"],
+  ["Anduril", 5.3, "stake in mid-2025; $1.4bn invested"],
+  ["Stripe", 3.9, "value of the stake in 2025"],
+  ["Airbnb", 3.75, "returned on $150m"],
+  ["Palantir", 3.1, "handed to investors, 18.5 times the cost"],
   ["Stemcentrx", 1.1, "returned"]
  ],
- "highlight": ["SpaceX, at the flotation price"],
- "note": "One position is about three times the other five together. The SpaceX share count is from the firm's own filing. By 30 September 2026 the funds held 297.3 million shares, 27% fewer, worth $39.7bn at the close of 27 November. No multiple is shown for SpaceX, because the amount invested (about $0.6bn, Bloomberg's figure) has not been confirmed by the firm. The other figures are the firm's, before fees, as published by The Generalist.",
- "source": "SEC EDGAR, Founders Fund Schedule 13G, 14 Aug and 13 Nov 2026; The Generalist, June and July 2025; own calculation",
- "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1181412/000142601226000004/xslSCHEDULE_13G_X02/primary_doc.xml"
+ "highlight": ["SpaceX"],
+ "note": "The dates differ. The SpaceX share count is from the firm's own filing. All other figures are the firm's, before fees, as printed by one publication.",
+ "source": "Schedule 13G of 14 August 2026; The Generalist, June and July 2025",
+ "sourceUrl": "https://www.generalist.com/p/founders-fund-3"
 }
 ```
 
-Other reported winners include Nubank ($799m returned) and Spotify ($239m) ([The Generalist, 26 Jun 2025](https://www.generalist.com/p/founders-fund-3)). The Anduril figures are from the last part of the same study ([The Generalist, 1 Jul 2025](https://www.generalist.com/p/founders-fund-4)). In 2026 the firm put $1.25bn into Anthropic, the artificial intelligence company (The Next Web, 1 May 2026, above).
+The first $20 million was the start. The firm kept buying, [about $600 million in all](https://thenextweb.com/news/founders-fund-spacex-50-billion-windfall) by Bloomberg's count, which the firm has not confirmed. By the end of September 2026 its funds held 27% fewer shares than in June. The cut was [the same in every partnership](https://247wallst.com/investing/2026/11/14/17-billion-of-spacex-stock-left-peter-thiels-fund-last-quarter/), which looks like shares handed to investors; the filing gives no reason. The remaining 297 million were worth $46 billion on 24 December.
 
-The misses are documented mostly by the partners themselves. Thiel wrote in a public question-and-answer session on Reddit on 11 September 2014 that his biggest mistake was not taking part in Facebook's second financing round, the Series B ([Reddit, archived copy](https://web.archive.org/web/20170406001611/https://www.reddit.com/r/IAmA/comments/2g4g95/peter_thiel_technology_entrepreneur_and_investor/)). He declined to invest in Tesla: the account is Elon Musk's, as told to Thiel's biographer Max Chafkin ([Business Insider, Sept 2021](https://www.businessinsider.com/peter-thiel-elon-musk-relationship-contrarian-book-max-chafkin-2021-9)). The firm bought bitcoin early and passed on the exchange Coinbase; Singerman's verdict was that the right answer would have been to do both (The Generalist, 26 Jun 2025, above). Investments that disappointed include the school company AltSchool, which a Forbes headline of 2019 described as trying to save itself from failure ([Forbes, 30 Jan 2019](https://www.forbes.com/sites/susanadams/2019/01/30/can-altschoolthe-edtech-startup-with-174m-from-billionaires-like-zuckerberg-and-thielsave-itself-from-failure/)), and the gene-sequencing company Halcyon Molecular, in which Thiel was the biggest investor in 2011 (The New Yorker, above) and which later closed (closure not verified).
-
-The style is still working. The largest events for the firm's investors all fall in the last six years: the Palantir and Airbnb listings of 2020, the crypto sale of 2022 and the SpaceX flotation of 2026.
-
-[Marc Andreessen](/research/marc-andreessen), whose firm is the usual comparison, built a different kind of organisation: a large firm with specialist staff who serve founders. Founders Fund has stayed small and concentrated.
-
-### Clarium Capital
-
-Clarium's yearly returns were reported at the time from the fund's notes to investors. Six of the nine figures below were confirmed in a press report or in The Generalist's study: 2003, 2005, 2007 (given there as 40%), 2008, 2009 and 2010. Those for 2002 and 2004, and the size of the 2006 loss, come from a single later summary ([HedgeThink, 13 Jan 2015](https://www.hedgethink.com/side-peter-thiel-clarium-capital/)); Institutional Investor confirms only that 2006 was a losing year. No source says whether the returns are before or after fees. The fund charged no yearly fee on assets and took 25% of profits ([Institutional Investor, 7 May 2010](https://www.institutionalinvestor.com/article/2btgaxyaqoml1h36an2tc/portfolio/is-time-running-out-for-peter-thiel)).
+Thiel's rule for a venture fund follows: buy only what could repay the whole fund. What does that mean for somebody with ten listed shares? Deal yourself a few hands. These are real shares that had risen at least 50% in a year, bought at the start of a quarter between 2017 and 2023 and kept for three years.
 
 ```figure
 {
- "kind": "bar",
- "title": "Clarium Capital, return by year",
- "sub": "Percent. 2010 was reported as 23% to the end of November and as about 23% for the full year.",
- "unit": "%",
- "sign": true,
- "x": ["2002", "2003", "2004", "2005", "2006", "2007", "2008", "2009", "2010"],
- "xName": "Year",
- "series": [
-  {"name": "Clarium", "values": [29.4, 65.6, 5.6, 57.1, -7.8, 40.3, -4.5, -25, -23]}
- ],
- "note": "Five winning years out of the first six, then three losing ones. The small loss shown for 2008 hides the path: up 57.9% at the end of June, then down about 40% in the second half.",
- "source": "Reuters, Bloomberg, Institutional Investor and The Generalist as cited in the text; 2002, 2004 and 2006 from HedgeThink"
+ "kind": "custom",
+ "module": "peter-thiel-ten",
+ "title": "Ten strong shares, three years, two rules",
+ "sub": "$100 in each. One rule never sells. The other sells a share when it has doubled and moves the money to the S&P 500.",
+ "height": 640,
+ "alt": "Over all possible hands the average $1,000 became $1,370 when nothing was sold, $1,460 when each share was sold at the double, and $1,520 in the S&P 500. Among the hands that ended in profit, one share made half the profit or more in 59%.",
+ "table": {"head": ["Rule", "Average", "Middle hand", "Worst tenth", "Beat the index"], "rows": [["Never sell", "$1,370", "$1,260", "$830", "28%"], ["Sell at the double", "$1,460", "$1,430", "$940", "40%"], ["S&P 500", "$1,520", "", "", ""]]},
+ "data": {"seed": 5, "first": 4},
+ "note": "Shares above $12 with $20m of trading a day, including those that later left the exchange. A random 1,344 of the 7,458 cases are in this figure; the table uses all. No dividends for the shares, no costs, no tax.",
+ "source": "Alpaca daily prices; Yahoo Finance; own calculation"
 }
 ```
 
-```figure
-{
- "kind": "line",
- "title": "What $100 in Clarium became",
- "sub": "Value at each year end of $100 invested at the start of 2002, with one extra point at the end of June 2008",
- "unit": "$",
- "x": ["Start", "2002", "2003", "2004", "2005", "2006", "2007", "Jun 08", "2008", "2009", "2010"],
- "xName": "Year end",
- "series": [
-  {"name": "Clarium", "values": [100, 129.4, 214.3, 226.3, 355.5, 327.8, 459.9, 726.1, 439.2, 329.4, 253.6]}
- ],
- "marks": [["Jun 08", "Assets near $7bn"], ["2010", "Assets under $0.7bn"]],
- "note": "Computed by compounding the yearly returns in the previous figure. An investor from the first day still made about 10.9% a year over the nine years. Without the single-source 2002 figure, the rate from 2003 to 2010 is 8.8% a year. An investor who arrived at the end of June 2008 had $34.90 left of each $100 at the end of 2010, a loss of 65.1%, which matches the 65% Bloomberg reported. Most of the money arrived late.",
- "source": "Own calculation from the reported yearly returns"
-}
-```
+The power law is there. In 59% of the hands that ended in profit, a single share made half the profit or more.
 
-> [!warn] Record confidence
-> - Angel investing: grade B. The Facebook and Palantir sales are in SEC filings (grade A on their own). The other personal stakes cannot be checked.
-> - Founders Fund: grade C. The multiples are before fees, from one outlet working with the firm's figures. The largest holdings can be checked against public filings and share prices.
-> - Clarium: grade B. Reliable outlets reported six of the nine yearly figures from investor notes; 2002, 2004 and the size of the 2006 loss rest on one later summary.
-> - One study of the firm gives Clarium 12% a year over its life; compounding the reported years gives 10.9%.
+And yet selling at the double did not hurt. $1,000 became $1,460 on average with the sale and $1,370 without. The difference is within chance, and if the freed money lies idle it turns round, to $1,250 against $1,330. Over three years few listed shares go far beyond a double: 7% tripled and 2% made five times the money. The study of [Peter Lynch](/research/peter-lynch) followed every US share for eleven years and saw the same turn, more strongly: holding won when the sale money rested in Treasury bills, selling won when it went into the index.
 
-## Signature episodes
+A venture fund lives from winners of a hundred times. Its rule does not move to a list of ten shares by itself.
 
-### SpaceX, 2008 to 2026
+Neither rule caught the index on average, in years when the index did unusually well.
 
-On 2 August 2008 SpaceX's third rocket failed, as the first two had. Within days Founders Fund invested $20m, the company's first outside money; Elon Musk had put in about $100m of his own ([VentureBeat, 6 Aug 2008](https://venturebeat.com/business/private-rocket-company-spacex-gets-20m-from-the-founders-fund/)). The cheque was about 9% of a $227m fund. Nosek led the deal. The fourth launch reached orbit on 28 September ([TechCrunch, 29 Sep 2008](https://techcrunch.com/2008/09/29/spacex-falcon-1-makes-history-this-evening)).
+> [!evidence] The ten-share test in full
+> **Rule, written first.** First session of each quarter, January 2017 to October 2023: 28 dates. All US shares and foreign shares listed there at $12 or more, with average trading of $20 million a day over 50 days and a rise of 50% or more in 12 months. Ten at random in equal parts, 756 sessions. 2,000 hands for each date.
+>
+> | Per $1 | Average | Middle hand | Worst tenth | Best tenth | Loses money |
+> |---|---|---|---|---|---|
+> | Never sell | 1.37 | 1.26 | 0.83 | 2.10 | 24% |
+> | Sell at the double | 1.46 | 1.43 | 0.94 | 2.01 | 14% |
+> | Sell at −25% | 1.42 | 1.31 | 1.01 | 2.04 | 9% |
+> | Both sales | 1.48 | 1.43 | 1.08 | 1.95 | 4% |
+> | S&P 500 | 1.52 | | | | |
+>
+> **Range.** Selling at the double minus holding: +0.08 per $1, likely range −0.03 to +0.19. With freed money in cash at no interest: −0.07, range −0.20 to +0.05. In 10 of the 28 starting dates selling at the double was worse with the index, in 17 of 28 with cash.
+>
+> **Other choices.** All liquid shares without the 50% rule: 1.30 held, 1.34 sold. Shares that had doubled: 1.42 and 1.49. Two years instead of three: 1.27 and 1.29.
+>
+> **Limits.** The holding periods overlap, so there are really two or three independent stretches. Every starting date counts the same. A share that left the exchange is valued at its last price, then follows the index.
 
-The firm then invested again and again: about $600m in total by Bloomberg's count, which the firm has not confirmed ([The Next Web, 12 Jun 2026](https://thenextweb.com/news/founders-fund-spacex-50-billion-windfall)) (not verified). SpaceX floated on 12 June 2026 at $135 a share, raising $86.2bn at a value of $1.78tn ([Dealroom, 12 Nov 2026](https://dealroom.co/charts/spacex-ipo)). The size of the stake is on file. On 30 June 2026 Founders Fund entities held 409.9 million shares, about 3% of the company, worth $55.3bn at the offer price. Thiel's own vehicles held another 17.4 million, worth $2.4bn ([Schedule 13G, 14 Aug 2026](https://www.sec.gov/Archives/edgar/data/1181412/000142601226000004/xslSCHEDULE_13G_X02/primary_doc.xml); own calculation).
+> [!more] How his firm works, and how its results are known
+> **Small first cheque, large later ones.** In 2022 the firm described cheques from $1 million to $300 million, a few dozen companies in a fund, and [$100 million to $300 million more](https://techcrunch.com/2022/03/04/a-peek-inside-founders-fund-as-it-closes-on-5-billion-across-two-new-funds) for a handful. The bets have grown since. A $4.6 billion fund of April 2025 was spent in under a year on [seven companies](https://thenextweb.com/news/founders-fund-6-billion-ai-venture), and a $6 billion fund followed in May 2026. In 2025 and 2026 single cheques reached $1 billion for Anduril, a defence company, and $1.25 billion for Anthropic, which develops AI.
+>
+> **The founder stays.** The firm began with a promise never to [remove founders](https://www.generalist.com/p/founders-fund-2) from their own companies. The stronger version often told, that it never votes against one, could not be traced.
+>
+> **People first.** Facebook came through two friends, Reid Hoffman and Sean Parker. SpaceX was started by a former PayPal colleague. Palantir and Anduril were founded by Thiel or his partners. No list or screen would have found them.
+>
+> **Reported results.** The funds of 2007, 2010 and 2011 stood at 26.5, 15.2 and 15 times the money invested, [before fees](https://www.generalist.com/p/founders-fund-1), says one publication that worked with the firm's figures. The date of measurement is not given. An older report had the 2011 fund at [$4.60 for each dollar promised](https://techcrunch.com/2020/02/19/founders-fund-confirms-3-billion-in-new-capital-across-two-funds), against $2.11 for the industry. Results after fees have not been published.
+>
+> **What it missed.** Coinbase, and by Elon Musk's account Tesla. Halcyon Molecular, a gene-sequencing company in which Thiel was the largest investor in 2011, did not succeed.
 
-Three months later the funds held 297.3 million shares, 27% fewer ([Schedule 13G/A, 13 Nov 2026](https://www.sec.gov/Archives/edgar/data/1181412/000142601226000007/xslSCHEDULE_13G_X02/primary_doc.xml)). The filing does not say whether the difference was sold or handed to the funds' investors, the firm's usual practice. At the close of $133.59 on 27 November 2026 the remaining holding was worth $39.7bn, still a gain on paper.
+## The $5 billion retirement account began with a founder's price
 
-### Bitcoin, 2014 to 2023
+One pocket held a part of the Facebook shares. In 2021 [ProPublica reported](https://www.propublica.org/article/lord-of-the-roths-how-tech-mogul-peter-thiel-turned-a-retirement-account-for-the-middle-class-into-a-5-billion-dollar-tax-free-piggy-bank), from tax records it had obtained, that Thiel's Roth IRA was worth **$5 billion** at the end of 2019. A Roth IRA is an American retirement account. Money goes in after tax, and what comes out after the age of 59½ is not taxed.
 
-Founders Fund first bought bitcoin in 2014, at about $275 by one account, and ether in 2016. By March 2022 it had sold most of its holdings for about $1.8bn, two-thirds of it from bitcoin, as the Financial Times reported from one person close to the fund ([Fortune, 18 Jan 2023](https://fortune.com/2023/01/18/peter-thiels-founders-fund-sold-crypto-just-before-markets-soured/)). Bitcoin fell to $15,599 that November. In late summer 2023 the firm bought again, $200m at first, starting near $30,000 (The Generalist, 26 Jun 2025, above). Bitcoin stood at about $59,200 on 29 November 2026 ([Yahoo Finance](https://finance.yahoo.com/quote/BTC-USD/history/)).
+It began in 1999 with about $1,700: 1.7 million PayPal shares at a tenth of a cent each. At the end of 2002 it held $28.5 million. That first step multiplied the money 17,000 times in three years, and it needed a founder's price. From there to $5 billion took 35.5% a year for 17 years.
 
-One detail belongs in the record. In April 2022, a month after the sale, Thiel gave a speech at a bitcoin conference praising the asset, without mentioning that his firm had sold (Fortune, above).
-
-### Clarium, 2008 to 2010: the loss
-
-Clarium had three long-running themes: long-dated US government bonds would rise, the dollar would beat the euro, and oil would rise because supply was running short (The Generalist, 19 Jun 2025, above). Thiel later called the oil view the fund's fixed idea (Fortune 2014, above). Oil went from about $40 a barrel in 2002 to nearly $140 in mid-2008.
-
-The first half of 2008 was the fund's best stretch. It gained 24.4% in January and 16% in June, and stood 57.9% up for the year, with assets of $6.4bn at the end of June against $3.8bn in March ([Reuters, 9 Jul 2008](https://web.archive.org/web/20100705125733/http://uk.reuters.com/article/idUKN0948639720080709)). The gains of April to June explain about $1.4bn of that rise; the other $1.2bn or so was new money (own calculation).
-
-Then the path turned. Oil fell back to $40 by February 2009. In October 2008 the fund lost 18% in a month on its bond positions. For the rest of the year Thiel was long stocks, expecting governments to act together, and stocks fell. In 2009 he was short stocks, and they rose (The New Yorker, above). The fund lost 4.5% in 2008, 25% in 2009 and 23% in 2010.
+How much did the tax rule add? Take the same path from 2002 in an ordinary account.
 
 ```figure
 {
  "kind": "hbar",
- "title": "Clarium's assets: up in six years, down in two",
- "sub": "Billions of US dollars",
+ "title": "The same investments, with and without tax",
+ "sub": "Billions of US dollars at the end of 2019, starting from $28.5m at the end of 2002",
  "unit": "$bn",
  "rows": [
-  ["2002, at the start", 0.01, "$10m, mostly his own"],
-  ["About 2005", 1.1],
-  ["March 2008", 3.8],
-  ["June 2008", 6.4, "up 57.9% for the year"],
-  ["Peak, mid-2008", 7.0, "about; one account says $7.2bn"],
-  ["November 2008", 5.2, "after an 18% loss in October"],
-  ["May 2010", 1.0, "under $1bn"],
-  ["December 2010", 0.68],
-  ["2011", 0.35, "two-thirds his own"]
+  ["In the account, as reported", 5.0, "no tax if left until the age of 59½"],
+  ["Tax once, at the end", 3.8, "23.8% of the whole gain"],
+  ["Tax every year", 1.7, "23.8% of each year's gain"]
  ],
- "highlight": ["Peak, mid-2008"],
- "note": "The fall in assets is far larger than the fall in the fund's value, because investors withdrew. The money came in after the best returns and left after the worst.",
- "source": "Reuters, 9 Jul 2008; TechCrunch, 6 Nov 2008; Institutional Investor, 7 May 2010; Bloomberg, 6 Dec 2010; The New Yorker, 28 Nov 2011; The Generalist, 2025"
-}
-```
-
-His own account, six years later, was that the team had not trusted its forecast enough: "We didn't fully believe our own theories about how bad things were." They then overreacted and missed the recovery (Fortune 2014, above). A later study of the firm reached a similar verdict from outside: the long-term reading was largely sound, the trades built on it were not, and risk controls were weak (The Generalist, 19 Jun 2025, above).
-
-Clarium stopped being a fund for outside investors. It was folded into his family office, and in 2020 a Clarium entity still held 17.9 million Palantir shares (prospectus, above). His present macro vehicle, Thiel Macro, is covered below.
-
-### Palantir, 2003 to 2026
-
-Palantir, a data analysis company with government and business customers, was incorporated in 2003 with Thiel as chairman. It stayed private for 17 years. On 30 September 2020 it listed directly (existing shares began trading without a sale of new ones) and opened at $10.
-
-```figure
-{
- "kind": "line",
- "title": "Palantir's share price, and when he sold",
- "sub": "US dollars. Opening price on the first day, then each year-end close, then 27 November 2026",
- "unit": "$",
- "x": ["Listing", "2020", "2021", "2022", "2023", "2024", "2025", "Nov 26"],
- "xName": "Year end",
- "series": [
-  {"name": "Palantir", "values": [10, 23.55, 18.21, 6.42, 17.17, 75.63, 177.75, 172.17]}
- ],
- "marks": [["2020", "Sold 27m shares"], ["2021", "Sold 20m in February"], ["2024", "Sold 48.6m at about $31"], ["Nov 26", "Sold 2m in March; bought 0.85m in November"]],
- "note": "Sales by Thiel's own entities, from Form 4 filings: about 98 million shares for $2.58bn in all. The 48.6 million shares sold in 2024 for $1.50bn would have been worth $8.4bn at the latest price. He still holds about 98.9 million shares.",
- "source": "SEC EDGAR, Form 4 filings; Yahoo Finance; own sums",
- "sourceUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001211060&type=4&dateb=&owner=include&count=40"
-}
-```
-
-The pattern repeats the Facebook one on a smaller share of the holding. He sold a large batch at a price that later looked low, under plans fixed months earlier, and he still holds about as many shares as he has sold. The most recent filing is unusual: on 20 November 2026, after the share price had fallen from a closing high of $209.05 in October, one of his entities bought 850,100 shares for $122.3m at about $144 ([Form 4, 24 Nov 2026](https://www.sec.gov/Archives/edgar/data/1211060/000121106026000012/)). That too was done under a plan adopted three months before.
-
-### The Roth IRA
-
-In June 2021 ProPublica reported, from tax records it had obtained, that Thiel held $5bn in a Roth IRA at the end of 2019 ([ProPublica, 24 Jun 2021](https://www.propublica.org/article/lord-of-the-roths-how-tech-mogul-peter-thiel-turned-a-retirement-account-for-the-middle-class-into-a-5-billion-dollar-tax-free-piggy-bank)). A Roth IRA is an American retirement account: money goes in after income tax, and gains come out untaxed after the age of 59½. In 1999 the most a person could pay in was $2,000 a year.
-
-```figure
-{
- "kind": "flow",
- "title": "How the account worked, as ProPublica reported it",
- "steps": [
-  ["1999: open a Roth IRA", "The yearly limit was $2,000. His income that year, $73,263, was under the ceiling for using one."],
-  ["Buy founder shares inside the account", "1.7 million PayPal shares at a tenth of a cent each: about $1,700."],
-  ["The company succeeds", "After the sale to eBay the account held $28.5m. No tax was due."],
-  ["Reinvest inside the account", "The Facebook investment of 2004 and Palantir shares bought while the company was private."],
-  ["Wait", "Money left in the account until the age of 59½ comes out untaxed: April 2027 in his case."]
- ],
- "note": "He paid nothing in after 1999. A PayPal filing said the founder shares had been sold below fair value; tax specialists quoted by ProPublica questioned that price. ProPublica reported no finding by any authority that a rule was broken."
-}
-```
-
-```figure
-{
- "kind": "tiles",
- "title": "The account's value at five year ends",
- "tiles": [
-  ["$1,664", "1999"],
-  ["$28.5m", "2002", "after PayPal was sold"],
-  ["$870m", "2008"],
-  ["$1.6bn", "2011", "nearly"],
-  ["$5bn", "2019", "in 96 sub-accounts"]
- ],
- "note": "The average Roth account held $39,108 at the end of 2018. ProPublica also reported that he withdrew at least $254m from 2010, paying tax and a 10% penalty on it.",
- "source": "ProPublica, 24 June 2021",
+ "highlight": ["In the account, as reported"],
+ "note": "Arithmetic, with today's top federal rate on long-term gains for all years; lower rates applied in some of them. The $254m or more that he took out early, paying tax and a 10% penalty, is left out.",
+ "source": "ProPublica, 24 June 2021; own calculation",
  "sourceUrl": "https://www.propublica.org/article/lord-of-the-roths-how-tech-mogul-peter-thiel-turned-a-retirement-account-for-the-middle-class-into-a-5-billion-dollar-tax-free-piggy-bank"
 }
 ```
 
-A spokesman accepted written questions from ProPublica and did not reply. The tax authority opened an audit of Thiel in 2011 and closed it years later with no extra tax due; the report does not say whether the audit covered the account.
+An ordinary saver who paid in the maximum every January from 1999 to 2019, $91,000 in all, and bought the S&P 500 had $252,000. The account is open to many; the shares that filled this one were not.
 
-The policy response came quickly and did not become law. In September 2021 a committee of the House of Representatives proposed capping Roth accounts at $20m for high earners and forcing withdrawals above $10m ([ProPublica, 21 Sep 2021](https://www.propublica.org/article/house-bill-would-blow-up-the-massive-iras-of-the-superwealthy)). The measure was dropped, restored with a start date of 2029, and died with the wider bill in the Senate. Congress's tax committee counted 818 taxpayers with Roth accounts above $10m in 2019 ([CNBC via NBC San Diego, 5 Nov 2021](https://www.nbcsandiego.com/news/business/money-report/billionaires-like-peter-thiel-may-be-spared-big-ira-tax-bill-in-latest-build-back-better-plan/2781099/)). The idea returned in July 2026, when Senator Ron Wyden introduced a bill limiting retirement accounts above $10m for high earners ([S. 5040, 21 Jul 2026](https://www.govinfo.gov/content/pkg/BILLS-119s5040is/xhtml/BILLS-119s5040is.html)) and Representative Richard Neal announced a matching one in the House ([press release, 22 Jul 2026](https://neal.house.gov/2026/07/22/neal-wyden-introduce-bill-to-crack-down-on-mega-retirement-accounts/)). No step beyond introduction was found for either.
+ProPublica reported no finding that a rule was broken. What is disputed is the price of 1999. A PayPal filing said the founder shares had been sold below their fair value, and tax specialists questioned that. The tax authority audited Thiel from 2011 and closed the audit without extra tax; the report does not say whether the account was part of it. His spokesman took written questions and did not answer them. In April 2027 Thiel reaches 59½.
 
-### Thiel Macro and Nvidia, 2025
+> [!evidence] How rare such accounts are, and the bills against them
+> In 2019, 497 American taxpayers had retirement accounts of $25 million or more, [on average over $150 million](https://www.finance.senate.gov/chairmans-news/wyden-neal-release-new-data-showing-explosion-in-use-of-mega-ira-accounts-by-wealthy). Counting Roth accounts alone, [818 taxpayers](https://www.nbcsandiego.com/news/business/money-report/billionaires-like-peter-thiel-may-be-spared-big-ira-tax-bill-in-latest-build-back-better-plan/2781099/) had more than $10 million.
+>
+> A proposal of 2021 to cap them [passed a committee](https://www.propublica.org/article/house-bill-would-blow-up-the-massive-iras-of-the-superwealthy) of the House of Representatives and died with a larger bill in the Senate. In July 2026 [a new one](https://www.govinfo.gov/content/pkg/BILLS-119s5040is/xhtml/BILLS-119s5040is.html) was introduced, and [a twin](https://neal.house.gov/2026/07/22/neal-wyden-introduce-bill-to-crack-down-on-mega-retirement-accounts/) was announced in the House. Nothing beyond that was found.
+>
+> **The path in full, as reported:** $1,664 in 1999, $28.5 million in 2002, $870 million in 2008, nearly $1.6 billion in 2011, $5 billion in 2019. No money was paid in after 1999.
 
-Thiel Macro is his personal fund for listed markets. Like any large manager it files Form 13F, a quarterly list of US-listed shares held. In the third quarter of 2025 it sold all 537,742 of its Nvidia shares, worth $85.0m at the end of June, and cut its Tesla holding by 76% ([SEC EDGAR, filing of 14 Nov 2025](https://www.sec.gov/Archives/edgar/data/1562087/000131586325000812/thielmacro3q2025.inftbl.xml)). The press read it as a call that artificial intelligence was a bubble.
+## Palantir has paid nearly every buyer, after frightening most of them
 
-```figure
-{
- "kind": "bar",
- "title": "Thiel Macro: what the quarterly filings show",
- "sub": "Millions of US dollars of US-listed shares at each quarter end. 4Q24 is the quarter ending 31 December 2024.",
- "unit": "$m",
- "x": ["4Q24", "1Q25", "2Q25", "3Q25", "4Q25", "1Q26", "2Q26", "3Q26"],
- "xName": "Quarter",
- "series": [
-  {"name": "All shares reported", "values": [118.0, 153.0, 212.0, 74.4, 0, 0, 418.7, 460.2]},
-  {"name": "Nvidia", "values": [33.2, 38.8, 85.0, 0, 0, 0, 0, 0]}
- ],
- "note": "The book is small and changes completely from quarter to quarter. It reported nothing at all for two quarters, then $419m in power companies, an oil producer operating in Argentina and Amazon, and in September 2026 a $161m holding in a fund of semiconductor shares. A 13F leaves out cash, bonds, currencies, short positions and anything listed abroad.",
- "source": "SEC EDGAR, Thiel Macro LLC, Form 13F filings",
- "sourceUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001562087&type=13F-HR&dateb=&owner=include&count=40"
-}
-```
-
-Three facts put the sale in proportion. The position was $85m in a fortune of about $34bn. He has given no reason for it. And his recorded comments are more mixed than the headlines. In June 2024 he compared artificial intelligence to the internet in 1999 and called it "very strange" that one company, Nvidia, made 80% to 85% of the money ([Benzinga via Yahoo, 4 Jul 2024](https://uk.finance.yahoo.com/news/palantirs-peter-thiel-says-very-144216057.html)). In 2025 he told the New York Times it was "more than a nothing burger" and less than a transformation of society; he has also called the sector very bubbly ([Fortune, 10 Mar 2026](https://fortune.com/2026/03/10/peter-thiel-nvidia-shares-sold-apple-microsoft-ai-bubble/)). Meanwhile his venture firm put $1.25bn into Anthropic, and a year after selling Nvidia his own fund held a basket of chip makers.
+Palantir is the company Thiel helped to found, and the one where the public could join him. It listed on 30 September 2020 and closed that day at $9.50. On 24 December 2026 it closed at $208.16. Choose a month and buy with the crowd.
 
 ```figure
 {
- "kind": "line",
- "title": "Nvidia after the sale",
- "sub": "Month-end closing price, US dollars, June 2025 to 27 November 2026",
- "unit": "$",
- "zero": false,
- "x": ["Jun 25", "Jul 25", "Aug 25", "Sep 25", "Oct 25", "Nov 25", "Dec 25", "Jan 26", "Feb 26", "Mar 26", "Apr 26", "May 26", "Jun 26", "Jul 26", "Aug 26", "Sep 26", "Oct 26", "Nov 26"],
- "xName": "Month end",
- "series": [
-  {"name": "Nvidia", "values": [158.0, 177.9, 174.2, 186.6, 202.5, 177.0, 186.5, 191.1, 177.2, 174.4, 199.6, 211.1, 200.1, 200.8, 220.8, 228.4, 204.6, 150.5]}
- ],
- "marks": [["Sep 25", "Sold between July and September"], ["Sep 26", "22% higher a year later"], ["Nov 26", "19% lower"]],
- "note": "The shares closed between $153.30 and $186.58 during the quarter of the sale. Twelve months later the price was 22% above the level at the end of that quarter. After a sharp fall in November 2026 it was 19% below. Whether the sale looks right depends on the day it is measured, which is the Clarium problem in small.",
- "source": "Yahoo Finance; own calculation",
- "sourceUrl": "https://finance.yahoo.com/quote/NVDA/history/"
+ "kind": "custom",
+ "module": "peter-thiel-months",
+ "title": "Palantir, month by month since the listing",
+ "sub": "$1,000 at the end of each month. Upward: what it became by 24 December 2026. Downward: the worst it looked on the way. Log scale.",
+ "height": 560,
+ "alt": "All 75 month-end purchases from September 2020 to November 2026 were ahead on 24 December 2026, from $1,040 to $32,420 for each $1,000. Buyers of late 2020 and 2021 had seen their money fall by 74% at the middle, and by up to 83%.",
+ "table": {"head": ["Bought in", "$1,000 became", "Worst fall on the way (middle, worst)"], "rows": [["2020", "$7,700 to $21,900", "41%, 78%"], ["2021", "$5,900 to $11,400", "74%, 83%"], ["2022", "$15,200 to $32,400", "32%, 56%"], ["2023", "$10,400 to $26,900", "7%, 30%"], ["2024", "$2,800 to $12,900", "4%, 18%"], ["2025", "$1,000 to $2,500", "21%, 46%"], ["2026", "$1,100 to $1,800", "23%, 31%"]]},
+ "data": {"start": 4, "pick": [["The first top", "2021-01"], ["The low", "2022-12"], ["Mid-2024", "2024-06"], ["A year ago", "2025-12"]]},
+ "note": "Daily closes; Palantir pays no dividend. The result depends on the last day: the shares closed at $116.67 at the end of June 2026.",
+ "source": "Yahoo Finance; own calculation"
 }
 ```
 
-Readers of the [Michael Burry profile](/research/michael-burry) will recognise the pattern: a filing shows a small part of a book, weeks late, and the story built on it is larger than the position.
+All 75 month-end buyers are ahead, 73 of them also ahead of the Nasdaq-100 fund. In fact the shares have closed higher on only three days, all in October 2026. The price of that was the wait: 44 of the 75 first saw a fall of more than a fifth. The shares closed below $10, their first trading price, on 260 days in 2022 and 2023.
 
-## Criticism and mistakes
+This is one of the best shares of its time, chosen here because he founded the company. Most new listings went the other way: of 549 venture-backed ones, [one in five](/research/venture-primer) beat the index over three years.
 
-**Timing and risk at Clarium.** Investors in the fund told the New Yorker that he had brilliant ideas but "couldn't time trades or manage risk" (above). Don Steinbrugge of the consultancy Agecroft Partners said that being right in the long term does not help a manager who mistimes the market or fails to control swings ([Bloomberg via Spear's, Jan 2011](https://spearswms.com/wealth/bberg-thiel-reels-from-90-aum-slump/)). Thiel's reply is the remark quoted above: the theory was right and the team did not act on it fully.
+The insiders sold. Directors and executives cashed in [more than $4 billion](https://www.bloomberg.com/news/articles/2025-02-21/palantir-insiders-keep-selling-after-4-billion-windfall-in-2024) in 2024 alone. Thiel's part was 48.6 million shares at an average of $31, for $1.5 billion. At Christmas 2026 they would have been worth $10.1 billion. As with Facebook, the sales followed a plan fixed months in advance.
 
-**Contrarian by reflex.** George Packer, in the same New Yorker profile, judged that he is inclined to assume the unpopular view must be the correct one, and that this cost him billions in the crisis. Thiel's own stated standard is stricter: unusual and also true.
+He is still the holder of about 99 million, worth $20.6 billion. And on 20 November 2026 he did something new: he [bought 850,100 shares](https://247wallst.com/investing/2026/12/04/thiel-buys-122m-sankar-sells-20m-mixed-signals-from-palantir-insiders/) for $122 million, at about $144.
 
-**Networks, not insight.** Reviewing Chafkin's biography, the scholar Moira Weigel argued that his importance comes from connecting groups of people, and that the book shows connections doing more work than ideas ([The New Republic, 20 Dec 2021](https://newrepublic.com/article/164768/peter-thiel-networks-contrarian-book-review)). The edge table above agrees in part. The biggest wins arrived through friends.
+> [!evidence] His Palantir sales, his pledge, and the plan to buy more
+> Sales by his own entities since the listing: $279 million in 2020, $505 million in February 2021 (20 million shares at about $25), $1,503 million in 2024 and $290 million on 2 March 2026 (2 million at about $145). In all 98 million shares for $2.58 billion. These sums come from his insider filings, read for the first edition.
+>
+> The purchase of November 2026 was made under a plan adopted in August. It allows [up to 4 million shares](https://fourweekmba.com/ai-palantir-thiel-plan-can-buy-3-1m-more-karps-can-sell-7m/) until December 2027, on price terms that are not public. No later filing by him was found up to 26 December.
+>
+> The company's proxy statement of [April 2026](https://www.sec.gov/Archives/edgar/data/1321655/000132165526000019/pltr-20260423.htm) says that 10.6 million of his shares are pledged for personal borrowing.
+>
+> A plan set in advance protects an insider from the charge of trading on private knowledge. It also means that the price on the day of the sale says little about what he thought that day.
 
-**Selling too early.** Of the 44.7 million Facebook shares held at the flotation, 38% were sold at $37.58 and another 45% three months later at about $20. Half of the Palantir shares sold so far went at about $31, and nearly all the rest for less.
+## Six dated forecasts, and two of them changed sides with the calendar
 
-**Silicon Valley Bank.** On 9 March 2023 Founders Fund moved its own cash out of the bank and advised its companies to do the same. The bank failed the next day. One founder accused investors of organising a bank run. The firm's finance chief answered that "we reacted in line with our fiduciary duties". Thiel told the Financial Times that $50m of his own money was in the bank and that he had not expected it to fail ([Fortune, 16 Mar 2023](https://fortune.com/2023/03/16/silicon-valley-bank-svb-peter-thiel-50-million-invested-founders-fund-bank-run/)).
+The rule: said or written in public by Thiel himself, with a date, before 2025; about something with a price or an official count; marked on 24 December 2026. Six were found. There may be others, and remarks too vague to mark were left out. The marks are this note's, given with the outcome known, so read them as a sketch and not as a score.
 
-**The retirement account.** Senator Ron Wyden said after the ProPublica report that such accounts were meant for working people and not as a shelter for billionaires ([ProPublica, 25 Jun 2021](https://www.propublica.org/article/the-ultrawealthy-have-hijacked-roth-iras-the-senate-finance-chair-is-eyeing-a-crackdown)). No public comment by Thiel on the account was found.
+| Date | What he said | What happened | Mark |
+|---|---|---|---|
+| [Jan 2008](https://www.hoover.org/research/optimistic-thought-experiment) | Chinese shares sold to foreigners are a bubble and will lag China itself | A fund of large ones: no gain in 19 years, dividends included. S&P 500: 7.7 times | Right |
+| [Apr 2011](https://techcrunch.com/2011/04/10/peter-thiel-were-in-a-bubble-and-its-not-the-internet-its-higher-education/) | Higher education is a bubble | Students fell from [21.0m to 19.0m](https://nces.ed.gov/programs/digest/d24/tables/dt24_303.10.asp) by 2023. A slow leak, no burst | Half right |
+| [Oct 2014](https://www.fool.com/investing/general/2014/10/16/peter-thiel-when-the-next-bubble-bursts-risky-stoc.aspx) | Government bonds are the bubble; growth shares are safer than they look | Ten-year yield 2.2%, then 0.5% in 2020, now 5.0%. Long bonds first gained 62%, then lost it all. Nasdaq-100: 8.1 times | Right, six years early |
+| [Jan 2017](https://fortune.com/2017/01/12/peter-thiel-apple-donald-trump/) | "Confirm", to the sentence that the age of Apple is over | Apple 12.6 times, S&P 500 3.8 times | Wrong |
+| [Apr 2022](https://cnbcafrica.com/2022/peter-thiel-calls-warren-buffett-a-sociopathic-grandpa-from-omaha-and-bitcoins-enemy-number-one) | Bitcoin can go up ten or a hundred times, if its opponents are beaten | 2.9 times at best, 1.1 times now | Not reached |
+| [Jun 2024](https://www.theblock.co/post/302533/peter-thiel-says-he-still-holds-bitcoin-unsure-it-will-go-up-dramatically-from-here) | He doubts that bitcoin will rise dramatically from here | Doubled by October 2025. Now 20% lower | Right today, wrong for a year |
 
-**Affiliated firms.** At Mithril Capital, a firm he co-founded in 2012 and did not run, federal investigators including the FBI were reported in September 2019 to be asking about possible financial misconduct, and the firm said its lawyers were in touch with the authorities ([Vox, 12 Sep 2019](https://www.vox.com/recode/2019/9/12/20859055/mithril-capital-federal-investigation-peter-thiel-ajay-royan)). No charges have been reported.
+The bond call is Clarium again in miniature. Somebody who had bet against long government bonds on the day of that interview was losing heavily in August 2020, almost six years later. Today the bet would be ahead.
 
-**Gawker.** Thiel paid for the privacy lawsuit that the wrestler Hulk Hogan brought against Gawker Media, and has acknowledged doing so: a Florida jury awarded Hogan $140m in March 2016, Gawker Media filed for bankruptcy, its business was sold to Univision for $135m and the site gawker.com closed that August ([BBC, 18 Aug 2016](https://www.bbc.com/news/business-37125348)), and the case was settled in November 2016 for $31m in cash plus a share of the sale proceeds ([NPR, 2 Nov 2016](https://www.npr.org/sections/thetwo-way/2016/11/02/500389355/hulk-hogan-reaches-settlement-with-gawker-worth-over-31-million)).
+His timing has also been superb, twice. In March 2000 he pressed PayPal to close [a $100 million round](https://fortune.com/2014/09/04/peter-thiels-contrarian-strategy/) days before the market broke. And by March 2022 his firm had sold most of its bitcoin and ether, for [about $1.8 billion](https://fortune.com/2023/01/18/peter-thiels-founders-fund-sold-crypto-just-before-markets-soured/), before prices fell by more than half. A month after that he gave the cheerful speech in the table, without mentioning the sale.
 
-**Politics, as facts.** He gave $1.25m to Donald Trump's 2016 campaign, spoke at that year's Republican convention and joined the transition team ([Fortune, 11 Nov 2016](https://fortune.com/2016/11/11/thiel-trump-transition-team/)). In 2022 he spent $32m on the midterm elections, most of it through groups backing the Senate campaigns of JD Vance and Blake Masters, both of whom had worked for his firms ([CNBC, 12 Nov 2022](https://www.cnbc.com/2022/11/12/midterm-results-peter-thiel-picks-masters-vance-see-mixed-results-in-arizona-ohio.html)). Reuters reported in April 2023, citing sources, that he did not plan to fund candidates in the 2024 campaign ([Reuters, 26 Apr 2023](https://www.reuters.com/world/us/peter-thiel-republican-megadonor-wont-fund-candidates-2024-sources-2023-04-26/); headline only, the page could not be opened). In December 2025 he gave $3m to a California business group that opposes a proposed tax on billionaires ([Fortune, 14 Jan 2026](https://fortune.com/2026/01/14/peter-thiel-makes-his-biggest-donation-in-years-to-help-defeat-californias-billionaire-wealth-tax/)).
+> [!evidence] The Nvidia sale of 2025, and why it is not in the table
+> In the third quarter of 2025 his personal fund, Thiel Macro, sold all 537,742 of its Nvidia shares, and the press read it as a verdict on artificial intelligence. The position had been worth [$85 million](https://www.sec.gov/Archives/edgar/data/1562087/000131586325000812/thielmacro3q2025.inftbl.xml), in a fortune of tens of billions. He gave no reason, so there is no forecast to mark.
+>
+> The shares closed the quarter at $187. A year later they stood at $228, 22% higher. On 24 December 2026 they were at $142, 24% lower. Again the answer changes with the day.
+>
+> His words on the subject are mixed. In June 2024 he compared AI to the internet in 1999 and found it [very strange](https://uk.finance.yahoo.com/news/palantirs-peter-thiel-says-very-144216057.html) that one company made most of the money. In 2025 he called it more than nothing and less than a transformation of society. In September 2026 the fund's largest holding was a basket of semiconductor shares, $161 million of $460 million reported.
+>
+> Such a filing shows only US-listed holdings at the end of a quarter, weeks late. For two quarters the fund listed none at all.
 
-No finding by a regulator or court against him personally was found.
+## What carries over is a second question: when?
 
-## Routine and mindset
+**Day trading.** Nothing in his method is built for hours. The mistake is common there too: the direction is right, the stop is hit first, and the move follows. That is Clarium in an afternoon. It needs its own column in the log, because the cure is a smaller size with a wider stop, or a later entry. A better opinion does not help.
 
-He was a nationally ranked chess player as a boy and still plays five-minute games online (Fortune 2014, above). The New Yorker reports that he took the Clarium loss calmly.
+**Swing trading.** Three things.
 
-He works through writing and teaching more than through meetings. The book began as a Stanford course in 2012. The Founders Fund statement of purpose, with its complaint that the future delivered 140 characters instead of flying cars (The New Yorker, above), served as an advertisement to a certain kind of founder.
+Highly profitable companies had a small edge behind them, over decades. A count of few rivals had no clear one. When a thesis says monopoly, look for the profit.
 
-He explains his distrust of crowded ideas with the work of the philosopher René Girard, who taught at Stanford: people want what others want, so the popular opportunity is usually the over-priced one (The Generalist, 19 Jun 2025, above). After Facebook he steered the firm away from social media and towards rockets, defence and energy.
+Selling at the double was not a sin in the ten-share test, provided the money went straight back to work. Before copying "never sell a winner", find out how far your own winners go after the first target.
 
-When he has been wrong, the change has been structural. After Clarium he moved the weight of his work from liquid markets, where timing decides the result, to private companies, where it matters much less.
+And [leverage](def:leverage) shortens the time an idea has. Clarium at 4.4 times its capital had weeks. The same view without borrowing could have waited.
 
-```figure
-{
- "kind": "compare",
- "title": "The legend and the record",
- "cols": [
-  {
-   "title": "What is usually said",
-   "tag": "legend",
-   "items": [
-    "He turned $500,000 into more than $1bn.",
-    "He called the 2008 crisis.",
-    "Founders Fund never votes against a founder.",
-    "He dumped Nvidia because AI is a bubble.",
-    "The $5bn Roth IRA shows what a retirement account can do.",
-    "He bets against the crowd."
-   ]
-  },
-  {
-   "title": "What the sources show",
-   "tag": "record",
-   "items": [
-    "The filings show $1.03bn of sales in 2012 by him and funds reported with him. The shares sold that August would be worth $12.6bn now.",
-    "Clarium saw the housing bubble and was up 57.9% by June 2008. It ended the year down 4.5%, and investors lost 65% from the peak by 2010.",
-    "The documented promise is not to remove founders from their companies. The stronger wording could not be traced.",
-    "A fund reporting $74m to $460m of shares sold an $85m position. He gave no reason, his venture firm kept buying AI companies, and the price rose 22% in the next year before falling.",
-    "It began with founder shares at a tenth of a cent, bought by a founder. Contribution limits make it unrepeatable.",
-    "His largest wins came through friends and former colleagues. His largest loss came from macro trades against the consensus."
-   ]
-  }
- ],
- "source": "SEC EDGAR; Reuters 2008; The Generalist 2025; ProPublica 2021; The New Yorker 2011"
-}
-```
+**Investing.** For decades of saving, his record argues for owning the few great winners through a fund that never has to decide. A fund of the whole American market still held Facebook in September 2012 and Palantir at $6. Concentration made his fortune, from a founder's seat, with other people's locked-up money. His public fund, where clients could leave, shows the other side of the same character.
 
-## What carries over
+> [!test] Four things to measure
+> - **Right, but early.** For every losing trade, note whether the price reached the first target within three months of the exit. Compare that share with random entries in the same shares. If yours is clearly higher, the ideas are good and the size or the stop is the problem.
+> - **After the double.** For each winner sold at its target, record the price three months later and what the freed money earned meanwhile. The test above: +0.08 per $1 for selling if the money went to the index, −0.07 if it lay idle, neither beyond chance.
+> - **Dollars against percentages.** Multiply each month's return by the capital at work that month. Clarium was up 154% in percentages and probably down in dollars. If the two disagree in your account, size grew after good months and at the wrong time.
+> - **The one trade.** What share of a year's profit came from the best trade in ten? In the test it was half or more in 59% of the winning hands.
 
-```figure
-{
- "kind": "quadrant",
- "title": "A thesis and a trade are graded separately",
- "xAxis": ["Timing and size right", "Timing or size wrong"],
- "yAxis": ["Long-term view right", "Long-term view wrong"],
- "cells": [
-  ["Clarium in 2003, 2005 and 2007; SpaceX", "The view pays, and the position is small enough or locked enough to survive the wait."],
-  ["Clarium from mid-2008 to 2010", "Borrowed money, 81% of the fund in one theme, and investors free to leave. A later study judged the reading of the world largely sound. The fund lost 65%."],
-  ["A lucky trade", "It makes money and teaches the wrong lesson."],
-  ["An ordinary loss", "Cheap if the size was small."]
- ],
- "note": "Only the top right cell is the Clarium lesson. Being right about the destination did not protect the fund from the path."
-}
-```
+> [!more] Seven questions asked of every name in this series
+> | Question | What the record shows |
+> |---|---|
+> | Sizing up when right, cutting when wrong | Venture: small first, then up to thirty times more on proof. Macro: 4.4 times leverage going into October 2008, no sign of a cutting rule |
+> | After a run of losses | No rule found. After three losing years the New York office closed and outside money left |
+> | Keeping gains | Hands listed shares to fund investors. Sells his own in batches under plans set in advance: 83% of the Facebook shares held at the listing within three months, about half of his listed Palantir shares in six years |
+> | Market filter | A view of the whole market. Good in March 2000 and March 2022, poor in 2009 |
+> | Separate books | Yes: venture funds, a macro fund, personal vehicles |
+> | Records | None known. He reviews in public: a course, a book, a plain account of the Clarium error |
+> | Preparation or execution | Almost all preparation, a few very large decisions a year |
+>
+> **What cannot be copied:** the friends who brought the deals, a founder's price, investors who cannot leave for ten years, a seat on the board.
 
-### Investing (years)
+> [!evidence] The case against him, and matters that touched his firms
+> **Networks, not insight.** Reviewing a biography by Max Chafkin, the scholar Moira Weigel argued that his importance lies in [connecting groups of people](https://newrepublic.com/article/164768/peter-thiel-networks-contrarian-book-review). The origins of his best deals support part of that.
+>
+> **Silicon Valley Bank.** On 9 March 2023 Founders Fund moved its cash out of the bank and advised its companies to do the same. The bank failed the next day. One founder accused investors of orchestrating a run. The firm's finance chief said it had [acted in line with its duties](https://fortune.com/2023/03/16/silicon-valley-bank-svb-peter-thiel-50-million-invested-founders-fund-bank-run/) to its investors. Thiel said that $50 million of his own was still in the bank.
+>
+> **Mithril.** In September 2019 federal investigators were [reported to be asking](https://www.vox.com/recode/2019/9/12/20859055/mithril-capital-federal-investigation-peter-thiel-ajay-royan) about possible financial misconduct at Mithril Capital, a firm he co-founded and did not run. The firm said its lawyers were in touch with the authorities. No charges have been found in the record.
+>
+> No finding by a court or regulator against him personally was found.
 
-- **A few holdings make the result.** In his funds one position has been worth more than all the others. Listed shares show a milder form of the same pattern: one study found that the best 4% of US listed companies account for the whole net gain of the stock market over Treasury bills since 1926 ([Bessembinder, Journal of Financial Economics, 2018](https://ideas.repec.org/a/eee/jfinec/v129y2018i3p440-457.html)). A broad index fund holds those companies without having to pick them.
-- **Selling a winner early is the expensive mistake.** The Facebook shares sold at about $20 and the Palantir shares sold at about $31 cost him far more than any loss he has reported. For an investor who adds to index funds on a schedule, his record is an argument for leaving winners alone, though one man's history proves nothing.
-- **A locked structure helps.** His venture money could not leave in 2008. His hedge fund money could, and it left after the losses. A long-term account that is hard to sell from has the same effect.
+> [!evidence] Sources, methods and limits
+> **Calculated for this note:** the first Facebook shares; Clarium in dollars; the profit, rivals and steadiness tests; the ten-share test; the Palantir months; the tax arithmetic; the forecast marks. Prices are Yahoo Finance closes to 24 December 2026.
+>
+> **Primary documents:** Facebook's [listing document](https://pages.stern.nyu.edu/~adamodar/pc/blog/FacebookS1.pdf) in the copy kept by New York University; Thiel's essay of [29 January 2008](https://www.hoover.org/research/optimistic-thought-experiment); the congressional figures on large accounts. His insider filings, the SpaceX, Thiel Macro and Palantir filings were read for the first edition and not opened again.
+>
+> **How far each record can be trusted.** Sales of Facebook and Palantir shares: filed, good. Clarium: six of nine years from good press reports, three from one weak summary. Founders Fund's multiples: one publication, the firm's figures, before fees.
+>
+> **Read only through others:** the Wall Street Journal, Bloomberg and the New York Times, Chafkin's biography, the page of *Zero to One* quoted above, and Space.com's report of the SpaceX money of August 2008. Reuters of 9 July 2008 was read in an archive for the first edition.
+>
+> **Not known:** how many shares he sold in 2009 and at what price; what Founders Fund paid for its SpaceX shares; whether the shares that left in the third quarter of 2026 were sold or handed out; the results of the later funds after fees.
 
-### Swing trading (days to weeks)
+The nearest profiles: [Marc Andreessen](/research/marc-andreessen), whose firm is large where this one is small, and [George Soros](/research/george-soros), who made a career of the kind of trade that broke Clarium. How the series grades its evidence is in the [method note](/research/investor-styles-method).
 
-- **Add on proof, and add more than the first position.** The first SpaceX cheque was $20m; on the reported total, the later ones came to about 30 times that, after the company had reached orbit and kept growing. A swing trader who starts small and adds only after the stock confirms the idea (a breakout holding, an earnings gap holding) is using the same sequence.
-- **A correct view needs a position that survives being early.** Clarium's size and borrowing left no room for a bad quarter. For a trader the equivalents are position size and a stop set by price.
-- **Contrarian needs a reason.** His own test is that a view be unusual and also true. Fading a strong stock only because it has risen meets the first half.
-- **A market-wide view can set the amount of risk.** His firm halved a fund in 2023 and sold crypto in 2022 on a view of the whole market. The record of that filter is mixed: good in crypto, poor at Clarium in 2009.
-
-### Day trading (minutes to hours)
-
-Nothing in his method is intraday, and little transfers. Two points do.
-
-- **The power law may apply to a trader's own results.** If a small share of trades supplies most of a year's profit, a fixed profit target caps exactly those trades. Whether that cap costs more than it protects is a question a trade log can answer.
-- **Size is the part of risk a trader controls.** In October 2008 a move against Clarium's bond positions became an 18% loss in one month because the fund ran at 4.4 times its capital. A fixed risk per trade and a daily limit are the small-scale answer.
-
-### Seven questions
-
-| Question | What the record shows |
-|---|---|
-| Sizing up when right, cutting when wrong | Venture: small first cheque, far larger later ones on proof. Macro: no evidence of cutting when wrong; ran 4.4 times leverage into October 2008 |
-| After a string of losses | No rule found. After three losing years he closed an office and the fund became a family office |
-| Keeping gains | Hands shares to fund investors after flotation. Sells his own in batches under preset plans: 83% of the Facebook shares within three months, about half of Palantir over six years. Sold crypto outright on price |
-| Market-wide filter | Yes, a macro view: crypto sale in 2022, fund halved in 2023. Mixed results |
-| Separate books by horizon | Yes: venture funds, a macro fund, a family office. The macro fund ended up holding private shares for years |
-| Record-keeping | None documented. He reviews in public instead: a course, a book, and a plain account of the Clarium error |
-| Preparation against execution | Almost all thinking; a few very large decisions a year |
-
-> [!test] Hypotheses worth checking
-> - In a trader's own log, the top 5% of trades by profit supply more than half of the year's net profit. A second cut: how much of the year would remain if each of those trades had been closed at the first target.
-> - Adding to a position only after a defined proof point (for example a close above the breakout day's high) gives a better result per unit of risk than taking full size at entry.
-> - Among a trader's ten largest losses, a majority were later "right" (the price reached the original target within three months). If so, the losses came from timing and size, as at Clarium, and a smaller size with a wider stop is the variable to test.
-
-> [!take] What to take from it
-> - One or two positions made each fund. The work was getting into them, adding to them and not selling.
-> - He added on evidence, with cheques many times the first one.
-> - Clarium shows that a right view, held with borrowed money and withdrawable capital, can lose 65%.
-> - His selling has been early more often than late.
-
-## What cannot be copied
-
-- **The deals.** The first cheque into Facebook, SpaceX or Anduril was offered to a small circle. An individual buys such companies, if at all, after flotation at a price that already reflects the success.
-- **The retirement account.** Founder shares at a tenth of a cent are available only to founders, the contribution limit still applies, and proposals to cap very large accounts return to Congress regularly.
-- **Locked capital and scale.** A fund that investors cannot leave for ten years, and the means to write a $1bn cheque into one company.
-- **Information.** Board seats and decades of acquaintance with the founders.
-- **Angel investing by an individual** looks different: small stakes, no later rounds, and most outcomes at zero. The base rates are in the [venture primer](/research/venture-primer).
-
-The ideas about concentration, adding on proof and the cost of early selling do not depend on any of these.
-
-## What to learn first
-
-- **Venture fund terms:** fund vintage, committed capital, gross and net multiple, shares handed out in kind.
-- **Rounds and notes:** seed, Series A and B, a convertible note, a growth round.
-- **The power law:** why averages mislead when a few results dominate.
-- **Leverage and redemptions:** how borrowed money and investors' right to leave turn a bad quarter into a forced sale.
-- **Flotation and direct listing; the lock-up** (the period after a flotation when insiders may not sell).
-- **Form 4 and Form 13F:** what insiders and funds must report, and what the forms leave out.
-- **A preset trading plan:** a schedule of sales fixed in advance, used by insiders.
-
-These are covered in the [venture primer](/research/venture-primer) and the [global macro primer](/research/global-macro-primer).
-
-## Sources
-
-All are linked where first used.
-
-- Primary: SEC EDGAR: the [Form 13F filings of Thiel Macro](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001562087&type=13F-HR&dateb=&owner=include&count=40), of which the eight from December 2024 to September 2026 were read; [Thiel's Form 4 filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001211060&type=4&dateb=&owner=include&count=40) for Facebook (2012–2020) and Palantir (2020–2026), all read and summed for this profile; the [Palantir prospectus](https://www.sec.gov/Archives/edgar/data/1321655/000119312520258493/d904406d424b4.htm) of 30 September 2020 and [proxy statement](https://www.sec.gov/Archives/edgar/data/1321655/000132165526000019/pltr-20260423.htm) of 24 April 2026; Founders Fund's [Schedule 13G](https://www.sec.gov/Archives/edgar/data/1181412/000142601226000004/xslSCHEDULE_13G_X02/primary_doc.xml) on SpaceX of 14 August 2026 and its [amendment](https://www.sec.gov/Archives/edgar/data/1181412/000142601226000007/xslSCHEDULE_13G_X02/primary_doc.xml) of 13 November 2026; the Senate bill [S. 5040](https://www.govinfo.gov/content/pkg/BILLS-119s5040is/xhtml/BILLS-119s5040is.html) of July 2026. His book *Zero to One* (2014), the [class notes](https://web.archive.org/web/20191117041355/https://blakemasters.com/post/21869934240/peter-thiels-cs183-startup-class-7-notes-essay) it grew from, his 2014 [question-and-answer session](https://web.archive.org/web/20170406001611/https://www.reddit.com/r/IAmA/comments/2g4g95/peter_thiel_technology_entrepreneur_and_investor/) on Reddit and the [conversation with Bill Kristol](https://conversationswithbillkristol.org/transcript/peter-thiel-transcript/) of July 2014.
-- Secondary: [ProPublica](https://www.propublica.org/article/lord-of-the-roths-how-tech-mogul-peter-thiel-turned-a-retirement-account-for-the-middle-class-into-a-5-billion-dollar-tax-free-piggy-bank) on the retirement account; George Packer in [The New Yorker](https://www.newyorker.com/magazine/2011/11/28/no-death-no-taxes) (2011); Roger Parloff in [Fortune](https://fortune.com/2014/09/04/peter-thiels-contrarian-strategy/) (2014); Mario Gabriele's four-part study in [The Generalist](https://www.generalist.com/p/founders-fund-1) (2025), of which only the free parts were read; Reuters, Bloomberg, Institutional Investor, TechCrunch, The Next Web and CNBC as linked; [Yahoo Finance](https://finance.yahoo.com/quote/PLTR/history/) for every price.
-- Limits of this research: Bloomberg, Wall Street Journal, Financial Times, New York Times, Reuters, Axios and Forbes pages could not be opened and are cited through other outlets or from their headlines. The book was not re-opened: its power-law passage was checked against the class notes, and its other arguments are paraphrased from memory. Steven Drobny's interview with Thiel in *Inside the House of Money*, David Kirkpatrick's *The Facebook Effect* and Max Chafkin's *The Contrarian* were not read. Founders Fund's multiples and the amount it invested in SpaceX each rest on one outlet, and three Clarium years on one later summary. A search on 29 November 2026 found no news later than the filings cited.
-
-This is a study of how one person invests. It is not advice.
+This is a study of how one person invests. It is not advice to buy or sell anything.
