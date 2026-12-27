@@ -115,14 +115,14 @@
     {
       "id": "trader-styles",
       "title": "Trader styles",
-      "summary": "How ten famous traders work: what they look for, how much they risk, and when they get out.",
+      "summary": "How famous traders work: what they look for, how much they risk, and when they get out.",
       "href": "/research/series/trader-styles",
       "series": true,
       "count": 12,
       "updated": "29 Nov 2026",
       "progress": {
         "done": 11,
-        "total": 11
+        "total": 12
       },
       "latest": [
         {

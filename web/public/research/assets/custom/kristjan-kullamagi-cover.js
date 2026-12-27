@@ -34,9 +34,14 @@ TR.custom("kristjan-kullamagi-cover", function (el, data, api) {
     g.globalAlpha = on; cell(g, i, true); g.globalAlpha = 1;
     order.forEach(function (j) { var a = j % C, b = Math.floor(j / C); if (a + b > a0 + b0 && Math.abs((a - b) - (a0 - b0)) < 2) cell(g, j, false); });
     // the label over the lit tower
-    var A = "+" + Math.round(V[i]) + "% of the account", B = "one purchase, " + MON[+T[1].slice(5, 7) - 1] + " " + T[1].slice(0, 4), hw = m ? 78 : 92, tx = Math.max(G.x0 + hw, Math.min(G.x1 - hw, p[0])); g.globalAlpha = on; g.textAlign = "center"; g.textBaseline = "alphabetic";
+    var A = "+" + Math.round(V[i]) + "% of the account", B = "one purchase, " + MON[+T[1].slice(5, 7) - 1] + " " + T[1].slice(0, 4), hw = m ? 78 : 92, tx = Math.max(G.x0 + hw, Math.min(G.x1 - hw, p[0])), q0 = at(TOP[0][0]), dx = p[0] - q0[0], up = m ? 28 : 34;
+    if (n) { // the words stay in the empty sky beside the tallest tower, a thin line leads down
+      tx = dx < 0 ? Math.min(q0[0] - hw - 12, Math.max(G.x0 + hw, p[0])) : Math.max(q0[0] + hw + 12, Math.min(G.x1 - hw, p[0])); var ly = q0[1] + G.tw / 4 - V[TOP[0][0]] * G.k + up + 12, lx = Math.max(tx - hw, Math.min(tx + hw, p[0]));
+      g.globalAlpha = 0.55 * on; g.strokeStyle = th.ink2; g.lineWidth = 1; g.beginPath(); g.moveTo(lx, ly - 4); g.lineTo(p[0], y - G.tw / 4 - 2); g.stroke(); y = ly;
+    }
+    g.globalAlpha = on; g.textAlign = "center"; g.textBaseline = "alphabetic";
     g.fillStyle = th.ink; g.font = "650 " + (m ? 15.5 : 18) + F; g.fillText(A, tx, y - (m ? 28 : 34)); g.fillStyle = th.ink2; g.font = "500 " + (m ? 13.5 : 15) + F; g.fillText(B, tx, y - (m ? 11 : 14)); g.globalAlpha = 1;
     // what the field is
-    g.fillStyle = th.ink2; g.font = "500 " + (m ? 13.5 : 15) + F; var yb = Math.min(h - 14, G.y + G.fh + (m ? 26 : 38)); g.fillText("742 purchases: 535 lie flat as losses, 207 stand", (G.x0 + G.x1) / 2, yb);
+    g.fillStyle = th.ink2; g.font = "500 " + (m ? 13.5 : 15) + F; var yb = Math.min(h - 14, G.y + G.fh + (m ? 26 : 38)); g.fillText("Our test of 742 purchases: 535 lie flat as losses", (G.x0 + G.x1) / 2, yb);
   }, 1);
 });

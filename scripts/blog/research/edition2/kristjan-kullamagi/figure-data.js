@@ -13,5 +13,5 @@ let run=0,best=0,at='';chrono.forEach(o=>{if(o.v<=0){run++;if(run>best){best=run
 console.log('months span',chrono[0].d,chrono[741].d,'nio',c.filter(o=>o.s=='NIO').map(o=>o.d+' '+o.v.toFixed(2)).join('; '));
 const y={};chrono.forEach((o,i)=>{const k=o.d.slice(0,4);if(!(k in y))y[k]=i});console.log('year starts',JSON.stringify(y));
 if(process.argv[2]=='chrono')console.log(JSON.stringify(chrono.map(o=>+o.v.toFixed(2)||(o.v>0?0.01:-0.01))));
-if(process.argv[2]=='sorted')console.log(JSON.stringify(sorted.map(o=>+o.v.toFixed(2)||(o.v>0?0.01:-0.01))));
+if(process.argv[2]=='sorted')console.log(JSON.stringify(sorted.map(o=>+o.v.toFixed(3)||(o.v>0?0.001:-0.001))));
 const r2=sorted.map(o=>+o.v.toFixed(2)).reduce((a,b)=>a+b,0);console.log('rounded sum',r2.toFixed(2));
