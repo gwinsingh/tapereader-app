@@ -1,0 +1,5 @@
+.msw-read { min-height: 92px; } .msw-read span, .msw-read em { display: block; font: 400 16px/1.45 var(--sans); color: var(--ink2); font-style: normal; } .msw-read b { display: block; font: 700 32px/1.2 var(--sans); letter-spacing: -0.02em; color: var(--ink); font-variant-numeric: tabular-nums; }
+.msw-pic { position: relative; height: 250px; margin: 10px 0 14px; } .msw-pic canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.msw-set { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; } .msw-set .ibtn { padding: 0 13px; font-size: 14.5px; } .msw-set .ibtn[aria-pressed="true"] { border-color: var(--note, var(--accent)); box-shadow: inset 0 0 0 1px var(--note, var(--accent)); }
+.msw-dot { display: inline-block; width: 11px; height: 11px; border-radius: 2px; margin-right: 4px; vertical-align: -1px; } .msw-arm { background: var(--note, var(--accent)); } .msw-baba { background: var(--s2); } .msw-oai { background: var(--s3); }
+@media (max-width: 760px) { .msw-read { min-height: 140px; } .msw-pic { height: 300px; } .msw-set .ibtn { padding: 0 11px; font-size: 14px; } }
