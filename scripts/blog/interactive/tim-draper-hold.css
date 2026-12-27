@@ -1,0 +1,4 @@
+.tdh-read { min-height: 64px; } .tdh-read b { display: block; font: 700 34px/1.15 var(--sans); letter-spacing: -0.02em; color: var(--note, var(--accent)); font-variant-numeric: tabular-nums; } .tdh-read span { font: 400 16px/1.4 var(--sans); color: var(--ink2); }
+.tdh-pic { position: relative; height: 270px; margin: 8px 0 10px; } .tdh-pic canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.tdh-say { font: 400 16px/1.5 var(--sans); color: var(--ink); min-height: 72px; margin: 0 0 10px; } .tdh-set { display: flex; gap: 10px; flex-wrap: wrap; }
+@media (max-width: 760px) { .tdh-pic { height: 230px; } .tdh-say { min-height: 124px; } }

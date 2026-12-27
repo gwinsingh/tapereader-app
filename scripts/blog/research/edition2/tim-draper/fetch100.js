@@ -1,0 +1,10 @@
+// Step 1 of the hundredfold count: for every current S&P 500 member (list from Wikipedia, 26 Dec 2026), monthly closes from Yahoo Finance (split-adjusted, no dividends);
+// those whose highest monthly close is at least 60 times the first close are then fetched daily. Only totals are kept in this folder; the raw bars stay in the temp folder.
+// node fetch100.js <temp folder with sp_full.json>   (resumes; run again until it prints "left 0")
+const fs=require("fs"),p=require("path"),https=require("https"),zlib=require("zlib");const T=process.argv[2];const L=JSON.parse(fs.readFileSync(p.join(T,"sp_full.json")));const F=p.join(T,"sp_x.json");
+const agent=new https.Agent({keepAlive:true,maxSockets:3});
+const get=(s,i)=>new Promise(r=>{let dn=false;const fin=v=>{if(!dn){dn=true;r(v)}};const q=https.get({agent,host:"query1.finance.yahoo.com",path:"/v8/finance/chart/"+encodeURIComponent(s)+"?period1=-315619200&period2=1798156800&interval="+i,headers:{"User-Agent":"research-notes helper","Accept-Encoding":"gzip"}},x=>{const b=[];x.on("data",d=>b.push(d));x.on("error",()=>fin(null));x.on("end",()=>{try{let u=Buffer.concat(b);if(x.headers["content-encoding"]==="gzip")u=zlib.gunzipSync(u);fin(JSON.parse(u).chart.result[0])}catch(e){fin(null)}})});setTimeout(()=>{q.destroy();fin(null)},45000);q.on("error",()=>fin(null))});
+(async()=>{const out=fs.existsSync(F)?JSON.parse(fs.readFileSync(F)):{};fs.mkdirSync(p.join(T,"d"),{recursive:true});const todo=L.filter(x=>!out[x[0]]);let n=0;
+ async function one([s,name]){const j=await get(s,"1mo");if(!j)return;const c=j.indicators.quote[0].close.filter(v=>v>0),m=Math.max(...c)/c[0];
+  if(m>=60){const d=await get(s,"1d");if(!d)return;fs.writeFileSync(p.join(T,"d",s+".json"),JSON.stringify({s,name,t:d.timestamp,c:d.indicators.quote[0].close}));}out[s]={name,x:m,first:j.timestamp[0]};if(++n%25===0){fs.writeFileSync(F,JSON.stringify(out));console.log(n);}}
+ await Promise.all([0,1,2].map(async()=>{while(todo.length){await one(todo.shift());await new Promise(r=>setTimeout(r,120));}}));fs.writeFileSync(F,JSON.stringify(out));console.log("left",L.filter(x=>!out[x[0]]).length);process.exit();})();

@@ -1,0 +1,24 @@
+// The original calculation: buy every venture-backed company at the close of its first day, hold 1 year (252 sessions) and 3 years (756).
+// List: Jay Ritter's file of US listings (VC flag = 1, no ADRs). Left out here: SPACs, first trade under $5. Prices: Alpaca daily bars, exchange-listed, delisted names included.
+// A company that leaves the exchange early is valued at its last exchange price; from then on the money sits in the S&P 500 fund (variant: in cash).
+// Dividends of the companies are ignored, those of the funds counted. No trading costs. Output: data/listings.json
+const fs=require("fs"),p=require("path");const rd=f=>JSON.parse(fs.readFileSync(p.join(__dirname,"..","venture-primer","data",f)));
+const D=rd("scan.json"),T=D.days,ix={};T.forEach((d,i)=>ix[d]=i);const m=rd("match.json").out,X=rd("extra.json");
+const fund=s=>{const j=rd(s+".json").chart.result[0],a=j.indicators.adjclose[0].adjclose,o={};j.timestamp.forEach((t,i)=>o[new Date(t*1000).toISOString().slice(0,10)]=a[i]);let l=null;return T.map(d=>l=o[d]||l);};
+const SPY=fund("SPY"),IWO=fund("IWO");
+const NEXT={SVMK:["MNTV",1],MNLO:["VYNE",1],TORC:["ACET",7],UMRX:["COGT",1],PROG:["BIOR",1],IMRA:["ELVN",4],HAIR:["VERO",15],TALS:["TRML",10],GRPH:["LENZ",7],DNAY:["TBIO",1],BWV:["ONCO",1],BLI:["CELL",1],BNGOU:["BNGO",1]};
+const KNOWN={ROOT:18,CYN:100,TRNR:0,SGN:48};const F=[2,3,4,5,6,7,8,10,12,13,15,16,17,18,20,25,30,35,40,45,48,50,60,75,80,100];
+function bars(o){let b=D.bars[o.s].filter(r=>r[0]>=o.i&&r[0]<=o.end);const e=NEXT[o.s];if(e){const y=(e[0]==="TBIO"?D.bars.TBIO.map(r=>[r[0],r[1],r[2]]):(X[e[0]]||[]).map(r=>[ix[r[0]],r[1],r[2]])).filter(r=>r[0]>o.end&&r[0]<o.i+800);
+  if(y.length){let f=1;const r=y[0][1]/b[b.length-1][2];if(r>2.2||r<0.45)f=F.reduce((a,c)=>Math.abs(Math.log(c/r))<Math.abs(Math.log(a/r))?c:a,1);b=b.concat(y.map(q=>[q[0],q[1]/f,q[2]/f]));console.log("follow",o.s,"→",e[0],"ratio",r.toFixed(2),"factor",f);}}
+ let sp=[];const f="D:/workspace/historical-data/alpaca/splits/"+o.s+".json";if(fs.existsSync(f))sp=JSON.parse(fs.readFileSync(f));if(e){const f2="D:/workspace/historical-data/alpaca/splits/"+e[0]+".json";if(fs.existsSync(f2))sp=sp.concat(JSON.parse(fs.readFileSync(f2)).filter(z=>z.ex_date>T[o.end]));if(e[0]==="ELVN")sp.push({ex_date:"2023-02-24",old_rate:4,new_rate:1});}let k=1;const out=[[b[0][0],b[0][1],b[0][2]]];
+ for(let j=1;j<b.length;j++){const r=b[j][1]/b[j-1][2],e2=sp.find(z=>z.ex_date===T[b[j][0]]&&!(Math.abs(Math.log(r))<0.25&&Math.abs(Math.log(z.old_rate/z.new_rate))>0.5));if(e2)k*=e2.old_rate/e2.new_rate;else if(r>=4.5&&b[j-1][2]<1.6){const g=KNOWN[o.s]||F.reduce((a,c)=>Math.abs(Math.log(c/r))<Math.abs(Math.log(a/r))?c:a,2);k*=g;}
+  out.push([b[j][0],b[j][1]/k,b[j][2]/k]);}return out;}
+const med=a=>{a=a.slice().sort((x,y)=>x-y);const n=a.length;return n%2?a[(n-1)/2]:(a[n/2-1]+a[n/2])/2;},mean=a=>a.reduce((x,y)=>x+y,0)/a.length;
+// tim-draper: what happened after the first fall of half. First five blocks above are the venture-primer's own loading and split code, unchanged.
+const R=[];for(const o of m){if(/Acq|Acquisition|Hedosophia/.test(o.n))continue;const b=bars(o);if(b[0][1]<5)continue;let pk=0,h=-1,hp=0;for(let j=0;j<b.length;j++){if(b[j][2]>pk)pk=b[j][2];else if(b[j][2]<=pk/2){h=j;hp=pk;break;}}
+ let back=-1,mx=0,mn=1e9;if(h>=0)for(let j=h;j<b.length;j++){if(b[j][2]>hp){back=j;break;}mn=Math.min(mn,b[j][2]);}const l=b[b.length-1];
+ R.push({n:o.n,s:o.s,d:o.d,h:h>=0?T[b[h][0]]:null,back:back>=0?T[b[back][0]]:null,gone:l[0]<T.length-3,end:h>=0?l[2]/b[h][2]:null,low:h>=0?mn/hp:null,x:Math.max(...b.map(q=>q[2]))/b[0][2]});}
+for(const [k,A] of [["all",R],["halved by end 2023",R.filter(r=>r.h&&r.h<"2024")],["halved, listed 2016-2020",R.filter(r=>r.d<"2021")]]){const H=A.filter(r=>r.h),B=H.filter(r=>r.back);console.log(k,"n",A.length,"halved",H.length,(100*H.length/A.length).toFixed(1)+"%","new high after",B.length,(100*B.length/H.length).toFixed(1)+"%","not back & left exchange",H.filter(r=>!r.back&&r.gone).length,"still listed below",H.filter(r=>!r.back&&!r.gone).length,"bought at the halving ended higher",H.filter(r=>r.end>1).length,"lost another half",H.filter(r=>r.low<=0.25).length);}
+console.log("never halved",R.filter(r=>!r.h).map(r=>r.s).join(" "));console.log("best peaks",R.slice().sort((a,b)=>b.x-a.x).slice(0,8).map(r=>r.s+" "+r.x.toFixed(1)+(r.h?" halved "+r.h+" back "+r.back:"")).join(" | "));
+// the comparison number for the reader's test: a new high within two years (504 sessions) of the first fall of half, listings of 2016-2020, halved at least 504 sessions before the data end
+{const ix2={};T.forEach((d,i)=>ix2[d]=i);const H=R.filter(r=>r.d<"2021"&&r.h&&ix2[r.h]+504<T.length);const b=H.filter(r=>r.back&&ix2[r.back]-ix2[r.h]<=504);console.log("within two years",H.length,b.length,(100*b.length/H.length).toFixed(1)+"%");}
