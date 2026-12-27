@@ -1,0 +1,11 @@
+const fs=require("fs"),O=fs.readFileSync("before-reader-first.md","utf8").replace(/\r\n/g,"\n");
+const fig=t=>{const m=O.match(/^```figure\n[\s\S]*?^```$/gm).filter(x=>x.includes(t));if(m.length!==1)throw t+m.length;return m[0]};
+const fold=t=>{const i=O.indexOf(t);if(i<0||O.indexOf(t,i+1)>=0)throw t;const L=O.slice(i).split("\n"),r=[];for(const l of L){if(!l.startsWith(">"))break;r.push(l)}return r.join("\n")};
+let fm=O.match(/^---\n[\s\S]*?\n---\n/)[0];
+fm=fm.replace(/^updated:.*$/m,"updated: 2026-12-27").replace(/^summary:.*$/m,"summary: A Reddit account, its nine winning trades, and what the same bets did elsewhere. For anyone who buys options and has to decide how much goes into the next one.")
+.replace(/^hook:.*$/m,"hook: Ten trading days turned $2,636 into $1,021,075. A tenth of each stake makes $11,100. On other fortnights the same bets leave the middle account with $1,150.\nfit: Short-dated Nvidia options · minutes to one night · large stakes · option buyers, day and swing traders\nproof: The owner's own screenshots. The sales of 23 to 25 November match the options' trading record; the losing trades are not shown.");
+const T=fs.readFileSync("rf-text.md","utf8").replace(/\r\n/g,"\n").replace(/^@@FIG (.*)$/gm,(_,t)=>fig(t)).replace(/^@@FOLD (.*)$/gm,(_,t)=>fold(t));
+let out=fm+"\n"+T;
+const rep=(a,b)=>{if(!out.includes(a))throw "no "+a;out=out.replace(a,()=>b)};
+rep("> **Not known.**","> **Gains, losses and the next stake.** Thaler and Johnson, *Management Science*, 1990, read in its [abstract](https://ideas.repec.org/a/inm/ormnsc/v36y1990i6p643-660.html). The study of posts and followers used data from one large Chinese platform; it was read in its abstract and in the University of Florida's summary.\n>\n> **Not known.**");
+fs.writeFileSync("../../../posts/2026-11-27-nvda-options-500-to-1-million.md",out);

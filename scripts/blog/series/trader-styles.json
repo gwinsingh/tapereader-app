@@ -1,7 +1,7 @@
 {
   "title": "Trader styles",
   "summary": "How famous traders work: what they look for, how much they risk, and when they get out.",
-  "intro": ["How each of them trades, what they did best, what they got wrong, and what a trader can use."],
+  "intro": ["How each of them trades, what they did best, what they got wrong, and what a trader can use tomorrow. The rules stand on one card near the top; the tests and the sources are at the end of every note.","Not sure where to begin? The guide below opens with thirteen trading problems and who to read for each."],
   "also": {"text":"Also useful to traders, in the series on investors:","posts":["stan-druckenmiller","michael-burry","david-tepper","ken-griffin","jim-simons"]},
   "vault": "Studies/35 Trader Styles",
   "start": ["trading-styles-primer", "trader-styles-synthesis"],

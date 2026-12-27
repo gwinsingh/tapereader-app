@@ -9,7 +9,7 @@ TR.custom("nvda-options-500-to-1-million-crowd", function (el, data, api) {
   var $ = function (q) { return el.querySelector(q); }, pic = $(".nvc-pic"), cv = pic.firstChild, g = cv.getContext("2d"), list = $(".nvc-list");
   function cur() { return P[who + "|" + s + "|" + back]; }
   function deal() { var p = cur().p, c = p.map(function () { return 0; }), j, k, u; for (j = 0; j < 1e4; j++) { u = rnd(); for (k = 9; k > 0; k--) { if (u < p[k]) break; u -= p[k]; } c[k]++; } cnt = c; dots = []; for (k = 0; k < 10; k++) for (j = 0; j < c[k]; j++) dots.push(k); for (j = dots.length - 1; j > 0; j--) { u = Math.floor(rnd() * (j + 1)); k = dots[j]; dots[j] = dots[u]; dots[u] = k; } seen += 1e4; runs++; won += c[9]; at = api.still() ? 1 : 0; t0 = 0; show(); }
-  function col(k) { return k === 9 ? th.accent : k >= 4 ? th.green : k === 3 ? th.axis : th.dark ? "#4a4a48" : "#d9d8d2"; }
+  function col(k) { return k === 9 ? th.accent : k >= 4 ? th.green : k === 3 ? th.axis : th.dark ? "#30302d" : "#d9d8d2"; }
   var t0 = 0, raf = 0;
   function draw(now) { raf = 0; if (!W) return; if (at < 1) { if (!t0) t0 = now; at = Math.min(1, (now - t0) / 900); } var c = W / 100, j, x, y, k, n = Math.floor(1e4 * at); g.clearRect(0, 0, W, W);
     for (k = 0; k < 10; k++) { if (k === 9) continue; g.fillStyle = col(k); for (j = 0; j < n; j++) if (dots[j] === k) { x = j % 100; y = (j - x) / 100; g.fillRect(x * c + c * 0.12, y * c + c * 0.12, c * 0.76, c * 0.76); } }

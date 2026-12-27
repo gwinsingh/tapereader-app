@@ -1,41 +1,150 @@
 ---
-title: "$2,600 to $1 million on Nvidia options: what the other accounts made"
+title: "$2,600 to $1 million on Nvidia options: what the same bets did elsewhere"
 date: 2026-11-27
-updated: 2026-12-26
+updated: 2026-12-27
 edition: 2
 order: 1
 tags: [analysis, options, technical]
 collection: options
 short: "$2,600 to $1 million on NVDA options"
-summary: A Reddit account went from about $2,600 to $1,021,075 on Nvidia options between 11 and 25 November 2026. The same bets on more than 700,000 other fortnights, with option prices from a model, reach a million about once in 5,700 tries and leave the middle account with $1,150.
-hook: Ten trading days in November 2026, and $1,021,075 at the end. The same bets on other fortnights leave the middle account with about $1,150.
+summary: A Reddit account, the nine winning trades it shows, and the same bets simulated elsewhere. For anyone who buys options and has to decide how much goes into the next one.
+hook: A Reddit account shows $2,636 growing to $1,021,075 in two weeks. Simulated on other fortnights since 2016, the same bets leave $1,150 in the middle account.
+fit: Short-dated Nvidia options · minutes to one night · large stakes · option buyers, day and swing traders
+proof: The owner's own screenshots. The sales of 23 to 25 November match the options' trading record; the losing trades are not shown.
 accent: "#8a2f6b"
 accentDark: "#e39ac8"
 cover: nvda-options-500-to-1-million-cover
-coverAlt: One coloured line climbs from $2,636 to $1,021,075 on a log scale. Ninety thin grey lines, the same bets on other fortnights of other shares, start at the same point and mostly sink.
+coverAlt: One coloured line, the account in the post, climbs from $2,636 to $1,021,075 on a log scale. Ninety thin grey lines, the same bets on other fortnights of other shares, start at the same point and mostly sink.
 ---
 
 > [!short]
-> - In ten trading days of November 2026 an account shown on Reddit went from about $2,600 to $1,021,075 with bought Nvidia options. **Four nights made 81% of the profit shown.**
-> - The chart of the day before did not point to those nights. In three of the four, the share opened against the day's direction. Over 5,849 gaps of 7% or more in large US shares, the day before gave the direction 51% of the time.
-> - The same bets on other fortnights since 2016, simulated at fair option prices with a coin for the direction, reach a million **about once in 5,700 tries**. Other ways to model the prices give anything from one in 1,300 to one in 15,000. The middle account ends with $1,150, and between $1,130 and $1,350 in the other versions.
-> - Knowing every direction in advance would not have been enough. Even then, about 3 fortnights in 1,000 give a million.
-> - The last bet was worth $740,000 at 9:32 in the morning and $95,000 at the close.
-> - What carries over is the size. With a tenth of each stake the shown trades turn $2,636 into $11,100. In shares, held on the right side of all four nights, they turn it into $4,400.
+> - **How the money was made, as shown:** with bought calls and puts on Nvidia that had only days to live. Four nights brought **81% of the profit**.
+> - **What size did:** most stakes were about half the account or more. As shown, it goes from $2,636 to $1,021,075. A tenth of each stake makes $11,100.
+> - **What luck did:** the same bets were simulated on every fortnight since late 2016, on much-traded US shares, with a coin for the direction. The middle account ends with $1,150, under half its start.
+> - **What to take from it:** a bought option can lose no more than its price. That protects an account only if the stake is small enough to be lost several times in a row.
 
 ## On 11 November, $499 went into puts on Nvidia
 
-On Wednesday 11 November 2026 Nvidia closed at $173.73. The company's board had opened an inquiry into its chief executive a few days before. That day an account of about $2,600 bought 20 [puts](def:put) with a [strike](def:strike) of $160. They cost $499 and had two days to live.
+On Wednesday 11 November 2026 Nvidia closed at $173.73. A few days before, the company's board had opened an inquiry into its chief executive. That day, by pictures later posted on Reddit, an account of about $2,600 bought 20 [puts](def:put), which gain when a share falls. Their [strike](def:strike) was $160, 8% below the share. They cost $499 and had two days to live.
 
 At about five o'clock the Wall Street Journal reported that the board was preparing to remove him, and the share [fell about 8% after hours](https://stockanalysis.com/news/nvidia-board-prepares-to-oust-jensen-huang/). The next morning the resignation was [announced](https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition), and the share opened at $151. The puts were sold in the first minute for $22,199.
 
-Nine trading days later the account stood at $1,021,075. Its owner [posted 19 screenshots](https://www.reddit.com/r/wallstreetbets/s/RuTqga4mRm) on Reddit's r/wallstreetbets.
+Nine trading days later the pictures show $1,021,075. They hold only winning trades. Losses of some $65,000 are missing. The largest is mentioned in the text: on one Friday the account fell from $77,655 to about $40,000.
 
-**What can be checked.** Screenshots can be edited, and nobody outside the broker can prove these. The sales do fit the market. Those of 23 to 25 November appear in the options' own trading record, in the right minute and the right size. Bloomberg [reported the largest bet](https://news.bgov.com/capital-markets/nvidia-option-trader-scores-1-984-gain-after-ceo-huangs-return). A summary of its article says that it matches a trade recorded at the same time and price on an options exchange; the summary is not linked, because it points to a private profile.
+Pictures can be edited. The sales of the last three days do match the options' own trading record, in minute and size. [What can be checked](#can-the-pictures-be-trusted)
 
-The losses are the part that is missing. The winning sales add up to $1,083,419, and the account grew by about $1,018,400. So some $65,000 of losses are not in the pictures. The post's text mentions the largest: on Friday 20 November the account fell from $77,655 to about $40,000.
+## With a tenth of each stake it is a story about $11,100
 
-This note takes the pictures as they are. It reads them for the arithmetic, and it does not judge the person behind them. What a call, a put, delta and implied volatility are is explained in the [options primer](/research/options-primer).
+Take the trades as shown, at the same prices, and change only the stake. The recalculated account ends at $810,600, because small gains that are not shown are missing. With half of each stake it ends at $159,300. With a tenth it ends at **$11,100**.
+
+That is still four times the money, and it still needs the same right nights. In the simulation further down, where a coin picks the direction, a tenth of the stakes leaves the middle account at $2,490, a little under its start.
+
+The figure hands over the one decision that made the difference. It deals the bets in order and cuts the chart off at each purchase. The direction is the one in the post. Only the size is open.
+
+```figure
+{ "kind": "custom", "module": "nvda-options-500-to-1-million-seat", "title": "Eight bets, and the only choice is the size", "sub": "Nvidia, hourly bars, 9 to 25 November 2026. Pick the share of the account, then see what followed.",
+  "height": 560, "alt": "Eight bets on Nvidia's hourly chart. A dollar in each became 44.49, 1.57, 2.21, 0 (assumed), 20.73, 2.14, about 1.54 in three trips, and 2.06 dollars.",
+  "table": { "head": ["Bet", "Share of the account in the post", "A dollar became", "Account in the post"], "rows": [["11 Nov, puts", "19%", "$44.49", "$24,337"], ["18 Nov, calls", "71%", "$1.57", "$43,371"], ["19 Nov, puts", "55%", "$2.21", "$77,655"], ["20 Nov, not shown", "about 48% lost", "$0 (assumed)", "about $40,000"], ["20 Nov, calls", "48%", "$20.73", "$415,863"], ["23 Nov, puts", "21%", "$2.14", "about $514,000"], ["24 Nov morning, puts, three trips", "60% to 67%", "$1.22, $1.16, $1.10", "about $647,000"], ["24 Nov noon, puts", "55%", "$2.06", "$1,021,075"]] },
+  "note": "Odds and the cost of standing still are worked out from the option prices paid. The 1,000 other fortnights at the end are a random draw from the simulation described further down, seven bets each; the unseen Friday is left out there. The Nvidia fortnights hold one account of $1.3 million, a lucky draw: 1,000 fortnights show one about one time in six. Before costs.",
+  "source": "Fills in the post's screenshots; Yahoo Finance prices; computed for this note" }
+```
+
+This fortnight is known because it ended at a million, and in it larger stakes nearly always look better. Five percent each time ends near $19,600, half each time near $2 million. Everything each time ends at zero on the Friday that the pictures leave out, if its stake is counted as lost. The account survived that day because part of the money had stayed out.
+
+## Three of the four big nights went against the day before
+
+Four positions held overnight account for $877,850 of the $1,083,419 in profit shown.
+
+| Bought on | The share that day | Next open | Held | Profit |
+|---|---|---|---|---|
+| 11 Nov | +2.9% | **−13.1%** | puts | $21,701 |
+| 20 Nov | −14.0% | **+33.1%** | calls | $376,900 |
+| 23 Nov | +31.5% | **−3.6%** | puts | $98,150 |
+| 24 Nov | −5.9% | **−7.3%** | puts | $381,099 |
+
+The largest gap followed the plainest chart. On Friday 20 November Nvidia lost 14% and closed near its low. Over the weekend talks began about the chief executive's return. By Monday's open he was back, and a dollar in the calls had become almost 21.
+
+Does a day's direction say where a share will open? **No clear difference.** In 5,849 gaps of 7% or more in large US shares, the open went the same way as the day before in 51%. This tests a simple rule and not the owner's judgement. [The count](#did-the-chart-point-to-the-four-nights) A trader who is flat by the close can leave the question alone. Anyone who stays overnight needs a stake that survives the wrong answer.
+
+> [!card] What the account did right, and what luck did
+> | Part of the result | What can be said for it |
+> |---|---|
+> | The most it could lose | Done right. A bought option costs its price and no more, even after a gap |
+> | Money kept out | Done right. Some stayed out of every bet shown, and after the bad Friday it was all that was left |
+> | The way out | Done right. All four night positions were sold within seven minutes of the open |
+> | Four right directions | Open. A coin does it once in 16 tries. A view on the news may have helped |
+> | The size of the moves | Mostly luck. With every direction right, about 3 fortnights in 1,000 reach a million |
+> | The stakes | A choice, and luck decided how it ended. Elsewhere they leave 14 accounts in 100 under $500 |
+> | The missing Friday | About half the account gone in a day. One such day later on would have cost far more |
+>
+> From the post's pictures and text, November 2026, and the simulation below. The judgement is ours.
+
+## Elsewhere, the middle account ends with $1,150
+
+One fortnight cannot show how good a bet was. So the seven bets were made again in every fortnight since the end of 2016, on the 300 most traded US shares. The days, the time to expiry, the distance of the strike and the share of the account stay as they were. The three quick trips of one morning count as one bet, and the unseen Friday is left out. What became known afterwards is taken away: a coin picks call or put.
+
+It is a simulation. The option prices come from a model, set so that the average bet gives back exactly what it cost. Fees and spreads are left out, which flatters the accounts. One dot below is one account that starts with $2,636.
+
+```figure
+{ "kind": "custom", "module": "nvda-options-500-to-1-million-crowd", "title": "Ten thousand accounts, seven bets each", "sub": "A simulation. Green dots end above the $2,636 they started with, grey ones below it, the faintest under $1,000. A ring marks a million.",
+  "height": 640, "alt": "Of 10,000 simulated accounts about 2 reach a million, 1,450 end under $500, 1,960 end ahead of $2,636, and the middle one ends with $1,150.",
+  "table": { "head": ["Of 10,000 accounts", "Stakes as in the post", "Half", "A tenth"], "rows": [["reached $1 million", "1.7", "0.1", "0"], ["$25,000 to $1 million", "126", "56", "0.7"], ["$2,636 to $25,000", "1,836", "2,451", "2,955"], ["$500 to $2,636", "6,589", "7,493", "7,044"], ["under $500", "1,448", "0.2", "0"], ["middle account", "$1,150", "$1,890", "$2,490"]] },
+  "note": "Shares from all fortnights together; each press draws 10,000 new accounts. An account counts as a millionaire if it touched $1 million after any of the bets. No account reaches zero, because a part always stays out.",
+  "source": "Daily prices of US shares, December 2016 to December 2026; option values modelled; computed for this note" }
+```
+
+Line the accounts up by result, and the one in the middle has **$1,150**. Eighty in 100 end with less than they started with, and fourteen of those have under $500 left. About one in 5,700 touches a million. That figure is soft: other ways to model the prices give one in 1,300 to one in 15,000. The middle hardly moves, from $1,130 to $1,350.
+
+With a tenth of the stakes none ends under $500. For an account of $50,000 the same percentages would mean about $22,000 at the stakes of the post, and about $47,000 at a tenth.
+
+[How the accounts were simulated](#how-were-the-other-accounts-simulated)
+
+## The last position was sold two minutes after the open
+
+On Tuesday 24 November the largest position went on: 5,000 puts with a strike of $135, for $358,901. By the close they were down by half. On Wednesday the share opened 7% lower, and at 9:32 they were sold for $740,000. What were they worth for the rest of that day?
+
+```figure
+{ "kind": "draw", "title": "The 5,000 puts after they were sold", "sub": "Value of the whole position. The last known point is the sale on Wednesday 25 November at 9:32 am.",
+  "x": ["Tue noon", "Tue close", "9:32", "10:00", "10:30", "11:00", "11:30", "12:00", "12:30", "1:00", "1:30", "2:00", "2:30", "3:00", "3:30", "close"], "values": [358901, 185000, 740000, 485000, 615000, 670000, 680000, 660000, 485000, 370000, 260000, 210000, 175000, 165000, 155000, 95000], "known": 3, "unit": "$", "min": 0,
+  "prompt": "The share is at $143.56, still above the strike. Draw the value of the puts until the close.", "reveal": "The guess at the close was {guess}. It was {truth}. The share made its low at 9:45 and closed 4% above the price of the sale.",
+  "marks": [["11:30", "the share back near its low"], ["close", "a loss of $264,000"]],
+  "note": "First point: what the puts cost. Later points: last trades near each time, times 5,000 contracts of 100 shares.", "source": "Yahoo Finance one-minute prices of the option; the sale from the post's screenshots" }
+```
+
+Held to the close, a gain of $381,099 would have been a loss of $264,000. The share never came within $6 of the strike. The gain was a new price for something that might still happen, and it lasted a morning.
+
+A buyer of short options needs the exit before the open: the minute, or the price, at which a night position is sold. **Not tested here.** Whether the first minutes are the best time in general is open. Here the puts were worth more still at 9:45, about $945,000 for a moment, and far less by the close.
+
+## A win makes the next stake larger without a decision
+
+**Size after a win.** The first bet took $499, the last $358,901. That is about 136 times the whole account of two weeks before. As a share of the account the last stake was 55%, less than the 71% of the second bet. A fixed share of a growing account turns into a large sum without anyone deciding to bet more.
+
+In [experiments with real money](https://ideas.repec.org/a/inm/ormnsc/v36y1990i6p643-660.html), people took more risk after a gain. After a loss, a bet that could bring them back to even looked especially attractive. On the Friday that halved this account, about half of what was left went into calls 15% above the share. They took it from about $40,000 to $415,863. The pictures do not say what their owner felt, or why.
+
+**The night before the last sale.** On Tuesday evening the account stood at $473,514. An unchanged open would have left the puts about $275,000 under their cost. They were kept. One picture shows that the broker had refused a still larger order: 5,000 contracts was its limit.
+
+One thing can be settled before such a night: a balance at which part of the money leaves. Suppose half had been taken out on Monday 23 November, at $415,863, and the rest had made the same bets. The total would have been about $718,000 in place of $1,021,075. In exchange, some $208,000 could no longer be lost.
+
+**After reading a story like this.** On a large Chinese platform for investors, people posted [more about the shares that did well](https://ideas.repec.org/a/oup/revfin/v29y2025i6p1663-1697..html). Followers became more likely to buy what was posted about, and [did no better with it](https://warrington.ufl.edu/news/looking-for-stock-investment-tips-use-social-media-selectively/). Reddit's forum also has a tradition of posting large losses. An account that went from $2,636 to $1,150 is neither. In the simulation, half of all accounts end there or lower.
+
+> [!test] Try this on the last twenty option trades
+> Beside each trade write the share of the account it took and what one dollar in it became. Run the account again with a tenth of each stake. Then let the best trade expire worthless, and run both versions once more.
+>
+> In the Nvidia account the large version falls from $810,600 to $38,700 and keeps 5%. The small one falls from $11,100 to $5,400 and keeps about half. Which of the two does the log look like?
+>
+> For day traders: first put the results from nights and from inside the session in separate columns.
+
+**Read next.** The [options primer](/research/options-primer) explains the parts of an option's price on one Micron call. [Ed Thorp](/research/ed-thorp) worked out how large a bet should be when the odds are known; here they were not. [Karen Bruton](/research/karen-bruton) stood on the other side and sold options, with many small gains and rare large losses. [Kristjan Kullamägi](/research/kristjan-kullamagi) also lives from a few huge winners, with a small loss fixed on each try.
+
+## Under the hood
+
+The seven bets were run through 716,739 fortnights at modelled option prices, and gaps were counted on real share prices. The owner's judgement was not tested, and the losing trades could not be examined.
+
+### Can the pictures be trusted?
+
+The owner [posted 19 screenshots](https://www.reddit.com/r/wallstreetbets/s/RuTqga4mRm) on Reddit's r/wallstreetbets. Nobody outside the broker can prove them. The sales do fit the market: those of 23 to 25 November appear in the options' own trading record, in the right minute and the right size. Bloomberg reported the bet of 20 November. A summary of its article says that it matches a trade recorded at the same time and price on an options exchange. Neither is linked here, because the owner is a private person and press pages point to the account.
+
+The winning sales add up to $1,083,419, and the account grew by about $1,018,400. The difference is the $65,000 of losses that are not in the pictures. This note reads the pictures for the arithmetic and does not judge the person behind them.
 
 > [!more] Every trade in the pictures, and the news around it
 > | Contract | Bought | Paid | Sold | Got | Share of the account |
@@ -54,32 +163,38 @@ This note takes the pictures as they are. It reads them for the arithmetic, and 
 >
 > **The news.** 8 November: the chief executive's disclosure about his private life, and an inquiry by the board. 11 November, evening: the report about his removal. 12 November: the resignation. 17 November, evening: results for the quarter, with [sales of $115.8 billion, about double the year before](https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027). 20 November: the share fell 14% on a day when the S&P 500 lost 3.7%. 21 and 22 November: talks about a return, which became known on Monday. 23 November, before the open: he was [reinstated](https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html). 25 November: worry about spending on AI was the reason given for the fall.
 
-## Sit in the account before the future is known
+### What would other stakes, or shares, have made?
 
-A finished chart makes every bet look obvious. The figure takes that away. It deals the eight bets of the fortnight in order, with the chart cut off at the moment of the purchase. The direction is the one in the post. Only the size is open.
+The prices are the ones in the pictures. Friday's unseen loss is included and scaled in the same way.
 
 ```figure
-{ "kind": "custom", "module": "nvda-options-500-to-1-million-seat", "title": "Eight bets, and the only choice is the size", "sub": "Nvidia, hourly bars, 9 to 25 November 2026. Pick the share of the account, then see what followed.",
-  "height": 560, "alt": "Eight bets on Nvidia's hourly chart. A dollar in each became 44.49, 1.57, 2.21, 0 (assumed), 20.73, 2.14, about 1.54 in three trips, and 2.06 dollars.",
-  "table": { "head": ["Bet", "Share of the account in the post", "A dollar became", "Account in the post"], "rows": [["11 Nov, puts", "19%", "$44.49", "$24,337"], ["18 Nov, calls", "71%", "$1.57", "$43,371"], ["19 Nov, puts", "55%", "$2.21", "$77,655"], ["20 Nov, not shown", "about 48% lost", "$0 (assumed)", "about $40,000"], ["20 Nov, calls", "48%", "$20.73", "$415,863"], ["23 Nov, puts", "21%", "$2.14", "about $514,000"], ["24 Nov morning, puts, three trips", "60% to 67%", "$1.22, $1.16, $1.10", "about $647,000"], ["24 Nov noon, puts", "55%", "$2.06", "$1,021,075"]] },
-  "note": "Odds and the cost of standing still are worked out from the option prices paid. The 1,000 other fortnights at the end are a random draw from the simulation described further down, seven bets each; the unseen Friday is left out there. The Nvidia fortnights hold one account of $1.3 million, a lucky draw: 1,000 fortnights show one about one time in six. Before costs.",
-  "source": "Fills in the post's screenshots; Yahoo Finance prices; computed for this note" }
+{ "kind": "hbar", "title": "What $2,636 becomes in the same fortnight", "sub": "Shown trades only, 11 to 25 November 2026.", "unit": "$", "dp": 0, "highlight": ["Stakes as in the post"],
+  "rows": [["Stakes as in the post", 810600], ["Half of each stake", 159300], ["A tenth of each stake", 11100], ["All in shares, right on all four nights", 4400], ["The post's stakes, in shares, four nights", 3300]],
+  "note": "The first row is below $1,021,075 because small gains that are not shown are missing. Shares: held from the close to the next open, short before the three falls, without borrowing and without costs. A calculation in hindsight.", "source": "Fills in the post's screenshots; Yahoo Finance prices; computed for this note" }
 ```
 
-Every shown direction was right, so in this fortnight more was nearly always better: 5% each time ends near $19,600, and half each time near $2 million. Everything each time ends at zero on the unseen Friday.
+Half the stakes leave a fifth of the result, because the gains multiply. The falls multiply too. With the stakes of the post, the middle account of other fortnights loses 56%. With a tenth it loses between 5% and 6%.
 
-One good fortnight teaches the wrong thing about size. The last table of the figure keeps the chosen sizes and changes only the fortnight.
+In shares the four nights were worth 67%, for somebody who was right on all four and put everything in.
 
-## Four nights made 81% of the profit, and the chart did not point to them
+The whole run rests on single evenings. If the calls of 20 November had expired worthless, the same shares of the account would have ended at $38,700. If the first puts had, at $71,200.
 
-Of the $1,083,419 in winning sales, $877,850 came from four positions held overnight. Here is what the share had done on the day of each purchase, and where it opened next.
+> [!more] What was at risk each evening, and the share position that would have made the same profit
+> | Evening | Account | In options | If the next open had been flat |
+> |---|---|---|---|
+> | Wed 11 Nov | about $2,600 | $499 | about −$350 |
+> | Fri 20 Nov | about $40,000 | $19,100 | −$16,300 |
+> | Tue 24 Nov | $473,514 | cost $358,901, worth $185,000 | −$275,000 from the cost |
+>
+> | Bet | Profit in options | The same money in shares | Shares needed for the same profit |
+> |---|---|---|---|
+> | Puts, 11 Nov | $21,701 | about $57 | about 1,090 sold short, $190,000 |
+> | Calls, 20 Nov | $376,900 | about $5,450 | about 10,300, $1.3 million |
+> | Puts, 24 Nov | $381,099 | about $19,500 | about 46,250 sold short, $7.0 million |
+>
+> The bought option has one real advantage over such a share position: the loss ends at the stake. A short of 46,250 shares into good news has no such floor. The price of that floor is a loss when nothing happens. Nvidia had to open about 5% lower on Wednesday only to return the money, and the option prices gave that roughly one chance in five.
 
-| Bought on | The share that day | Next open | Held | Profit |
-|---|---|---|---|---|
-| 11 November | +2.9% | **−13.1%** | puts | $21,701 |
-| 20 November | −14.0% | **+33.1%** | calls | $376,900 |
-| 23 November | +31.5% | **−3.6%** | puts | $98,150 |
-| 24 November | −5.9% | **−7.3%** | puts | $381,099 |
+### Did the chart point to the four nights?
 
 Three of the four gaps went against the day before. The largest came after the plainest chart of all.
 
@@ -87,11 +202,11 @@ Three of the four gaps went against the day before. The largest came after the p
 {"kind":"tape","title":"Friday's fall, the weekend, and the $145 call","sub":"Five-minute bars with VWAP on top, the call underneath, on the same clock. On Friday the call cost about $1 and hardly shows at this scale.","x":["Fri 9:30","Fri 9:35","Fri 9:40","Fri 9:45","Fri 9:50","Fri 9:55","Fri 10:00","Fri 10:05","Fri 10:10","Fri 10:15","Fri 10:20","Fri 10:25","Fri 10:30","Fri 10:35","Fri 10:40","Fri 10:45","Fri 10:50","Fri 10:55","Fri 11:00","Fri 11:05","Fri 11:10","Fri 11:15","Fri 11:20","Fri 11:25","Fri 11:30","Fri 11:35","Fri 11:40","Fri 11:45","Fri 11:50","Fri 11:55","Fri 12:00","Fri 12:05","Fri 12:10","Fri 12:15","Fri 12:20","Fri 12:25","Fri 12:30","Fri 12:35","Fri 12:40","Fri 12:45","Fri 12:50","Fri 12:55","Fri 1:00","Fri 1:05","Fri 1:10","Fri 1:15","Fri 1:20","Fri 1:25","Fri 1:30","Fri 1:35","Fri 1:40","Fri 1:45","Fri 1:50","Fri 1:55","Fri 2:00","Fri 2:05","Fri 2:10","Fri 2:15","Fri 2:20","Fri 2:25","Fri 2:30","Fri 2:35","Fri 2:40","Fri 2:45","Fri 2:50","Fri 2:55","Fri 3:00","Fri 3:05","Fri 3:10","Fri 3:15","Fri 3:20","Fri 3:25","Fri 3:30","Fri 3:35","Fri 3:40","Fri 3:45","Fri 3:50","Fri 3:55","Mon 9:30","Mon 9:35","Mon 9:40","Mon 9:45","Mon 9:50","Mon 9:55","Mon 10:00","Mon 10:05","Mon 10:10","Mon 10:15","Mon 10:20","Mon 10:25","Mon 10:30","Mon 10:35","Mon 10:40","Mon 10:45","Mon 10:50","Mon 10:55","Mon 11:00","Mon 11:05","Mon 11:10","Mon 11:15","Mon 11:20","Mon 11:25","Mon 11:30","Mon 11:35","Mon 11:40","Mon 11:45","Mon 11:50","Mon 11:55","Mon 12:00","Mon 12:05","Mon 12:10","Mon 12:15","Mon 12:20","Mon 12:25","Mon 12:30","Mon 12:35","Mon 12:40","Mon 12:45","Mon 12:50","Mon 12:55","Mon 1:00","Mon 1:05","Mon 1:10","Mon 1:15","Mon 1:20","Mon 1:25","Mon 1:30","Mon 1:35","Mon 1:40","Mon 1:45","Mon 1:50","Mon 1:55","Mon 2:00","Mon 2:05","Mon 2:10","Mon 2:15","Mon 2:20","Mon 2:25","Mon 2:30","Mon 2:35","Mon 2:40","Mon 2:45","Mon 2:50","Mon 2:55","Mon 3:00","Mon 3:05","Mon 3:10","Mon 3:15","Mon 3:20","Mon 3:25","Mon 3:30","Mon 3:35","Mon 3:40","Mon 3:45","Mon 3:50","Mon 3:55"],"ticks":[[6,"10:00"],[30,"12:00"],[54,"2:00"],[84,"10:00"],[108,"12:00"],[132,"2:00"]],"panels":[{"name":"NVDA","short":"NVDA","desc":"5-minute bars","unit":"$","height":280,"candles":[[143.57,143.73,140.55,140.82],[140.8,141.17,140.24,140.35],[140.34,140.35,138.84,139.54],[139.54,141.01,139.3,140.62],[140.64,141.09,140.14,140.98],[141.35,141.83,140.63,141.8],[141.81,142.36,141.17,141.92],[141.95,141.96,140.89,140.89],[140.88,140.97,140.32,140.33],[140.38,140.38,139.12,139.13],[139.12,139.65,138.26,138.38],[138.39,138.74,137.78,138.72],[138.71,138.74,137.62,137.68],[137.69,138.23,136.78,137.48],[137.48,137.63,136.46,136.56],[136.58,136.9,135.62,136.86],[136.94,137.15,136.56,136.91],[136.9,137.39,136.45,137.38],[137.38,137.43,135.83,136.21],[136.22,137.36,135.91,137.3],[137.5,137.96,137.07,137.75],[137.64,138.02,136.88,137.07],[137.1,137.32,136.72,136.8],[136.78,136.85,136.56,136.66],[136.65,136.75,136.09,136.35],[136.35,136.57,136.11,136.11],[136.1,136.32,135.51,135.82],[135.62,136,135.44,135.95],[135.95,136.2,135.62,135.96],[135.97,136.68,135.7,136.63],[136.63,136.63,135.13,135.14],[135.13,136.18,135.06,136.05],[136.05,136.23,135.28,135.29],[135.3,135.61,135.11,135.27],[135.27,135.46,134.82,135.3],[135.27,135.47,135.01,135.41],[135.41,136.1,135.24,135.91],[135.9,136.03,134.93,135.32],[135.32,135.59,135.11,135.31],[135.29,135.73,135.09,135.48],[135.47,135.71,135.13,135.35],[135.35,135.99,135.24,135.94],[135.9,135.9,135.19,135.25],[135.26,135.65,135.13,135.36],[135.36,135.36,134.82,135.1],[135.12,136.41,135.09,136.25],[136.25,136.54,135.81,136.34],[136.36,136.41,135.75,135.79],[135.8,136.11,135.42,135.98],[135.97,136.36,135.9,136.03],[136.05,136.05,135.35,135.45],[135.44,135.62,135.14,135.45],[135.42,136.1,135.3,136.03],[136.04,136.62,135.82,135.83],[135.85,136.12,135.53,135.56],[135.57,135.78,133.56,134.24],[134.21,134.26,132.5,133],[133.01,133.25,131.43,131.6],[131.6,132.21,130.9,130.99],[131.01,131.2,130.27,130.54],[130.68,130.84,128.75,128.9],[128.98,130.62,128.76,130.43],[130.43,130.87,129.9,130.43],[130.43,130.55,128.66,129.29],[129.26,129.31,127.43,128.67],[128.66,129.42,128.45,129],[129.01,129.09,128.05,128.06],[128.54,128.74,127.81,128.27],[128.24,128.26,126.73,126.78],[126.78,127.43,126.3,127.13],[127.15,128.56,126.75,128.1],[128.08,128.7,127.81,128.29],[128.28,128.54,126.86,127.05],[127.04,127.96,126.74,127.89],[127.89,128.2,127.45,127.71],[127.7,128.96,127.66,128.78],[128.75,128.75,127,127.24],[127.24,127.24,124.5,125.79],[167.04,167.17,159.07,159.79],[159.82,162.35,158.01,158.05],[158.04,161.89,156.93,161.42],[161.43,164.39,161.04,164.38],[164.38,165.46,162.25,164.95],[164.96,168.75,164.53,168.55],[168.55,169.56,165.77,166.48],[166.47,167.69,164.86,164.95],[164.95,167.41,164.9,166.51],[166.51,168.15,166.31,167.37],[167.36,170.72,167.29,170.58],[170.59,171.5,169.6,169.99],[169.98,170.76,168.44,168.49],[168.49,169.45,168.13,168.51],[169.1,169.65,168.14,168.65],[168.65,169.05,167.6,168.61],[168.62,169.5,168.09,168.21],[168.2,168.79,167.51,168.44],[168.46,168.88,167.03,167.32],[167.35,168.6,167.02,168.13],[168.09,168.44,167.26,167.4],[167.41,167.42,165.4,165.46],[165.47,166.74,165.25,166.63],[166.61,167,166.04,166.72],[166.73,166.79,165.48,165.77],[165.77,165.8,164.09,164.15],[164.12,164.57,163.46,164.5],[164.5,165.16,163.84,164.67],[164.67,165.23,163.93,165.15],[165.13,166.74,165.06,166.65],[166.76,167,166.11,166.26],[166.37,166.49,165.7,166.02],[166.38,166.82,165.88,166.82],[166.82,166.86,165.81,166.08],[166.1,166.24,165.52,166.04],[166.05,166.26,165.83,166.08],[166.09,166.65,165.78,166.56],[166.55,166.65,165.87,166.09],[166.08,166.1,164.27,164.38],[164.37,164.48,163.16,163.4],[163.4,164.79,163.36,164.79],[164.79,164.98,163.92,164.19],[164.2,164.62,163.86,163.96],[163.94,164.85,163.87,164.65],[164.67,164.79,164.15,164.64],[164.62,165.5,164.38,165.43],[165.43,165.99,165.05,165.74],[165.75,166.03,165.13,165.13],[165.14,165.52,165.12,165.4],[165.39,165.48,164.4,164.43],[164.43,164.75,164.21,164.38],[164.38,164.72,164.06,164.64],[164.64,164.66,163.6,164.35],[164.35,164.42,163.63,163.94],[163.96,165.25,163.73,165.24],[165.22,165.25,164.48,164.58],[164.58,164.69,164,164.43],[164.41,165.03,164.34,165.01],[165,165.23,164.65,165.06],[165.04,165.36,164.65,165.16],[165.17,165.53,164.85,165.05],[165.04,165.08,164.26,164.3],[164.3,164.35,163.92,164.24],[164.24,164.84,163.89,164.19],[164.19,164.98,163.97,164.88],[164.88,165.71,164.7,165.65],[165.65,166.32,165.22,165.24],[165.22,165.52,164.38,164.63],[164.65,165.72,164.43,165.66],[165.69,166.1,164.9,165.05],[165.08,166.49,164.74,166.21],[166.21,166.69,165.96,166.4],[166.39,166.58,166.03,166.35],[166.35,166.85,165.55,165.88],[165.87,166.41,165.54,165.73],[165.73,165.88,165.01,165.2],[165.19,165.2,164.2,164.46],[164.46,165.43,164.05,165.18]],"lines":[{"name":"VWAP","values":[142.47,142.11,141.47,141.32,141.27,141.27,141.3,141.31,141.28,141.19,140.68,140.56,140.45,140.28,140.14,139.92,139.79,139.71,139.64,139.56,139.51,139.47,139.43,139.4,139.34,139.3,139.23,139.17,139.12,139.05,138.99,138.93,138.89,138.85,138.77,138.73,138.7,138.65,138.62,138.58,138.55,138.53,138.48,138.46,138.43,138.39,138.35,138.32,138.29,138.27,138.25,138.23,138.21,138.18,138.17,138.1,137.96,137.8,137.64,137.44,137.11,136.92,136.81,136.68,136.49,136.35,136.25,136.13,135.97,135.77,135.61,135.5,135.38,135.21,135.08,134.96,134.8,134.25,163.69,163.17,162.78,162.76,162.89,163.23,163.51,163.66,163.76,163.87,164.2,164.45,164.61,164.7,164.79,164.87,164.92,164.99,165.04,165.09,165.13,165.16,165.17,165.19,165.2,165.19,165.17,165.16,165.15,165.16,165.18,165.19,165.19,165.2,165.21,165.21,165.22,165.23,165.22,165.21,165.2,165.19,165.19,165.19,165.18,165.18,165.18,165.19,165.19,165.18,165.18,165.17,165.17,165.16,165.16,165.16,165.15,165.15,165.15,165.15,165.15,165.15,165.14,165.14,165.13,165.13,165.14,165.14,165.14,165.14,165.14,165.15,165.16,165.17,165.18,165.18,165.17,165.16],"c":1}],"levels":[[145,"strike $145"]]},{"name":"$145 call, expiring Wed 25 Nov","short":"$145 call","desc":"price per share","unit":"$","height":180,"min":0,"lines":[{"name":"$145 call","values":[2.92,2.69,2.34,2.68,2.73,2.9,2.9,2.74,2.37,2.07,1.9,2.03,1.8,1.67,1.64,1.64,1.64,1.67,1.49,1.66,1.81,1.69,1.52,1.51,1.48,1.47,1.41,1.45,1.4,1.55,1.38,1.54,1.46,1.46,1.4,1.4,1.52,1.38,1.44,1.41,1.4,1.44,1.4,1.4,1.35,1.57,1.55,1.49,1.55,1.52,1.38,1.41,1.39,1.52,1.45,1.33,1.21,1.08,1,0.99,0.86,0.96,1.03,0.95,0.83,0.99,0.91,0.96,0.88,0.79,0.95,0.96,0.94,0.97,0.98,1.03,0.98,1.04,16,15,16.2,17.5,18.48,23.1,21.94,20.8,21.1,23.19,25.07,25.07,24.35,24.3,23.94,23.15,23.15,23.15,22.85,22.66,22.66,21.3,21.3,21.3,21.1,20.55,19.85,19.85,19.85,21.5,21.5,21.5,21.35,21.35,21.21,21.61,21.85,21.55,21.55,19.9,19.62,19.8,19.85,20.17,20.17,20.19,20.19,20.19,20.19,20.19,19.83,19.8,19.8,19.79,19.7,19.7,19.7,19.7,19.7,19.7,19.7,19.7,19.74,20,20,20,20,20.2,20.2,20.2,20.41,20.41,20.41,20.41,20.41,20.41,20.13,19.92],"c":2,"area":true}]}],"marks":[[7,"note","NVDA loses VWAP and does not touch it again all day","Fri 10:09"],[59,"buy","200 calls bought in this window at about $0.96 (time inferred), 5% to 7% under VWAP","Fri 2:25–3:55 pm"],[78,"sell","All 200 sold at **$19.80**, one minute after a +33% open","Mon 9:31"],[80,"note","Opening flush to $156.93; the call falls to $14.66 at 9:40","Mon 9:41"],[89,"note","High of day $171.50; the call peaks near $25","Mon 10:25"]],"source":"Yahoo Finance chart data, pulled 27 Nov 2026","sessions":[[0,"Fri 20 Nov"],[78,"Mon 23 Nov"]],"note":"Buy times are not in the screenshots; they are inferred from the cost per share and the option's 1-minute prices. VWAP is computed from 1-minute bars, after repairing some impossible volume figures in the source data against the 5-minute bars.","look":"das"}
 ```
 
-On that Friday the first price was the high of the day. The share lost its [VWAP](def:vwap) shortly after ten and never came back to it. It closed 1% above the low. Nothing on the screen spoke for a purchase. Whoever bought calls that afternoon was trading against the chart.
+On that Friday the first price was the high of the day. The share lost its [VWAP](def:vwap) shortly after ten and never came back to it. It closed 1% above the low. Whoever bought calls that afternoon was trading against the chart.
 
-One fortnight proves nothing either way, so here is the count. Among the 300 most traded US shares there were 5,849 nights since 2016 with a gap of 7% or more between the close and the next open. The gap went the same way as the day before in 51% of them. After a day of 5% or more it was 49%. Without the 20 busiest dates, most of them days when the whole market jumped, it was 54%. Such nights come in clusters, so the true figure could lie anywhere between 47% and 56%. That is no clear difference from a coin.
+Among the 300 most traded US shares there were 5,849 nights since 2016 with a gap of 7% or more between the close and the next open. The gap went the same way as the day before in 51% of them. After a day of 5% or more it was 49%. Without the 20 busiest dates, most of them days when the whole market jumped, it was 54%. Such nights come in clusters, so the true figure could lie anywhere between 47% and 56%.
 
-So the pictures say little about reading a chart. The direction was right on all four nights, which a coin does once in 16 tries. A view on the news may have helped: the inquiry was public, and the options already cost more than usual. The pictures cannot show whether it was judgement or luck. They show that the profit depended on what became known while the market was closed.
+A view on the news may have helped: the inquiry was public, and the options already cost more than usual. The pictures cannot show whether it was judgement or luck. They show that the profit depended on what became known while the market was closed.
 
 > [!evidence] The gap count, and how the first bet was priced
 > **Gaps.** Daily bars of US shares, December 2016 to December 2026, delisted ones included; on each day the 300 with the highest dollar volume over 50 sessions; 752,587 nights. Gap: the open against the last close. Of the 5,849 gaps, 49.9% went up. The day's bar (close against open) had the right direction in 52%, the change over five days in 54%, a close in the outer fifth of the day's range in 47%. For all 35,205 gaps of 3% or more the figures are 52%, 53%, 50% and 49%. Many gaps fall on the same dates (283 on 13 March 2020 alone). Drawing whole months at random instead of single nights gives a 95% range of 47% to 56% for the 51%.
@@ -100,39 +215,13 @@ So the pictures say little about reading a chart. The direction was right on all
 >
 > **The price of the first bet.** The $160 put cost $0.25 with the share near $174. That is an [implied volatility](def:implied-volatility) of about 73%. A formula fitted to the past of five large shares would have said about 50%. The market was charging for trouble, and the 13% that came was still more than it had charged for. The same holds for the calls of 20 November, bought at about 90%.
 
-## The same bets, ten thousand times over
+### How were the other accounts simulated?
 
-One fortnight is a story. To see the odds, the bets have to be made again on other fortnights.
+Records of past option prices are sold and not given away, so each option is priced from the share's own recent swings. The level is set so that **the average bet gives back exactly what it cost**. That is a kind assumption: options that pay like lottery tickets [have returned less than others](https://ideas.repec.org/a/bla/jfinan/v69y2014i4p1485-1527.html). If a dollar in the average option gives back 90 cents, about 1 account in 10,000 reaches a million.
 
-The simulation keeps seven bets of the post: the days, the time to expiry, the distance of the strike in the option market's own measure, and the share of the account. It drops one thing, the knowledge of what came. A coin picks call or put each time. The bets then run through every fortnight since the end of 2016 of the 300 most traded US shares, 716,739 of them.
+One in 5,700 is a soft number. Seven tenths of the millions come from fortnights that began in February or March 2020. Without that year it is one in 18,000. On Nvidia alone it is one in 2,600, and more than half of that is the fortnight of the post. Fortnights overlap, so the number of separate chances is far smaller than the count suggests.
 
-Records of past option prices are sold and not given away, so the prices here are modelled. Each option is priced from the share's own recent swings, and the level is set so that **the average bet gives back exactly what it cost**. That is a kind assumption: options that pay like lottery tickets [have returned less than others](https://ideas.repec.org/a/bla/jfinan/v69y2014i4p1485-1527.html).
-
-Three guesses first.
-
-```figure
-{ "kind": "check", "title": "Three guesses", "items": [
-  { "q": "Of 10,000 accounts that make these seven bets on other fortnights, how many reach $1 million?", "options": ["About 2", "About 40", "About 200"], "answer": 0, "why": "About 2, at prices that favour nobody. When a dollar in the average option gives back 90 cents, it is 1." },
-  { "q": "Now the direction is right every time, in all seven bets. In how many of 1,000 fortnights is there a million?", "options": ["About 3", "About 100", "About 600"], "answer": 0, "why": "About 3. The middle account ends near $5,500. The options were far from the share price, so the move had to be large as well as right." },
-  { "q": "A large share opens 7% or more away from its last close. In how many cases of 100 did it go the same way as the day before?", "min": 0, "max": 100, "step": 1, "unit": "", "answer": 51, "why": "51. It was counted on 5,849 such nights." } ],
-  "source": "Simulation and count made for this note, 300 most traded US shares, 2016 to 2026" }
-```
-
-The next figure opens the accounts. One dot is one account that starts with $2,636.
-
-```figure
-{ "kind": "custom", "module": "nvda-options-500-to-1-million-crowd", "title": "Ten thousand accounts, seven bets each", "sub": "A simulation. Pale dots end under $1,000, grey ones under $2,636, green ones above. A ring marks a million.",
-  "height": 640, "alt": "Of 10,000 simulated accounts about 2 reach a million, 1,450 end under $500, 1,960 end ahead of $2,636, and the middle one ends with $1,150.",
-  "table": { "head": ["Of 10,000 accounts", "Stakes as in the post", "Half", "A tenth"], "rows": [["reached $1 million", "1.7", "0.1", "0"], ["$25,000 to $1 million", "126", "56", "0.7"], ["$2,636 to $25,000", "1,836", "2,451", "2,955"], ["$500 to $2,636", "6,589", "7,493", "7,044"], ["under $500", "1,448", "0.2", "0"], ["middle account", "$1,150", "$1,890", "$2,490"]] },
-  "note": "Shares from all fortnights together; each press draws 10,000 new accounts. An account counts as a millionaire if it touched $1 million after any of the bets. No account reaches zero, because a part always stays out.",
-  "source": "Daily prices of US shares, December 2016 to December 2026; option values modelled; computed for this note" }
-```
-
-At the stakes of the post, the middle account ends with **$1,150**. About 14 in 100 end under $500, and 20 in 100 end ahead. **About one in 5,700 touches a million.**
-
-That last number is soft. Seven tenths of the millions come from fortnights that began in February or March 2020. Without that year it is one in 18,000. On Nvidia alone it is one in 2,600, and more than half of that is the fortnight of the post. Fortnights overlap, so the number of separate chances is far smaller than the count suggests.
-
-It also hangs on how the options are priced. A second program, written for the review of this note, gave one in 5,500 with the same rules. With volatility taken from the last 20 days alone it gave one in 15,000, and with the last 250 days alone one in 1,300. The middle account stayed between $1,130 and $1,350 in every version. "One in some thousands" is as much as the data can carry.
+It also hangs on how the options are priced. A second program, written for the review of this note, gave one in 5,500 with the same rules. With volatility taken from the last 20 days alone it gave one in 15,000, and with the last 250 days alone one in 1,300. "One in some thousands" is as much as the data can carry.
 
 > [!evidence] How the simulation works, and where it is weak
 > **The bets.** Nights: a put or call with a delta of 0.06 and two sessions to live, 19% of the account; delta 0.26, two sessions, 71%; delta 0.14, three sessions, 48%; delta 0.10, three sessions, 21%; delta 0.10, two sessions, 54%. Days, from open to close: delta 0.32, 55%; delta 0.20, 61%. They fall on the same days of the fortnight as in the post. The calls whose purchase is not shown are taken as held overnight. The three trips of 24 November are one bet. The unseen losses of 20 November are left out, which helps the simulated accounts.
@@ -145,25 +234,21 @@ It also hangs on how the options are priced. A second program, written for the r
 >
 > **Other settings.** Each calendar year priced fair by itself: one in 8,400. Only 2017 to 2019: one in 35,000. Only 2021 to 2026: one in 14,700. Nvidia without November 2026: one in 5,700. With 90 cents back per dollar: one in 10,000, and the middle account ends with $870. With 75 cents: one in 31,000, and $550. The middle result hardly moves with the choice of years ($1,100 to $1,210).
 
-## Knowing the direction would not have been enough
+### Is it enough to know the direction?
 
-The first bet returned 44 times its cost, the fourth almost 21 times. Such multiples need a rare thing twice: the right direction, and a move much larger than the market had priced.
+The first bet returned 44 times its cost, the fourth almost 21 times. Such multiples need the right direction and a move much larger than the market had priced.
 
 The simulation can hand out perfect foresight of the direction. Every call is then bought before a rise and every put before a fall. The middle account ends with $5,500, and about 3 fortnights in 1,000 reach a million. The other ways to price the options give 2 to 7.
 
-This is where these options differ most from shares. Being right pays a holder of shares every time. The holder of a far option is often right and still loses, because the share moved 1% and the option needed 8%.
+Being right pays a holder of shares every time. The holder of a far option is often right and still loses, because the share moved 1% and the option needed 8%.
 
-## At fair prices, one such picture takes hundreds of accounts, and probably thousands
+### How many accounts stand behind one such picture?
 
-There is a limit that needs no model. Take 379 accounts with $2,636 each. Together they hold one million dollars. If the bets are fair, money only moves between the accounts and the rest of the market, and on average nothing is added. So **at most one account in 379 can be expected to reach a million, whatever it bets on and however cleverly it sizes**. Any cost lowers the share further.
+One limit needs no model. Take 379 accounts with $2,636 each. Together they hold one million dollars. If the bets are fair, money only moves between the accounts and the rest of the market, and on average nothing is added. So **at most one account in 379 can be expected to reach a million, whatever it bets on and however cleverly it sizes**. Any cost lowers the share further.
 
 At the simulated odds, about 5,700 accounts have to start for one to get there on average. They put in $15 million between them. With 4,000 accounts the chance that at least one makes it is about even, if each has a fortnight of its own.
 
-Nobody knows how many people tried. The forum has [about 20 million members](https://thehiveindex.com/communities/r-wallstreetbets/) by one count. As an illustration only: if one member in 1,000 made bets like these in some fortnight, three or four such pictures would be expected from luck alone.
-
-The others are not posted at the same rate. A study of an online investor platform found that people post [more about the shares that did well](https://ideas.repec.org/a/oup/revfin/v29y2025i6p1663-1697..html), and that followers [did no better](https://warrington.ufl.edu/news/looking-for-stock-investment-tips-use-social-media-selectively/) with the shares they bought after such a post. This forum also has a tradition of posting large losses. An account that went from $2,636 to $1,150 is neither.
-
-None of this proves that the owner of this account was only lucky. A picture chosen because it is extreme cannot settle the question, for anybody.
+Nobody knows how many people tried. The forum has [about 20 million members](https://thehiveindex.com/communities/r-wallstreetbets/) by one count. As an illustration only: if one member in 1,000 made bets like these in some fortnight, three or four such pictures would be expected from luck alone. None of this proves that the owner was only lucky. A picture chosen because it is extreme cannot settle the question, for anybody.
 
 > [!evidence] The limit of one in 379, and what the large stakes did
 > In a fair game the expected value of the account stays at $2,636 after every bet, whatever rule decides the next stake. Suppose a share p of all accounts reaches $1 million and stops. They alone hold p × $1,000,000 on average, and nobody can hold less than nothing. So p × $1,000,000 cannot be more than $2,636, and p cannot be more than 0.26%, or one in 379.
@@ -174,27 +259,13 @@ None of this proves that the owner of this account was only lucky. A picture cho
 >
 > **Are such options fair?** Mostly they have been dear. In the study of US share options by Boyer and Vorkink (Journal of Finance, 2014), the groups with the most lottery-like payoffs returned 10% to 50% a week less than those with the least. The [primer](/research/options-primer#for-private-traders-the-spread-is-the-biggest-bill) has the studies of private buyers.
 
-## The last bet was right for a morning and wrong by the close
+### Why did the last puts fall while the share came back to its low?
 
-On Tuesday 24 November the largest position went on: 5,000 puts with a strike of $135, for $358,901. That was a little over half of the account. The share was near its low of the day. By the close it had recovered, the puts were down by half, and the account was back at $473,514.
-
-On Wednesday the share opened 7% lower. At 9:32 the puts were sold for $740,000. The figure asks what they were worth for the rest of that day.
-
-```figure
-{ "kind": "draw", "title": "The 5,000 puts after they were sold", "sub": "Value of the whole position. The last known point is the sale on Wednesday 25 November at 9:32 am.",
-  "x": ["Tue noon", "Tue close", "9:32", "10:00", "10:30", "11:00", "11:30", "12:00", "12:30", "1:00", "1:30", "2:00", "2:30", "3:00", "3:30", "close"], "values": [358901, 185000, 740000, 485000, 615000, 670000, 680000, 660000, 485000, 370000, 260000, 210000, 175000, 165000, 155000, 95000], "known": 3, "unit": "$", "min": 0,
-  "prompt": "The share is at $143.56, still above the strike. Draw the value of the puts until the close.", "reveal": "The guess at the close was {guess}. It was {truth}. The share made its low at 9:45 and closed 4% above the price of the sale.",
-  "marks": [["11:30", "the share back near its low"], ["close", "a loss of $264,000"]],
-  "note": "First point: what the puts cost. Later points: last trades near each time, times 5,000 contracts of 100 shares.", "source": "Yahoo Finance one-minute prices of the option; the sale from the post's screenshots" }
-```
-
-Held to the close, a gain of $381,099 would have been a loss of $264,000. The share never came within $6 of the strike. All of the gain was a change of price for something that might still happen, and it lasted a morning.
-
-At 11:45 the share came back to within $0.57 of its low. The puts had been worth $945,000 at that low and now stood at $715,000. The share had returned to its level, but two hours were gone and the market had grown calmer. An option has no support and no resistance of its own.
+At 11:45 on Wednesday the share came back to within $0.57 of its low. The puts had been worth $945,000 at that low and now stood at $715,000. Two hours were gone and the market had grown calmer. An option has no support and no resistance of its own.
 
 > [!more] The last bet and Wednesday on one chart, with a pricer to drive
 > ```figure
-> {"kind":"tape","title":"The last bet: 5,000 puts bought at Tuesday's low, sold two minutes into Wednesday","sub":"NVDA never came within $6 of the $135 strike. The whole gain was the put being repriced as the stock gapped toward it.","x":["Tue 9:30","Tue 9:35","Tue 9:40","Tue 9:45","Tue 9:50","Tue 9:55","Tue 10:00","Tue 10:05","Tue 10:10","Tue 10:15","Tue 10:20","Tue 10:25","Tue 10:30","Tue 10:35","Tue 10:40","Tue 10:45","Tue 10:50","Tue 10:55","Tue 11:00","Tue 11:05","Tue 11:10","Tue 11:15","Tue 11:20","Tue 11:25","Tue 11:30","Tue 11:35","Tue 11:40","Tue 11:45","Tue 11:50","Tue 11:55","Tue 12:00","Tue 12:05","Tue 12:10","Tue 12:15","Tue 12:20","Tue 12:25","Tue 12:30","Tue 12:35","Tue 12:40","Tue 12:45","Tue 12:50","Tue 12:55","Tue 1:00","Tue 1:05","Tue 1:10","Tue 1:15","Tue 1:20","Tue 1:25","Tue 1:30","Tue 1:35","Tue 1:40","Tue 1:45","Tue 1:50","Tue 1:55","Tue 2:00","Tue 2:05","Tue 2:10","Tue 2:15","Tue 2:20","Tue 2:25","Tue 2:30","Tue 2:35","Tue 2:40","Tue 2:45","Tue 2:50","Tue 2:55","Tue 3:00","Tue 3:05","Tue 3:10","Tue 3:15","Tue 3:20","Tue 3:25","Tue 3:30","Tue 3:35","Tue 3:40","Tue 3:45","Tue 3:50","Tue 3:55","Wed 9:30","Wed 9:35","Wed 9:40","Wed 9:45","Wed 9:50","Wed 9:55","Wed 10:00","Wed 10:05","Wed 10:10","Wed 10:15","Wed 10:20","Wed 10:25","Wed 10:30","Wed 10:35","Wed 10:40","Wed 10:45","Wed 10:50","Wed 10:55","Wed 11:00","Wed 11:05","Wed 11:10","Wed 11:15","Wed 11:20","Wed 11:25","Wed 11:30","Wed 11:35","Wed 11:40","Wed 11:45","Wed 11:50","Wed 11:55","Wed 12:00","Wed 12:05","Wed 12:10","Wed 12:15","Wed 12:20","Wed 12:25","Wed 12:30","Wed 12:35","Wed 12:40","Wed 12:45","Wed 12:50","Wed 12:55","Wed 1:00","Wed 1:05","Wed 1:10","Wed 1:15","Wed 1:20","Wed 1:25","Wed 1:30","Wed 1:35","Wed 1:40","Wed 1:45","Wed 1:50","Wed 1:55","Wed 2:00","Wed 2:05","Wed 2:10","Wed 2:15","Wed 2:20","Wed 2:25","Wed 2:30","Wed 2:35","Wed 2:40","Wed 2:45","Wed 2:50","Wed 2:55","Wed 3:00","Wed 3:05","Wed 3:10","Wed 3:15","Wed 3:20","Wed 3:25","Wed 3:30","Wed 3:35","Wed 3:40","Wed 3:45","Wed 3:50","Wed 3:55"],"ticks":[[6,"10:00"],[30,"12:00"],[54,"2:00"],[84,"10:00"],[108,"12:00"],[132,"2:00"]],"panels":[{"name":"NVDA","short":"NVDA","desc":"5-minute bars","unit":"$","height":280,"candles":[[159.76,159.8,155.38,155.79],[155.79,156.25,153.7,154.59],[154.61,155.88,154.41,154.86],[154.86,156.16,154.43,155.42],[155.42,156.94,155.32,155.96],[155.98,156.38,154.65,156.22],[156.22,156.49,154.78,155.01],[155.04,155.05,153.37,154.24],[153.41,155.4,153.36,155.37],[155.37,155.42,153.23,153.3],[153.65,154.39,152.56,153.04],[153.04,153.12,151.8,152.46],[152.46,153.46,152.31,153.07],[153.06,153.54,152.67,153.37],[153.37,153.53,151.61,151.65],[151.63,152.59,151.28,152.16],[152.14,152.57,151.5,152.23],[152.22,152.99,151.97,152.16],[152.15,152.27,151.26,151.62],[151.62,152.06,151.15,151.9],[151.91,152.21,150.8,151.21],[151.07,151.99,150.88,151.54],[151.51,152.48,151.34,152.43],[152.43,152.47,151.31,151.47],[151.48,151.82,151.02,151.7],[151.66,151.71,150.5,150.81],[150.8,151.38,150.5,151.3],[151.31,151.79,150.8,151.77],[151.77,151.87,151.06,151.31],[151.26,151.49,150.61,150.82],[150.82,151.29,150.57,150.83],[151.57,152.76,150.79,152.75],[152.75,153.44,152.73,153.11],[153.1,153.48,152.79,152.99],[152.99,153.24,152.16,152.74],[152.75,153.89,152.73,153.83],[153.83,154.27,153.54,153.69],[153.7,153.75,153.21,153.33],[153.34,153.93,153.26,153.81],[153.8,154.08,152.85,153.11],[153.12,153.24,152.53,152.89],[152.9,153.74,152.78,153.48],[153.47,153.74,152.8,152.95],[152.96,153.39,152.71,152.8],[152.83,153.12,152.53,153.07],[153.07,153.41,152.97,153.02],[153.02,153.41,152.81,153.34],[153.34,153.65,153.21,153.48],[153.47,154,153.32,153.8],[153.81,154.09,153.52,154.02],[154.06,154.32,153.81,153.89],[153.89,154.23,153.72,153.76],[153.76,153.79,153.36,153.57],[153.56,153.57,153.22,153.31],[153.33,153.48,152.93,152.98],[153,153.09,152.57,152.93],[152.93,153.08,152.71,152.92],[153.25,153.55,152.88,153.48],[153.51,153.6,153.18,153.42],[153.4,153.45,153.18,153.23],[153.23,153.25,152.55,152.62],[152.62,152.73,152.17,152.37],[152.36,152.72,152.23,152.72],[152.72,153.16,152.54,153],[153.01,153.16,152.78,152.81],[152.8,152.88,152.46,152.6],[152.6,152.67,152.1,152.17],[152.17,152.53,151.97,152.03],[152.02,152.98,152.02,152.97],[152.84,153.32,152.78,153.07],[153.07,153.29,152.74,152.79],[152.8,153.04,152.67,152.79],[152.79,153.16,152.68,152.87],[152.86,152.91,152.4,152.64],[152.65,153.05,152.56,152.95],[152.93,153.79,152.92,153.76],[153.75,155.6,153.38,155.11],[155.12,156.45,154.61,155.47],[144.02,145,141.77,142.13],[142.13,143,141.58,142.44],[142.45,142.84,141.22,141.65],[141.63,143.38,141.17,142.56],[142.55,144.01,141.93,143.77],[143.79,145.88,143.58,145.62],[145.64,145.98,144.91,145.44],[145.4,145.41,143.61,143.7],[143.69,144.79,143.4,144.55],[144.53,144.74,143.46,144.11],[144.13,144.93,143.66,143.69],[143.68,143.91,143.05,143.28],[143.27,144.1,142.84,144],[143.98,144.39,142.98,142.99],[142.99,143.26,142.53,142.65],[142.65,143.09,142.11,142.76],[142.75,143.18,142.16,142.9],[142.89,143.27,142.2,142.48],[142.47,142.9,142.07,142.62],[142.63,142.63,141.86,141.91],[141.88,142.44,141.5,142.38],[142.37,142.37,141.37,141.53],[141.88,142.2,141.42,142.04],[142.04,142.84,141.89,142.11],[142.11,142.29,141.74,142.03],[142.02,142.14,141.65,142.11],[142.1,142.18,141.39,141.53],[141.52,141.98,141.4,141.68],[141.67,142.24,141.54,141.88],[141.87,142.48,141.59,142.14],[142.12,143.11,142,143.04],[143.04,144.13,142.87,143.94],[143.95,144.86,143.78,144.71],[144.73,145.67,144.66,145.24],[145.18,145.45,143.78,144],[143.92,144.3,143.07,143.77],[143.77,144.47,143.66,143.74],[143.75,144.47,143.71,144.1],[144.1,144.88,143.78,144.76],[144.75,144.84,144.41,144.79],[144.81,146.06,144.52,146.04],[146.03,146.43,145.53,145.65],[145.66,146.15,145.25,145.96],[145.96,146.58,145.9,146.34],[146.34,146.54,145.95,146.19],[146.2,147.63,146,147.48],[147.49,147.88,146.78,147.23],[147.2,147.64,147.01,147.46],[147.46,147.49,146.66,147.25],[147.23,148.02,146.94,147.16],[147.18,147.83,146.72,147.7],[147.71,148.36,147.7,148.18],[148.18,148.5,147.87,148.32],[148.32,148.38,147.83,147.85],[147.86,148.32,147.61,148.12],[148.11,148.51,147.82,148.32],[148.34,148.59,147.35,147.4],[147.39,147.85,147.03,147.1],[147.1,148.14,147.03,147.65],[147.65,148.12,147.53,148.08],[148.09,148.48,147.88,148.24],[148.22,148.83,148.07,148.32],[148.71,148.74,147.97,147.97],[147.98,148.28,147.38,147.68],[147.67,148.5,147.39,148.46],[148.44,148.62,147.71,147.84],[147.85,148.21,147.79,147.92],[147.91,148.22,147.65,147.87],[147.9,148.22,147.64,148.06],[148.04,148.22,147.84,147.99],[148,148.38,147.93,148.08],[148.08,148.5,148.02,148.18],[148.18,148.18,147.41,147.71],[147.7,147.76,147.08,147.43],[147.44,147.74,147.32,147.72],[147.73,148.69,147.52,148.52],[148.54,149.46,148.53,149.01],[149.01,150.37,148.55,149.29]],"lines":[{"name":"VWAP","values":[159.12,158.2,157.82,157.56,157.47,157.34,157.2,156.97,156.83,156.68,156.49,156.27,156.14,156.04,155.91,155.73,155.6,155.51,155.39,155.28,155.14,155.03,154.96,154.9,154.81,154.69,154.62,154.56,154.51,154.45,154.4,154.34,154.32,154.3,154.28,154.27,154.26,154.25,154.24,154.23,154.21,154.2,154.19,154.19,154.17,154.17,154.16,154.15,154.15,154.15,154.15,154.15,154.14,154.14,154.13,154.12,154.11,154.1,154.1,154.09,154.08,154.07,154.06,154.05,154.04,154.03,154.02,154,153.99,153.99,153.98,153.97,153.96,153.95,153.94,153.93,153.95,154,143.28,143.11,142.94,142.9,142.89,143.07,143.24,143.31,143.37,143.42,143.46,143.46,143.46,143.47,143.45,143.42,143.4,143.38,143.36,143.34,143.3,143.26,143.23,143.21,143.19,143.17,143.15,143.11,143.09,143.05,143.04,143.06,143.09,143.15,143.19,143.2,143.22,143.24,143.25,143.27,143.31,143.36,143.39,143.42,143.45,143.51,143.57,143.6,143.64,143.7,143.74,143.79,143.84,143.87,143.92,143.96,144.01,144.05,144.08,144.1,144.14,144.19,144.22,144.25,144.28,144.3,144.32,144.35,144.37,144.39,144.42,144.44,144.47,144.5,144.52,144.56,144.64,144.78],"c":1}]},{"name":"$135 put, expiring Fri 27 Nov","short":"$135 put","desc":"price per share","unit":"$","height":180,"min":0,"lines":[{"name":"$135 put","values":[0.56,0.62,0.47,0.4,0.31,0.32,0.36,0.44,0.41,0.54,0.56,0.6,0.51,0.53,0.59,0.7,0.66,0.7,0.76,0.79,0.9,0.77,0.7,0.78,0.75,0.84,0.83,0.71,0.72,0.81,0.74,0.61,0.55,0.59,0.6,0.49,0.46,0.53,0.47,0.49,0.51,0.47,0.5,0.51,0.49,0.5,0.47,0.44,0.41,0.43,0.39,0.41,0.44,0.45,0.47,0.48,0.46,0.43,0.42,0.43,0.46,0.5,0.46,0.45,0.47,0.5,0.51,0.5,0.45,0.45,0.45,0.46,0.48,0.5,0.47,0.44,0.35,0.37,1.75,1.62,1.77,1.45,1.17,0.86,0.92,1.11,0.99,1.1,1.11,1.23,1.04,1.13,1.23,1.24,1.23,1.26,1.28,1.34,1.3,1.51,1.39,1.32,1.39,1.42,1.55,1.51,1.43,1.35,1.2,1,0.9,0.81,1,0.97,1.01,0.97,0.85,0.86,0.67,0.71,0.69,0.68,0.62,0.51,0.54,0.46,0.5,0.52,0.45,0.41,0.37,0.39,0.37,0.38,0.41,0.43,0.37,0.37,0.33,0.3,0.33,0.41,0.34,0.33,0.31,0.32,0.3,0.29,0.29,0.28,0.31,0.34,0.31,0.27,0.21,0.19],"c":2,"area":true}],"levels":[[0.718,"average cost $0.72"]]}],"marks":[[21,"buy","About 3,000 bought near $0.81 (inferred), within $1.50 of the low of day","Tue 11:13–11:26"],[31,"buy","About 2,000 more near $0.59 (inferred), as NVDA bounces off the low, still about 1% under VWAP","Tue 12:07–12:14"],[77,"note","Put at $0.37, the position down **$179,000**","Tue close"],[78,"sell","All 5,000 sold at **$1.48** after a −7.3% open: +$381,099","Wed 9:32"],[81,"note","Low of day $141.17; the put peaks at $1.89","Wed 9:45"],[105,"note","Retest to $141.74, within 0.4% of the low; the put reaches only $1.43","Wed 11:45"],[109,"note","VWAP reclaimed; the put falls for the rest of the day","Wed 12:05"],[155,"note","NVDA closes at the high of day; put at **$0.19**","Wed close"]],"source":"Yahoo Finance chart data, pulled 27 Nov 2026","sessions":[[0,"Tue 24 Nov"],[78,"Wed 25 Nov"]],"note":"Buy times are inferred from the cost per share and the option's volume by minute; the sale is from the screenshots.","look":"das"}
+> {"kind":"tape","title":"The last bet: 5,000 puts bought at Tuesday's low, sold two minutes into Wednesday","sub":"NVDA never came within $6 of the $135 strike. The whole gain was the put being repriced as the stock gapped toward it.","x":["Tue 9:30","Tue 9:35","Tue 9:40","Tue 9:45","Tue 9:50","Tue 9:55","Tue 10:00","Tue 10:05","Tue 10:10","Tue 10:15","Tue 10:20","Tue 10:25","Tue 10:30","Tue 10:35","Tue 10:40","Tue 10:45","Tue 10:50","Tue 10:55","Tue 11:00","Tue 11:05","Tue 11:10","Tue 11:15","Tue 11:20","Tue 11:25","Tue 11:30","Tue 11:35","Tue 11:40","Tue 11:45","Tue 11:50","Tue 11:55","Tue 12:00","Tue 12:05","Tue 12:10","Tue 12:15","Tue 12:20","Tue 12:25","Tue 12:30","Tue 12:35","Tue 12:40","Tue 12:45","Tue 12:50","Tue 12:55","Tue 1:00","Tue 1:05","Tue 1:10","Tue 1:15","Tue 1:20","Tue 1:25","Tue 1:30","Tue 1:35","Tue 1:40","Tue 1:45","Tue 1:50","Tue 1:55","Tue 2:00","Tue 2:05","Tue 2:10","Tue 2:15","Tue 2:20","Tue 2:25","Tue 2:30","Tue 2:35","Tue 2:40","Tue 2:45","Tue 2:50","Tue 2:55","Tue 3:00","Tue 3:05","Tue 3:10","Tue 3:15","Tue 3:20","Tue 3:25","Tue 3:30","Tue 3:35","Tue 3:40","Tue 3:45","Tue 3:50","Tue 3:55","Wed 9:30","Wed 9:35","Wed 9:40","Wed 9:45","Wed 9:50","Wed 9:55","Wed 10:00","Wed 10:05","Wed 10:10","Wed 10:15","Wed 10:20","Wed 10:25","Wed 10:30","Wed 10:35","Wed 10:40","Wed 10:45","Wed 10:50","Wed 10:55","Wed 11:00","Wed 11:05","Wed 11:10","Wed 11:15","Wed 11:20","Wed 11:25","Wed 11:30","Wed 11:35","Wed 11:40","Wed 11:45","Wed 11:50","Wed 11:55","Wed 12:00","Wed 12:05","Wed 12:10","Wed 12:15","Wed 12:20","Wed 12:25","Wed 12:30","Wed 12:35","Wed 12:40","Wed 12:45","Wed 12:50","Wed 12:55","Wed 1:00","Wed 1:05","Wed 1:10","Wed 1:15","Wed 1:20","Wed 1:25","Wed 1:30","Wed 1:35","Wed 1:40","Wed 1:45","Wed 1:50","Wed 1:55","Wed 2:00","Wed 2:05","Wed 2:10","Wed 2:15","Wed 2:20","Wed 2:25","Wed 2:30","Wed 2:35","Wed 2:40","Wed 2:45","Wed 2:50","Wed 2:55","Wed 3:00","Wed 3:05","Wed 3:10","Wed 3:15","Wed 3:20","Wed 3:25","Wed 3:30","Wed 3:35","Wed 3:40","Wed 3:45","Wed 3:50","Wed 3:55","after the close","after the close","after the close","after the close","after the close","after the close"],"ticks":[[6,"10:00"],[30,"12:00"],[54,"2:00"],[84,"10:00"],[108,"12:00"],[132,"2:00"]],"panels":[{"name":"NVDA","short":"NVDA","desc":"5-minute bars","unit":"$","height":280,"candles":[[159.76,159.8,155.38,155.79],[155.79,156.25,153.7,154.59],[154.61,155.88,154.41,154.86],[154.86,156.16,154.43,155.42],[155.42,156.94,155.32,155.96],[155.98,156.38,154.65,156.22],[156.22,156.49,154.78,155.01],[155.04,155.05,153.37,154.24],[153.41,155.4,153.36,155.37],[155.37,155.42,153.23,153.3],[153.65,154.39,152.56,153.04],[153.04,153.12,151.8,152.46],[152.46,153.46,152.31,153.07],[153.06,153.54,152.67,153.37],[153.37,153.53,151.61,151.65],[151.63,152.59,151.28,152.16],[152.14,152.57,151.5,152.23],[152.22,152.99,151.97,152.16],[152.15,152.27,151.26,151.62],[151.62,152.06,151.15,151.9],[151.91,152.21,150.8,151.21],[151.07,151.99,150.88,151.54],[151.51,152.48,151.34,152.43],[152.43,152.47,151.31,151.47],[151.48,151.82,151.02,151.7],[151.66,151.71,150.5,150.81],[150.8,151.38,150.5,151.3],[151.31,151.79,150.8,151.77],[151.77,151.87,151.06,151.31],[151.26,151.49,150.61,150.82],[150.82,151.29,150.57,150.83],[151.57,152.76,150.79,152.75],[152.75,153.44,152.73,153.11],[153.1,153.48,152.79,152.99],[152.99,153.24,152.16,152.74],[152.75,153.89,152.73,153.83],[153.83,154.27,153.54,153.69],[153.7,153.75,153.21,153.33],[153.34,153.93,153.26,153.81],[153.8,154.08,152.85,153.11],[153.12,153.24,152.53,152.89],[152.9,153.74,152.78,153.48],[153.47,153.74,152.8,152.95],[152.96,153.39,152.71,152.8],[152.83,153.12,152.53,153.07],[153.07,153.41,152.97,153.02],[153.02,153.41,152.81,153.34],[153.34,153.65,153.21,153.48],[153.47,154,153.32,153.8],[153.81,154.09,153.52,154.02],[154.06,154.32,153.81,153.89],[153.89,154.23,153.72,153.76],[153.76,153.79,153.36,153.57],[153.56,153.57,153.22,153.31],[153.33,153.48,152.93,152.98],[153,153.09,152.57,152.93],[152.93,153.08,152.71,152.92],[153.25,153.55,152.88,153.48],[153.51,153.6,153.18,153.42],[153.4,153.45,153.18,153.23],[153.23,153.25,152.55,152.62],[152.62,152.73,152.17,152.37],[152.36,152.72,152.23,152.72],[152.72,153.16,152.54,153],[153.01,153.16,152.78,152.81],[152.8,152.88,152.46,152.6],[152.6,152.67,152.1,152.17],[152.17,152.53,151.97,152.03],[152.02,152.98,152.02,152.97],[152.84,153.32,152.78,153.07],[153.07,153.29,152.74,152.79],[152.8,153.04,152.67,152.79],[152.79,153.16,152.68,152.87],[152.86,152.91,152.4,152.64],[152.65,153.05,152.56,152.95],[152.93,153.79,152.92,153.76],[153.75,155.6,153.38,155.11],[155.12,156.45,154.61,155.47],[144.02,145,141.77,142.13],[142.13,143,141.58,142.44],[142.45,142.84,141.22,141.65],[141.63,143.38,141.17,142.56],[142.55,144.01,141.93,143.77],[143.79,145.88,143.58,145.62],[145.64,145.98,144.91,145.44],[145.4,145.41,143.61,143.7],[143.69,144.79,143.4,144.55],[144.53,144.74,143.46,144.11],[144.13,144.93,143.66,143.69],[143.68,143.91,143.05,143.28],[143.27,144.1,142.84,144],[143.98,144.39,142.98,142.99],[142.99,143.26,142.53,142.65],[142.65,143.09,142.11,142.76],[142.75,143.18,142.16,142.9],[142.89,143.27,142.2,142.48],[142.47,142.9,142.07,142.62],[142.63,142.63,141.86,141.91],[141.88,142.44,141.5,142.38],[142.37,142.37,141.37,141.53],[141.88,142.2,141.42,142.04],[142.04,142.84,141.89,142.11],[142.11,142.29,141.74,142.03],[142.02,142.14,141.65,142.11],[142.1,142.18,141.39,141.53],[141.52,141.98,141.4,141.68],[141.67,142.24,141.54,141.88],[141.87,142.48,141.59,142.14],[142.12,143.11,142,143.04],[143.04,144.13,142.87,143.94],[143.95,144.86,143.78,144.71],[144.73,145.67,144.66,145.24],[145.18,145.45,143.78,144],[143.92,144.3,143.07,143.77],[143.77,144.47,143.66,143.74],[143.75,144.47,143.71,144.1],[144.1,144.88,143.78,144.76],[144.75,144.84,144.41,144.79],[144.81,146.06,144.52,146.04],[146.03,146.43,145.53,145.65],[145.66,146.15,145.25,145.96],[145.96,146.58,145.9,146.34],[146.34,146.54,145.95,146.19],[146.2,147.63,146,147.48],[147.49,147.88,146.78,147.23],[147.2,147.64,147.01,147.46],[147.46,147.49,146.66,147.25],[147.23,148.02,146.94,147.16],[147.18,147.83,146.72,147.7],[147.71,148.36,147.7,148.18],[148.18,148.5,147.87,148.32],[148.32,148.38,147.83,147.85],[147.86,148.32,147.61,148.12],[148.11,148.51,147.82,148.32],[148.34,148.59,147.35,147.4],[147.39,147.85,147.03,147.1],[147.1,148.14,147.03,147.65],[147.65,148.12,147.53,148.08],[148.09,148.48,147.88,148.24],[148.22,148.83,148.07,148.32],[148.71,148.74,147.97,147.97],[147.98,148.28,147.38,147.68],[147.67,148.5,147.39,148.46],[148.44,148.62,147.71,147.84],[147.85,148.21,147.79,147.92],[147.91,148.22,147.65,147.87],[147.9,148.22,147.64,148.06],[148.04,148.22,147.84,147.99],[148,148.38,147.93,148.08],[148.08,148.5,148.02,148.18],[148.18,148.18,147.41,147.71],[147.7,147.76,147.08,147.43],[147.44,147.74,147.32,147.72],[147.73,148.69,147.52,148.52],[148.54,149.46,148.53,149.01],[149.01,150.37,148.55,149.29],null,null,null,null,null,null],"lines":[{"name":"VWAP","values":[159.12,158.2,157.82,157.56,157.47,157.34,157.2,156.97,156.83,156.68,156.49,156.27,156.14,156.04,155.91,155.73,155.6,155.51,155.39,155.28,155.14,155.03,154.96,154.9,154.81,154.69,154.62,154.56,154.51,154.45,154.4,154.34,154.32,154.3,154.28,154.27,154.26,154.25,154.24,154.23,154.21,154.2,154.19,154.19,154.17,154.17,154.16,154.15,154.15,154.15,154.15,154.15,154.14,154.14,154.13,154.12,154.11,154.1,154.1,154.09,154.08,154.07,154.06,154.05,154.04,154.03,154.02,154,153.99,153.99,153.98,153.97,153.96,153.95,153.94,153.93,153.95,154,143.28,143.11,142.94,142.9,142.89,143.07,143.24,143.31,143.37,143.42,143.46,143.46,143.46,143.47,143.45,143.42,143.4,143.38,143.36,143.34,143.3,143.26,143.23,143.21,143.19,143.17,143.15,143.11,143.09,143.05,143.04,143.06,143.09,143.15,143.19,143.2,143.22,143.24,143.25,143.27,143.31,143.36,143.39,143.42,143.45,143.51,143.57,143.6,143.64,143.7,143.74,143.79,143.84,143.87,143.92,143.96,144.01,144.05,144.08,144.1,144.14,144.19,144.22,144.25,144.28,144.3,144.32,144.35,144.37,144.39,144.42,144.44,144.47,144.5,144.52,144.56,144.64,144.78,null,null,null,null,null,null],"c":1}]},{"name":"$135 put, expiring Fri 27 Nov","short":"$135 put","desc":"price per share","unit":"$","height":180,"min":0,"lines":[{"name":"$135 put","values":[0.56,0.62,0.47,0.4,0.31,0.32,0.36,0.44,0.41,0.54,0.56,0.6,0.51,0.53,0.59,0.7,0.66,0.7,0.76,0.79,0.9,0.77,0.7,0.78,0.75,0.84,0.83,0.71,0.72,0.81,0.74,0.61,0.55,0.59,0.6,0.49,0.46,0.53,0.47,0.49,0.51,0.47,0.5,0.51,0.49,0.5,0.47,0.44,0.41,0.43,0.39,0.41,0.44,0.45,0.47,0.48,0.46,0.43,0.42,0.43,0.46,0.5,0.46,0.45,0.47,0.5,0.51,0.5,0.45,0.45,0.45,0.46,0.48,0.5,0.47,0.44,0.35,0.37,1.75,1.62,1.77,1.45,1.17,0.86,0.92,1.11,0.99,1.1,1.11,1.23,1.04,1.13,1.23,1.24,1.23,1.26,1.28,1.34,1.3,1.51,1.39,1.32,1.39,1.42,1.55,1.51,1.43,1.35,1.2,1,0.9,0.81,1,0.97,1.01,0.97,0.85,0.86,0.67,0.71,0.69,0.68,0.62,0.51,0.54,0.46,0.5,0.52,0.45,0.41,0.37,0.39,0.37,0.38,0.41,0.43,0.37,0.37,0.33,0.3,0.33,0.41,0.34,0.33,0.31,0.32,0.3,0.29,0.29,0.28,0.31,0.34,0.31,0.27,0.21,0.19,null,null,null,null,null,null],"c":2,"area":true}],"levels":[[0.718,"average cost $0.72"]]}],"marks":[[21,"buy","About 3,000 bought near $0.81 (inferred), within $1.50 of the low of day","Tue 11:13–11:26"],[31,"buy","About 2,000 more near $0.59 (inferred), as NVDA bounces off the low, still about 1% under VWAP","Tue 12:07–12:14"],[77,"note","Put at $0.37, the position down by about half","Tue close"],[78,"sell","All 5,000 sold at **$1.48** after a −7.3% open: +$381,099","Wed 9:32"],[81,"note","Low of day $141.17; the put peaks at $1.89","Wed 9:45"],[105,"note","Retest to $141.74, within 0.4% of the low; the put reaches only $1.43","Wed 11:45"],[109,"note","VWAP reclaimed; the put falls for the rest of the day","Wed 12:05"],[155,"note","NVDA closes at the high of day; put at **$0.19**","Wed close"]],"source":"Yahoo Finance chart data, pulled 27 Nov 2026","sessions":[[0,"Tue 24 Nov"],[78,"Wed 25 Nov"]],"note":"Buy times are inferred from the cost per share and the option's volume by minute; the sale is from the screenshots.","look":"das"}
 > ```
 >
 > About 3,000 of the contracts were bought between 11:13 and 11:26 at around $0.81, within $1.50 of the low of the day. About 2,000 followed after noon at around $0.59, while the share was bouncing. One picture shows a refusal: 5,000 contracts was the broker's limit, and the poster had tried to buy more.
@@ -223,53 +294,21 @@ At 11:45 the share came back to within $0.57 of its low. The puts had been worth
 >
 > The first minutes of a day are also the most expensive. On Tuesday between 9:32 and 11:02 the share fell $4.40. The $145 put gained $0.76, where its delta alone promised about $1.08, because the implied volatility eased from 95% to 89%.
 
-## A tenth of the size makes $11,100, and shares make $4,400
-
-The same trades can be run again with other stakes. The prices are the ones in the pictures. Friday's unseen loss is included and scaled in the same way.
-
-```figure
-{ "kind": "hbar", "title": "What $2,636 becomes in the same fortnight", "sub": "Shown trades only, 11 to 25 November 2026.", "unit": "$", "dp": 0, "highlight": ["Stakes as in the post"],
-  "rows": [["Stakes as in the post", 810600], ["Half of each stake", 159300], ["A tenth of each stake", 11100], ["All in shares, right on all four nights", 4400], ["The post's stakes, in shares, four nights", 3300]],
-  "note": "The first row is below $1,021,075 because small gains that are not shown are missing. Shares: held from the close to the next open, short before the three falls, without borrowing and without costs. A calculation in hindsight.", "source": "Fills in the post's screenshots; Yahoo Finance prices; computed for this note" }
-```
-
-Half the stakes leave a fifth of the result, because the gains multiply. The falls multiply too. With the stakes of the post, the middle account of other fortnights loses 56%. With a tenth it loses between 5% and 6%.
-
-In shares the four nights were worth 67%, for somebody who was right on all four and put everything in. That is an extraordinary fortnight, and nobody would have photographed it.
-
-The whole run also rests on single evenings. If the calls of 20 November had expired worthless, the same shares of the account would have ended at $38,700. If the first puts had, at $71,200.
-
-> [!more] What was at risk each evening, and the share position that would have made the same profit
-> | Evening | Account | In options | If the next open had been flat |
-> |---|---|---|---|
-> | Wed 11 Nov | about $2,600 | $499 | about −$350 |
-> | Fri 20 Nov | about $40,000 | $19,100 | −$16,300 |
-> | Tue 24 Nov | $473,514 | cost $358,901, worth $185,000 | −$275,000 from the cost |
->
-> | Bet | Profit in options | The same money in shares | Shares needed for the same profit |
-> |---|---|---|---|
-> | Puts, 11 Nov | $21,701 | about $57 | about 1,090 sold short, $190,000 |
-> | Calls, 20 Nov | $376,900 | about $5,450 | about 10,300, $1.3 million |
-> | Puts, 24 Nov | $381,099 | about $19,500 | about 46,250 sold short, $7.0 million |
->
-> The bought option has one real advantage over such a share position: the loss ends at the stake. A short of 46,250 shares into good news has no such floor. The price of that floor is a loss when nothing happens. Nvidia had to open about 5% lower on Wednesday only to return the money, and the option prices gave that roughly one chance in five.
-
-## What carries over is the size, the night and the missing accounts
+### What can go into a log?
 
 > [!warn] Arithmetic and advice
 > Nothing here is a method. The bets of this fortnight cannot be repeated, and the simulation shows what usually becomes of similar ones.
 
-**Day trading.** A trader who is flat at the close has no part in nights like these four, and none in the nights that go the other way. Only 19% of the profit shown came from the rest: the trades within a day, and one whose purchase is not dated. Results that come from nights and results that come from reading the session belong in separate columns.
-
-> [!test] For a trade log
-> Take out the best trade in every twenty and add up the rest. In this account, one bet of the nine taken away turns $810,600 into $38,700. If a log's whole profit goes with its best 5%, it describes those trades more than a skill, and it needs many more trades before it says anything.
+**Day trading.** A trader who is flat at the close has no part in nights like these four, and none in the nights that go the other way. Only 19% of the profit shown came from the rest: the trades within a day, and one whose purchase is not dated. If a log's whole profit goes with its best 5% of trades, it needs many more before it says anything.
 
 **Swing trading.** Holding overnight is a bet on the next open. It should be known whether the chart has anything to say about it.
 
 > [!test] For price history
 > Before each night in a position, write down the direction the chart suggests. Count only the nights with a gap of 3% or more. The simple rule "the same way as today" was right in 52% of 35,205 such gaps. With 100 gaps in the log, anything between 42% and 62% is within chance of that rule.
 
-**Investing.** From $2,636 to $1,021,075 takes between eight and nine doublings. At the 9.9% a year that the S&P 500 made with dividends from 2002 to 2026, that is 63 years. The ten days belong to one account. The others had the same ten days, and other fortnights, and no picture.
+**Investing.** From $2,636 to $1,021,075 takes between eight and nine doublings. At the 9.9% a year that the S&P 500 made with dividends from 2002 to 2026, that is 63 years.
+
+### Where does it come from, and what stays unknown?
 
 > [!evidence] Sources, method, and what stays unknown
 > **The post.** r/wallstreetbets, about 25 November 2026. Its text and 19 pictures were read for the first edition; the counter suggests a twentieth that was not available. No attempt was made to find out who wrote it. Press reports speak of $500, which is the first bet; the pictures imply an account of $2,636 before it.
@@ -279,6 +318,8 @@ The whole run also rests on single evenings. If the calls of 20 November had exp
 > **News.** [Nvidia's release](https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition) of 12 November; [TechCrunch](https://techcrunch.com/2026/11/12/nvidias-jensen-huang-resigns-chipmaker-names-cfo-colette-kress-as-interim-ceo/), which cites the filing that dates the board's decision to 11 November; [CNBC](https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html) on the return; Yahoo Finance on [24](https://finance.yahoo.com/markets/stocks/article/nvidia-stock-falls-after-epic-rally-on-jensen-huangs-return-as-ceo-094535877.html) and [25 November](https://finance.yahoo.com/markets/stocks/article/nvidia-stock-stumbles-again-after-jensen-huangs-spectacular-comeback-rally-094741665.html). Bloomberg's article could be read only in its opening lines; the match with a recorded trade is taken from reports about it.
 >
 > **Simulation and counts.** Daily bars of US shares from Alpaca's archive, delisted shares included, 3 December 2015 to 24 December 2026; the first year only feeds the averages. All 128 ways the coin can fall were counted for each fortnight.
+>
+> **Gains, losses and the next stake.** Thaler and Johnson, *Management Science*, 1990, read in its [abstract](https://ideas.repec.org/a/inm/ormnsc/v36y1990i6p643-660.html). The study of posts and followers used data from one large Chinese platform; it was read in its abstract and in the University of Florida's summary.
 >
 > **Not known.** The losing trades; when the first three positions were bought; whether the pictures are complete; what became of the money after 25 November.
 >

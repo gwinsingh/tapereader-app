@@ -1,0 +1,12 @@
+const fs=require("fs"),f="research/edition2/trader-styles-synthesis/rf-text.md";let t=fs.readFileSync(f,"utf8");
+[["whose fund was right about housing and lost 65%","whose fund was right about housing and lost 65%, and [Tepper](/research/david-tepper) on timing a rescue"],
+[" Then [Ackman](/research/bill-ackman) on the largest position, and [Livermore](/research/jesse-livermore), whose rules had no limit for the whole account"," Then [Ackman](/research/bill-ackman) on the largest position, and [Livermore](/research/jesse-livermore), who set no limit for the whole account"],
+["has six questions for any record, including these.","has six questions for any record."],
+["The exit then sets the size. Take an account of $50,000 and $500 at risk. A share bought at $100 with the exit at $97 allows 166 shares. With the exit at $92 it allows 62.","The exit then sets the size. With $500 at risk on a $50,000 account, a purchase at $100 with the exit at $97 allows 166 shares. With the exit at $92 it allows 62."],
+["Kullamägi buys everything on the first morning, and everything then rests on the first exit.","Kullamägi buys everything on the first morning, so everything rests on the first exit."],
+["The last three are there because of what the tests showed about ruin.","The last three are there because the tests showed how accounts are ruined."],
+["Two days later the rise began without him.\n- [Kull","Two days later the rise began.\n- [Kull"],
+["If the last pile is the largest, begin with Cohen or O'Neil. If the first is, the losses are in order; look at the winners next, with Minervini or Kullamägi.","If the last pile is the largest, begin with Cohen or O'Neil. If the first is, look at the winners next, with Minervini or Kullamägi."],
+["In 2026 he said it was perhaps his worst call on the economy.","In 2026 he called it perhaps his worst."]
+].forEach(([a,b])=>{if(t.split(a).length!==2)console.log("??",a.slice(0,60));t=t.replace(a,()=>b);});
+t=t.replace("because the tests showed how accounts are ruined","because of what the tests showed about ruin");fs.writeFileSync(f,t);

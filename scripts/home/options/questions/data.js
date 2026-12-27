@@ -2,6 +2,8 @@
 const fs=require("fs"),path=require("path");
 const KIT=path.join(__dirname,"../../kit/data/"),BLOG=path.join(__dirname,"../../../blog/");
 const J=(p)=>JSON.parse(fs.readFileSync(p,"utf8")),r2=(v)=>+v.toFixed(2);
+// The four lines below were read from figures of the first edition of the notes; those figures are gone. The numbers were checked
+// against the second edition on 27 Dec 2026 (options/FACTS-2026-12-27.md), so they are kept here as they stand.
 const figs=(slug)=>{const f=fs.readdirSync(BLOG+"posts").find(x=>x.slice(11)===slug+".md"),s=fs.readFileSync(BLOG+"posts/"+f,"utf8"),o=[];const re=/```figure\r?\n([\s\S]*?)```/g;let m;while(m=re.exec(s)){try{o.push(JSON.parse(m[1]))}catch(e){}}return o};
 const fig=(slug,t)=>figs(slug).find(x=>x.title.startsWith(t));
 const D={};
@@ -11,19 +13,17 @@ D.crash={d:w.map(x=>x[0]),y:w.map(x=>x[1])};
 // 2026 fall
 D.fall26=J(KIT+"falls.json").falls.find(x=>x.id==="2026").pct;
 // ARK, Thorp, account, SoftBank
-D.ark=fig("cathie-wood","Cumulative dollars").series[0].values;
-D.kelly=fig("ed-thorp","Growth per trade").series[0].values;
-D.acct=fig("nvda-options-500-to-1-million","Account value").series[0].values;
-D.soft=fig("masayoshi-son","SoftBank Group against").series[0].values;
+D.ark=[0.13,0.29,2.19,5.09,-7.81,-6.93,-7.79,-4.72,-4.9]; // $bn, end of July 2018 to 2026
+D.kelly=Array.from({length:21},(_,i)=>r2(100*(Math.exp(.4*Math.log(1+2.5*i/50)+.6*Math.log(1-i/50))-1))); // 40% wins at 2.5 to 1, 0% to 40% at risk
+D.acct=[2636,24337,30846,77655,40000,415863,647000,473514,1021075];
+D.soft=[100,11.6,6.2,3.9,9.6,14.5,43.5,20.2,20.2,14,19,24.6,19.8,27.4,80.4,63,53.6,67.9,77.9,63.8,83.1,140.8,95,98.6,110,160.5,307.6,208.6]; // January 2000 = 100, then year ends
 // Buffett: value of $1 in Berkshire divided by value of $1 in the index
-const a=fig("warren-buffett","Berkshire Hathaway against the S&P 500, 1965"),b=fig("warren-buffett","Berkshire Hathaway against the S&P 500, 1995");
-let v=1,B=1,S=1;D.buffett=[1];const all=(k)=>a.series[k].values.concat(b.series[k].values);
-all(0).forEach((x,i)=>{B*=1+x/100;S*=1+all(1)[i]/100;D.buffett.push(+(B/S).toPrecision(4))});
+D.buffett=fig("warren-buffett","How far ahead").values;
 // MSFT 5 minute
 const m=J(BLOG+"bars/MSFT_5m_2026-11-20_2026-11-20.json");D._m=Object.keys(m);
 D.msft=(m.bars||m.rows).slice(0,30).map(x=>x.slice(0,5));
 // notes
-D.notes=fs.readdirSync(BLOG+"posts").filter(f=>!f.includes("figure-test")).map(f=>{const s=fs.readFileSync(BLOG+"posts/"+f,"utf8").replace(/\r/g,""),h=s.split("\n---")[0],g=(k)=>{const q=h.match(new RegExp("^"+k+": *(.*)$","m"));return q?q[1].replace(/^"|"$/g,""):""};
+D.notes=fs.readdirSync(BLOG+"posts").filter(f=>!/^draft: true/m.test(fs.readFileSync(BLOG+"posts/"+f,"utf8"))).map(f=>{const s=fs.readFileSync(BLOG+"posts/"+f,"utf8").replace(/\r/g,""),h=s.split("\n---")[0],g=(k)=>{const q=h.match(new RegExp("^"+k+": *(.*)$","m"));return q?q[1].replace(/^"|"$/g,""):""};
  const slug=f.slice(11,-3);return{s:slug,t:g("title"),n:g("short"),x:g("summary"),g:g("tags").replace(/[\[\]]/g,""),c:g("series")||g("collection"),l:g("link")}});
 fs.writeFileSync(path.join(__dirname,"data.json"),JSON.stringify(D));
 if(require.main===module){console.log(D._m,D.msft.length,JSON.stringify(D.msft.slice(0,8)),JSON.stringify(D.msft.slice(22,26)));

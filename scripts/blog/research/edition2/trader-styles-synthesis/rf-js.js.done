@@ -1,0 +1,39 @@
+const fs=require("fs"),I="interactive/trader-styles-synthesis-";let bad=0;
+function patch(n,L){let t=fs.readFileSync("research/edition2/trader-styles-synthesis/before-js/trader-styles-synthesis-"+n+".js","utf8");L.forEach(([a,b])=>{if(t.split(a).length!==2){bad++;console.log("NOT ONCE ("+(t.split(a).length-1)+"):",n,a.slice(0,80));}t=t.replace(a,()=>b);});fs.writeFileSync(I+n+".js",t);}
+patch("board",[
+["// Eight decisions, ten answers,","// Eight decisions, eleven answers,"],
+['["Bruton", "karen-bruton"]];','["Bruton", "karen-bruton"], ["Kullamägi", "kristjan-kullamagi"]];'],
+// entry
+['"Opening breakouts bought blindly: −0.08R a trade after costs."]','"Opening breakouts bought blindly: −0.08R a trade after costs.", "Kullamägi\'s own picks beat other breakouts of the same day, by a margin that chance could explain."]'],
+['w: "A computer chose the charts, 2016 to 2026. On paper, Raschke\'s printed pattern gained until the 1990s. What a person adds by choosing was not tested."','w: "In the first three lines a computer chose the charts, so they say nothing about a person\'s choice. On paper, Raschke\'s printed pattern gained until the 1990s."'],
+['["paul-tudor-jones", "Jones"], ["linda-raschke", "Raschke"]],\n      g: [["Price moves first"','["paul-tudor-jones", "Jones"], ["linda-raschke", "Raschke"], ["kristjan-kullamagi", "Kullamägi"]],\n      g: [["Price moves first"'],
+['then passes the high of its last small pullback"],','then passes the high of its last small pullback"], [10, "A very strong stock leaves a quiet stretch and passes the high of its first minutes"],'],
+// size
+['[2, "1.25% to 2.5% of the account at risk"],','[2, "1.25% to 2.5% of the account at risk"], [10, "Mostly 0.3% to 0.5% of the account at risk, rarely above 1%"],'],
+// adding
+['["When the evidence or the risk allows it"','["Everything at once", [[10, "The whole position on the first morning, and never more of a loser. Once stopped, he may buy the same stock again"]]], ["When the evidence or the risk allows it"'],
+// loss
+['[2, "Never more than 10%, 5 to 6% on average"],','[2, "Never more than 10%, 5 to 6% on average"], [10, "The low of the day on which he bought"],'],
+['[4, "3 to 5 points in S&P futures, and out if the trade does not prove itself in time"]','[4, "A stop set before the order, and out if the trade does not prove itself in time"]'],
+// part sales
+['[2, "Sells into strength. When in doubt, half"],','[2, "Sells into strength. When in doubt, half"], [10, "A part within days. The rest stays until it closes under an average price"],'],
+// gain
+['"One trade in twenty made all the profit.", "On opening','"One trade in twenty made all the profit.", "Of 742 purchases by Kullamägi, run by his rules, the best 23 made the whole gain.", "On opening'],
+['w: "The years 2017 to 2026 were mostly rising ones.','w: "The first two lines are breakouts of 2017 to 2026, mostly rising years.'],
+['n: [["jesse-livermore", "Livermore"], ["paul-tudor-jones", "Jones"]],','n: [["jesse-livermore", "Livermore"], ["kristjan-kullamagi", "Kullamägi"], ["paul-tudor-jones", "Jones"]],'],
+['a close under the 50-day average on heavy volume"],','a close under the 50-day average on heavy volume"], [10, "A close under the 10-day average, or the 20-day one for a slower stock"],'],
+// market
+['In four falls hardly any stock passed his screen"],','In four falls hardly any stock passed his screen"], [10, "Buys while the index\'s own 10- and 20-day averages rise. If not, small or nothing. The recordings show him following it by half"],'],
+// after losses
+['[1, "Five or six stops in a row are a warning about the market", "n"],','[1, "Five or six stops in a row are a warning about the market", "n"], [10, "The last loss does not count: he buys the same stock again if it sets up again", "n"],']
+]);
+patch("match",[
+['She settled an SEC case in 2018 without admitting or denying the allegations."]];','She settled an SEC case in 2018 without admitting or denying the allegations, and was barred from the industry in 2019."], ["Kullamägi", "kristjan-kullamagi", "Very strong stocks, many small losses, a few huge winners.", "Of 742 purchases run by his written rules, 23 made the whole gain. In 2022 the average was a loss."]];'],
+['["One to eight weeks", [1, 2, 9]]','["One to eight weeks", [1, 2, 9, 10]]'],
+['["A price on the chart was passed", [0, 1, 2, 4]]','["A price on the chart was passed", [0, 1, 2, 4, 10]]'],
+['["The price I had fixed before", [1, 2, 3, 4, 0]]','["The price I had fixed before", [1, 2, 3, 4, 0, 10]]'],
+['["I held until the move broke", [0, 6]]','["I held until the move broke", [0, 6, 10]]'],
+['["The same size", [1, 8]]','["The same size", [1, 8, 10]]'],
+['None of the ten names a larger bet','None of the eleven names a larger bet']
+]);
+console.log("bad",bad);
