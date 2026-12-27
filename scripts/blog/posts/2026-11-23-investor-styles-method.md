@@ -48,7 +48,7 @@ The three counts share all but the newest three purchases. What moved was the la
 
 **Who is missing?** This site fell into that trap itself. The first edition of the note on the trader William O'Neil tested his rule on 27 famous shares, and 42% of the trades won. On all shares it was [29%](/research/william-oneil#the-cup-with-handle-is-easy-to-see-and-no-better-than-an-ordinary-day). The 27 had been chosen because they became famous.
 
-**What is left without the best one?** In 2011 Marc Andreessen named companies that would win through software. $1,000 in each of 17 became $12,230 on average by Christmas 2026, against $8,600 in the index. Without Apple, Amazon and Google it was [$8,630](/research/marc-andreessen#he-was-right-about-software-and-three-companies-did-most-of-it).
+**What is left without the best one?** In 2011 Marc Andreessen named companies that would win through software. $1,000 in each of 17 became $12,230 on average by Christmas 2026, against $8,600 in the index. Without Apple, Amazon and Google it was [$8,630](/research/marc-andreessen#he-named-17-winners-three-of-them-made-the-difference).
 
 That last sum uses hindsight, and it can also speak for a record. Take away the one famous year of Michael Burry's first fund, 2007, and he still made [14.6% a year](/research/michael-burry#the-record-has-one-astonishing-year-and-it-was-good-without-it) while the index made nothing.
 
