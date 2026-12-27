@@ -296,7 +296,7 @@ He was at his best on the company he knew. On 3 February 2008 he wrote that [Yah
 >
 > His own October 2008 trade was a hedge as well. He wrote that he had put 8% of his net worth into puts on the Dow and had sold them that week at a gain. The size and the gain are his statement.
 >
-> **Limits.** Search words decide what is found, and the reading is one person's. Advice given on television or on X is not counted. In later years he has recommended a cheap index fund and [at most 10%](https://uk.finance.yahoo.com/news/mark-cuban-top-investing-advice-150038264.html) in speculation.
+> **Limits.** Search words decide what is found, and sorting the posts was a judgement made once, without a second count. Advice given on television or on X is not counted. In later years he has recommended a cheap index fund and [at most 10%](https://uk.finance.yahoo.com/news/mark-cuban-top-investing-advice-150038264.html) in speculation.
 
 ## What carries over is to decide the ceiling while the price is still rising
 

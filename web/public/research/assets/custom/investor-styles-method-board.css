@@ -1,0 +1,8 @@
+.ismb-g { margin: 0 0 16px; } .ismb-g h4 { margin: 0 0 8px !important; font: 500 15.5px/1.4 var(--sans); color: var(--ink2); } .ismb-g h4 b { font: 700 22px/1 var(--sans); color: var(--ink); margin-right: 5px; font-variant-numeric: tabular-nums; }
+.ismb-c { display: flex; flex-wrap: wrap; gap: 8px; } .ismb-c button { min-height: 44px; padding: 0 14px; border-radius: 8px; border: 1.5px solid var(--axis); background: none; color: var(--ink); font: 500 15px/1.1 var(--sans); cursor: pointer; }
+.ismb-0 .ismb-c button { background: var(--note, var(--accent)); border-color: var(--note, var(--accent)); color: var(--page); } .ismb-1 .ismb-c button { background: color-mix(in srgb, var(--note, var(--accent)) 24%, transparent); border-color: transparent; }
+.ismb-2 .ismb-c button { border-color: var(--note, var(--accent)); } .ismb-3 .ismb-c button { border-style: dashed; color: var(--ink2); }
+.ismb-c button[aria-pressed="true"] { outline: 2.5px solid var(--ink); outline-offset: 2px; }
+.ismb-card { margin-top: 20px; padding: 16px 18px; border-top: 3px solid var(--note, var(--accent)); background: var(--raise, transparent); min-height: 208px; box-sizing: border-box; font: 400 16px/1.5 var(--sans); color: var(--ink); } .ismb-card > b { font: 700 20px/1.3 var(--sans); }
+.ismb-card p { margin: 6px 0 !important; font: inherit; } .ismb-card i { display: block; font-style: normal; font-size: 14px; color: var(--ink2); } .ismb-card a { display: inline-block; padding: 8px 0; font-weight: 600; }
+@media (max-width: 760px) { .ismb-c button { padding: 0 11px; font-size: 14.5px; } .ismb-card { min-height: 262px; } }

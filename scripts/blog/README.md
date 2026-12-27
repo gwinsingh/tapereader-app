@@ -25,7 +25,7 @@ The main checkout stays on its own branch; `scripts/blog/` and `web/public/resea
 `main` through the worktree (the same pattern as the market-drops study). Do not stash, reset or switch branches in the
 main checkout.
 
-**Second editions (since 26 Dec 2026):** notes are being rewritten one wave at a time, with a cover scene, a one-minute version, folds and
+**Second editions (since 26 Dec 2026):** all 42 notes were rewritten on 26 and 27 December, with a cover scene, a one-minute version, folds and
 interactive figures. State and method: `research/edition2/RUN.md`; author's brief `BRIEF.md`; interactive kinds `KINDS.md`; look at one note
 with `node scripts/blog/research/edition2/page.js <slug> --shot out.png 1280 900`.
 
