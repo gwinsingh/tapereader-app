@@ -53,6 +53,8 @@ rm -f "$WT"/scripts/blog/research/edition2/in-progress.txt "$WT"/scripts/blog/re
 # downloaded data (prices, tables, pages of other sites) stays on this laptop: the scripts beside it fetch it again, and the build does not read it
 rm -f "$WT"/scripts/blog/research/edition2/reader-first/*.bak
 find "$WT/scripts/blog/research/edition2" -type f \( -size +200k -o -name '*.json' -o -name '*.csv' -o -name '*.tsv' -o -name '*.txt' -o -name '*.html' -o -name '*.htm' -o -name '*.pdf' -o -name '*.xls*' \) -delete
+# helper scripts that name a folder of this laptop stay here (they only moved text about)
+grep -rlE 'C:(/|\\\\)+Users|/c/Users/' "$WT/scripts/blog/research" 2>/dev/null | tr '\n' '\0' | xargs -0 -r rm -f
 # the home page: six views of one front door (scripts/home)
 rm -rf "$WT/scripts/home"; mkdir -p "$WT/scripts/home"
 ( cd "$SRC/scripts/home" && tar cf - --exclude=preview --exclude=shots --exclude='*.md' --exclude='chooser*' . ) | ( cd "$WT/scripts/home" && tar xf - )
