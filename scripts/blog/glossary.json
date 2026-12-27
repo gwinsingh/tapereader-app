@@ -87,5 +87,8 @@
   "dilution": "The shrinking of an owner's percentage when a company issues new shares.",
   "liquidation-preference": "The right of preferred shares to get their money back first when a company is sold.",
   "lock-up": "A contract that keeps insiders from selling for a time after a listing, often 180 days.",
-  "vintage-year": "The year in which a fund began to invest."
+  "vintage-year": "The year in which a fund began to invest.",
+  "royalty": "A payment on every sale, taken before profit is known. The payer keeps the shares of the company.",
+  "return-of-capital": "Part of a fund's payout that is the owner's own money handed back, and not income.",
+  "collar": "A put bought and a call sold on shares already owned. Losses stop at the put's strike, gains stop at the call's."
 }

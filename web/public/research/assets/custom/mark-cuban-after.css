@@ -1,0 +1,5 @@
+.mca-pre { display: flex; flex-wrap: wrap; gap: 8px; margin: 2px 0 12px; } .mca-pre .ibtn { min-height: 42px; padding: 0 14px; font-size: 14.5px; } .mca-pre .ibtn[aria-pressed=true] { border-color: var(--note, var(--accent)); box-shadow: inset 0 0 0 1px var(--note, var(--accent)); }
+.mca-box { position: relative; height: 380px; } .mca-box canvas { position: absolute; inset: 0; width: 100%; height: 100%; cursor: pointer; }
+.mca-out { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 14px 0; } .mca-out div { border-top: 1px solid var(--line); padding-top: 9px; } .mca-out dt { font: 500 14px/1.35 var(--sans); color: var(--ink2); } .mca-out dd { margin: 2px 0 0; font: 700 23px/1.25 var(--sans); color: var(--ink); font-variant-numeric: tabular-nums; }
+.mca-say { margin: 0; min-height: 50px; font: 400 16px/1.5 var(--sans); color: var(--ink); }
+@media (max-width: 760px) { .mca-box { height: 340px; } .mca-out { gap: 8px; } .mca-out dt { font-size: 13px; } .mca-out dd { font-size: 18px; } .mca-pre .ibtn { padding: 0 11px; font-size: 14px; } .mca-say { min-height: 98px; } }

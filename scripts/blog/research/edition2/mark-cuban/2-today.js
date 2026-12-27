@@ -1,0 +1,13 @@
+// What a premium-free collar gave up in Christmas week 2026: listed options to 21 January 2028 on five shares that had more than doubled in a year.
+// Last trade of the same day for share, put and calls (Yahoo chart endpoint, one contract at a time). Only the result is kept.
+// The put is the listed strike nearest 90% of the share; the ceiling is where the call premium equals the put premium, interpolated between two traded strikes.
+const https = require("https"); const fs = require("fs");
+const get = (u) => new Promise((ok) => https.get(u, { headers: { "User-Agent": "research-notes helper" } }, (r) => { let s = ""; r.on("data", (d) => (s += d)); r.on("end", () => ok([r.statusCode, s])); }).on("error", () => ok([0, ""]))), wait = (ms) => new Promise((r) => setTimeout(r, ms));
+async function day(sym) { const [c, s] = await get("https://query1.finance.yahoo.com/v8/finance/chart/" + sym + "?range=1mo&interval=1d"); await wait(250); const m = {}; if (c !== 200) return m; try { const r = JSON.parse(s).chart.result[0], q = r.indicators.quote[0]; r.timestamp.forEach((t, i) => { if (q.close[i] && q.volume[i]) m[new Date(t * 1000).toISOString().slice(0, 10)] = q.close[i]; }); } catch (e) {} return m; }
+(async () => { const exp = process.argv[2] || "280121", out = [];
+  for (const s of process.argv.slice(3)) { const px = await day(s), S0 = px["2026-12-24"], step = S0 > 400 ? 20 : 10, code = (K, t) => s + exp + t + String(Math.round(K * 1000)).padStart(8, "0"); const P = {}, C = {};
+    for (const a of [0, -1, 1]) { const k = (Math.round(0.9 * S0 / step) + a) * step; P[k] = await day(code(k, "P")); }
+    for (let k = Math.ceil(1.05 * S0 / step) * step; k < 1.75 * S0; k += step * (S0 > 400 ? 1 : 1)) C[k] = await day(code(k, "C"));
+    for (const d of ["2026-12-24", "2026-12-23", "2026-12-22", "2026-12-21", "2026-12-18", "2026-12-17"]) { const pk = Object.keys(P).filter((k) => P[k][d]).sort((a, b) => Math.abs(a / px[d] - 0.9) - Math.abs(b / px[d] - 0.9))[0]; if (!pk) continue; const prem = P[pk][d], cs = Object.keys(C).map(Number).filter((k) => C[k][d]).sort((a, b) => a - b), hi = cs.find((k) => C[k][d] <= prem), lo = cs.filter((k) => C[k][d] >= prem && (!hi || k < hi)).pop(); if (!hi || !lo) continue;
+      const f = (C[lo][d] - prem) / (C[lo][d] - C[hi][d]), K = lo + f * (hi - lo); const r = { s, d, share: px[d], put: +pk, prem, lo, clo: C[lo][d], hi, chi: C[hi][d], ceiling: K, floorPct: 100 * (pk / px[d] - 1), ceilPct: 100 * (K / px[d] - 1) }; out.push(r); console.log(JSON.stringify(r)); break; } }
+  fs.writeFileSync(__dirname + "/data/today-" + exp + ".json", JSON.stringify(out.map((r) => ({ s: r.s, d: r.d, floorPct: +r.floorPct.toFixed(1), ceilPct: +r.ceilPct.toFixed(1) })))); })();

@@ -299,6 +299,7 @@ function tape(s) {
       const cl = Math.min.apply(null, core), ch = Math.max.apply(null, core), room = (ch - cl) * 0.25;
       lo = Math.max(lo, cl - room); hi = Math.min(hi, ch + room);
     }
+    const dLo = lo, dHi = hi;
     const pad = (hi - lo) * 0.05;
     lo = p.min != null ? p.min : lo - pad;
     hi = p.max != null ? p.max : hi + pad;
@@ -306,6 +307,12 @@ function tape(s) {
     // is not squeezed toward zero. "log": equal distances are equal percentage moves.
     let sc = nice(lo, hi, p.ticks || 4);
     if (p.tight) sc = { lo, hi, ticks: nice(lo, hi, p.ticks || 5).ticks.filter((v) => v >= lo && v <= hi) };
+    // a log axis cannot reach zero: when the padding (or a round lower end) falls to zero or below, pad by a factor instead and use 1-2-5 steps
+    if (p.log && dLo > 0 && !(sc.lo > 0)) {
+      const k = Math.pow(dHi / dLo, 0.05), a = p.min > 0 ? p.min : dLo / k, b = p.max != null ? p.max : dHi * k, t = [];
+      for (let e = Math.floor(Math.log10(a)); e <= Math.ceil(Math.log10(b)); e++) for (const m of [1, 2, 5]) { const v = +(m * Math.pow(10, e)).toPrecision(3); if (v >= a && v <= b) t.push(v); }
+      sc = { lo: a, hi: b, ticks: t };
+    }
     const tr = p.log && sc.lo > 0 ? Math.log : (v) => v;
     const py = (v) => ((tr(v) - tr(sc.lo)) / (tr(sc.hi) - tr(sc.lo))) * 100;
     const grid = sc.ticks.map((t) => `<div class="g" style="bottom:${r2(py(t))}%"><span>${fmt(t, unit, false)}</span></div>`).join("");

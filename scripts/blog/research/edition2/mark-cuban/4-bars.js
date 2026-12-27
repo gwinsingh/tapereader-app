@@ -1,0 +1,9 @@
+// Yahoo (YHOO) weekly bars 1999-2002 on the share count after the split of February 2000, from the daily file of the closed Yahoo Finance download service (copy of 18 June 2014 at the Internet Archive).
+// Writes the bars file for the replay and the compact series for the cover and the fence.
+const fs=require("fs"),B=__dirname+"/../../../bars/",Y=fs.readFileSync(__dirname+"/data/yhoo.csv","utf8").trim().split(/\r?\n/).slice(1).map(l=>l.split(",")).filter(c=>/^\d{4}-/.test(c[0])).reverse().map(c=>{const f=2*c[6]/c[4];return[c[0],c[1]*f,c[2]*f,c[3]*f,c[6]*2,Math.round(c[5]/1)]});
+const mon=d=>{const t=new Date(d+"T00:00:00Z");return new Date(t-((t.getUTCDay()+6)%7)*864e5).toISOString().slice(0,10)};const W=[];Y.forEach(b=>{const k=mon(b[0]);let w=W[W.length-1];if(!w||w[0]!==k)W.push([k,b[1],b[2],b[3],b[4],b[5]]);else{w[2]=Math.max(w[2],b[2]);w[3]=Math.min(w[3],b[3]);w[4]=b[4];w[5]+=b[5]}});
+const r=x=>x.map((v,i)=>i&&i<5?+v.toFixed(2):v),from="1999-04-01",to="2002-10-11",sel=W.filter(w=>w[0]>=mon(from)&&w[0]<=to),warm=W.filter(w=>w[0]<mon(from)).map(w=>[+w[4].toFixed(2),w[5]]);
+fs.writeFileSync(B+`YHOO_1wk_${from}_${to}.json`,JSON.stringify({symbol:"YHOO",name:"Yahoo",interval:"1wk",from,to,fetched:"2026-12-26",source:"Yahoo Finance daily file (copy at the Internet Archive)",factor:1,splitsAfter:[],splitsInside:[],closeOnly:false,warm,bars:sel.map(r)}));
+const w2=W.filter(w=>w[0]>="1999-10-04"&&w[0]<="2002-10-07");console.log(sel.length,"weekly bars; cover",w2.length);
+fs.writeFileSync(__dirname+"/data/weekly.json",JSON.stringify(w2.map(w=>[w[0],+w[4].toFixed(1)])));
+["1999-10-04","1999-12-20","1999-12-27","2000-01-03","2000-01-10","2000-04-10","2000-10-09","2001-03-05","2001-09-24","2002-10-07"].forEach(d=>console.log(d,JSON.stringify(sel.find(w=>w[0]===d)&&r(sel.find(w=>w[0]===d)))));

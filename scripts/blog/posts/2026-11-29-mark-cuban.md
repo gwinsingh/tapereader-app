@@ -1,387 +1,344 @@
 ---
-title: "Mark Cuban: keeping a fortune is a different skill from making one"
+title: "Mark Cuban: he sold the top of one share to keep the rest"
 date: 2026-11-29
+updated: 2026-12-26
+edition: 2
 order: 33
 tags: [research, profile, investor-styles, venture-capital]
 series: investor-styles
-summary: Cuban made his money by building and selling businesses, not by picking investments, and kept it in 1999 by fencing in his Yahoo shares with options before they fell by more than 90%; the hedge's exact terms come from retellings, his private deals are self-reported, and no investment return of his can be checked.
+summary: Mark Cuban was paid for his company in Yahoo shares and fenced them in with options before they fell by 90%. This note separates what is documented from what is retold, lets the reader set the fence, and tests the same fence on 466 other shares that had tripled in a year.
+hook: In 1999 nearly all he owned was one internet share. Three years later it was down 90%, and he was still a billionaire.
+accent: "#1b5c8c"
+accentDark: "#7db9e8"
+cover: mark-cuban-cover
+coverAlt: Yahoo's share price from October 1999 to October 2002. It shoots above a dashed ceiling at $205, then falls through a dashed floor at $85 to about $9. A thick second line, the same share inside the fence, never leaves the band and ends on the floor.
 vault: Studies/30 Investor Styles/20 Profiles/Mark Cuban
 ---
 
-Mark Cuban is an American entrepreneur who became a billionaire in 1999, when he sold the internet broadcaster Broadcast.com to Yahoo for shares. Since then he has invested his own money in a basketball team, in many small private companies (a large part of them on the television show Shark Tank), in a few large technology stocks and in crypto tokens. He runs no fund and publishes no returns, so there is no investment record to grade in the usual sense. What can be documented is how the fortune was made, by building and selling businesses, and how it was kept: he fenced in his Yahoo shares with options before the price fell by more than 90%. The one thing worth taking from him is that order: protect a large gain first, look for return second.
+> [!short]
+> - In 1999 Yahoo paid Cuban for his company with shares worth about $1.4bn. Three years later the same shares would have fetched $133m.
+> - He had put a fence around them: a right to sell at a fixed floor, paid for by giving away every gain above a ceiling. Forbes was already writing about his "collar" in 2001.
+> - The strikes everybody quotes, **$85 and $205, are a retelling**. The oldest place found is a blog of 2006, which does not say where it had them. In interviews he has told the ending in two ways that are hard to square.
+> - Such a fence is dear. Of 466 US shares that had tripled in a year, 59% stood lower two years later, and most of the losers dated from 2020 and 2021. A modelled fence stopped every loss at 10% and still **ended near zero on average, against +19% for the S&P 500**.
+> - His drug company adds a flat 15% to its cost. By his own account it still loses money on every prescription.
+> - What carries over: a fence is made for someone who cannot sell. Someone who can sell has a simpler tool: selling a part.
 
-Calls, puts and strike prices are explained in the [options primer](/research/options-primer). Angel investing, and how television deals work, is in the [venture primer](/research/venture-primer). How each profile is researched and graded is in the [method post](/research/investor-styles-method).
+## On the best day Yahoo ever had, his hedge looked half a billion dollars wrong
 
-## At a glance
+On Monday, 3 January 2000, Yahoo closed at $237.50, the highest close it would ever have on that count of shares. Mark Cuban had been paid for his company in Yahoo shares. By then he had sold away their gains above a fixed price. On the terms that are usually told, that evening's price for his caution was $475m.
 
-| What | Detail |
-|---|---|
-| Style | Builds and sells operating businesses; invests the proceeds himself in private companies, a few large stocks and speculative "flyers" |
-| Instruments | Private company stakes, listed stocks, stock and index options, crypto tokens |
-| Outside money | None. No fund, no investor letters, no audited return |
-| Headline event | A 25.6% holding in Broadcast.com, sold to Yahoo in 1999 for shares worth about $1.4bn, then hedged |
-| Net worth | Estimates: $6.8bn (Forbes, 29 November 2026); $9.6bn (Bloomberg, as quoted in January 2026) |
-| Status, November 2026 | Age 68. Owns 27% of the Dallas Mavericks (as reported in July 2026) and co-founded the drug seller Cost Plus Drugs; his last Shark Tank episode aired in May 2025 |
+The next day he [agreed to buy the Dallas Mavericks](https://www.espn.com/dallas/columns/story?id=4793301), a losing basketball team, for $285m.
 
-Sources for the table: the company's annual report ([Broadcast.com 10-K, April 1999](https://www.sec.gov/Archives/edgar/data/1061236/0000950134-99-003284.txt)), [Forbes, 29 Nov 2026](https://www.forbes.com/profile/mark-cuban/), [CNBC, 18 Jan 2026](https://www.cnbc.com/2026/01/18/mark-cuban-indiana-football-donor-how-to-build-successful-teams.html), [Front Office Sports, 16 Jul 2026](https://frontofficesports.com/article/mark-cuban-files-petition-precursor-to-lawsuit-patrick-dumont-mavs-arena/) and [CNBC, 20 May 2025](https://www.nbclosangeles.com/news/business/money-report/mark-cuban-invested-about-33-million-on-shark-tank-those-stakes-are-now-worth-at-least-250-million-he-says/3705118).
+He has said that he went on television in those months and was asked whether he felt stupid. His answer, as he tells it: ["Yeah, I feel real stupid sitting on my jet."](https://lexfridman.com/mark-cuban-transcript)
 
-```figure
-{
- "kind": "timeline",
- "title": "Cuban's career, 1958–2026",
- "note": "Two company sales and one team sale account for almost all of the wealth. The investing came after the first sale and between the others.",
- "events": [
-  ["1958", "Born 31 July in Pittsburgh"],
-  ["1981", "Degree in management, Indiana University"],
-  ["1983", "Founds MicroSolutions in Dallas", "A reseller that connected office computers into networks."],
-  ["1990", "Sells MicroSolutions to CompuServe for $6m", "About $2m to him after tax, by his own account."],
-  ["1990–1995", "Trades technology stocks he knows from his business"],
-  ["1995", "Joins AudioNet with Todd Wagner", "Radio and sports over the internet; renamed Broadcast.com in 1998."],
-  ["17 July 1998", "Broadcast.com lists its shares", "Priced at $18, closes at $62.75: by his account, then the largest first-day rise on record."],
-  ["1999", "Yahoo buys Broadcast.com for $5.7bn in shares", "Signed 31 March, completed 20 July. From 6 October he is free to hedge the Yahoo shares."],
-  ["January 2000", "Agrees to buy the Dallas Mavericks for $285m"],
-  ["2001–2003", "HDNet television (2001) and Landmark Theatres (2003)"],
-  ["2008–2013", "SEC civil insider-trading case", "A jury finds him not liable on 16 October 2013."],
-  ["2011–2025", "Investor on Shark Tank"],
-  ["2021–2023", "Crypto: Titan collapse, Voyager lawsuit, a drained wallet"],
-  ["January 2022", "Cost Plus Drugs opens its online pharmacy"],
-  ["December 2023", "Sells control of the Mavericks at a $3.5bn valuation", "Keeps 27%."],
-  ["2026", "Files, then withdraws, a court petition for records on the team's planned arena", "The Voyager case, dismissed in December 2025 for lack of jurisdiction, is on appeal."]
- ]
-}
-```
+Within three years Yahoo had lost more than 90% of its price. On the same terms, the caution had been worth about a billion dollars.
 
-## How he got started
+> [!more] His life in fourteen dates
+> ```figure
+> {
+>  "kind": "timeline",
+>  "title": "Mark Cuban, 1958–2026",
+>  "note": "Two company sales and one team sale account for almost all of the wealth.",
+>  "events": [
+>   ["1958", "Born 31 July in Pittsburgh"],
+>   ["1983", "Founds MicroSolutions in Dallas", "It connected office computers into networks."],
+>   ["1990", "Sells MicroSolutions to CompuServe for $6m", "About $2m to him after tax, by his own account."],
+>   ["1990–1995", "Trades the shares of companies whose products he sells"],
+>   ["1995", "Joins AudioNet with Todd Wagner", "Radio and sports over the internet, later renamed Broadcast.com."],
+>   ["17 July 1998", "Broadcast.com lists at $18 and closes at $62.75"],
+>   ["1999", "Yahoo buys Broadcast.com for $5.7bn in shares", "Signed 31 March, completed 20 July."],
+>   ["January 2000", "Agrees to buy the Dallas Mavericks for $285m"],
+>   ["2001–2003", "HDNet television and Landmark Theatres", "Both sold in 2018 and 2019, prices not published."],
+>   ["2008–2013", "Civil insider-trading case", "A jury finds him not liable on 16 October 2013."],
+>   ["2011–2025", "Investor on Shark Tank"],
+>   ["January 2022", "Cost Plus Drugs opens its online pharmacy"],
+>   ["December 2023", "Sells control of the Mavericks", "He keeps about 27%."],
+>   ["July 2026", "Joins a $750m sports fund", "It holds a minority stake in baseball's Athletics."]
+>  ],
+>  "source": "Broadcast.com and Yahoo filings; CNBC; ESPN; NBA; SEC; Fortune",
+>  "sourceUrl": "https://fortune.com/2026/10/29/billionaire-mark-cuban-mavericks-stressful-4-3-billion/"
+> }
+> ```
+> **How he learned.** After selling his first company he told his broker to invest the money as if he were sixty. Then the broker noticed how much he knew about network equipment, and he began to trade it. He bought Gandalf Technologies near $1, watched it reach about $20 on little more than talk, sold, and bet on its fall. It went bankrupt. He told the story [on his blog in 2004](https://blogmaverick.com/2004/04/13/the-stock-market/). It is the pattern he said he recognised in 1999.
 
-Cuban was born in Pittsburgh on 31 July 1958 ([Biography.com](https://www.biography.com/business-leaders/mark-cuban)) and took a management degree at Indiana University in 1981 (CNBC, 18 Jan 2026, above). In 1983 he founded MicroSolutions, a Dallas company that connected office computers into networks, and sold it to CompuServe in 1990 for $6m ([CNBC, 28 Sep 2024](https://www.cnbc.com/2024/09/28/mark-cuban-shares-his-lack-of-retirement-plans-ill-work-until-i-drop.html)). By his own account he kept about $2m after tax ([his blog, 13 Apr 2004](https://blogmaverick.com/2004/04/13/the-stock-market/)).
+## He had been paid in shares he was forbidden to sell or to hedge
 
-The same post describes his first years as an investor. With a Goldman Sachs broker he began trading the networking stocks he knew from work. He bought Gandalf Technologies near $1, sold near $20 and then shorted it (sold borrowed shares to buy them back cheaper). The broker's motto was "Get Long, Get Loud": buy first, then talk the stock up.
+Cuban owned about a quarter of Broadcast.com, which sent radio and sport over the internet. In 1998 the company had sales of $22.4m and [lost $16.4m](https://www.sec.gov/Archives/edgar/data/1061236/0000950134-99-003284.txt). Yahoo agreed on 31 March 1999 to buy it for $5.7bn, all in shares. His part became about 7.3 million Yahoo shares, or 14.6 million after a split in February 2000. Every price in this note uses that later count.
 
-In 1995 he and Todd Wagner joined AudioNet, which sent radio and sports broadcasts over the internet. It became Broadcast.com and listed its shares in July 1998 at $18 ([prospectus, 16 Jul 1998](https://www.sec.gov/Archives/edgar/data/1061236/0000950134-98-006006.txt)). They closed the first day at $62.75, a rise of 249% and, by his account, then a record ([his blog, part two](https://blogmaverick.com/2004/04/13/the-stock-market-part-two/)). On 31 March 1999 Yahoo agreed to pay 0.7722 of a Yahoo share for each Broadcast.com share ([merger agreement](https://www.sec.gov/Archives/edgar/data/1061236/0001047469-99-014241.txt)), $5.7bn in all (Forbes, above). The purchase was completed on 20 July 1999 ([Yahoo 8-K, 20 Jul 1999](https://www.sec.gov/Archives/edgar/data/1011006/0001047469-99-028059.txt)).
+There was a catch. Large holders had to promise not to sell the shares, and [not to hedge them either](https://www.sec.gov/Archives/edgar/data/1011006/0001047469-99-023455.txt), until Yahoo had published results for the combined company. That happened on 6 October 1999, six months after the deal was signed.
 
-## Where the edge came from
+So he looked for a stand-in. He took about $20m, by his account all he had, and [bet on the fall of a basket of internet shares](https://lexfridman.com/mark-cuban-transcript). The basket rose. In July 2026 he put the loss at [tens of millions of dollars](https://www.webull.com/news/16025064842159104). "But I made up for it," he added.
 
-| Edge | Evidence | Open to an individual? |
-|---|---|---|
-| Building businesses in technologies he used himself | Networking in the 1980s, streaming in the 1990s | In principle; it is work, not investing |
-| Selling at a bubble price, then locking it in | Broadcast.com sold for shares in 1999; hedge in place before the 2000 fall | The hedge idea, yes, in small size |
-| Legal information from his own industry | Traded stocks whose products he sold and installed | Yes, for anyone with real trade knowledge |
-| Access | Deals brought to him by television and by fame | No |
-| Luck or era | In 1999 the market paid $5.7bn for a company with 1998 revenue of $22.4m and a loss of $16.4m (10-K, above) | No |
-
-His wealth came from the first two rows. [Peter Thiel](/research/peter-thiel) and [Marc Andreessen](/research/marc-andreessen) invest through funds whose sizes are reported. Cuban invests alone and reports nothing.
+Then the ban ended. Here are the three years that followed, with the future hidden.
 
 ```figure
-{
- "kind": "hbar",
- "title": "The size of each event, in millions of dollars",
- "sub": "Business sales against the money put into television deals",
- "unit": "$m",
- "rows": [
-  ["MicroSolutions sold, 1990", 6, "whole company"],
-  ["Yahoo shares for his Broadcast.com holding, 1999", 1390, "14.6m shares at $95"],
-  ["Mavericks bought, 2000", 285],
-  ["Mavericks: 58% sold, 2023", 2000, "Forbes estimate, before tax"],
-  ["Invested on Shark Tank, 2011–2025", 33, "his own figure"]
- ],
- "highlight": ["Yahoo shares for his Broadcast.com holding, 1999"],
- "note": "Fifteen seasons of television deals add up to about 2% of what one company sale produced. The Yahoo figure is own arithmetic from the filings, explained below.",
- "source": "SEC filings; CNBC; Forbes; own calculation",
- "sourceUrl": "https://www.forbes.com/profile/mark-cuban/"
-}
+{ "kind": "replay", "title": "Own 14.6 million Yahoo shares from October 1999", "sub": "Yahoo, weekly bars, on the share count after the split of February 2000. The two lines are the strikes as retold.",
+  "symbol": "YHOO", "name": "Yahoo", "interval": "1wk", "from": "1999-04-01", "to": "2002-10-11", "volume": false, "ma": [], "start": "1999-07-19", "log": false,
+  "levels": [["205", "Ceiling $205, as retold", "1999-10-04", "2002-10-07"], ["85", "Floor $85, as retold", "1999-10-04", "2002-10-07"]],
+  "steps": [
+    { "at": "1999-07-19", "say": "20 July 1999: the sale is completed. The new Yahoo shares may not be sold or hedged yet.", "act": "note" },
+    { "at": "1999-10-04", "say": "Yahoo has published its results and the ban is over. On Thursday, 7 October, the share closes at $95.12. The holding is worth $1.39bn and is nearly all there is.", "act": "note", "ring": "c",
+      "ask": { "q": "The share has more than tripled in a year. What now?", "options": ["Hold everything", "Sell what the market takes", "Fence it: a floor and a ceiling"], "best": null, "after": "Cuban chose the fence. In eleven weeks the share doubled, and holding everything looked like genius." } },
+    { "at": "1999-12-20", "say": "On 22 December the share closes above $205 for the first time. From here every further dollar belongs to the buyer of his calls.", "act": "note", "ring": "h" },
+    { "at": "2000-01-03", "say": "Monday, 3 January: $237.50, the record close. The ceiling has cost $475m on paper. The week ends at {c}. After 10 January Yahoo never closes above $205 again.", "act": "note", "ring": "h",
+      "ask": { "q": "Is the fence a mistake?", "options": ["Yes", "No", "Nobody can say yet"], "best": 2, "after": "On that evening it was a cost and nothing else. A hedge is judged over its whole life, and this one had more than two and a half years to go." } },
+    { "at": "2000-10-09", "say": "October 2000. On the 9th the share closes at $85.76, the last close above the floor. The week ends at {c}.", "act": "note", "ring": "c" },
+    { "at": "2001-09-24", "say": "26 September 2001: $8.10, the lowest close. Without the fence the holding would be worth $118m.", "act": "note", "ring": "l" },
+    { "at": "2002-10-07", "say": "7 October 2002, three years on: $9.08. Without the fence $133m. At a floor of $85 it is $1.24bn.", "act": "note", "ring": "l" }
+  ],
+  "note": "The prices are real. The strikes and the three years are the version told since 2006, and no document confirms them.",
+  "source": "Yahoo Finance daily file, copy of 2014 at the Internet Archive; checked against Yahoo's annual reports", "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1011006/000091205701007693/0000912057-01-007693.txt" }
 ```
 
-## The Yahoo hedge of 1999
+A right to sell at a fixed price is a [put](def:put). It costs a [premium](def:premium). To pay for it, the owner sells someone else a [call](def:call), the right to buy the shares at a higher price. The two together on shares already owned are called a **collar**. The [options primer](/research/options-primer) explains each part.
 
-### The position
+## The collar is certain, its famous strikes are a retelling, and the ending has two versions
 
-The annual report shows that Cuban owned 9,479,880 Broadcast.com shares in March 1999, or 25.6% of the company (10-K, above). Yahoo's merger filing gives 9,450,080 shares, or 25.3%, at the end of May ([Yahoo Form S-4, 8 Jun 1999](https://www.sec.gov/Archives/edgar/data/1011006/0001047469-99-023455.txt)). Both counts include options he could exercise. At 0.7722 each, that became about 7.3 million Yahoo shares, and 14.59 to 14.64 million after Yahoo's two-for-one split of 14 February 2000 (own arithmetic). The "14.6 million shares" of every later account is therefore his whole holding counted after that split, and the prices in those accounts ($95, $85, $205) are on the same basis. As the shares traded in 1999, the same terms read 7.3 million shares at $190, with strikes of $170 and $410. At $95 the holding was worth $1.39bn.
+That Cuban collared his shares is as sure as such things get. The [Forbes 400 of 2001](http://web.archive.org/web/2003/http://www.forbes.com/finance/lists/54/2001/LIR.jhtml?passListId=54&passYear=2001&passListType=Person&uniqueId=IXMB&datatype=Person) said that he and his partner had "collared" their paper wealth soon after the sale. The 2003 list called the collars "zero-cost".
 
-Almost all of his wealth sat in one internet stock, and he could neither sell nor hedge at once. The merger was accounted for as a pooling of interests, an accounting treatment that then required large holders to keep their risk in the shares. Cuban and other large holders agreed not to sell the shares, grant options on them or take any position that reduced their risk until Yahoo had published results covering at least 30 days of the combined company (Form S-4, above). Yahoo did so on 6 October 1999 ([Yahoo 8-K, 7 Oct 1999](https://www.sec.gov/Archives/edgar/data/1011006/0001047469-99-038084.txt)), six months after the deal was announced. His own account agrees: the wait was six months ([Fast Company, 30 Sep 2002](https://web.archive.org/web/20120712024923/http://www.fastcompany.com/magazine/63/fasttalk.html)).
+The numbers are another matter. Floor $85, ceiling $205, three years, no premium: article after article repeats them. The oldest source found is a [private blog of May 2006](https://investmentxyz.blogspot.com/2006/05/cubans-collar-anatomy-of-famous-trade.html), which says nothing about where they come from. Cuban does not give them in any interview read for this note.
 
-### The hedge, step by step
+He has told the ending in two ways, and they are hard to fit together.
 
 ```figure
-{
- "kind": "flow",
- "dir": "h",
- "title": "How the collar worked, as he and later accounts describe it",
- "steps": [
-  ["Shares he cannot sell or hedge", "14.6m Yahoo shares. A ban on selling and hedging them runs to 6 October 1999."],
-  ["A stand-in hedge", "A hedge built on indexes for the waiting period. His stated cost: $20m."],
-  ["Buy puts at $85", "The right to sell at $85. This is the floor."],
-  ["Sell calls at $205", "A duty to sell at $205 if asked. This is the ceiling. The money received pays for the puts."],
-  ["Wait three years", "Above $205 the gain belongs to someone else. Below $85 the loss does."]
- ],
- "note": "The ban in step one is in Yahoo's merger filing. Step two is his own account from 2002. The strikes and the three-year term in steps three to five come from later retellings, and no document confirms them."
-}
+{ "kind": "timeline", "title": "One trade, told by its owner for 24 years", "note": "In 2006 and 2013 the price went up and he was paid at the higher level. In 2024 and May 2026 the price fell and the puts did the work.",
+  "events": [
+    ["2002", "Fast Company", "He first hedged with indexes, at a cost of $20m, until he could hedge the shares."],
+    ["2006", "C-SPAN", "He lost \"all that hedge money\", because he could sell at a price that turned out higher. Which hedge he meant is not clear. The cash came in over the following years."],
+    ["2013", "Howard Stern", "The share rose to where his hedge was and cashed him out. Six weeks later, he added, the market crashed."],
+    ["2024", "Lex Fridman", "The market cratered and he was protected. Over two or three years it all turned into cash."],
+    ["May 2026", "Earn Your Leisure", "He made more from the hedge than from the sale, because of the value of the puts."],
+    ["July 2026", "All-In", "He lost tens of millions on the first hedge, and made up for it."]
+  ],
+  "source": "Transcripts and press reports of the interviews", "sourceUrl": "https://www.c-span.org/video/transcript/?id=8012" }
 ```
 
-A put (the right to sell at a fixed price, the strike) costs a premium. A call sold to someone else brings in a premium and hands that buyer any gain above its strike. A collar does both on shares already owned. When the two premiums cancel it is called costless. It is not free: the price is the gain given up.
+The size of the difference is large. Paid out at the ceiling, the holding brought $2.99bn. Saved by the floor, it brought $1.24bn.
 
-In 2002 he said that he first hedged with what he called synthetic indexes, at a cost of $20m (Fast Company, above). In 2020 he described that first step as buying puts with all the cash he had, and then the second step, with Goldman Sachs: "we put together a collar where we sold calls and bought puts" ([Business Insider, 12 Jun 2020](https://markets.businessinsider.com/news/stocks/how-mark-cuban-saved-billions-yahoo-windfall-dot-com-crash-2020-6-1029303375)). The strikes and the three-year term are in none of his quoted words. The strikes appear in that article without a source. The strikes, the term and the zero net premium appear earlier in a [personal blog of May 2006](https://investmentxyz.blogspot.com/2006/05/cubans-collar-anatomy-of-famous-trade.html), which cites nothing (not verified). No filing, contract or press report from 1999 or 2000 with the terms was found, and no report of his dealings in Yahoo shares was found on the SEC's database.
+Forbes offers a rough check. It put his fortune at $1.9bn in 2000, $1.4bn in 2001 and $1.3bn in 2002, all after he had bought the team. That fits the floor better than the ceiling. These are journalists' estimates, and how they were made is not stated.
+
+> [!evidence] What is documented about the trade, piece by piece
+> - **The size.** Broadcast.com's annual report gives him 9,479,880 shares, 25.6% of the company. At [0.7722 Yahoo share for each](https://www.sec.gov/Archives/edgar/data/1061236/0001047469-99-014241.txt) and after the later split, that is 14.6 million, the number in every retelling. It includes options he could exercise.
+> - **The ban.** Yahoo's merger filing of June 1999 describes it. The reason was an accounting method called pooling of interests, which required large holders to keep their risk.
+> - **His own words on the method.** In 2020 he said that he and Goldman Sachs had ["put together a collar where we sold calls and bought puts"](https://markets.businessinsider.com/news/stocks/how-mark-cuban-saved-billions-yahoo-windfall-dot-com-crash-2020-6-1029303375).
+> - **The date.** Yahoo [published its results on 6 October 1999](https://www.sec.gov/Archives/edgar/data/1011006/0001047469-99-038084.txt). The next day it closed at $95.12. The retellings say $95, so they fit the first day on which he was free to act. Between the closing of the sale and that day Yahoo never closed above $92.34. That is an inference.
+> - **The bank.** Goldman Sachs, by his own account to C-SPAN in 2006 and in later interviews.
+> - **The strikes.** No filing, contract or press report of 1999 or 2000 with the terms was found. The Forbes texts mention the collar and no numbers.
+> - **"More from the hedge than from the sale."** On the retold strikes the puts were worth at most $1.12bn, against $1.39bn of shares at the start. Those terms alone do not support the remark.
+> - **Why he did not simply sell.** He has not said. Selling at that close would have brought $1.39bn at once, more than the floor of $1.24bn. A collar leaves the shares unsold, which in general puts off the tax. He told C-SPAN that he had asked tax lawyers.
+>
+> **Sources of the accounts.** [Fast Company, 2002](https://web.archive.org/web/20120712024923/http://www.fastcompany.com/magazine/63/fasttalk.html); [C-SPAN, 17 March 2006](https://www.c-span.org/video/transcript/?id=8012); Howard Stern, 2013, [as quoted by Yahoo Finance](https://ca.finance.yahoo.com/news/whole-market-cratered-protected-mark-103000153.html); [Lex Fridman, 2024](https://lexfridman.com/mark-cuban-transcript); Earn Your Leisure, [as quoted by 24/7 Wall St.](https://247wallst.com/investing/2026/05/29/mark-cuban-made-more-money-hedging-yahoo-stock-than-from-the-5-7-billion-sale-itself/); All-In, [as reported in July 2026](https://www.webull.com/news/16025064842159104).
+>
+> **Forbes.** The entries for [2000](http://web.archive.org/web/2003/http://www.forbes.com/finance/lists/54/2000/LIR.jhtml?passListId=54&passYear=2000&passListType=Person&uniqueId=IXMB&datatype=Person), 2001, [2002](http://web.archive.org/web/2003/http://www.forbes.com/finance/lists/54/2002/LIR.jhtml?passListId=54&passYear=2002&passListType=Person&uniqueId=IXMB&datatype=Person) and [2003](http://web.archive.org/web/2004/http://www.forbes.com/finance/lists/54/2003/LIR.jhtml?passListId=54&passYear=2003&passListType=Person&uniqueId=IXMB&datatype=Person) were read in library copies, because Forbes no longer serves those pages.
+
+## High interest rates would have paid for much of a ceiling that wide
+
+A free fence with a floor 11% below the price and a ceiling 116% above it sounds like a gift. No bank gives gifts. The figure shows what paid for it. Move the floor and the ceiling, then change the interest rate from that of 1999 to that of 2021.
 
 ```figure
-{
- "kind": "line",
- "title": "The holding at the end of the collar, by Yahoo share price",
- "sub": "An illustration on the retold terms: value of 14.6m shares in billions of dollars, at a range of prices on the expiry date. The price steps are not evenly spaced.",
- "unit": "$bn",
- "x": ["8", "13", "25", "50", "85", "95", "125", "150", "205", "237.5", "300"],
- "xName": "Yahoo price at expiry, $",
- "series": [
-  {"name": "Shares with no hedge", "values": [0.12, 0.19, 0.36, 0.73, 1.24, 1.39, 1.82, 2.19, 2.99, 3.47, 4.38]},
-  {"name": "Shares with the collar", "values": [1.24, 1.24, 1.24, 1.24, 1.24, 1.39, 1.82, 2.19, 2.99, 2.99, 2.99]},
-  {"name": "Sold at $95", "values": [1.39, 1.39, 1.39, 1.39, 1.39, 1.39, 1.39, 1.39, 1.39, 1.39, 1.39], "dash": true}
- ],
- "marks": [["13", "Late 2002, as retold"], ["237.5", "Highest close, early 2000"]],
- "note": "Between $85 and $205 the collar changes nothing. Below $85 the value stops falling at $1.24bn. Above $205 it stops rising at $2.99bn. Strikes as retold; the real terms are not public.",
- "source": "Own calculation"
-}
+{ "kind": "custom", "module": "mark-cuban-fence", "title": "Set the fence around 14.6 million Yahoo shares", "sub": "Start: 7 October 1999, share price $95.12, three years to run. The thin line is Yahoo, the thick line is the share inside the fence.", "height": 610,
+  "alt": "Yahoo's price from October 1999 to October 2002 with a floor and a ceiling that the reader can move. With $85 and $205 the call pays for the put, $475m is given up at the peak, and the holding ends at $1.24bn against $133m without the fence.",
+  "table": { "head": ["Interest rate", "Floor", "Ceiling that makes it free", "Above the share price"], "rows": [["5.7% (October 1999)", "$85", "$205", "+116%"], ["4%", "$85", "$176", "+86%"], ["2%", "$85", "$148", "+55%"], ["0.1% (January 2021)", "$85", "$124", "+30%"]] },
+  "note": "Option prices are modelled (Black-Scholes, one volatility for both strikes). The volatility, 63% a year, is the one at which the retold strikes cancel exactly at the interest rate of October 1999. Yahoo itself had swung by 88% a year in the twelve months before. The real quotes of that day are not known.",
+  "source": "Yahoo prices as above; two-year US Treasury yield, Federal Reserve; own calculation" }
 ```
 
-### What Yahoo's shares did
+The bank on the other side balances its risk by selling borrowed shares, and it earns interest on the money. At nearly 6% a year for three years, much of that interest came back to the client as a higher ceiling. With the rates of January 2021 and the same nerves in the market, a free ceiling would have stood near $124 instead of $205.
+
+So the terms of 1999 cannot be ordered again by asking for them. What does a free fence cost now? In December 2026 five large US shares had risen to between 2.5 and 8 times their price of a year before. The table of their listed options gives the answer.
 
 ```figure
-{
- "kind": "line",
- "title": "Yahoo's share price by quarter, 1999–2002, against the two strikes",
- "sub": "Highest and lowest price of each quarter, dollars, on the share count after the February 2000 split",
- "unit": "$",
- "x": ["1Q99", "2Q99", "3Q99", "4Q99", "1Q00", "2Q00", "3Q00", "4Q00", "1Q01", "2Q01", "3Q01", "4Q01", "1Q02", "2Q02", "3Q02", "4Q02"],
- "xName": "Quarter",
- "series": [
-  {"name": "Quarter high", "values": [103.85, 109.57, 92.35, 216.35, 237.50, 167.38, 139.81, 87.94, 43.38, 23.70, 20.87, 19.50, 21.35, 19.15, 14.86, 18.97]},
-  {"name": "Quarter low", "values": [62.00, 59.63, 60.50, 83.78, 153.81, 112.06, 90.38, 25.63, 13.50, 11.38, 8.02, 8.45, 13.41, 12.82, 8.94, 9.01]},
-  {"name": "Call strike, $205", "values": [205, 205, 205, 205, 205, 205, 205, 205, 205, 205, 205, 205, 205, 205, 205, 205], "dash": true},
-  {"name": "Put strike, $85", "values": [85, 85, 85, 85, 85, 85, 85, 85, 85, 85, 85, 85, 85, 85, 85, 85], "dash": true}
- ],
- "marks": [["4Q99", "$95.12 on 7 Oct 1999"], ["1Q00", "Peak close $237.50, 3 Jan 2000"]],
- "note": "Quarterly ranges, not daily prices: closing prices for 1999 and 2000, bid prices for 2001, sale prices for 2002, as the company reported them. Daily closes show eight closes above the call strike, all between 22 December 1999 and 10 January 2000, and none at or above the put strike after 9 October 2000.",
- "source": "Yahoo annual reports (Form 10-K) for 1999 to 2002",
- "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1011006/000091205701007693/0000912057-01-007693.txt"
-}
+{ "kind": "hbar", "title": "How much gain a free fence left in Christmas week 2026", "sub": "Distance from the share price to the ceiling at which the call paid for the put. Thirteen months to run, 24 December 2026.", "unit": "%", "dp": 0,
+  "rows": [["Moderna", 40, "floor 12% below"], ["Dell", 38, "floor 13% below"], ["Micron", 28, "floor 8% below"], ["Fortinet", 25, "floor 6% below"], ["Palo Alto Networks", 21, "floor 4% below"]],
+  "note": "The puts traded that day had different strikes, so the floors differ. Last trades, which can be hours apart, before the spread and commissions. A real order would do worse.",
+  "source": "Yahoo Finance, listed options to 21 January 2028; own calculation" }
 ```
 
-The figure shows quarterly ranges from Yahoo's annual reports for [1999](https://www.sec.gov/Archives/edgar/data/1011006/0000912057-00-014598.txt), [2000](https://www.sec.gov/Archives/edgar/data/1011006/000091205701007693/0000912057-01-007693.txt), [2001](https://www.sec.gov/Archives/edgar/data/1011006/000091205702010181/0000912057-02-010181.txt) and [2002](https://www.sec.gov/Archives/edgar/data/1011006/000104746903009670/0001047469-03-009670.txt). Single days come from an [archived copy of Yahoo Finance's daily price file](https://web.archive.org/web/20140618083245/http://ichart.finance.yahoo.com/table.csv?s=yhoo&d=11&e=3&f=2012&g=d&a=0&b=4&c=1982&ignore=.csv), restated to the share count after the February 2000 split. Its quarterly highs and lows for 1999 and 2000 match the annual reports to within two cents (own check). The highest close was $237.50 on 3 January 2000. The lowest price in the reports is $8.02, in the third quarter of 2001.
+## Of the shares that tripled, two in five lost more than half, mostly those of 2020 and 2021
 
-The date of the collar is not documented, but the records narrow it. He was not free to hedge before 6 October 1999. From the completion on 20 July to that day, Yahoo never closed above $92.34. On 7 October 1999, the first trading day after the results, it closed at $95.12 ($190.25 as traded then). The $95 of the retellings therefore fits the first day on which he could hedge. Business Insider attaches $95 to April 1999, when the closes ran from $82 to $110. The October fit is an inference, not a record (own reading).
-
-### What it saved and what it cost
-
-The numbers here are an illustration built on the retold terms, not a record of what he received. At $13, the price the retellings give for late 2002, unhedged shares would have been worth $0.19bn. The floor of $85 made them worth $1.24bn, a difference of $1.05bn (own arithmetic). In the first week of October 2002, three years after the ban ended, Yahoo closed between $9.08 and $9.98; at $9.50 the difference is $1.10bn. Whether he held the collar to its end is not known.
-
-The costs were three:
-
-- **The first 10.5% of any fall stayed with him.** From $95 to $85 is $146m on 14.6 million shares.
-- **The gain above $205 was given away.** At the peak close of $237.50 that was $475m. It did not last: Yahoo closed above $205 on eight trading days in all, the last on 10 January 2000.
-- **The stand-in hedge** for the waiting period cost $20m by his account, about 1.4% of the holding.
-
-Selling at $95 would have produced $1.39bn at once. Against that choice the collar risked $146m to keep the next 116% of gains. A collar also leaves the shares unsold, which in general defers tax on the gain; whether tax played a part is not documented.
+Yahoo had risen to 3.3 times its price in the year before 7 October 1999. That makes Cuban's question a general one, and it can be tested. Guess first.
 
 ```figure
-{
- "kind": "compare",
- "title": "The hedge: documented against retold",
- "cols": [
-  {
-   "title": "Documented",
-   "tag": "filings and his own early words",
-   "items": [
-    "He owned about 25% of Broadcast.com, which became about 14.6m Yahoo shares after the 2000 split.",
-    "He had agreed not to sell or hedge until Yahoo published combined results. It did so on 6 October 1999.",
-    "Yahoo closed at $95.12 on 7 October 1999, the next trading day.",
-    "In 2002 he said he first hedged with indexes for six months, at a cost of $20m.",
-    "Yahoo's highest close was $237.50 on 3 January 2000. It stayed below $25 from the second quarter of 2001 to the end of 2002."
-   ]
-  },
-  {
-   "title": "Retold",
-   "tag": "no document found",
-   "items": [
-    "Puts at $85, calls at $205, three years, no net premium. The earliest source found is a personal blog of May 2006 that cites nothing.",
-    "Goldman Sachs arranged it: his own statement in 2020.",
-    "It was called one of the ten best trades ever: his own statement. No such list was found.",
-    "He made more from the hedge than from the sale: his remark in 2026. On the retold strikes the puts were worth at most about $1.1bn, against $1.39bn of shares at the start, so those terms alone do not account for it."
-   ]
-  }
- ],
- "note": "Two checks favour the retold terms. The $95 matches the first trading day after the ban ended. And a standard pricing model values a three-year $85 put and a three-year $205 call on a $95 share equally when volatility is about 61% a year (interest rate 6%, no dividend), so a premium-free collar at those strikes was plausible for a volatile stock. Own calculations. Neither check is proof.",
- "source": "Yahoo and Broadcast.com SEC filings; Fast Company 2002; Business Insider 2020; Investment XYZ blog 2006; 24/7 Wall St. 2026",
- "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1011006/0001047469-99-023455.txt"
-}
+{ "kind": "check", "title": "466 shares that had at least tripled in a year", "items": [
+  { "q": "Two years later, how many of every 100 stood lower than on the evening they had tripled?", "min": 0, "max": 100, "step": 1, "unit": "", "answer": 59, "why": "59. And 38 of every 100 had lost more than half." },
+  { "q": "The average result after two years was still a gain. How large?", "options": ["+6%", "+25%", "+60%"], "answer": 0, "why": "+6%. The middle share lost 21%. Take away the best tenth and the average falls to about −24%." },
+  { "q": "What did the S&P 500 make over the same stretches?", "options": ["About +5%", "About +19%", "About +40%"], "answer": 1, "why": "+19% with dividends. The gap between the average winner and the index is within chance: these shares rise and fall together, and a few of them make the whole average." }
+] }
 ```
 
-## The process: how he invests and how he is paid
-
-**Private deals.** His stated test is cash: how soon the money comes back and how much the business can pay out (blog, part two, above). On Shark Tank the test was looser. He wrote in July 2022 that he did not do the show to find the best investments ([CNBC, 20 May 2025](https://www.nbclosangeles.com/news/business/money-report/mark-cuban-invested-about-33-million-on-shark-tank-those-stakes-are-now-worth-at-least-250-million-he-says/3705118)).
-
-**Public stocks.** He says trading needs a definite knowledge advantage and full-time work ([his blog, 3 Jan 2006](https://blogmaverick.com/2006/01/03/the-stock-market-is-for-suckers/)). In 2004 he wrote that the stock market, once past its job of raising capital, comes close to "a Ponzi scheme" (blog, part two, above). In October 2008 his rule was "No dividend, no buy" ([his blog, 8 Oct 2008](https://blogmaverick.com/2008/10/08/im-going-long-right-now/)). His two largest named holdings, Amazon and Netflix, paid no dividend when he bought them.
-
-**Hedging.** The 1999 habit returned in 2008. He wrote that he had put 8% of his net worth into put options on the Dow Jones index as a hedge and had sold them at a gain on 8 October 2008 (same post).
-
-**Advice to others.** It is more cautious than his own practice: six months of income in cash ([CNBC, 19 Oct 2017](https://www.cnbc.com/2017/10/19/mark-cuban-heres-how-much-money-you-should-have-in-an-emergency-fund.html)), credit cards paid off first, a cheap S&P 500 fund, and speculation such as bitcoin kept small: "I'd limit it to 10%" ([GOBankingRates, 6 May 2024](https://uk.finance.yahoo.com/news/mark-cuban-top-investing-advice-150038264.html)). In 2006 he told readers to hold bank deposits and Treasury securities, not shares ([his blog, reposted 8 Sep 2008](https://blogmaverick.com/2008/09/08/talking-stocks-and-money/)).
-
-**How he is paid.** For 14 years he appeared on a show that also advertised his portfolio companies. His team was sponsored by the crypto platform Voyager, which he promoted. In 2006 he funded a research site, Sharesleuth, and said openly that he would trade on its findings before publication ([his blog, 9 Aug 2006](https://blogmaverick.com/2006/08/09/responsible-journalism/)). His drug seller charges a 15% mark-up (CNBC, 28 Sep 2024, above). No published study of his picks was found.
-
-## The record
-
-> [!warn] Record confidence, in parts
-> - **Businesses sold: grade A to B.** His Broadcast.com holding, the listing and the merger terms are in filings. The Mavericks prices come from the press and a Forbes estimate.
-> - **The hedge: grade C.** That he hedged is his own consistent account since 2002. The ban on hedging until October 1999 and the price path are in filings. The strikes and the term rest on retellings.
-> - **Private deals: grade C to D.** Every total is his own figure, and the figures changed between 2022 and 2025.
-> - **Public stocks: grade C.** He named two holdings and rough prices. Sizes, sales and results are unknown.
-> - There is no audited return for any year.
-
-### Businesses
-
-The team is the largest result after Broadcast.com. He agreed to pay $285m on 4 January 2000, one day after Yahoo's highest close ([ESPN, 3 Jan 2010](https://www.espn.com/dallas/columns/story?id=4793301)). The league approved the sale of control to Miriam Adelson and to Sivan and Patrick Dumont on 27 December 2023 ([NBA.com, 28 Dec 2023](https://www.nba.com/mavs/saleofmavsapproved)), at a valuation of $3.5bn (Front Office Sports, above). Forbes estimates that he sold 58% for about $2bn before tax. He kept 27%. In July 2026 companies of his filed a petition in a Texas court for a deposition and documents on the team's planned arena, alleging that the majority owner had shut him out. Such a petition precedes a possible lawsuit and is not one (Front Office Sports, above). The other side replied that there was no business opportunity to present yet and asked for private arbitration ([Front Office Sports, 8 Aug 2026](https://frontofficesports.com/article/mavericks-owner-patrick-dumont-hits-back-mark-cuban-arena-fight/)). The petition was withdrawn without prejudice (he may file again) in the week of 10 August 2026 ([Texas Lawbook, 11 Aug 2026](https://texaslawbook.net/mark-cubans-rule-202-petition-dismissed-by-texas-business-court/)). No lawsuit was found by late November 2026.
-
-Landmark Theatres, bought in 2003, was sold to Cohen Media Group in December 2018 ([Deadline, 4 Dec 2018](https://deadline.com/2018/12/cohen-media-group-acquires-landmark-theatres-from-wagner-cuban-companies-1202513519/)). A majority of HDNet, the television company he founded in 2001, was sold to Anthem Sports & Entertainment and Steve Harvey in September 2019 ([Hollywood Reporter, 9 Sep 2019](https://www.hollywoodreporter.com/news/mark-cuban-sells-stake-axs-tv-hdnet-movies-steve-harvey-anthem-sports-1238448)). No prices were found.
-
-### Shark Tank
+The test took every heavily traded US share, companies that later disappeared included, on the first month-end when it stood at three times its price of a year before. Then it did three things with it: held it for two years, fenced it, or sold it for the S&P 500.
 
 ```figure
-{
- "kind": "tiles",
- "title": "Shark Tank, 2011 to 2025: counts that do not agree",
- "tiles": [
-  ["85 deals, nearly $20m", "Fan site Sharkalytics, 111 episodes, as quoted in July 2022", "Agreed on air."],
-  ["200+ deals, $61.9m", "Shark Tank Insights, all seasons", "Agreed on air. Not all closed."],
-  ["About $33m", "Actually invested, his figure, May 2025", "He said $29m in early 2024."],
-  ["Up to $35m", "Cash returned, his estimate to CNBC, May 2025", "In the same month he told TheWrap he was down a little on a cash basis."],
-  ["At least $250m", "Value of the stakes he still holds, his estimate to CNBC, May 2025", "Marked to market, not sold."],
-  ["About $1m", "His biggest loss, by his own estimate: Breathometer, 2013", "On air the five panel members put in $1m together, $500,000 of it his, the founder says. In 2017 the company settled a Federal Trade Commission complaint about its accuracy claims."]
- ],
- "note": "An on-air handshake is not a closed deal. Only the on-air counts come from outside sources. Everything about money actually paid, returned or still held is his own report, given to CNBC Make It in May 2025 and to the Dallas Morning News in 2024.",
- "source": "TechCrunch 2022; CNBC 2022; Fortune 2024 and 2025; TheWrap 2025; CNBC Make It, 20 May 2025",
- "sourceUrl": "https://www.nbclosangeles.com/news/business/money-report/mark-cuban-invested-about-33-million-on-shark-tank-those-stakes-are-now-worth-at-least-250-million-he-says/3705118"
-}
+{ "kind": "custom", "module": "mark-cuban-after", "title": "What to do with a winner", "sub": "One dot for each of 466 cases, by the result two years after it had tripled, 2017–2026. Tap a dot for its name.", "height": 600,
+  "alt": "466 dots sorted by their result after two years. Held, they spread from total loss to sixteen times the money, with the largest group at a loss of 50 to 80 percent. Fenced, all losses stop at 10 percent and nearly all large gains disappear. In the S&P 500 nearly all are small or middling gains.",
+  "table": { "head": ["After two years", "Average", "Middle", "Lost more than half"], "rows": [["Held", "+6%", "−21%", "38%"], ["Fenced", "0%", "−10%", "none"], ["Sold, S&P 500 bought", "+19%", "+16%", "none"], ["Half sold, half held", "+12%", "−3%", "none"]] },
+  "note": "The fence is a model: floor 10% under the price, a ceiling that pays for it, 2% for the dealer. Prices without dividends for the shares, with dividends for the index, before tax. 295 of the 466 cases fall in 2020 and 2021.",
+  "source": "Daily prices from Alpaca; S&P 500 fund from Yahoo Finance; own calculation" }
 ```
 
-Asked on a podcast in July 2022 whether he was ahead on his Shark Tank investments, he answered: "Oh no, I've gotten beat" ([TechCrunch, 22 Jul 2022](https://techcrunch.com/2022/07/22/mark-cuban-hasnt-profited-from-his-shark-tank-investments/)). He later explained the gap. On a cash basis (money returned against money paid in) he was behind. Marked to market (stakes valued at current estimates) he was well ahead ([Fortune, 8 Jan 2025](https://fortune.com/2025/01/08/mark-cuban-shuts-down-the-narrative-that-hes-lost-big-after-betting-29-million-on-shark-tank-by-explaining-how-hes-crushing-it-in-the-market/)). Both can be true. A private stake pays nothing until the company is sold or pays out, and its value in between is its owner's estimate. His two accounts of May 2025 do not quite agree on cash: up to $35m back on about $33m paid in (CNBC, above), and "down a little bit" ([TheWrap, May 2025](https://www.thewrap.com/mark-cuban-says-goodbye-shark-tank-exit/)).
+**One period weighs heavily.** 295 of the 466 cases date from 2020 and 2021. Of those, 71% stood lower two years later and 46% had lost more than half. Of the other 171 it was 39% and 25%. The button under the figure leaves the two years out.
 
-The best reported outcome is BeatBox Beverages: $1m for a third of a company whose sales reached about $100m in 2023 ([Fortune, 1 Feb 2024](https://fortune.com/2024/02/01/mark-cuban-leaving-shark-tank-investments/)). The worst, by his account, is Breathometer. He put his loss at about $1m (Fortune, 8 Jan 2025, above). The on-air deal was $1m from the five panel members together, of which $500,000 was his, according to the founder ([CNBC, 22 Jul 2022](https://www.cnbc.com/2022/07/22/mark-cuban-worst-shark-tank-investment-ever-was-breathometer.html)). How many on-air deals close after filming is covered in the [venture primer](/research/venture-primer).
+The fence did what it promises. No loss passed 10%. It also removed almost everything on the right: three quarters of what it gave up came from the best tenth of the shares.
 
-### The two stocks he named
+On average the fenced shares ended at −0.3%. The model's option prices are harsh: the middle ceiling stood only 10% above the share price. With kinder prices, nearer to those of December 2026, the middle ceiling is 22% and the average +3.3%. Both trail the index by a margin well outside chance. A fence is insurance on a position. In this test it was a poor investment.
 
-In 2019 he said: "I have close to a billion dollars in Amazon stock" ([IBTimes, 30 Sep 2019](https://www.ibtimes.com/shark-tank-shark-mark-cuban-reveals-his-biggest-investment-holding-its-not-mavericks-2837062)). By a later summary of his statements, he bought Amazon at $25 to $35 a share on today's share count, which points to 2015 or 2016, and posted on 17 October 2014 that he was buying Netflix ([GOBankingRates, 6 Jun 2024](https://uk.finance.yahoo.com/news/invested-10-000-one-companies-190033513.html)).
+Against simply holding, the fence shows no clear difference on average: the range runs from 39 points worse to 10 points better. Outside 2020 and 2021 holding did much better.
+
+> [!evidence] How the test was done, and what would change it
+> - **Shares.** All US-listed common shares and depositary receipts, December 2015 to 24 December 2026, delisted ones included, at $10 or more with at least $50m traded a day. 433 companies, 466 cases, one at a time per company. A share that stopped trading keeps its last price (49 cases). That flatters holding a little: two failed banks, Silicon Valley and Signature, stay at about a fifth and a quarter of their price, and a few renamed or merged shares stop at their last day under the old name. If the six such cases that flatter it had ended at nothing, the average of holding would be less than one point lower.
+> - **Plan.** Written down before the first result. The second set of option prices, the two exit rules below and the removal of faulty data were added after it.
+> - **Faulty data.** 46 tickers with a false jump, where a ticker passed to another company or a share split was missing or invented, were left out when the jump fell inside the case. A review found the last three of the 27 that touch this test. Taking them out moved the average of holding from +5.3% to +5.6% and nothing else by more than half a point. In 76 cases, most of the largest winners among them, the result agrees with Yahoo's prices.
+> - **Options.** Black-Scholes, two years, 0.8 of the past year's volatility, the put three points dearer and the call three points cheaper, interest at the two-year Treasury yield. In eight other settings the average ended between −1.5% and +5.6%; three of them allow a free fence for only part of the cases.
+> - **Doubled instead of tripled:** 1,222 cases. Held +13.4% on average, fenced 0.0%, index +21.2%.
+> - **Ranges** come from redrawing whole quarters, since shares that tripled together tend to fall together. The two-year stretches also overlap; redrawing whole years instead leaves the fence behind the index by 14 to 28 points. Held against the index: from 28 points worse to 16 better.
+> - **An exit rule.** Keep the share until it closes under its 200-day average, then buy the index: +15.2% on average, and 5% of the cases lost more than half. In 2020 and 2021 this beat holding by 28 points, in the other years it trailed by 21. No clear difference over all.
+> - **Limit.** Ten years, mostly rising, with one enormous group in 2020 and 2021. Interest rates near zero in those years made the fences narrow.
+
+## His other money: a team up twelvefold, and stakes only he can value
+
+The Mavericks were his second great result. He bought them at $285m and sold control in December 2023 at a [valuation of $3.5bn](https://frontofficesports.com/article/mark-cuban-why-sold-mavericks/), 12.3 times as much. The S&P 500 with dividends made 5.4 times. Money he put into the team in between is not public, so this is not his return.
 
 ```figure
-{
- "kind": "hbar",
- "title": "The two stocks he named, against the index",
- "sub": "Value on 27 November 2026 as a multiple of the stated purchase price. Share prices adjusted for splits, no dividends.",
- "unit": "x",
- "dp": 1,
- "rows": [
-  ["Netflix since 17 October 2014", 11.9, "from $5.10 on today's share count"],
-  ["S&P 500 since 17 October 2014", 3.9],
-  ["Amazon from $30", 8.5, "7.3x from $35, 10.2x from $25"],
-  ["S&P 500 since the end of 2015", 3.6]
- ],
- "highlight": ["Netflix since 17 October 2014", "Amazon from $30"],
- "note": "This is the return of the two stocks from the dates and prices he gave. It is not the return of his account: the sizes, any later purchases and any sales are unknown, and he files no holdings reports.",
- "source": "Yahoo Finance daily closes; own calculation",
- "sourceUrl": "https://finance.yahoo.com/quote/NFLX/history/"
-}
+{ "kind": "hbar", "title": "One share holding against fourteen years of television", "sub": "Millions of dollars", "unit": "$m",
+  "rows": [["Yahoo shares, October 1999", 1389, "14.6m at $95.12"], ["Most of the Mavericks, 2023", 2000, "Forbes estimate, before tax"], ["Mavericks, price paid in 2000", 285], ["Shark Tank stakes, his estimate", 250, "May 2025, not sold"], ["Shark Tank, money put in", 33, "his own figure"]],
+  "highlight": ["Yahoo shares, October 1999"], "source": "SEC filings; Forbes; ESPN; CNBC Make It, 20 May 2025", "sourceUrl": "https://www.nbclosangeles.com/news/business/money-report/mark-cuban-invested-about-33-million-on-shark-tank-those-stakes-are-now-worth-at-least-250-million-he-says/3705118" }
 ```
 
-## Losses, lawsuits and criticism
+On television he put in [about $33m](https://www.nbclosangeles.com/news/business/money-report/mark-cuban-invested-about-33-million-on-shark-tank-those-stakes-are-now-worth-at-least-250-million-he-says/3705118). In May 2025 he said that up to $35m had come back and that the rest was worth at least $250m. The same month he told another reporter that [in cash he was "down a little bit"](https://www.thewrap.com/mark-cuban-says-goodbye-shark-tank-exit/). In 2022 he had said: ["I've gotten beat."](https://techcrunch.com/2022/07/22/mark-cuban-hasnt-profited-from-his-shark-tank-investments/)
 
-**Titan, June 2021.** In June 2021 he wrote a long blog post in praise of earning fees by lending tokens to a crypto project, Iron Finance, whose token Titan he held. Days later the token fell from about $65 to almost nothing ([Decrypt, 17 Jun 2021](https://decrypt.co/73861/mark-cuban-titan-defi-crypto-regulation/)). He called for rules on stablecoins (tokens meant to hold a value of one dollar), and said of his own loss: "It was on me for not doing my homework" ([The Block, 21 Jun 2021](https://www.theblock.co/post/108991/there-are-investments-and-there-are-flyers-mark-cuban-on-titans-collapse)). The amount was not disclosed.
+These statements can all be true. Cash that has come back is a fact. The value of a stake nobody has bought is an opinion, here the owner's. Failed companies also stop being talked about, while a success such as BeatBox Beverages is named in every article. No audited list exists.
 
-**Wallet theft, September 2023.** About $870,000 of tokens were drained from one of his online wallets. He believed he had installed a tampered copy of the wallet software ([Fortune, 18 Sep 2023](https://fortune.com/crypto/2023/09/18/mark-cuban-loses-870000-in-crypto-hack-billionaire-blames-bad-version-of-metamask-software/)).
+Crypto went worse. In June 2021 he praised a lending token called Titan days before it fell to almost nothing, and said it was ["on me for not doing my homework"](https://www.theblock.co/post/108991/there-are-investments-and-there-are-flyers-mark-cuban-on-titans-collapse). He did not disclose the amount. In 2023 thieves emptied a wallet of about [$870,000](https://fortune.com/crypto/2023/09/18/mark-cuban-loses-870000-in-crypto-hack-billionaire-blames-bad-version-of-metamask-software/). In May 2026 he said he had [sold most of his Bitcoin](https://fortune.com/2026/05/26/mark-cuban-bitcoin-disappointed-crypto/).
 
-**Voyager.** On 27 October 2021 Cuban appeared at a press conference for a five-year sponsorship of the Mavericks by the crypto platform Voyager Digital. Voyager filed for bankruptcy in July 2022. On 10 August 2022 customers filed a class action in a federal court in Florida against him and the team, alleging violations of state securities and consumer-fraud laws ([ClassAction.org](https://www.classaction.org/news/mark-cuban-dallas-mavericks-stephen-ehrlich-face-class-action-over-alleged-voyager-digital-ponzi-scheme)). Their complaint quotes him as saying at that event that the platform was "as close to risk free" as crypto gets. Three athletes who had endorsed Voyager agreed in 2024 to settle for $2.4m in total. Cuban and the Mavericks did not settle. In an order signed on 26 December 2025 and entered on 30 December, the judge dismissed the case against them for lack of personal jurisdiction (a Florida court had no authority over these defendants). The dismissal was without prejudice, so the claims may be brought in another court, and the order did not reach the merits ([court order, Karnas v. Cuban, S.D. Fla.](https://storage.courtlistener.com/recap/gov.uscourts.flsd.618110/gov.uscourts.flsd.618110.363.0_1.pdf)). A request to reopen was denied on 27 May 2026, and the plaintiffs filed a notice of appeal to the Eleventh Circuit on 23 June 2026 ([crypto.news, 24 Jun 2026](https://crypto.news/voyager-investors-ask-appeals-court-to-revive-case-against-mark-cuban/); [The Block, 24 Jun 2026](https://www.theblock.co/post/405937/mark-cuban-dallas-mavericks-face-appeal-over-dismissed-voyager-crypto-case)). No appeal decision was found by late November 2026.
+One accusation went to a jury. In 2008 the SEC, the US market regulator, sued him in a civil case for insider trading in the shares of Mamma.com. He denied it. On 16 October 2013 a [jury found him not liable](https://www.sec.gov/litigation/litreleases/2013/lr22855.htm).
+
+> [!evidence] The insider-trading case, step by step, and the Voyager lawsuit
+> ```figure
+> {
+>  "kind": "timeline",
+>  "title": "SEC v. Cuban, 2004–2013",
+>  "note": "A civil case. The regulator alleged, a judge dismissed, an appeals court sent the case back, and a jury found him not liable.",
+>  "events": [
+>   ["March 2004", "Discloses a stake in the search company Mamma.com", "By June he holds 600,000 shares."],
+>   ["28–29 June 2004", "Sells the whole position", "The SEC later alleged that on 28 June the chief executive had told him of a coming share sale at a discount, after he agreed to keep it confidential."],
+>   ["30 June 2004", "The share sale has been announced; the stock opens 9.3% lower"],
+>   ["17 November 2008", "The SEC files a complaint", "It alleges insider trading and a loss avoided of more than $750,000. His side calls the claims false."],
+>   ["2009", "The district court dismisses the complaint", "A promise to keep information confidential was not, by itself, a promise not to trade."],
+>   ["21 September 2010", "The appeals court vacates the dismissal", "The case goes back for trial. Liability is not decided."],
+>   ["16 October 2013", "A jury of nine finds Cuban not liable"]
+>  ],
+>  "source": "SEC Litigation Releases 20810 and 22855; Fifth Circuit opinion No. 09-10996",
+>  "sourceUrl": "https://www.sec.gov/litigation/litreleases/2008/lr20810.htm"
+> }
+> ```
+> The reply from his lawyer called the case a "gross abuse of prosecutorial discretion" ([his blog, 17 Nov 2008](https://blogmaverick.com/2008/11/17/the-sec/)). The [appeals opinion](https://www.ca5.uscourts.gov/opinions/pub/09/09-10996-CV0.wpd.pdf) is public.
+>
+> **Voyager.** In October 2021 Cuban appeared at a press conference for the sponsorship of the Mavericks by the crypto platform Voyager. It went bankrupt in July 2022, and customers filed a class action in Florida against him and the team, [alleging violations](https://www.classaction.org/news/mark-cuban-dallas-mavericks-stephen-ehrlich-face-class-action-over-alleged-voyager-digital-ponzi-scheme) of state securities and consumer laws. In December 2025 the judge [dismissed the case](https://storage.courtlistener.com/recap/gov.uscourts.flsd.618110/gov.uscourts.flsd.618110.363.0_1.pdf) because a Florida court had no authority over these defendants. The merits were not decided, and the claims may be brought elsewhere. The plaintiffs appealed in June 2026 ([docket 26-12218](https://dockets.justia.com/docket/circuit-courts/ca11/26-12218)). No decision was found by 26 December 2026.
+
+> [!more] More on the team, the arena dispute, the two shares he named and the size of his fortune
+> - **What was sold.** Forbes estimates 58% for about $2bn before tax. Another report says 72.3% changed hands, other owners' shares possibly included. In an interview reported in [October 2026](https://fortune.com/2026/10/29/billionaire-mark-cuban-mavericks-stressful-4-3-billion/) he put what he made from the deal at $4.3bn. The published prices do not explain that figure.
+> - **The arena.** In July 2026 companies of his asked a Texas court for documents on the team's planned arena, [saying the new owner had shut him out](https://frontofficesports.com/article/mark-cuban-files-petition-precursor-to-lawsuit-patrick-dumont-mavs-arena/). The owner's side [asked for private arbitration](https://frontofficesports.com/article/mavericks-owner-patrick-dumont-hits-back-mark-cuban-arena-fight/). The petition was [withdrawn in August](https://texaslawbook.net/mark-cubans-rule-202-petition-dismissed-by-texas-business-court/) and can be filed again. No lawsuit was found.
+> - **Amazon and Netflix.** In 2019 he said he held [close to a billion dollars of Amazon](https://www.ibtimes.com/shark-tank-shark-mark-cuban-reveals-his-biggest-investment-holding-its-not-mavericks-2837062). By a [later summary](https://uk.finance.yahoo.com/news/invested-10-000-one-companies-190033513.html) he bought it at $25 to $35 on today's count and Netflix in October 2014. To the end of November 2026 Amazon had risen 8.5 times from $30 and Netflix 11.9 times. The S&P 500 made 3.6 and 3.9 times without dividends. Sizes and sales are unknown, so this is the return of two shares and not of his account.
+> - **A research site he traded on.** In 2006 he paid for Sharesleuth, which investigated companies, and [said openly](https://blogmaverick.com/2006/08/09/responsible-journalism/) that he would trade on its findings before they were published.
+> - **Worst television deal.** Breathometer, a breath tester: a loss of about $1m by his estimate. The company settled a US consumer-protection complaint over its accuracy claims in 2017.
+> - **Fortune.** [Forbes](https://www.forbes.com/profile/mark-cuban/) puts it at $6.8bn on 26 December 2026. He runs no fund and publishes no returns, so no investment record can be graded.
+
+## The drug company shows its cost on every order, and by his account still loses on each one
+
+Cost Plus Drugs opened in January 2022 with a pricing rule that fits on a label: what the drug cost the company, plus 15%, plus a flat pharmacy fee and shipping. At the start the two fees were [$3 and $5](https://fortune.com/2022/06/21/medicare-costs-compared-mark-cubans-pharmacy/).
+
+The usual route runs through pharmacy benefit managers. They sit between drug makers and health plans and negotiate prices that the patient never sees. Publishing the cost is the attack on them.
+
+Researchers compared 89 generic drugs with what Medicare had paid in 2020. For 77 of them the new pharmacy was cheaper, and the sum came to $3.6bn a year. For twelve it was not. The study covered a quarter of Medicare's generic spending, and [the company had no part in it](https://dallasnews.com/business/health-care/2022/06/21/mark-cubans-pharmacy-could-have-saved-medicare-36-billion-researchers-find). A later study of blood-pressure drugs found [58 of 87](https://pubmed.ncbi.nlm.nih.gov/40971147/) cheaper when bought for 90 days.
+
+The rule has a weak spot, which arithmetic shows.
 
 ```figure
-{
- "kind": "timeline",
- "title": "SEC v. Cuban, 2004–2013",
- "note": "A civil case, not a criminal one. The regulator alleged, a judge dismissed, an appeals court sent the case back, and a jury found him not liable.",
- "events": [
-  ["March 2004", "Discloses a stake in the search company Mamma.com", "He explains the purchase on his blog. By June he holds 600,000 shares."],
-  ["28–29 June 2004", "Sells the whole position", "The SEC later alleged that on 28 June the chief executive had told him of a coming share sale at a discount, after he agreed to keep it confidential."],
-  ["30 June 2004", "The share sale has been announced; the stock opens 9.3% lower"],
-  ["17 November 2008", "The SEC files a complaint", "It alleges insider trading and a loss avoided of more than $750,000. His side's statement that day: the claims are false and the case has no merit."],
-  ["2009", "The district court dismisses the complaint", "A promise to keep information confidential was not, by itself, a promise not to trade."],
-  ["21 September 2010", "The appeals court vacates the dismissal", "The case goes back for discovery and trial. Liability is not decided."],
-  ["16 October 2013", "A jury of nine finds Cuban not liable", "After a trial of two to three weeks and under four hours of deliberation."]
- ],
- "source": "SEC Litigation Releases 20810 and 22855; Fifth Circuit opinion No. 09-10996; Reuters, 16 Oct 2013",
- "sourceUrl": "https://www.sec.gov/litigation/litreleases/2008/lr20810.htm"
-}
+{ "kind": "stack", "title": "On a cheap drug the margin is small change", "sub": "Share of the customer's bill, percent, at the fees of 2022. Two examples: a drug that cost the company $4 and one that cost $40.", "unit": "%",
+  "bars": [{ "name": "$4 drug, bill $12.60", "parts": [["The drug", 32], ["15% margin", 5], ["Pharmacy fee", 24], ["Shipping", 39]] }, { "name": "$40 drug, bill $54.00", "parts": [["The drug", 74], ["15% margin", 11], ["Pharmacy fee", 6], ["Shipping", 9]] }],
+  "note": "The margin is 60 cents on the first and $6 on the second.", "source": "Fees as reported by Fortune, June 2022; own calculation", "sourceUrl": "https://fortune.com/2022/06/21/medicare-costs-compared-mark-cubans-pharmacy/" }
 ```
 
-**The SEC case.** In 2008 the SEC alleged in a civil complaint that Cuban had traded on inside information when he sold his shares of Mamma.com in 2004. He denied it, and on 16 October 2013 a jury found him not liable. The steps are in the figure. Sources: the complaint release ([SEC, 17 Nov 2008](https://www.sec.gov/litigation/litreleases/2008/lr20810.htm)), the reply from his lawyer, which called the case a "gross abuse of prosecutorial discretion" ([his blog, 17 Nov 2008](https://blogmaverick.com/2008/11/17/the-sec/)), the appeals ruling ([Fifth Circuit, 21 Sep 2010](https://www.ca5.uscourts.gov/opinions/pub/09/09-10996-CV0.wpd.pdf)) and the verdict ([SEC Litigation Release 22855](https://www.sec.gov/litigation/litreleases/2013/lr22855.htm); [Reuters via HuffPost, 16 Oct 2013](https://www.huffpost.com/entry/mark-cuban-insider-trading_n_4110257)).
+A pharmacist's work and the software cost about the same for both. Such a business needs a very large number of orders.
 
-**Words against practice.** He advises cash and an index fund, and his own largest named holdings are two growth shares held for about a decade. He has also bought tokens that he later said he had not examined. His answer is that investments and flyers are different things, and flyers must stay small (The Block, above).
+It is not there yet. "I still subsidize every script," Cuban [wrote in the summer of 2026](https://finance.yahoo.com/healthcare/articles/still-subsidize-every-script-billionaire-183007524.html), adding that break-even was closer. The company is private and publishes no accounts, so his word is the only source, and here it is against his own interest.
 
-## Routine and mindset
+## For eight years he told the public to stay in the bank: right at first, then badly wrong
 
-He and Wagner shared a rule in 1999: "Pigs get fat; hogs get slaughtered" (Fast Company, above). In plain words: take a large gain and do not hold out for the last part of it. In 2020 he said the trigger was memory. He had watched personal-computer stocks soar and collapse in the 1980s and expected internet stocks to do the same (Business Insider, above).
+Cuban has written for the public since 2004, so his advice has dates. The 928 posts of his [own blog](https://blogmaverick.com/) were searched by keyword and the hits read.
 
-## What carries over
+One piece of advice keeps coming back: put savings in the bank and leave shares alone. It stands in at least fifteen posts between [April 2004](https://blogmaverick.com/2004/04/25/success-and-motivation-almost-part-2/) and May 2012, older texts posted again included. The figure measures it from every month in which he gave it in a new text.
 
-A large gain in one stock can be sold, held or collared. The payoff figure above shows the three on the retold 1999 terms.
+```figure
+{ "kind": "bar", "title": "Five years after he advised the bank", "sub": "Total return over the five years after the first such post of each month, percent", "unit": "%", "dp": 0,
+  "x": ["Apr 2004", "Sep 2004", "Jan 2006", "Oct 2008", "Aug 2010", "May 2012"], "series": [{ "name": "S&P 500 with dividends", "values": [-16, 5.6, 12, 71.9, 111, 102] }, { "name": "Treasury bills", "values": [15.9, 15.3, 11.3, 0.5, 0.3, 0.8] }],
+  "note": "The five-year stretches overlap, so these are not six independent tests. After October 2008 shares fell by another 38% before they rose.",
+  "source": "Yahoo Finance; Federal Reserve; own calculation", "sourceUrl": "https://blogmaverick.com/2010/08/20/the-stock-market-is-still-for-suckers-and-why-you-should-put-your-money-in-the-bank/" }
+```
 
-### Investing (years)
+In 2004 the bank won, and in 2006 it was a draw without the fear: shares fell by 42% on the way. From October 2008 the same advice cost a reader most of a long rise. The interest had gone as well.
 
-- **Liquidity before return.** He protected the position before he looked for more gain, and his advice to others starts with six months of cash.
-- **A concentrated gain can be bounded without selling.** Listed options allow a collar on most large stocks, for terms of up to two or three years. The cost is the capped upside, largest in the cases that would have turned out best.
-- **Making money and investing it are different skills.** The investing since 1999 shows two strong stock holdings, an uncertain private portfolio and several crypto losses.
+He was at his best on the company he knew. On 3 February 2008 he wrote that [Yahoo should accept Microsoft's offer](https://blogmaverick.com/2008/02/03/why-yahoo-should-say-yes-to-microsoft/) of $31 a share. Yahoo held out. On 20 November it closed at $8.95.
 
-### Swing trading (days to weeks)
+> [!evidence] Eight dated posts, one by one, and what followed
+> These are posts with a subject that has a price. The list is a selection: the advice to use the bank also stands in posts of [4 October](https://blogmaverick.com/2008/10/04/how-to-get-rich/) and [15 October 2008](https://blogmaverick.com/2008/10/15/where-to-put-your-money-right-now/), 25 August 2010 and others.
+>
+> | What he wrote | What followed |
+> |---|---|
+> | [6 June 2005](https://blogmaverick.com/2005/06/06/all-the-gold-in-ft-knox-sell-it/): the US should sell the gold in Fort Knox and pay down debt | Gold went from $427 to $3,647 by Christmas 2026, 8.6 times. The S&P 500 with dividends made 9.3 times |
+> | [2 January 2006](https://blogmaverick.com/2006/01/02/my-investment-advice-for-2006/): savings belong in deposits and Treasuries | A draw after five years. By Christmas 2026 shares had made 8.9 times the money, bills about 1.4 |
+> | [3 February 2008](https://blogmaverick.com/2008/02/03/why-yahoo-should-say-yes-to-microsoft/): Yahoo should sell to Microsoft | It refused, and fell by 68% from the $28.38 it had closed at two days before |
+> | [8 October 2008](https://blogmaverick.com/2008/10/08/im-going-long-right-now/): he is buying shares that pay dividends; no chance that the Dow gets back to 11,000 soon; readers without special knowledge should buy bank deposits | The Dow fell another 29% in five months and passed 11,000 in April 2010. Shares made 88% in five years |
+> | [6 May 2009](https://blogmaverick.com/2009/05/06/the-problem-with-the-stock-market/): the market will definitely be up in a few years | +58% in three years, +126% in five |
+> | [20 August 2010](https://blogmaverick.com/2010/08/20/the-stock-market-is-still-for-suckers-and-why-you-should-put-your-money-in-the-bank/): gather cash and keep it in the bank | Shares +111% in five years, bills +0.3% |
+> | [23 May 2012](https://blogmaverick.com/2012/05/23/facebook-ipo-post-mortem-killer-but-not-for-the-reasons-you-think/): after Facebook's bad first days, put your money in the bank | Shares +102% in five years. Facebook closed at $32 that day and at $737 before Christmas 2026 |
+> | [31 January 2021](https://blogmaverick.com/2021/01/31/the-store-of-value-generation-is-kicking-your-ass-and-you-dont-even-know-it/): digital goods and crypto are the better investment for the new generation | Bitcoin +49% and Ether +20% by Christmas 2026. Shares +118% |
+>
+> His own October 2008 trade was a hedge as well. He wrote that he had put 8% of his net worth into puts on the Dow and had sold them that week at a gain. The size and the gain are his statement.
+>
+> **Limits.** Search words decide what is found, and the reading is one person's. Advice given on television or on X is not counted. In later years he has recommended a cheap index fund and [at most 10%](https://uk.finance.yahoo.com/news/mark-cuban-top-investing-advice-150038264.html) in speculation.
 
-- **Decide the exit while the gain exists.** A swing trader holding a stock that has doubled can test fixed rules for banking part of the gain against holding everything.
-- **A proxy hedge is second best but available.** When he could not hedge Yahoo, he hedged with indexes. Index puts protect against a market fall, not against one stock's own bad news.
+## What carries over is to decide the ceiling while the price is still rising
 
-### Day trading (minutes to hours)
+**Day trading.** A fence is a bracket: the exit on both sides is fixed before the outcome is known. In a day trade the stop and the target do this. The difference lies in the gap. A put pays its strike whatever happens overnight, while a stop sells at the next price there is.
 
-Nothing in his method is intraday. One idea transfers. A collar is a bracket (a floor and a ceiling fixed in advance), which is what a stop and a profit target are in an intraday trade. The difference: a put pays in full through a price gap, while a stop order fills at the next available price.
+**Swing trading.** Cuban's stand-in hedge is the warning. He was right about the bubble, and the basket he bet against still rose for months and cost him at least $20m. A hedge on an index covers the market's risk and leaves the share's own risk open. It can also lose on both sides at once.
 
-### Seven questions
+**Investing.** The hard case is one position that has grown until it is most of what someone owns. Four things follow from the record above.
 
-| Question | What the record shows |
-|---|---|
-| Sizing up when right, cutting when wrong | No sizing rule found. Speculation is meant to stay under 10% |
-| After a string of losses | No rule found. After Titan he blamed his own lack of homework |
-| Keeping gains | The 1999 collar; index puts sold at a gain in October 2008 |
-| Market-wide filter | Judgment, not a rule: he hedged in 1999 and in 2008 on his own reading of the market |
-| Separate books by horizon | In words, yes: cash, investments and "flyers" |
-| Record-keeping | A public blog from 2004 that explained trades at the time. No journal known |
-| Preparation against execution | Says trading well is full-time research |
+- **Whether selling is allowed comes first.** A collar suits a holder who may not sell, or for whom a sale is very costly. Cuban had been in that position for six months.
+- **Selling a part is a rougher fence that needs no bank.** In the test, half sold and half held ended at +12% on average. No case lost more than half.
+- **The price of safety is paid in the best cases.** Whoever fences or sells will sometimes watch the share run away. Applovin stood at almost sixteen times its price two years after the end of 2023.
+- **The question he asked was how much is enough.** He has given the same reason for 24 years: he had more than he needed, and saw no point in risking it for more. That decision needs no forecast.
 
-> [!test] Hypotheses worth checking
-> - For stocks that have doubled within a year, a two-year premium-free collar (put 10% below the price) gives a better worst case and a slightly lower average result than holding, and most of its cost falls on the top tenth of outcomes.
-> - In a trader's own log, positions on which part of a large open gain was banked by rule vary less in final result than positions left alone, at a small cost in average result.
-> - His 2006 advice (bank deposits and Treasury securities, not shares) returned far less than an S&P 500 fund over the 20 years to 2026, and lost far less in 2008. Both halves can be measured.
+In July 2026 he was asked about people who work at the large artificial-intelligence companies, OpenAI and Anthropic among them, and hold much of their wealth in one share. He said that in their place [he would want a collar](https://www.webull.com/news/16025064842159104). (This note was written with the help of a model made by Anthropic.)
 
-> [!take] What to take from it
-> - The fortune was made by selling businesses. It was kept by a hedge. Neither was stock picking.
-> - A collar buys certainty with upside. On the retold terms, the price stayed above the ceiling for eight trading days, and the loss avoided was permanent.
-> - The famous terms of the trade are retellings. The share count, the day he became free to hedge and the price on the next day can be checked, and they fit.
-> - Cash returned and estimated value are different numbers.
+> [!test] Two tests with a number to compare against
+> - **In a trade log:** take every position that was up at least two times the amount risked. Compare the average final result of those on which half was sold there with those left whole. The claim to test: the average hardly differs, and the spread of results is much smaller.
+> - **In price history:** take shares that have tripled in a year and a rule that needs no option: sell at the first close under the 200-day average. Over 2017 to 2026 it ended at +15% on average against +6% for holding, a difference within chance. A longer history with other bubbles could settle it.
 
-## What cannot be copied
+> [!evidence] Tax and the law, for one large winning position in the US
+> - A collar that removes nearly all risk and all gain can count as a sale for tax. Congress wrote that rule in 1997 ([section 1001 of that year's tax act](https://www.govinfo.gov/content/pkg/PLAW-105publ34/html/PLAW-105publ34.htm)). It gives [no safe distance](https://247wallst.com/investing/2026/12/10/yeah-i-feel-real-stupid-sitting-on-my-jet-how-mark-cuban-locked-in-1-billion-of-yahoo-stock-before-it-fell-97/) between floor and ceiling, which is one reason why such collars are wide.
+> - Listed options run to about two years and come in lots of 100 shares. A three-year contract on a billion dollars of restricted shares is written by a bank for very few people.
+> - Company insiders have used collars for decades. A study of such trades found that they [cut the insider's holding by about a quarter](https://ideas.repec.org/a/cup/jfinqa/v36y2001i03p345-370_00.html) on average. A later one judged their timing [more strategic than protective](https://ideas.repec.org/a/bla/finmgt/v44y2015i3p655-683.html).
 
-- **The bank.** A custom three-year collar on $1.4bn of restricted shares is written for very few people. Listed options come in fixed sizes and fixed terms.
-- **The price.** A market that paid $5.7bn for Broadcast.com existed for about two years.
-- **The deal flow.** Television and fame brought him founders, and his name added value to their companies.
+> [!more] Seven questions asked of every name in this series
+> | Question | What the record shows |
+> |---|---|
+> | Sizing up when right, cutting when wrong | No sizing rule found. Speculation is meant to stay under 10% |
+> | After a string of losses | No rule found. After Titan he blamed his own lack of homework |
+> | Keeping gains | The collar of 1999; index puts sold at a gain in October 2008 |
+> | Market-wide filter | Judgment: he hedged in 1999 and 2008 on his own reading |
+> | Separate books by horizon | In words, yes: cash, investments and "flyers" |
+> | Record-keeping | A public blog since 2004 that explained trades at the time |
+> | Preparation against execution | Says trading well is full-time research, and that others should not try |
 
-## What to learn first
+> [!more] Sources, and what was not opened
+> - **Primary:** Broadcast.com's annual report and merger agreement; Yahoo's merger filing, its report of 7 October 1999 and its annual reports; SEC releases 20810 and 22855; the appeals opinion; the order in the Voyager case; transcripts of C-SPAN (2006) and Lex Fridman (2024); all 928 posts of his blog; the Forbes 400 entries of 2000 to 2003.
+> - **Data:** US share prices from Alpaca; Yahoo Finance; interest rates from the Federal Reserve.
+> - **Not opened:** the interviews with Howard Stern, Earn Your Leisure and All-In were read in press reports. The drug company's own site refuses automated readers, so its present fees were not checked.
+> - **Record grades.** Businesses sold: A to B. The hedge: B for its existence, C for its terms. Private deals: C to D. There is no audited return for any year.
+>
+> How each profile is researched is in the [method post](/research/investor-styles-method). Private investing is explained in the [venture primer](/research/venture-primer).
 
-- **Put, call, strike, premium and collar:** in the [options primer](/research/options-primer).
-- **Sale restrictions:** why a seller paid in shares cannot always sell them.
-- **Cash basis and mark to market:** money returned, against an estimate of what is still held. See the [venture primer](/research/venture-primer).
-
-## Sources
-
-All are linked where first used.
-
-- Primary: Broadcast.com's annual report, prospectus and merger agreement; Yahoo's Form S-4 of June 1999, its 8-K reports of 20 July and 7 October 1999 and its annual reports for 1999 to 2002; SEC Litigation Releases 20810 and 22855; the Fifth Circuit opinion; the order of dismissal in the Voyager case; his blog posts of 2004, 2006 and 2008.
-- Secondary: the press reports as linked; [Yahoo Finance](https://finance.yahoo.com/quote/NFLX/history/) for the stock calculations.
-- Limits: no contract, filing or report from 1999 or 2000 with the collar's terms was found, so every payoff number here is an illustration on retold terms. The 2020 interview was read through Business Insider, and the Fast Company page through an archive copy. The original advice interviews could not be opened. The district court's 2009 ruling was read through the appeals court's summary of it.
-
-This is a study of how one person invests. It is not advice.
+This is a study of how one person invested. It is not advice.
