@@ -1,7 +1,12 @@
 // Shared: read the cleaned bars, compute the template, walk a trade.
 const fs = require("fs"), D = process.env.MMDATA;
 const { days, I } = JSON.parse(fs.readFileSync(D + "/clean.json")), fd = fs.openSync(D + "/clean.bin", "r");
-function load(k) { const [s, off, n] = I[k], b = Buffer.alloc(n * 26); fs.readSync(fd, b, 0, b.length, off); const ab = b.buffer.slice(b.byteOffset, b.byteOffset + b.length);
+// False jumps in the file (a ticker used again by another company, reverse splits that the split list lacks), found by mark-cuban/0-jumps.js.
+// With MM_FIX=1 such a series is cut at the jumps and only its longest clean stretch is returned.
+const CUT = {}; if (process.env.MM_FIX) for (const [k, day] of JSON.parse(fs.readFileSync(__dirname + "/data/false-jumps.json")).cuts) (CUT[k] = CUT[k] || []).push(day);
+function load(k) { const q = load0(k); if (!CUT[k]) return q; let best = [0, 0], st = 0; for (let i = 1; i <= q.n; i++) if (i === q.n || CUT[k].some((z) => q.d[i] >= z && q.d[i - 1] < z)) { if (i - st > best[1] - best[0]) best = [st, i]; st = i; }
+  const r = { ...q, n: best[1] - best[0] }; for (const f of ["d", "o", "h", "l", "c", "v", "raw"]) r[f] = q[f].slice(best[0], best[1]); return r; }
+function load0(k) { const [s, off, n] = I[k], b = Buffer.alloc(n * 26); fs.readSync(fd, b, 0, b.length, off); const ab = b.buffer.slice(b.byteOffset, b.byteOffset + b.length);
   const d = new Uint16Array(ab.slice(0, n * 2)), x = new Float32Array(ab.slice(n * 2, n * 22)), raw = new Float32Array(ab.slice(n * 22)); const o = new Float32Array(n), h = new Float32Array(n), l = new Float32Array(n), c = new Float32Array(n), v = new Float32Array(n);
   for (let i = 0; i < n; i++) { o[i] = x[i * 5]; h[i] = x[i * 5 + 1]; l[i] = x[i * 5 + 2]; c[i] = x[i * 5 + 3]; v[i] = x[i * 5 + 4]; } return { k, s, n, d, o, h, l, c, v, raw }; }
 function sma(a, w) { const n = a.length, r = new Float32Array(n).fill(NaN); let s = 0; for (let i = 0; i < n; i++) { s += a[i]; if (i >= w) s -= a[i - w]; if (i >= w - 1) r[i] = s / w; } return r; }

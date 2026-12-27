@@ -250,7 +250,7 @@ A venture fund lives from winners of a hundred times. Its rule does not move to 
 Neither rule caught the index on average, in years when the index did unusually well.
 
 > [!evidence] The ten-share test in full
-> **Rule, written first.** First session of each quarter, January 2017 to October 2023: 28 dates. All US shares and foreign shares listed there at $12 or more, with average trading of $20 million a day over 50 days and a rise of 50% or more in 12 months. Ten at random in equal parts, 756 sessions. 2,000 hands for each date.
+> **Rule, written first.** First session of each quarter, January 2017 to October 2023: 28 dates. All US shares and foreign shares listed there at $12 or more, with average trading of $20 million a day over 50 days and a rise of 50% or more in 12 months. Ten at random in equal parts, 756 sessions. 2,000 hands for each date. A later check found false price jumps in 42 series of the data, mostly tickers taken over by another company. Without them 7,378 cases remain, and no average moves by more than one cent on the dollar.
 >
 > | Per $1 | Average | Middle hand | Worst tenth | Best tenth | Loses money |
 > |---|---|---|---|---|---|

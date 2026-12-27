@@ -1,207 +1,289 @@
 ---
-title: "Making room for luck: a reading of the Luck Field Manual, with the evidence checked"
+title: "Making room for luck: more tries help when each one pays its way"
 date: 2026-11-24
+updated: 2026-12-26
+edition: 2
+short: Making room for luck
 tags: [reading-notes, research]
 collection: reading-notes
 vault: Studies/50 Reading Notes/Making Room for Luck
-summary: A popular 33-rule guide says luck can be engineered; its ideas reduce to three jobs (meet more chances, survive the bad ones, notice the good ones), the research behind them is strong for some rules and thin for others, and the advice only works where a failed attempt is cheap.
+summary: Can luck be made? Partly. Experiments show that meeting more people and making more attempts bring more lucky breaks. A replay of 46 years of real lottery draws shows the limit, because extra tries that cost more than they return only make a loss more certain.
+hook: Give 1,000 people one lottery number each and replay 46 years of real draws. After 365 draws, 305 are ahead. At the end, nobody is.
+accent: "#3f4a9a"
+accentDark: "#a9b4f2"
+cover: making-room-for-luck-cover
+coverAlt: Four days of chart paper from a 1967 radio telescope, 384 feet of it, laid out in strips and drawn to scale. One ringed spot, a quarter of an inch long, is the space taken up by the first pulsar ever recognised. The length is real; the wiggles are invented.
 ---
 
-"The Luck Field Manual" is a 33-rule guide by the newsletter Polymath Investor. Its claim is that lucky people are not born lucky: they behave in ways that put them in the path of more chances. This note summarises the guide in a few hundred words, checks its main claims against the studies behind them, and asks what carries over to investing and trading. The short version: the 33 rules reduce to three jobs, the evidence is strong for some and thin for others, and the central advice to take more shots holds only where a failed shot is cheap.
+> [!short]
+> - The first pulsar took up **a quarter of an inch** of chart paper on a telescope that produced 96 feet a day. A US radar operator recorded pulsars the same summer and did not know what they were.
+> - Meeting more people brings more chances. In an experiment, 90 minutes in the same room raised the odds that two scientists applied for a grant together from **0.16% to 0.28%**.
+> - Among 2,887 physicists, the best paper was equally likely to be the first, the last or any in between. Nobody could say in advance which try would count.
+> - More tries work in both directions. Replaying 46 years of New York lottery draws, 305 of 1,000 loyal numbers were ahead after 365 draws and **none** at the end.
+> - A lucky year and a skilled year look the same. The best tenth of baseball teams at mid-season kept only about half of their lead.
+> - What carries over: first find out what one try is worth after its cost. Then decide how many to make.
 
-The guide was published for the newsletter's paying subscribers on 4 January 2026 under the title "How To Manufacture Luck" ([Polymath Investor](https://www.polymathinvestor.com/p/the-luck-field-manual-rules-for-engineering)). A six-page version circulated on social media, and this note was written from that version. The rules themselves are the author's work and are not reproduced here. What follows is a summary in other words, with the sources checked independently.
+## A quarter of an inch in 384 feet of paper
 
-## The guide in three jobs
+In August 1967 a radio telescope outside Cambridge recorded a small smudge. Jocelyn Bell, a 24-year-old doctoral student, was reading its paper charts by eye, 96 feet of them a day. One pass over its strip of sky took four days. The smudge filled [about a quarter of an inch](https://www.cam.ac.uk/stories/journeysofdiscovery-pulsars).
 
-The guide's central image is rain and a bucket. Nobody controls the rain, but the size of the bucket is a choice. The idea has an older name, the luck surface area, from a 2010 essay by Jason Roberts: luck grows with what a person does multiplied by how many people hear about it ([Codus Operandi, 2010](https://www.codusoperandi.com/posts/increasing-your-luck-surface-area)).
+She called it "scruff". It did not look like a twinkling radio source or like interference, and she remembered seeing it before, at the same place in the sky. For weeks she tried to record it at higher speed and got nothing. On 28 November it came back as pulses, one and a third seconds apart. It was the first [pulsar](https://www.bigear.org/vol1no1/burnell.htm) anyone had recognised, a dead star that spins and sweeps a radio beam past the Earth like a lighthouse.
 
-The 33 rules sit in nine parts. Read together they describe three jobs.
+She was lucky that the star lay in her strip of sky. The rest had been prepared. She had spent two years helping to build a telescope designed to catch fast flicker. The group had decided to read the first charts by eye and leave the computer for later. And she read every foot.
 
-```figure
-{
- "kind": "compare",
- "title": "Thirty-three rules, three jobs",
- "cols": [
-  {
-   "title": "1. Meet more chances",
-   "tag": "Parts I to IV of the guide",
-   "items": [
-    "Make more attempts, and drop the ones that fail quickly.",
-    "Let people see the work: publish, explain, be easy to find.",
-    "Keep many loose acquaintances and link groups that do not talk to each other.",
-    "Spend time where the people and ideas of a field gather.",
-    "Build a mix of skills that few others have."
-   ]
-  },
-  {
-   "title": "2. Survive the bad ones",
-   "tag": "Parts V and VI",
-   "items": [
-    "Prefer bets that can lose a little and win a lot.",
-    "Refuse any bet that can end the game, whatever it promises.",
-    "Keep most resources safe and a small part in bold experiments.",
-    "Remove debt and other sources of fragility first.",
-    "Keep spare time and money, decide reversible things fast, and keep commitments short."
-   ]
-  },
-  {
-   "title": "3. Notice and convert",
-   "tag": "Parts VII to IX",
-   "items": [
-    "Stay relaxed enough to see what was not being looked for.",
-    "Vary routines; say yes to things of unclear value.",
-    "Build deep knowledge, so that an oddity is recognised as a signal.",
-    "Treat a setback as a starting point.",
-    "Keep going for years, with people who also plan to."
-   ]
-  }
- ],
- "note": "A summary in this note's own words, grouped differently from the original. The guide gives each rule a short explanation and an example."
-}
-```
+A US Air Force sergeant in Alaska, Charles Schisler, had the same luck that summer. His radar picked up about a dozen radio sources, some of them pulsars, and he [kept careful logs](https://physicstoday.aip.org/news/air-force-had-early-warning-of-pulsars). His detections [never showed the pulses](https://www.astronomy.com/science/pulsars-at-50-still-going-strong/), and his work was secret. He told the story forty years later.
 
-The guide's own one-line formula says the same: more exposure, better positioning to recognise a chance, and enough resilience to still be playing when it arrives.
+> [!more] What happened to the discovery, and to the student
+> Within about two months Bell had found three more pulsars, one of them on a freezing December night when the receiver worked for just five minutes. She also went back through her older charts, several miles of them.
+>
+> The 1974 Nobel Prize in Physics went to two men: Martin Ryle for his radio telescopes, and her supervisor Antony Hewish for his ["decisive role"](https://www.nobelprize.org/prizes/physics/1974/summary/) in the discovery of pulsars. The astronomer Fred Hoyle [criticised the award](https://paperspast.natlib.govt.nz/newspapers/CHP19750410.2.98) in public in 1975. Bell Burnell herself said in 1977 that she was not upset, and that a supervisor carries the final responsibility for a project. She has put her omission down to [having been a student](https://physicsworld.com/a/overlooked-for-the-nobel-jocelyn-bell-burnell/).
+>
+> In 2018 she received a £2.3 million prize and gave all of it away, to help people from under-represented groups become physicists ([University of Cambridge](https://www.cam.ac.uk/stories/journeysofdiscovery-pulsars)).
+>
+> She has described the frame of mind behind the thoroughness: she was convinced she was not clever enough for Cambridge and would be sent home, so she worked as hard as she could.
 
-## An older map: four kinds of chance
+## Chance comes in four kinds, and three of them can be fed
 
-The neurologist James Austin sorted luck into four kinds in his 1978 book *Chase, Chance, and Creativity*. The venture investor Marc Andreessen summarised them in a 2007 essay that is still the easiest introduction ([Andreessen, 2007](https://pmarchive.com/luck_and_the_entrepreneur.html)).
+James Austin, a neurologist, sorted luck in this way in a book of 1978 and in a [short paper](https://pubmed.ncbi.nlm.nih.gov/514115/) a year later. All four kinds were at work in Cambridge.
 
 ```figure
 {
  "kind": "tiles",
- "title": "Austin's four kinds of chance",
+ "title": "Four kinds of chance, and one smudge",
  "tiles": [
-  ["I", "Blind luck", "Arrives with no effort: where and when a person is born, a random event."],
-  ["II", "Luck from motion", "Activity stirs things up, and unrelated events collide."],
-  ["III", "Luck from preparation", "A trained eye sees a chance that others walk past."],
-  ["IV", "Luck from being unusual", "A chance that finds one person because of that person's odd mix of interests."]
+  ["I", "Blind luck", "It arrives with no effort. A pulsar happened to cross the strip of sky the telescope could see."],
+  ["II", "Luck from moving", "Activity stirs things up. The telescope swept the whole strip every four days."],
+  ["III", "Luck from knowing", "A trained eye sees what others pass over. She knew what a normal chart looked like."],
+  ["IV", "Luck from being oneself", "It follows from one person's own way of acting. She feared being sent home, so she checked everything."]
  ],
- "note": "The guide's three jobs cover kinds II, III and IV. Kind I is left over, and it is large: no rule changes the year or the country a person starts in.",
- "source": "James Austin, Chase, Chance, and Creativity (1978), as summarised by Marc Andreessen (2007)",
- "sourceUrl": "https://pmarchive.com/luck_and_the_entrepreneur.html"
+ "note": "The four kinds are Austin's. Matching them to the pulsar is this note's reading.",
+ "source": "J. H. Austin, The varieties of chance in scientific research, Medical Hypotheses, 1979",
+ "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/514115/"
 }
 ```
 
-This matters for the guide's opening claim that luck is not random. Part of it is. A 2018 simulation by three Italian researchers gave a population normally spread talent and random lucky and unlucky events. The most successful individuals were almost never the most talented. They were people of middling talent with more lucky events ([Pluchino, Biondo and Rapisarda, 2018](https://arxiv.org/abs/1802.07068)). A model is not a measurement, but it is a fair warning: the stories of lucky people are told by those for whom it worked.
+Kind I is large and nobody can feed it. No habit changes the country or the year in which a person is born.
 
-## What the evidence supports
+A study published in 2026 looked at more than 750 major discoveries. About one in six reports a lucky moment, and those moments tend to come soon after somebody builds [a new instrument](https://researchonline.lse.ac.uk/id/eprint/137197). Others with the same tool could then have found the same thing. The Cambridge telescope fits the pattern.
 
-| Claim in the guide | Evidence | How strong |
-|---|---|---|
-| Loose acquaintances bring more opportunities than close friends | Granovetter's 1973 survey; a randomised experiment on 20 million LinkedIn members (2022) | Strong, with limits |
-| Linking separate groups produces better ideas | Burt's 2004 study of 673 managers at a large US electronics company | Good, observational |
-| More attempts produce more hits | Simonton's work on creative careers: the share of hits per work stays roughly constant | Moderate; describes people who were already eminent |
-| A relaxed mind notices more | Wiseman's newspaper experiment | Suggestive; one researcher's popular account |
-| Persistence predicts success better than talent | Duckworth's grit studies; a 2017 review of 88 samples | Overstated |
-| Most jobs are never advertised ("85%") | An online survey of self-selected respondents | Weak |
-| Never risk total ruin; prefer small losses and large gains | Arithmetic, not psychology | Strong |
+The question is popular. The newsletter Polymath Investor sells its subscribers a guide called "How To Manufacture Luck". Its [public page](https://www.polymathinvestor.com/p/the-luck-field-manual-rules-for-engineering) argues that habits and choices put people in the way of luck. The paid text is not used here. This note looks at the published studies instead.
 
-**Weak ties.** Mark Granovetter asked people who had found a job through a contact how often they saw that contact. The paper has become one of the most cited in sociology ([Granovetter, 1973](https://doi.org/10.1086/225469)).
+## The famous studies of lucky people prove little
+
+The psychologist Richard Wiseman spent ten years with 400 people who called themselves very lucky or very unlucky. His best-known test used a newspaper. Asked to count its photographs, the unlucky took about two minutes. The lucky took seconds, because they noticed a half-page message giving the number ([Wiseman, 2003](http://www.richardwiseman.com/resources/The_Luck_Factor.pdf)).
+
+It is a fine story. The article does not say how many people took the newspaper test, and it shows no table. In his month-long "luck school", 80% of the volunteers said they had become happier and luckier. The article mentions no comparison group, so the effect of simply expecting a change cannot be separated.
+
+One of his tests had a hard outcome. He asked 700 people who were about to buy lottery tickets how lucky they were. The lucky ones were [twice as confident](https://www.scientificamerican.com/article/as-luck-would-have-it/) of winning. They won no more than the others.
+
+> [!evidence] The lucky golf ball that stopped working
+> In 2010 a German team reported that people putted better with a ball they had been told was lucky. The group was small, 28 people, and the gap was large, [35% more putts](https://www.golfdigest.com/story/david-owen-mag-2010-09).
+>
+> Two American researchers repeated the experiment twice, with far more statistical power and a sample size fixed in advance. Players with the "lucky" ball performed almost exactly like the others ([Calin-Jageman and Caldwell, 2014](https://doi.org/10.1027/1864-9335/a000190)).
+>
+> Feeling lucky may still help a person to try things. That is a different claim, and these experiments did not test it.
+
+## Meeting more people has been tested, and it works up to a point
+
+In 1973 the sociologist Mark Granovetter published a small survey of people who had found a new job through a contact. Few had heard of it from somebody close.
 
 ```figure
 {
  "kind": "hbar",
- "title": "How often job finders saw the contact who told them about the job",
- "sub": "Percent of 54 people in a Boston suburb who found a new job through a personal contact",
+ "title": "The tip rarely came from a close friend",
+ "sub": "How often people had been seeing the contact who told them about their new job. Percent of 54 people.",
  "unit": "%",
  "rows": [
-  ["Often (at least twice a week)", 16.7],
-  ["Occasionally (more than once a year)", 55.6],
+  ["Often (twice a week or more)", 16.7],
+  ["Occasionally", 55.6],
   ["Rarely (once a year or less)", 27.8]
  ],
- "highlight": ["Occasionally (more than once a year)"],
- "note": "Five in six heard about the job from someone they did not see often. The sample is small: 54 professional, technical and managerial workers. The 2022 experiment below is the stronger evidence.",
+ "highlight": ["Occasionally"],
+ "note": "A small sample: professional, technical and managerial workers in one suburb of Boston.",
  "source": "Granovetter, The Strength of Weak Ties, American Journal of Sociology, 1973",
  "sourceUrl": "https://doi.org/10.1086/225469"
 }
 ```
 
-In 2022 the idea was tested as an experiment. LinkedIn's connection suggestions were varied at random for more than 20 million members over five years. Weaker ties did lead to more job moves, but only up to a point: moderately weak ties worked best, and the very weakest added little. The effect was strongest in digital industries; in less digital ones strong ties did more ([Rajkumar and co-authors, Science, 2022](https://doi.org/10.1126/science.abl4476)).
+The idea waited half a century for a large experiment. LinkedIn varied its suggestions of new contacts at random for more than 20 million members. Weaker ties did lead to more job moves, up to a point. The best ones shared [about ten friends](https://doi.org/10.1126/science.abl4476) with the member; contacts who shared almost none, or very many, did less. In less digital industries, strong ties worked better.
 
-**Bridging groups.** Ronald Burt found that managers whose contacts spanned separate groups had their ideas rated more highly by senior executives, and were paid and promoted better ([Burt, 2004](https://doi.org/10.1086/421787)). The study observes; it cannot show that bridging caused the results.
+Chance meetings can be arranged as well. At Harvard Medical School, researchers were put at random into the same room for 90 minutes. For any two of them, the chance of later applying for a grant together rose [from 0.16% to 0.28%](https://pmc.ncbi.nlm.nih.gov/articles/PMC5786275/). That is a gain of three quarters, with a wide range around it, from almost nothing to a doubling, and some versions of the calculation leave it on the edge of chance. It is still only one pair in 350.
 
-**Volume.** Dean Simonton's studies of scientists and composers found that the chance of any single work being a hit does not rise with experience, so those who produce more have more hits ([Simonton, 1997](https://doi.org/10.1037/0033-295X.104.1.66)). The guide adds its own caution in a footnote: quality and distribution still matter.
+Both numbers matter. The room raised the odds, and most conversations led nowhere. This is what fed luck usually looks like: a small chance, made somewhat larger, many times.
 
-**Noticing.** Richard Wiseman gave people who called themselves lucky or unlucky a newspaper and asked them to count the photographs. The second page carried a half-page message stating that there were 43. Self-described unlucky people took about two minutes, because they missed it. Lucky people took seconds ([Wiseman, 2003](http://www.richardwiseman.com/resources/The_Luck_Factor.pdf)). The account comes from a magazine article about his book, drawn from 400 volunteers who answered advertisements, without the sample sizes of the experiment itself. It is a memorable demonstration, not a settled finding.
+## Nobody knows in advance which try will count
 
-**Persistence.** Angela Duckworth's studies found that grit (sustained effort and interest over years) predicted who finished a military academy's first summer and who went furthest in a national spelling contest ([Duckworth and co-authors, 2007](https://doi.org/10.1037/0022-3514.92.6.1087)). A later review pooled 88 samples and 66,807 people. It found that grit is "only moderately correlated with performance" and overlaps very strongly with conscientiousness, a long-known personality trait ([Credé, Tynan and Harms, 2017](https://doi.org/10.1037/pspp0000102)). Persistence helps. The claim that it beats talent goes further than the data.
+Is there an age for the big success? A team led by Roberta Sinatra lined up all the papers of 2,887 physicists in the order they were written. The most cited one was [equally likely to sit anywhere](https://doi.org/10.1126/science.aaf5239) in the line. Scientists have their hits young mainly because they publish more when they are young.
 
-## The arithmetic under the advice
+Talent did not vanish. The same study finds a personal factor that stays stable through a career and lifts or lowers everything a scientist produces. In their model, luck decides which paper. Skill decides how good a typical one is.
 
-Two of the guide's parts are arithmetic. Taking more shots raises the chance of at least one hit. Protecting the downside keeps the player alive to take them. The same number of attempts drives both, in opposite directions.
+> [!evidence] Hot streaks are real, and who was left out
+> In 2018 an overlapping team studied 3,480 artists, 6,233 film directors and 20,040 scientists. Most had one period in which their work did far better than usual: [91%, 82% and 90%](https://doi.org/10.1038/s41586-018-0315-8). It usually came once and lasted about four to six years. Its start could not be predicted, and people did not produce more during it.
+>
+> The physicists had careers of at least 20 years. Those who gave up are missing, so the study cannot say how often a long wait is never rewarded.
+
+> [!more] Four more findings: persistence, bridges, volume, visibility
+> - **Persistence.** Angela Duckworth found that grit, sustained effort over years, predicted who finished a military academy's first summer ([2007](https://doi.org/10.1037/0022-3514.92.6.1087)). A review of 88 samples with 66,807 people found only a moderate link to performance, and a very strong overlap with plain conscientiousness ([2017](https://doi.org/10.1037/pspp0000102)).
+> - **Bridges.** Ronald Burt studied 673 managers of one company. Those who linked separate groups had their ideas rated higher and were paid better ([2004](https://doi.org/10.1086/421787)). He observed; he did not experiment.
+> - **Volume.** Dean Simonton found long before the physicists that the share of hits in a creative career stays roughly constant, so those who make more have more hits, and more failures ([1997](https://doi.org/10.1037/0033-295X.104.1.66)).
+> - **Visibility.** Jason Roberts called the product of doing things and telling people about them the "luck surface area" ([2010](https://www.codusoperandi.com/posts/increasing-your-luck-surface-area)). It is a picture, not a measurement.
+
+So far the advice writes itself: try more often. It leaves out one number.
+
+## A thousand loyal players, 46 years, and nobody ahead
+
+New York has drawn a three-digit number since 1980, at first once a day and since December 2001 twice. A dollar on the right number pays [$500](https://www.lottery.net/new-york/numbers-game). There are only 1,000 possible numbers, so every loyal player there could ever be fits into one calculation.
+
+Give each player one number and a dollar for every draw, 25,983 of them up to 25 December 2026. The draws are [real](https://data.ny.gov/d/hsys-3def); the players are imaginary, and today's prize is applied to all 46 years. Set the wheels to any number.
+
+```figure
+{
+ "kind": "custom",
+ "module": "making-room-for-luck-number",
+ "title": "The life of a lucky number",
+ "sub": "One dollar on the same number in every draw of the New York Numbers game since 2 September 1980",
+ "height": 800,
+ "alt": "A chart of money won less money staked for one three-digit number over 25,983 real draws, inside the range of all 1,000 numbers. Below it, the count of numbers that are ahead falls from 305 after 365 draws to none. With a prize of $1,200 on the same draws, 815 would end ahead.",
+ "table": {
+  "head": ["After this many draws", "Date", "Ahead at $500", "Ahead at $1,000", "Ahead at $1,200"],
+  "rows": [["365", "October 1981", "305", "305", "305"], ["1,000", "July 1983", "93", "268", "616"], ["3,652", "October 1990", "30", "489", "489"], ["7,305", "November 2000", "5", "460", "619"], ["14,610", "June 2011", "1", "494", "710"], ["25,983", "December 2026", "0", "518", "815"]]
+ },
+ "note": "Assumes today's prize of $500 for a straight bet in every year, no tax and no bonus promotions. Early on, a single hit decides who is ahead, so the counts move in jumps.",
+ "source": "Computed from the winning numbers published by the New York State Gaming Commission",
+ "sourceUrl": "https://data.ny.gov/d/hsys-3def"
+}
+```
+
+After 365 draws, 305 of the 1,000 were ahead. Any of them could have told a story about a lucky number. In the next 365 draws, 28% of those winners came out ahead, against 31% of the others, which is no clear difference.
+
+Number 509 held out longest. It was last ahead on 18 August 2012. By the end the two best numbers were each $5,983 down, and the middle one had lost $12,983.
+
+On average each dollar brought back 50 cents, so every extra draw made the hole deeper.
+
+The last buttons carry the point of this note. Imagine that the same hits paid $1,200, a prize New York does not offer, and 815 of the 1,000 finish ahead, on the same draws and with the same patience. Persistence multiplies whatever a single try is worth, in either direction.
+
+## The number to know is what one try costs
+
+A try is worth its chance of success times what the success brings. Below that price, more tries help. Above it, they hurt. The trap is that one curve rises in both cases.
+
+```figure
+{
+ "kind": "custom",
+ "module": "making-room-for-luck-tries",
+ "title": "At least one hit, or ahead?",
+ "sub": "The chance of each, by number of tries. It opens on a dear long shot. Press the cheap one and watch the lower curve.",
+ "height": 640,
+ "alt": "Two curves by number of tries. The chance of at least one hit rises in every case. The chance of being ahead in money rises only when a try is worth more than it costs. A 2% chance of $1,000 at $5 a try: 87% ahead after 100 tries. The same at $30 a try: 14%.",
+ "data": { "presets": [["Long shot, dear", 2, 1000, 30], ["Same shot, cheap", 2, 1000, 5], ["A lottery number", 0.1, 500, 1], ["A small edge", 52, 200, 100], ["Same edge after costs", 52, 200, 105]] },
+ "table": {
+  "head": ["One try", "Worth", "Costs", "At least one hit in 100", "Ahead after 100", "Ahead after 500"],
+  "rows": [["2% chance of $1,000", "$20", "$5", "87%", "87%", "over 99%"], ["2% chance of $1,000", "$20", "$30", "87%", "14%", "5%"], ["52% chance of $200", "$104", "$100", "over 99%", "62%", "80%"], ["52% chance of $200", "$104", "$105", "over 99%", "46%", "41%"]]
+ },
+ "note": "Exact arithmetic with invented numbers. It assumes that the tries are independent and the chance never changes. The teeth in the lower curve are real: one more hit is needed each time the cost passes another prize.",
+ "source": "Calculated for this note"
+}
+```
+
+A 2% chance of $1,000 is worth $20. At $5 a try, a hundred tries end ahead 87 times in 100. At $30, the hit still arrives 87 times in 100. Three hits then only return the money, and the player is ahead 14 times. Somebody who counts hits will feel lucky all the way down.
+
+The last two buttons show how thin the line can be. A bet worth $104 that costs $100 gets safer the longer it runs. Add $5 of cost, and the same bet, made with the same skill, loses more the longer it runs.
+
+This also explains why cheapness is the friend of luck. A letter, a sketch or a conversation costs little, so even a tiny chance can pay for it. When a try is dear, the chance has to be known quite well before volume is a virtue.
+
+## One try that can end the game spoils all the others
+
+Cost has an extreme form, the try that finishes the player. A second chance per try is then running, and it adds up in the same way.
 
 ```figure
 {
  "kind": "bar",
- "title": "The same 200 attempts, two outcomes",
- "sub": "Percent chance, by number of attempts, when each attempt has a 2% chance of a large success and a 1% chance of ending the game",
+ "title": "The same 200 tries, two outcomes",
+ "sub": "Percent chance, when each try has a 2% chance of a large success and a 1% chance of ending the game",
  "unit": "%",
  "x": ["1", "10", "25", "50", "100", "200"],
- "xName": "Number of attempts",
+ "xName": "Number of tries",
  "series": [
-  {"name": "At least one large success (2% each)", "values": [2.0, 18.3, 39.7, 63.6, 86.7, 98.2]},
-  {"name": "Still in the game (1% chance of ruin each)", "values": [99.0, 90.4, 77.8, 60.5, 36.6, 13.4]}
+  {"name": "Enough tries for one success (2% each)", "values": [2.0, 18.3, 39.7, 63.6, 86.7, 98.2]},
+  {"name": "Still in the game (1% ruin each)", "values": [99.0, 90.4, 77.8, 60.5, 36.6, 13.4]}
  ],
  "labels": "all",
- "note": "Calculated here: 1 − 0.98ⁿ for the first series and 0.99ⁿ for the second. An invented example. With no chance of ruin, 100 attempts make a success close to certain. With a 1% chance of ruin per attempt, the player is out before the hundredth attempt almost two times in three."
+ "note": "An invented example. The two series are calculated separately: 1 − 0.98ⁿ and 0.99ⁿ.",
+ "source": "Calculated for this note"
 }
 ```
 
-So "take more shots" is good advice only for a certain kind of shot.
+A 1% risk of ruin sounds small. After a hundred tries, 63 players in 100 are gone. The lucky hit may still come, to somebody else.
+
+## A lucky year looks exactly like a good one
+
+The thousand numbers have no skill at all, and still 305 of them had a good start. How long does it take before a record says something about the person behind it? Three guesses.
 
 ```figure
 {
- "kind": "quadrant",
- "title": "Which shots are worth repeating",
- "xAxis": ["A failed attempt costs little", "A failed attempt can cost everything"],
- "yAxis": ["A success can be very large", "A success is small or capped"],
- "cells": [
-  ["Repeat as often as possible", "An essay, a prototype, an introduction, a small trade with a fixed risk and a tested edge."],
-  ["Size small, or refuse", "A concentrated bet with borrowed money. One bad draw ends the series."],
-  ["Do efficiently", "Routine work. Volume adds a little each time and nothing more."],
-  ["Avoid", "Selling insurance against rare disasters; adding to a loser with no exit."]
+ "kind": "check",
+ "title": "How much of a good start is luck?",
+ "items": [
+  {"q": "Baseball, 1980 to 2025. The best tenth of teams won 63% of their first 81 games. What share of the next 81 did they win?", "min": 45, "max": 70, "step": 1, "unit": "%", "answer": 56, "why": "**56%.** An average team wins 50%, so 13 points of lead became 6, about half. Half a season is already long: more than 80 results per team."},
+  {"q": "The lottery again. In the first half of all draws the 100 luckiest numbers came up 19.5 times each; the average was 13. How often in the second half?", "min": 8, "max": 22, "step": 1, "unit": "", "answer": 13, "why": "**13.1 times**, the average. There was nothing to keep. A lead that vanishes completely was luck."},
+  {"q": "A fund manager really is 2 points a year better than the index, and typically lands 6 points above or below that. After how many years does the record usually pass the common test for luck?", "min": 1, "max": 60, "step": 1, "unit": " years", "answer": 36, "why": "**36 years**, and even then only half of such managers pass it. The calculation: twice 6 divided by 2, squared. Many careers are shorter."}
  ],
- "note": "The guide's first part belongs in the top left cell only. Its fifth part is the reason."
+ "source": "Baseball: computed from Retrosheet game logs, 1,086 team seasons. Lottery: computed from data.ny.gov. Fund: arithmetic",
+ "sourceUrl": "https://www.retrosheet.org/gamelogs/index.html"
 }
 ```
 
-One more condition is missing from the guide. More attempts help only when each attempt has a positive expected result. In a game with a negative expectation, such as a casino bet or a trading rule with no edge after costs, more attempts make a loss more certain, not less. The [quant primer](/research/quant-primer) shows the arithmetic and how many trades it takes to tell an edge from chance.
+The same test can be run on any record: compare the first stretch with the next one of equal length. In basketball, ten games already say a good deal. In baseball, ten say almost nothing.
+
+```figure
+{
+ "kind": "line",
+ "title": "Basketball shows its best teams early, baseball late",
+ "sub": "Correlation between a team's winning share in its first games and in the next games of equal number. 0: the start says nothing. 1: it says everything.",
+ "x": ["5", "10", "20", "40", "80"],
+ "xName": "Games in each stretch",
+ "points": true,
+ "min": 0,
+ "series": [
+  {"name": "Basketball, 1980–2015", "values": [0.35, 0.51, 0.61, 0.77, null]},
+  {"name": "Baseball, 1980–2025", "values": [0.09, 0.13, 0.22, 0.29, 0.50]}
+ ],
+ "note": "Regular seasons: 984 basketball and 1,318 baseball team seasons, slightly fewer at the long end. The lottery numbers, over two halves of 12,991 draws: 0.04, no clear difference from zero. Teams change during a season, which lowers all figures a little.",
+ "source": "Computed from Retrosheet game logs and FiveThirtyEight's NBA results (CC BY 4.0)",
+ "sourceUrl": "https://www.retrosheet.org/gamelogs/index.html"
+}
+```
+
+Games differ in how fast they reveal skill, and the slow ones produce the most convincing lucky people. Anyone who asks only the winners how they did it will hear about hard work and good habits. The losers with the same habits are not interviewed.
+
+> [!evidence] A model world in which the most talented rarely win
+> Three Italian researchers built a simulation in 2018. Its people had talent spread like height, and lucky or unlucky events hit them at random. The richest at the end were almost never the most talented. They were people of middling talent with more lucky events ([Pluchino, Biondo and Rapisarda](https://arxiv.org/abs/1802.07068)). It is a model, and its result follows from how it was built. It does show that such a world would look much like ours.
 
 ## What carries over
 
-### Investing (years)
+**Day trading.** Many small tries are the whole business, so the average result of one try after all costs decides everything. If the average is below zero, a second trade in the hour does what the second draw of the day did for the lottery player: the loss comes sooner. More trades cannot repair a missing edge.
 
-- **Survival comes first.** [Warren Buffett](/research/warren-buffett) keeps large cash reserves for the same reason the guide gives for keeping slack: the best opportunities appear when others are forced to sell. [Ken Griffin's](/research/ken-griffin) firm bought distressed trading books in 2006 and 2007 because it had spare capacity, and nearly failed in 2008 when it did not.
-- **Being early needs staying power.** [Michael Burry](/research/michael-burry) was right about mortgages two years before it paid. He survived the wait because the bet could lose only a known amount.
-- **A watch list is a prepared mind.** [Bill Ackman's](/research/bill-ackman) firm follows several hundred businesses for years and buys when a specific event makes one cheap. That is Austin's third kind of chance in practice.
+How many trades it takes to know is a matter of arithmetic. Suppose the average result is a tenth of the amount risked, and typical results are 1.2 times the risk either way. After about 580 trades such an edge has an even chance of passing the common test for luck. The [quant primer](/research/quant-primer) has the formula and its limits.
 
-### Swing trading (days to weeks)
+**Swing trading.** Tries count only when they are separate. Five stocks from one industry bought in the same week are closer to one try than to five. A [stop](def:stop) keeps the cost of a failed try roughly known, and a price gap overnight can still break it. The next try also needs money that is still free: [Warren Buffett](/research/warren-buffett) had cash when prices fell in 1973, 1987 and 2008, and he bought.
 
-- **Many small bets with a fixed risk** are the trading form of "more shots". They belong in the top left cell only if the setup has a tested edge and each loss is capped by a stop.
-- **Reversible decisions fast.** An entry with a stop is a reversible decision: the cost of being wrong is known in advance. Jeff Bezos made the general point in his 2015 letter to Amazon shareholders, calling such choices "two-way doors" ([Amazon, 2015 letter](https://www.sec.gov/Archives/edgar/data/1018724/000119312516530910/d168744dex991.htm)). Position size and overnight exposure are less reversible and deserve the slower thought.
-- **Slack.** An account that is always fully invested cannot act on the best setup of the month.
+**Investing.** The big wins are few. From 1926 to 2016 the best 4% of US companies account for [the whole net gain](https://doi.org/10.1016/j.jfineco.2018.06.004) of the stock market over Treasury bills. A cheap [index fund](def:index-fund) is the many-tries answer: it holds the future winners without knowing them, at a cost per try close to nothing. A handful of shares needs either skill or luck, and a few good years will not show which.
 
-### Day trading (minutes to hours)
-
-- **Attention.** Wiseman's experiment has a trading reading: a trader counting ticks on one chart can miss the larger message on the screen, such as the direction of the index or a level from the daily chart. Preparation before the open is the cheap fix, because it decides in advance what is worth noticing.
-- **Ruin is a daily question.** A daily loss limit is the intraday form of "never risk total ruin". It keeps one bad morning from removing the next hundred attempts.
-- **Volume is not a virtue by itself.** For strategies such as 5-minute opening range breakouts, more trades help only while each trade still meets the setup's conditions. Extra trades taken to "stay active" have a different, usually negative, expectation.
-
-> [!test] Hypotheses worth checking
-> - In a trade log, days with a written plan before the open show more trades that match a defined setup, and a higher average result in units of risk, than days without one.
-> - Trades taken after the day's planned setups were exhausted have a lower expectancy than the planned ones.
-> - Ideas that were written down and shared with at least one other person before the trade were sized more consistently than ideas that were not.
+> [!test] Three questions for a trade log or a price history
+> - **Is one try worth its cost?** Take the average result per trade after commissions, spread and slippage. Compare it with zero, and give the range as well.
+> - **Does the extra try pay?** Sort trades by their place in the day: first, second, third and later. If later trades average less than the first ones, compare the later ones alone with zero.
+> - **Was the good stretch skill?** Split the log into two halves by date and rank the setups in each. If the ranking of the first half says nothing about the second, treat it like the hundred lucky numbers.
 
 > [!take] What to take from it
-> - The 33 rules reduce to three jobs: meet more chances, survive the bad ones, notice the good ones.
-> - The network rules rest on the best evidence. The persistence and attention rules rest on less than the guide suggests.
-> - "Take more shots" applies only where a miss is cheap and the average shot is worth taking.
-> - Part of luck stays random. The rules shift the odds; they do not remove the dice.
+> - Luck can be fed: more cheap tries, more people from outside the usual circle, and enough knowledge to recognise an odd result.
+> - Volume helps only while one try is worth more than it costs, and while no single try can end the game.
+> - A good start is weak evidence. How weak depends on the game.
 
-## Sources
+> [!evidence] Sources, method and limits
+> - **Lottery:** all 25,983 evening and midday draws from 2 September 1980 to 25 December 2026, from New York's open data. The count covers a straight bet of $1 on each draw. The prize was read at a results site; the state's own rule book refused an automated download, so it was not checked there, and neither were prizes in earlier decades. A test of the draws finds them consistent with pure chance. The prizes of $1,000 and $1,200 are imagined.
+> - **Baseball at mid-season:** the lead kept depends a little on where the season is cut. For the best tenth it runs from 46% to 53% between 70 and 81 games.
+> - **Baseball data:** The information used here was obtained free of charge from and is copyrighted by Retrosheet. Interested parties may contact Retrosheet at www.retrosheet.org. Ties are left out. A team season counts only if it has enough games for both stretches.
+> - **Basketball:** results collected by FiveThirtyEight, which end in 2015.
+> - **The 36 years** come from (2 × 6 ÷ 2)², which assumes that the manager's edge and its swings stay the same for all that time.
+> - **Read for this note:** Bell Burnell's talk of 1977 and her Cambridge interview, Wiseman's article, the physicists' study, the LinkedIn and Harvard papers. Austin's paper, the 2026 study of discoveries, the golf replication and Bessembinder's study were read as abstracts, the 1975 report on Hoyle and the size of the golf effect as search extracts. Wiseman's book was not opened, and it may hold details that his article leaves out.
 
-- The guide: Polymath Investor, ["How To Manufacture Luck"](https://www.polymathinvestor.com/p/the-luck-field-manual-rules-for-engineering) (The Luck Field Manual), 4 January 2026.
-- Studies and essays: [Roberts, 2010](https://www.codusoperandi.com/posts/increasing-your-luck-surface-area); [Andreessen, 2007](https://pmarchive.com/luck_and_the_entrepreneur.html) on Austin's four kinds of chance; [Granovetter, 1973](https://doi.org/10.1086/225469); [Rajkumar and co-authors, 2022](https://doi.org/10.1126/science.abl4476); [Burt, 2004](https://doi.org/10.1086/421787); [Simonton, 1997](https://doi.org/10.1037/0033-295X.104.1.66); [Wiseman, 2003](http://www.richardwiseman.com/resources/The_Luck_Factor.pdf); [Duckworth and co-authors, 2007](https://doi.org/10.1037/0022-3514.92.6.1087); [Credé, Tynan and Harms, 2017](https://doi.org/10.1037/pspp0000102); [Pluchino, Biondo and Rapisarda, 2018](https://arxiv.org/abs/1802.07068); [Amazon's 2015 shareholder letter](https://www.sec.gov/Archives/edgar/data/1018724/000119312516530910/d168744dex991.htm).
-- Limits of this note: the guide was read in its six-page circulated form; the full subscriber version was not opened. The abstracts of the 2017 and 2022 papers and the full text of Wiseman's article, the Amazon letter and the 2018 paper's summary were read for this note. The figures from Granovetter, Burt, Simonton and Duckworth are given from the papers as widely reported and were not re-read in full. The "85%" job figure could not be traced to a study with a described sample.
-
-This is a reading note. It is not advice.
+This is a research note. It is not advice.

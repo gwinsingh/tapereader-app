@@ -1,0 +1,6 @@
+// node baseball-cut.js (run in the folder with gl/): how much of the lead the best teams keep when the season is cut at another game. Reviewer's check.
+const fs=require("fs");let S={};for(const f of fs.readdirSync("gl")){const y=+f.replace(/\D/g,"");if(!y)continue;fs.readFileSync("gl/"+f,"latin1").trim().split("\n").forEach(l=>{const c=l.split(",").map(s=>s.replace(/"/g,""));const v=+c[9],h=+c[10];if(v===h)return;(S[y+c[3]]=S[y+c[3]]||[]).push(v>h?1:0);(S[y+c[6]]=S[y+c[6]]||[]).push(h>v?1:0)})}
+const m=(v,i)=>v.reduce((a,x)=>a+x[i],0)/v.length;
+for(const n of [70,75,78,79,80,81])for(const q of [.05,.1,.2]){const p=Object.entries(S).filter(([k,r])=>r.length>=2*n).map(([k,r])=>[m(r.slice(0,n).map(x=>[x]),0),m(r.slice(n,2*n).map(x=>[x]),0)]).sort((a,b)=>b[0]-a[0]);const t=p.slice(0,Math.round(p.length*q));console.log(n,q,p.length,m(t,0).toFixed(3),m(t,1).toFixed(3),"kept",((m(t,1)-.5)/(m(t,0)-.5)).toFixed(2))}
+// first half vs rest of season, all full seasons
+const p=Object.entries(S).filter(([k,r])=>r.length>=155).map(([k,r])=>[m(r.slice(0,81).map(x=>[x]),0),m(r.slice(81).map(x=>[x]),0)]).sort((a,b)=>b[0]-a[0]);const t=p.slice(0,Math.round(p.length*.1));console.log("81 v rest",p.length,m(t,0).toFixed(3),m(t,1).toFixed(3));

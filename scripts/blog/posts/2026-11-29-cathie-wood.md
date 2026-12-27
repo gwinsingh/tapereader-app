@@ -390,7 +390,7 @@ Some of the 29% were spectacular. Nvidia had halved by December 2018 and stood a
 >
 > **After a fall of 80% instead of half:** 462 cases, 4% back at the old high within three years.
 >
-> **Limits.** Dividends of the shares are left out and those of the index are in, which costs these companies little. No trading costs. Cases of the same month move together, so 1,131 is far less evidence than it looks. The rule is run by itself: it says nothing about an owner who knows the company well. Scripts: `halved.js`, `control.js`.
+> **Limits.** Dividends of the shares are left out and those of the index are in, which costs these companies little. No trading costs. Cases of the same month move together, so 1,131 is far less evidence than it looks. A check after publication found false price jumps in 42 series of the data, mostly tickers taken over by another company. Without them 1,113 cases remain, and the shares given here (29%, 54%, 24% against 26%) are the same. The rule is run by itself: it says nothing about an owner who knows the company well. Scripts: `halved.js`, `control.js`.
 
 ## Now: SpaceX is nearly a tenth, and the fund is flat for the year
 

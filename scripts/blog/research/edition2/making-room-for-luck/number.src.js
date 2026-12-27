@@ -1,0 +1,43 @@
+// Pick a number: 1,000 imaginary players, one three-digit number each, $1 on every real draw of the New York Numbers game from 2 September 1980 to 25 December 2026.
+// Real draws (data.ny.gov, set hsys-3def), today's $500 prize applied to all years. Built by research/edition2/making-room-for-luck/pack.js from number.src.js: edit the source, not this file.
+TR.custom("making-room-for-luck-number", function (el, data, api) {
+  var B = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-_", RAW = "@@RAW@@", N = +"@@N@@", YR = "@@YR@@".split(",").map(Number), Y0 = 1980;
+  var D = new Uint16Array(N), th = api.theme(), F = '"Segoe UI", system-ui, sans-serif', num = 509, prize = 500, STEP = 73, i, k = 0;
+  for (i = 0; i < RAW.length; i += 5) { var v = 0; for (var j = 0; j < 5; j++) v = v * 64 + B.indexOf(RAW[i + j]); [Math.floor(v / 1048576), Math.floor(v / 1024) % 1024, v % 1024].forEach(function (x) { if (k < N) D[k++] = x; }); }
+  var W = [], c = new Uint16Array(1000); W.push(c.slice()); for (i = 0; i < N; i++) { c[D[i]]++; if ((i + 1) % STEP === 0 || i === N - 1) W.push(c.slice()); }
+  function at(g) { return Math.min(N, g * STEP); } function year(d) { for (var y = 0; y < YR.length; y++) if (d <= YR[y]) return Y0 + y; return Y0 + YR.length - 1; }
+  var mid = [], lo = [], hi = [], ahead = [];
+  function crowd() { mid = []; lo = []; hi = []; ahead = []; for (var g = 0; g < W.length; g++) { var a = Array.prototype.slice.call(W[g]).sort(function (p, q) { return p - q; }), n = at(g), cnt = 0; a.forEach(function (w) { if (w * prize > n) cnt++; }); ahead.push(g ? cnt : 0); lo.push(a[0] * prize - n); mid.push(a[500] * prize - n); hi.push(a[999] * prize - n); } }
+  function two(n) { return ("00" + n).slice(-3); } function usd(v) { return api.fmt(v, "$", { dp: 0 }); }
+  el.innerHTML = '<div class="mrn-top"><div class="mrn-dig">' + [0, 1, 2].map(function (q) { return '<div><button type="button" class="ibtn" data-d="' + q + '" data-s="1" aria-label="Digit ' + (q + 1) + ' up">+</button><b></b><button type="button" class="ibtn" data-d="' + q + '" data-s="-1" aria-label="Digit ' + (q + 1) + ' down">−</button></div>'; }).join("") +
+    '</div><div class="mrn-side"><p class="mrn-big"></p><p class="mrn-say"></p></div></div><div class="mrn-pre"><button type="button" class="ibtn" data-n="509">Last one ahead</button><button type="button" class="ibtn" data-n="3">Best at the end</button><button type="button" class="ibtn" data-n="224">Worst at the end</button><button type="button" class="ibtn" data-n="r">Any number</button></div>' +
+    '<p class="mrn-cap"></p><div class="mrn-pic"><canvas aria-hidden="true"></canvas></div><p class="mrn-cap mrn-c2">Players ahead, of 1,000</p><div class="mrn-cnt"><canvas aria-hidden="true"></canvas></div>' +
+    '<p class="mrn-q">Now imagine a higher prize, on the same draws</p><div class="mrn-pay">' + [[500, "$500, as it is"], [1000, "$1,000, break-even"], [1200, "$1,200, above cost"]].map(function (p) { return '<button type="button" class="ibtn" data-p="' + p[0] + '">' + p[1] + "</button>"; }).join("") + '</div><p class="mrn-end"></p>';
+  var $ = function (q) { return el.querySelector(q); }, $$ = function (q) { return [].slice.call(el.querySelectorAll(q)); };
+  function path() { var o = { w: 0, last: 0, pk: 0, pkAt: 0 }; for (var d = 0; d < N; d++) { if (D[d] === num) o.w++; var n = o.w * prize - d - 1; if (n > 0) o.last = d + 1; if (n > o.pk) { o.pk = n; o.pkAt = d + 1; } } o.net = o.w * prize - N; return o; }
+  function fit(box) { var cv = box.firstChild, q = Math.min(2, window.devicePixelRatio || 1), w = box.clientWidth, h = box.clientHeight, g = cv.getContext("2d"); cv.width = Math.round(w * q); cv.height = Math.round(h * q); g.setTransform(q, 0, 0, q, 0, 0); g.clearRect(0, 0, w, h); return { g: g, w: w, h: h }; }
+  function draw() {
+    var f = fit($(".mrn-pic")), g = f.g, s = f.w < 520, L = s ? 50 : 62, R = f.w - 10, T = 12, Bt = f.h - 26; if (!f.w) return;
+    var top = Math.max.apply(null, hi), bot = Math.min.apply(null, lo), pad = (top - bot) * 0.05; top += pad; bot -= pad; function X(d) { return L + (R - L) * d / N; } function Y(v) { return T + (Bt - T) * (top - v) / (top - bot); }
+    var st = [2000, 5000, 10000, 20000].filter(function (q) { return (top - bot) / q <= 6; })[0] || 20000; g.font = "500 13px " + F; g.textAlign = "right"; g.textBaseline = "middle"; g.lineWidth = 1;
+    for (var v = Math.ceil(bot / st) * st; v <= top; v += st) { g.strokeStyle = v === 0 ? th.axis : th.line; g.beginPath(); g.moveTo(L, Y(v)); g.lineTo(R, Y(v)); g.stroke(); g.fillStyle = th.muted; g.fillText(v === 0 ? "$0" : (v < 0 ? "−$" : "$") + Math.abs(v / 1000) + "k", L - 7, Y(v)); }
+    g.beginPath(); hi.forEach(function (q, n) { g.lineTo(X(at(n)), Y(q)); }); for (var n = lo.length - 1; n >= 0; n--) g.lineTo(X(at(n)), Y(lo[n])); g.closePath(); g.fillStyle = th.ink2; g.globalAlpha = 0.13; g.fill(); g.globalAlpha = 1;
+    g.setLineDash([5, 5]); g.strokeStyle = th.muted; g.beginPath(); mid.forEach(function (q, n) { g.lineTo(X(at(n)), Y(q)); }); g.stroke(); g.setLineDash([]);
+    g.strokeStyle = th.accent; g.lineWidth = 2.4; g.lineJoin = "round"; g.beginPath(); g.moveTo(X(0), Y(0)); var w = 0; for (var d = 0; d < N; d++) if (D[d] === num) { g.lineTo(X(d), Y(w * prize - d)); w++; g.lineTo(X(d + 1), Y(w * prize - d - 1)); } g.lineTo(X(N), Y(w * prize - N)); g.stroke();
+    g.fillStyle = th.muted; g.textBaseline = "alphabetic"; g.textAlign = "center"; (s ? [1990, 2005, 2020] : [1985, 1990, 1995, 2000, 2005, 2010, 2015, 2020, 2025]).forEach(function (y) { g.fillText(y, X(YR[y - Y0 - 1]), f.h - 6); });
+    f = fit($(".mrn-cnt")); g = f.g; T = 20; Bt = f.h - 4; var last = ahead[ahead.length - 1], mx = Math.max(400, Math.max.apply(null, ahead.slice(1))); function H(q) { return Bt - (Bt - T) * q / mx; }
+    g.fillStyle = th.accent; g.globalAlpha = 0.7; g.beginPath(); g.moveTo(X(0), Bt); ahead.forEach(function (q, n) { if (n) g.lineTo(X(at(n)), H(q)); }); g.lineTo(X(N), Bt); g.closePath(); g.fill(); g.globalAlpha = 1; g.strokeStyle = th.axis; g.lineWidth = 1; g.beginPath(); g.moveTo(L, Bt); g.lineTo(R, Bt); g.stroke();
+    g.font = "600 14px " + F; g.fillStyle = th.ink; g.textAlign = "left"; g.fillText(ahead[5] + " after " + at(5) + " draws", L + 2, 13); g.textAlign = "right"; g.fillText((last || "none") + " at the end", R, Math.max(13, Math.min(Bt - 8, H(last) - 7)));
+  }
+  function text() {
+    var o = path(), s = two(num), e = ahead[ahead.length - 1]; $$(".mrn-dig b").forEach(function (b, q) { b.textContent = s[q]; }); $$("[data-n]").forEach(function (b) { b.setAttribute("aria-pressed", String(b.dataset.n === String(num))); }); $$("[data-p]").forEach(function (b) { b.setAttribute("aria-pressed", String(+b.dataset.p === prize)); });
+    $(".mrn-big").textContent = usd(o.net); $(".mrn-big").className = "mrn-big" + (o.net < 0 ? " mrn-dn" : "");
+    $(".mrn-say").textContent = "Number " + s + " came up " + o.w + " times in " + api.fmt(N, "", { dp: 0 }) + " draws. " + (o.net > 0 ? "It ended ahead. Its best moment was in " + year(o.pkAt) + ", " + usd(o.pk) + " up." : o.last ? "Its best moment was in " + year(o.pkAt) + ", " + usd(o.pk) + " up. It was last ahead in " + year(o.last) + "." : "It was never ahead, not for one day.");
+    $(".mrn-cap").innerHTML = "Money won less money staked, playing <b>" + s + "</b> on every draw. Grey: the range of all 1,000 numbers. Dashes: the middle one.";
+    $(".mrn-end").textContent = prize === 500 ? "At $500 each dollar staked brings back 50 cents on average. The longer the thousand play, the fewer are ahead: " + ahead[5] + " after the first " + at(5) + " draws, " + (e || "nobody") + " at the end." : prize === 1000 ? "At $1,000 each dollar brings back about a dollar. Time then takes no side: " + e + " of the 1,000 end ahead, and what they won the others lost." : "At $1,200 each dollar brings back about $1.20. Now the tries work for the player, and " + e + " of the 1,000 end ahead. New York pays less than half of that.";
+  }
+  function all(sayIt) { text(); draw(); if (sayIt) api.say($(".mrn-say").textContent); }
+  $$("[data-d]").forEach(function (b) { b.onclick = function () { var s = two(num).split("").map(Number), q = +b.dataset.d; s[q] = (s[q] + +b.dataset.s + 10) % 10; num = s[0] * 100 + s[1] * 10 + s[2]; all(1); }; });
+  $$("[data-n]").forEach(function (b) { b.onclick = function () { num = b.dataset.n === "r" ? Math.floor(Math.random() * 1000) : +b.dataset.n; all(1); }; }); $$("[data-p]").forEach(function (b) { b.onclick = function () { prize = +b.dataset.p; crowd(); all(); api.say($(".mrn-end").textContent); }; });
+  crowd(); api.onTheme(function (t) { th = t; draw(); }); api.size(draw); all();
+});
