@@ -1,0 +1,10 @@
+.kkt-pic { position: relative; height: 270px; } .kkt-pic svg { position: absolute; inset: 0; width: 100%; height: 100%; } .kkt-pic text { font: 500 14px var(--sans); fill: var(--ink2); }
+.kkt-on { fill: var(--note, var(--accent)); } .kkt-off { fill: color-mix(in srgb, var(--note, var(--accent)) 22%, var(--surface)); } .kkt-lo { fill: #c45c28; } [data-theme="dark"] .kkt-lo { fill: #d67846; }
+.kkt-read { position: absolute; right: 0; top: 18px; width: 72%; text-align: right; } .kkt-read p { margin: 0; font: 400 16px/1.45 var(--sans); color: var(--ink2); }
+.kkt-read .kkt-big { font: 700 58px/1.1 var(--sans); letter-spacing: -0.03em; color: var(--note, var(--accent)); font-variant-numeric: tabular-nums; } .kkt-read .kkt-big.kkt-neg { color: #a84712; } [data-theme="dark"] .kkt-read .kkt-big.kkt-neg { color: #e8925c; }
+.kkt-bal { margin: 16px 0 6px; } .kkt-bal p { display: flex; justify-content: space-between; margin: 10px 0 4px; font: 500 15px/1.3 var(--sans); color: var(--ink2); } .kkt-bal b { color: var(--ink); font-variant-numeric: tabular-nums; } .kkt-bal div { height: 14px; } .kkt-bal i { display: block; height: 100%; border-radius: 0 3px 3px 0; transition: width 0.35s ease; }
+.kkt-win { background: var(--note, var(--accent)); } .kkt-los { background: #c45c28; } [data-theme="dark"] .kkt-los { background: #d67846; }
+.kkt-dial { display: block; margin-top: 16px; font: 500 15px/1.4 var(--sans); color: var(--ink2); } .kkt-dial b { color: var(--ink); } .kkt-dial input { display: block; width: 100%; height: 38px; margin: 0; accent-color: var(--note, var(--accent)); }
+.kkt-btn { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 6px; } .kkt-btn .ibtn { padding: 0 14px; font-size: 14.5px; } .kkt-btn .ibtn[aria-pressed="true"] { border-color: var(--note, var(--accent)); box-shadow: inset 0 0 0 1px var(--note, var(--accent)); color: var(--note, var(--accent)); }
+@media (max-width: 760px) { .kkt-pic { height: 230px; } .kkt-read .kkt-big { font-size: 48px; } .kkt-read { width: 80%; } }
+@media (prefers-reduced-motion: reduce) { .kkt-bal i { transition: none; } }

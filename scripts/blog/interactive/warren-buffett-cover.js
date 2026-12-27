@@ -12,7 +12,7 @@ TR.custom("warren-buffett-cover", function (el, data, api) {
   var HOLD = 13, FOLD = 1.2, GROW = 17, ROUND = HOLD + FOLD + GROW;
   api.loop(function (t) {
     var g = c.g, w = el.clientWidth, h = el.clientHeight, m = w < 761, f = '500 ' + (m ? 14 : 15) + 'px "Segoe UI", system-ui, sans-serif';
-    var R = m ? Math.min(h * 0.4, w * 0.36) : Math.min(h * 0.43, w * 0.215), x = m ? w * 0.5 : w * 0.745, y = m ? h * 0.44 : h * 0.47;
+    var R = m ? Math.min(h * 0.36, w * 0.42) : Math.min(h * 0.43, w * 0.215), x = m ? w * 0.5 : w * 0.745, y = m ? h * 0.51 : h * 0.47;
     g.clearRect(0, 0, w, h); g.lineJoin = "round";
     var u = t % ROUND, q = u - HOLD, p = N, now, done, k, r, a, hot = -1;
     if (q > 0 && q < FOLD) { q /= FOLD; p = N * (1 - q * q * (3 - 2 * q)); } else if (q >= FOLD) { q -= FOLD; p = Math.min(N, q < 5 ? q * 6 : 30 + (q - 5) * 31 / (GROW - 5)); }
@@ -39,11 +39,11 @@ TR.custom("warren-buffett-cover", function (el, data, api) {
     g.fillStyle = th.ink2; g.fillText("$1,000 in Berkshire, 1964 to " + (1964 + yr) + ": " + money(v), x, y + R * 1.06 + (m ? 20 : 26));
     if (p > 34) {
       var s = Math.min(1, (p - 34) / 3), rx = x - rad(W[34]) * 0.7, ry = y - rad(W[34]) * 0.55, lx = m ? x - R * 0.98 : x - R * 1.0, ly = m ? 15 : y - R * 1.0;
-      g.globalAlpha = s; line(g, lx + (m ? 34 : 44), ly + 13, rx, ry); g.textAlign = "left"; g.fillStyle = th.ink; g.fillText("The lead: made by 1998", m ? 14 : lx - 26, ly);
+      g.globalAlpha = s; line(g, lx + 44, ly + 32, rx, ry); g.textAlign = "left"; g.fillStyle = th.ink; g.fillText("Lead over the index:", m ? 14 : lx - 26, ly); g.fillText("won by 1998", m ? 14 : lx - 26, ly + 19);
     }
     if (p > 58) {
       s = Math.min(1, (p - 58) / 3); g.globalAlpha = s; var ox = x + R * 0.62, oy = y - R * 0.60, tx = m ? w - 14 : Math.min(w - 22, x + R * 1.12);
-      line(g, m ? w - 50 : tx - 60, (m ? 15 : y - R * 1.0) + 13, ox, oy); g.textAlign = "right"; g.fillStyle = th.ink; g.fillText("Half the money: after 2020", tx, m ? 15 : y - R * 1.0);
+      line(g, m ? w - 50 : tx - 60, m ? 47 : y - R * 1.0 + 13, ox, oy); g.textAlign = "right"; g.fillStyle = th.ink; if (m) { g.fillText("Half the money:", tx, 15); g.fillText("after 2020", tx, 34); } else g.fillText("Half the money: after 2020", tx, y - R * 1.0);
     }
     g.globalAlpha = 1;
   }, 0);
