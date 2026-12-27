@@ -1,0 +1,14 @@
+// Yearly points for interactive/kevin-oleary-wait.js and the cover. node 4-export.js <French folder> <cpi.csv> → prints JSON of own yearly indices (derived, not the library's rows)
+const { run, M, S, CP } = require("./2-homemade.js"), N = M.length, i0 = M.indexOf("192801"), out = { y0: 1927, sets: {}, R: [1], C: [1] };
+const ends = []; for (let k = i0; k < N; k++) if (M[k].slice(4) === "12" || k === N - 1) ends.push(k);
+{ let r = 1; for (let k = i0; k < N; k++) { r *= 1 + S.mkt[k]; if (ends.includes(k)) { out.R.push(+r.toPrecision(6)); out.C.push(+(CP(M[k]) / CP("192712")).toPrecision(4)); } } }
+for (const a of ["payers", "high"]) { let p = 1, r = 1, q = 0, d = 0; const P = [1], Q = [0], K = [0]; for (let k = i0; k < N; k++) { const c = p * (S[a][k] - S[a + "P"][k]); p *= 1 + S[a + "P"][k]; r *= 1 + S.mkt[k]; q += c / r; d += c; if (ends.includes(k)) { P.push(+p.toPrecision(6)); Q.push(+q.toPrecision(6)); K.push(+d.toPrecision(6)); } } out.sets[a] = { P, Q, K }; }
+if (require.main === module) {
+  console.log(JSON.stringify(out));
+  const e = console.error;
+  for (const a of ["payers", "high"]) { const { P, K } = out.sets[a], cash = K.slice(1).map((x, i) => x - K[i]); let w = [0, 0, 0]; for (let i = 0; i < cash.length - 1; i++) for (let j = i + 1; j < cash.length - 1; j++) { const f = cash[j] / cash[i] - 1; if (f < w[0]) w = [f, 1928 + i, 1928 + j]; } e(a, "largest fall in yearly cash", (w[0] * 100).toFixed(0) + "%", w[1], w[2]); for (const [u, v] of [[2000, 2003], [2007, 2010], [2008, 2010], [2019, 2021]]) e(a, "cash", u, v, ((cash[v - 1928] / cash[u - 1928] - 1) * 100).toFixed(0) + "%");
+    const r = run(M.indexOf("192909"), N, a, "mkt"); const c0 = CP("192909"); let n1, n2; r.pa.forEach((x, k) => { const m = M[M.indexOf("192909") + k]; if (!n1 && k > 24 && x >= 100) n1 = m; if (!n2 && k > 24 && x / CP(m) * c0 >= 100) n2 = m; }); e(a, "from Sept 1929: low", Math.min(...r.pa.slice(0, 60)).toFixed(0), "capital back in dollars", n1, "in purchasing power", n2); }
+  // yearly formula against the monthly run
+  for (const [s, t] of [[1928, 1947], [1965, 1984], [2000, 2019], [2007, 2026]]) { const a = "payers", o = out.sets[a], i = s - 1928, j = t - 1927, f = 100 * out.R[j] / out.R[i] - 100 / o.P[i] * out.R[j] * (o.Q[j] - o.Q[i]), m = run(M.indexOf(s + "01"), t === 2026 ? N : M.indexOf(t + "12") + 1, a, "mkt"); e("check", s, t, "yearly formula B", f.toFixed(1), "monthly", m.B.toFixed(1), "A", (100 * o.P[j] / o.P[i]).toFixed(1), m.A.toFixed(1)); }
+  for (const a of ["payers", "high"]) for (const L of [10, 20, 30]) { let n = 0, w = 0; const o = out.sets[a]; for (let i = 0; i + L < o.P.length - 1; i++) { const j = i + L, A = o.P[j] / o.P[i], X = out.R[j] / out.R[i] - out.R[j] / o.P[i] * (o.Q[j] - o.Q[i]); n++; if (X > A) w++; } e(a, L, "years from each January:", n, "seller ahead", w); }
+}
