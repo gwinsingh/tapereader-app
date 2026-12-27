@@ -1,0 +1,255 @@
+---
+title: "William O'Neil: buy leaders, cut losses at 8%, mind the market"
+date: 2026-11-29
+updated: 2026-12-27
+edition: 2
+short: William O'Neil
+tags: [research, profile, trader-styles, momentum, technical]
+series: trader-styles
+summary: He bought leading growth stocks as they reached new highs, cut every loss at 7 or 8%, and asked the market first. His rules on one card, and which held up.
+hook: In 1961 he picked good stocks and only broke even. So he marked every trade in red on its chart, and wrote his first rules for selling.
+fit: US growth stocks · weeks to months · breakouts to new highs · swing traders
+proof: No statement of his own account was ever published. Five funds run by him, by his people or on his newspaper's lists have public results, and none kept up with the S&P 500.
+{{FM}}
+---
+
+> [!short]
+> - **How he made money:** he bought fast-growing companies as their shares passed the top of a long rest, near a new high. He sold most winners after a gain of 20 to 25%.
+> - **What he achieved:** by his own account $5,000 became $200,000 in 1962 and 1963. No statement is public. His method became a school, and a newspaper.
+> - **What to copy:** one loss limit for every purchase, and the yearly look at his own trades on their charts.
+> - **What to handle with care:** the cup with handle. Picked out by a computer, his favourite pattern did no better than an ordinary day.
+
+## He picked the right stocks in 1961 and still broke even
+
+William O'Neil was 28 and a stockbroker in Los Angeles. By his own account the first half of 1961 went well. By December the gains were gone and he had just broken even, in a year when the S&P 500 rose 23%.
+
+He got out charts of everything he had traded. With a red pen he marked where he had bought and where he had sold, and he laid the market averages over them. The marks showed him two different skills. He could choose stocks. He had no plan for selling them ([O'Neil, 1988](https://archive.org/details/howtomakemoneyin0000onei) and 2002).
+
+So he wrote selling rules. Early in 1962 they put him out of every stock he owned. He was entirely in cash, he wrote later, with no idea that a crash was coming. By late June the S&P 500 stood 28% below its high of December.
+
+He went on to found *Investor's Business Daily* and to write a book that later traders such as [Mark Minervini](/research/mark-minervini) and [Kristjan Kullamägi](/research/kristjan-kullamagi) built on. He died in 2023, aged 90.
+
+## The winning fund had paid a new high every time
+
+In 1959 O'Neil studied how the successful Dreyfus Fund bought. He marked its purchases on charts, more than a hundred of them. Every single stock had been bought at a new high, he told [Jack Schwager](https://archive.org/details/marketwizardsint0000schw).
+
+So he stopped looking for cheap shares. He wanted companies whose profits were growing fast, and then he waited for the share to rest.
+
+The rest he liked best looks like a teacup seen from the side. A share falls from 100 to 75 and takes some months to climb back to 99. That is the **cup**. Then it sags to 92 for a week or two, while fewer shares change hands. That small dip is the **handle**. The usual reading: holders who sat through the fall sell once they are even, and the handle gives them time to go.
+
+He bought as the price passed 99, the top of the handle, on heavy trading. Traders call that price the [pivot](def:pivot). Above 104 he let it go. If he had paid 99, he was out at about 91. Near 120 he sold most winners.
+
+He refused to buy a share on its way down, to buy more of a loser, or to act on a tip.
+
+> [!card] His rules on one card
+> | Moment | What he did |
+> |---|---|
+> | Before anything | Asked whether the whole market was rising |
+> | Choosing | Fast-growing profits, and a share stronger than 80% of the others |
+> | Purchase | As the price left its rest, on heavy volume, at most 5% above the pivot |
+> | First size | Half the planned position |
+> | It went right | Added twice, each time 2 or 3% higher, then stopped |
+> | It went wrong | Out at 7 or 8% below the purchase, without exception |
+> | A gain of 20 to 25% | Sold. A share that got there within three weeks was held for eight |
+> | Once a year | Marked every trade on its chart and wrote new rules from the errors |
+>
+> From his books of 1988 to 2009. The order is ours. [All the rules](#what-are-his-exact-rules)
+
+Apple in 2004 is a case from his own book. The levels follow his rules; the decisions are the reader's.
+
+{{fig:Apple, March 2004}}
+
+On 4 March Apple passed the pivot of $24.94 and closed at $25.16. In June his rule sold it, 20% above the pivot. By the end of November Apple stood 157% above that purchase. A fixed target gives up the rare giant. The eight-week exception was meant to keep some of them.
+
+## In October 1962 he waited for the market to say yes
+
+On a Monday evening President Kennedy [told Americans](https://www.archives.gov/milestone-documents/aerial-photograph-of-missiles-in-cuba) that there were Soviet missiles in Cuba. On Tuesday the S&P 500 fell 2.7%. On Wednesday, 24 October, it rose 3.2% on the heaviest volume of the month.
+
+That Wednesday O'Neil closed a bet on falling prices for an account he managed. It had sold the retailer Korvette [short](def:short) at $35.13, and he bought the shares back at $21.88. Six days later the account bought Chrysler. The dates are in a ledger in [his first book](https://archive.org/details/howtomakemoneyin0000onei).
+
+His books made a rule of such days. After a fall he waited for the first higher close and counted it as day one. A strong rise on growing volume, from day four on, allowed him to buy again. He called it a [follow-through day](def:follow-through).
+
+**No clear difference.** Since 1950 the signal has held 40 times and failed 41 on the S&P 500, about as often as a purchase on any other day. [The count](#does-the-market-signal-work)
+
+It came in every one of the 40 recoveries, though, so it can say when to start trying again, in small size. In the bear market of 2022 his rules also saved money. Someone who risked the same sum on breakouts every week had a worst stretch of 44 full losses. Buying only when his rules on the S&P 500 allowed it made that 17. On the Nasdaq it was 34. [The filters](#did-a-market-filter-help-the-breakouts)
+
+These tests run a rule by itself. O'Neil's judgement was not tested.
+
+## Two rules to take home, and a pattern to check
+
+**Sell every loser at 7 or 8%.** O'Neil made no exceptions, so that no loss could grow to 25% or 50%. **Held up.** On 1,450 breakouts the worst one trade in twenty lost 9% with the stop and 35% without it. [The count](#does-the-8-stop-earn-its-place)
+
+The stop did not raise the average result. It keeps enough money for the next trade. A bad opening can still jump it: the worst trade lost 25%. And it needs a purchase near the pivot. Someone who pays 8% too much has the stop right at the pivot, where an ordinary dip can reach it.
+
+**Hold few stocks, and let the winners get the money.** With $50,000 O'Neil would own four or five. Take five, at $10,000 each. The first purchase is $5,000, and an 8% loss costs $400. Only if the price rises does the other half follow. A full position that fails costs about $800.
+
+**Not tested here.** The sum to watch is the total. Five full positions stopped together cost $4,000, or 8% of the account, and breakouts do fail together. Five in a row were stopped 17 times in 100. Had each loss come independently, it would have been 10.
+
+**With care: the cup with handle.** Some of the shapes below worked and some did not. Can the eye tell which?
+
+{{fig:Which cups will work?}}
+
+**No clear difference.** Of 1,450 cups found by computer, 26 in 100 gained 20% before losing 8%. So did 26 in 100 purchases on ordinary days. The shape still shows where to buy and where the idea is wrong. [Cups against ordinary days](#is-the-cup-better-than-an-ordinary-day)
+
+The computer did not look at profits, and O'Neil did. A list chosen by his full criteria gained [19.2% a year](https://www.aaii.com/journal/article/68036-a-tribute-to-william-o-neil-revisiting-the-can-slim-strategy) from 1998 to mid-2023, against 5.7% for the S&P 500. It exists on paper only, and the article mentions no trading costs.
+
+## The first fortune is his word, the funds are public
+
+Three trades in a row, Korvette, Chrysler and Syntex, are said to have turned $5,000 into $200,000, with borrowed money on top. Two books of 1969 tell the same story from interviews. His seat on the New York Stock Exchange is the only outside trace.
+
+His own fund gained 115.6% in 1967 and ranked first in the country. In 1969 it lost 37%, and in 1970 another 20%. Whoever came in at the start of 1968 had lost 47% three years later.
+
+The best evidence is a second fund, New USA, with audited books. It made 16.0% a year from 1992 to 1997. The S&P 500 made 17.2%. Three later funds built on his newspaper's lists fell further behind. None of the five is the method as one careful person would trade it. [All five](#did-any-fund-beat-the-index-with-it)
+
+## He was scared out once, and wrong ten times in a row
+
+**Fear.** O'Neil once bought Certain-teed, a maker of building materials, in the low twenties. The market had a weak moment, he was scared, and he sold for a gain of two or three dollars. Then the price tripled. His book lists it under his mistakes. Holding a very fast winner for eight weeks is a rule against that kind of sale.
+
+**Standing alone.** In 1962 he was telling people to sell Certain-teed short. His own firm had just recommended buying it, and by his account he [got into trouble with the head office](https://www.wealthmanagement.com/ria-news/william-j-o-neil-investor-s-business-daily-founder-dies-at-90).
+
+**Being wrong.** The aim, he told the writer [Martin Mayer](https://archive.org/details/newbreedonwallst00maye) for a book of 1969, is to find out what works, rather than to be proved right. [In 2002](https://www.fool.com/specials/2002/06/20/foolcom-tmf-interview-bill-oneil-special.aspx), after the technology crash, he said that he would never buy more at $45 of a stock he had bought at $50. The falling price had already told him that he was wrong.
+
+**A losing streak.** He once cut ten losers in a row. On positions of a fifth of the account, ten full stops cost 15% of the money. After five or six he suspected the market and looked for signs of a bear market. He left no rule for trading smaller, so a reader has to add one.
+
+> [!test] Try this with a red pen and the last 20 closed trades
+> Print the daily chart of each. Mark the purchase and the sale in red. Then write one word beside it: *early*, *late*, *chased* (bought more than 5% above the plan) or *planned*. Count the words, and write one new rule for the largest pile of errors.
+>
+> Day traders can use five-minute charts and count as chased any entry that made the planned loss half as large again.
+
+**Read next.** [Mark Minervini](/research/mark-minervini) buys similar shares and leaves sooner, at about 5%. [Jesse Livermore](/research/jesse-livermore), whom O'Neil had read, added to winners with no limit for the whole account. [Peter Lynch](/research/peter-lynch) bought the same kind of company with no charts, no stops and no view of the market.
+
+## Under the hood
+
+Tested: his pattern and his stop on every such breakout in US shares from 2016 to 2026, and his market rules on index prices since 1950. Not tested: his choice among charts, his reading of profits, and any account of his own.
+
+### Does the 8% stop earn its place?
+
+Yes, as protection. The same 1,450 cups were sold at different distances. There is nothing special at 8%. Without any stop the cups earned one point more per trade, a gap that chance can explain. They also held the money for 92 sessions on average, against 40.
+
+{{fig:A wider stop earned more}}
+
+With his stop only one trade in forty lost more than 10%. The margin of the method is thin. At a gain of 2.5 for every 1 risked, a few winners more or less in a hundred separate a business from a slow leak.
+
+{{fig:A few winners in a hundred}}
+
+The simulation draws every trade by itself. Real breakouts fail together: the 20 cups bought between 29 June and 2 August 2023 were all stopped. The loss to plan for is the loss of all open positions at once.
+
+{{fold:The numbers he gives|STOP}}
+
+### Is the cup better than an ordinary day?
+
+Not when a computer picks it. The search found 1,450 cups with a breakout on at least 1.4 times the usual volume. Of these 26% gained 20% first and 63% lost 8% first; the rest did neither within six months. The same trade on 40,000 ordinary days gave 26% and 61%. The gap is well within chance.
+
+{{fig:The pattern against no pattern}}
+
+Neither the shape nor the volume moved the odds. All his rules together, without the earnings, gave 29 in 100, and so did ordinary days in equally strong shares. This tests the pattern by itself. It is no verdict on the man.
+
+{{fold:How the breakouts were counted|CUPS}}
+
+### Does the market signal work?
+
+As a forecast it adds nothing that can be measured. As a schedule it does its job. His newspaper's beginner book says that no lasting rise has ever begun without one ([Galgani, 2013](https://archive.org/details/howtomakemoneyin0000galg)). Here is every fall of 10% or more in 76 years.
+
+{{fig:Every fall since 1950}}
+
+The claim survives, and it is hard to lose: almost any rise that lasts contains such a day. The signal held 49% of the time. A purchase on any day, with the same two distances, worked 54% of the time. With 81 cases that gap proves nothing either way. When it was wrong, the typical buyer of the index lost 6%. When it was right, it came eight sessions after the low, with about four fifths of the rise still ahead.
+
+{{fold:How the rule was measured|SIGNAL}}
+
+### Do heavy selling days warn of a top?
+
+Hardly more than an ordinary day. A **[distribution day](def:distribution-day)** is a day when the index closes lower on more volume than the day before. Five or six of them within a few weeks told O'Neil to stop buying. The Nasdaq had six between 11 and 25 October 2007, its last high came on 31 October, and a fall of 56% followed. The question is how often the same count led nowhere.
+
+{{fig:How good is the warning?}}
+
+{{fold:How the warning was counted|WARNING}}
+
+### Did a market filter help the breakouts?
+
+In the bear market of 2022, yes. In other years hardly. O'Neil was right about the large thing: 37 cups in 100 worked in 2020 and 10 in 100 in 2022. But his rules made no difference to the share of winners that can be told from chance. What a filter can do is shorten the worst stretch.
+
+{{fig:The worst losing stretch}}
+
+That is insurance, and insurance has a price. Since 2010 an owner of the S&P 500 who left it below the 200-day average saw a worst fall of 19%, and the holder 34%. One dollar became $3.1 for the first and $6.6 for the second.
+
+{{fold:The filters in numbers|FILTER}}
+
+### Did any fund beat the index with it?
+
+None of the five that were found. They were run by him, by his people or on his newspaper's lists.
+
+{{fig:Five funds, five times behind}}
+
+Fees explain a small part of the gaps. The prospectuses of the two newest name no stop at 8%. They do show what does not work: owning his kind of share, or buying his kind of breakout, by formula.
+
+{{fold:The five funds, one by one|FUNDS}}
+
+{{fold:Conflicts of interest}}
+
+{{fold:Did $5,000 become}}
+
+### What are his exact rules?
+
+The short name is CAN SLIM, seven letters for what past winners had in common before they rose. The numbers moved between editions.
+
+{{fold:The seven letters}}
+
+{{fold:The full rules}}
+
+{{fold:Three common misreadings}}
+
+### What carries over to other time frames?
+
+**Day trading.** The distance rule moves to any time frame. The stop is planned from the trigger price, so an entry far above the trigger breaks the plan before the trade begins.
+
+**Swing trading.** A filter should be chosen beforehand, with its price known. The 200-day average did about as well as his count of days, left more money over the ten years, and takes one glance. After a fall, the record fits a small first purchase with a stop, and no full position.
+
+**Investing.** An index investor can leave all of it. Every version of his market rule tested here ended with less money than holding.
+
+{{LOG}}
+
+### Who was he, and where does this come from?
+
+A broker who became a publisher. He sold the tools of his method, so his account of the results is a seller's claim until someone else checks it.
+
+{{fold:His life in twelve dates}}
+
+{{fold:Seven questions asked}}
+
+{{fold:Sources, and what was not opened|SOURCES}}
+
+This is a study of how one person traded. It is not advice.
+@@STOP
+**What else the count shows.** The gap of one point between no stop and his stop fits anything from 0.3 points less to 2.3 more. Counted per session in the trade, the two were close. Sixty sessions after the purchase, the cups that had been stopped stood on average 8% below their buying price, which is where the stop had sold them. The stop neither rescued nor robbed the average trade.
+
+**The arithmetic.** With gains near 22% and losses near 7.5%, one winner in four pays for three losers.
+@@CUPS
+**Other cuts.** Deeper and shallower cups, longer and shorter ones, small and large handles were all within a few points of each other. All rules together were 161 cases: cups on heavy volume, in the strongest fifth of all shares, bought only while his market rule allowed it. On the day the AAII article was written, no share passed the original screen.
+@@SIGNAL
+**A claim that is hard to lose.** The trader Rob Hanna, who tested the rule in 2008, compared it with noting that the Boston Celtics have never won a game without [scoring four points](https://quantifiableedges.blogspot.com/2008/01/follow-through-days-pt-2-does-every.html).
+
+**The false ones.** The first signal was the right one in 19 falls out of 40. The bear market of 1973 and 1974 gave eight false signals in a row, that of 2007 and 2008 six. The test is generous, too. The signal of 2 December 2008 counts as good, because the index did close 10% higher five weeks later. By March it stood at a new low.
+
+**Chance.** To hold, the index had to rise 10% before falling about 6%. On the Nasdaq it was 51% against 59% for any day. The true share on the S&P 500 could lie anywhere between 40 and 58%. That speaks against the success rates of 70 to 80% that were once claimed for the signal.
+
+**One is open now.** On 18 December 2026 the S&P 500 rose 1.5% on growing volume, on day 19 of an attempt that began at the low of 20 November. The Nasdaq gave its signal on 30 November. By 24 December neither had held or failed. Both show how thin the volume test can be: 18 December was the quarterly expiry of options and futures, which swells volume every time, and 30 November followed the half session after Thanksgiving.
+@@WARNING
+**How common it is.** The S&P 500 stands at a count of five or more on 36% of all days. On the day of its 58 tops, meaning the last high before a fall of 10%, the count was that high only nine times.
+
+**The two rules as a switch.** Buy after a signal, stop after six bad days or a broken low. From 1989, the first year after the book, the S&P 500 rose at 9.1% a year on the days when the switch was on, and at 9.0% on the days when it was off. The worst fall was 39%, against 57% for holding throughout. It got there by owning the index on half of the days.
+@@FILTER
+**What the chart leaves out.** Each of 3,700 breakouts was marked by the state of the index on the day of purchase. Above the 200-day average of the Nasdaq 27 in 100 worked, below it 18. Without 2022 it is 27 against 26, and on the S&P 500 the sign turns round. The buyer without a filter lost 44 units between October 2021 and March 2023. His rules on the Nasdaq turned a small gain over the ten years into a small loss.
+
+**What to do with an open gain when the index turns.** There were 394 cups at least 5% ahead on the day the S&P 500 closed under its 50-day average. Over the next 20 sessions they lost 1.3% on average, and cups as far ahead in a healthy index gained 0.1%. Six in ten of those cases fall into only ten months, so chance can explain it.
+
+**Recent breakouts as a gauge.** After the 20-day stretches with the fewest successes, 26 of the next 100 breakouts worked. After those with the most, 26 did.
+@@FUNDS
+**The O'Neil Fund.** 1967 was a year for speculation: the smallest tenth of all US shares gained [116% on average](https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/histretSP.html). In 1968 the fund made 4.4% when the average fund made 19% ([Watkins, 1973](https://archive.org/details/makingmoneyinmut0000watk)).
+
+**New USA.** O'Neil was its chairman, and David Ryan, a contest winner from his own staff, chose the shares. In nearly five years $10,000 became $20,200 before the sales charge. The index made it $21,300.
+
+**The breakout fund** is the closest thing to a public test of the purchase itself. Since 2018 it has bought shares that are leaving a base or about to, ranked by the newspaper's own ratings. $10,000 put in at the start had become $16,000 by 24 December 2026. In the index it became $28,900.
+
+**Fees** were 0.8% a year in the two newest funds and about 1.4% in the CAN SLIM fund. The market switch that the two newest once had was not his.
+@@SOURCES
+**Added on 27 December 2026.** Two interviews of June 2002 with the Motley Fool ([part 1](https://www.fool.com/specials/2002/06/20/foolcom-tmf-interview-bill-oneil-special.aspx), [part 2](https://www.fool.com/specials/2002/06/25/foolcom-bill-oneil-interview-part-2-spec.aspx)); the passage on the Dreyfus study in [an excerpt](https://www.turtletrader.com/trader-oneil/) from *Market Wizards*; the Certain-teed passage, in search snippets of the editions of 1988 to 1995; index prices of 1961 and 1962 from Yahoo Finance.
