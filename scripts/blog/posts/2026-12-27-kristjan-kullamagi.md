@@ -1,7 +1,7 @@
 ---
 title: "Kristjan Kullamägi: many small losses, a few huge winners"
 date: 2026-12-27
-updated: 2026-12-27
+updated: 2026-12-28
 edition: 2
 short: Kristjan Kullamägi
 tags: [research, profile, trader-styles, momentum, technical]
@@ -123,6 +123,22 @@ He had picked the stocks, and the years suited them: in 2022 the average was bel
 On that $50,000 account the average loser cost $221 and the average winner made $1,195. Of every 100 purchases, 28 made money and 41 were stopped on the first day. Once, 20 losers came in a row.
 
 Would other breakouts have done as well? **No clear difference.** Bought at the close, his picks beat other strong stocks breaking out the same day, by a margin that chance could explain. [The comparison](#did-he-pick-better-than-other-breakouts)
+
+## Nine of the winners, one bar at a time
+
+The towers on the left of that chart have names. Nine of his larger winners of 2020 and early 2021 follow, each from his entry to his last sale, with the future hidden. Tilray comes first. He bought it in January 2021, sold it, and bought it back higher in February. Counting all his Tilray sales of those weeks, it was by his own word his biggest long trade: more than five million dollars. He did not know the exact sum, he added.
+
+```figure
+{
+ "kind": "trades",
+ "title": "Nine of his larger winners",
+ "sub": "Choose a trade, then press Next. The result is for his last shares; dollar sums are his word",
+ "book": "kristjan-kullamagi-winners",
+ "note": "Chosen from the trades he named on his streams as large or among his best. No losing trade is in this set. In each of the nine he sold pieces before the last shares."
+}
+```
+
+Beside his own two lines, his last sale beat the 10-day line in six of the nine and the 20-day line in three. That counts the last shares only, and nine chosen winners prove no rule. They show what the method looks like on the days it pays: a small first risk, a first sale within days, and then a decision about a line that has to be made again every morning.
 
 ## The money came fast, and then 2022 went the other way
 

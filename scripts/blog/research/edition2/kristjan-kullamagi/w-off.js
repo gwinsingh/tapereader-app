@@ -1,0 +1,1 @@
+const fs=require('fs');const S='C:/TradingMedia/Qulla/streams/';for(const id of process.argv.slice(2))for(const d of fs.readdirSync(S).filter(d=>d.includes(id))){try{const e=JSON.parse(fs.readFileSync(S+d+'/events.json'));console.log(d,'|',e.video_to_clock,'| ny+',e.clock_to_ny_hours)}catch(e){console.log(d,'no events')}}

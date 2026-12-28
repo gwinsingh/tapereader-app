@@ -42,14 +42,15 @@ P="$SRC/scripts/blog/research/edition2/in-progress.txt"
 if [ -s "$P" ]; then
   # one git call for all of them (a call per note took minutes and once hung)
   KEEP="$(tr -d '\r ' < "$P" | grep . | sort -u)"
-  for slug in $KEEP; do rm -rf "$WT"/scripts/blog/interactive/"$slug"-* "$WT/scripts/blog/research/edition2/$slug"; done
+  for slug in $KEEP; do rm -rf "$WT"/scripts/blog/interactive/"$slug"-* "$WT/scripts/blog/research/edition2/$slug" "$WT"/scripts/blog/posts/*-"$slug".md "$WT"/scripts/blog/books/"$slug"-*.json "$WT"/scripts/blog/site/assets/books/"$slug"-*; done   # a note that is new and unfinished leaves nothing behind
   LIST="$(mktemp)"
   RX="$(echo "$KEEP" | paste -sd'|')"
-  git -C "$WT" ls-tree -r --name-only HEAD -- scripts/blog/posts scripts/blog/interactive scripts/blog/research/edition2 | grep -E "^scripts/blog/(posts/[0-9-]{10}-($RX)\.md|interactive/($RX)-[^/]*|research/edition2/($RX)/.*)$" > "$LIST" || true
+  git -C "$WT" ls-tree -r --name-only HEAD -- scripts/blog/posts scripts/blog/interactive scripts/blog/research/edition2 scripts/blog/books scripts/blog/site/assets/books | grep -E "^scripts/blog/(posts/[0-9-]{10}-($RX)\.md|interactive/($RX)-[^/]*|research/edition2/($RX)/.*|books/($RX)-[^/]*|site/assets/books/($RX)-.*)$" > "$LIST" || true
   if [ -s "$LIST" ]; then timeout 90 git -C "$WT" checkout -q HEAD --pathspec-from-file="$LIST" || { echo "error: published versions not restored"; exit 1; }; fi
   echo "kept as published: $(echo "$KEEP" | wc -l) notes"; rm -f "$LIST"
 fi
-rm -f "$WT"/scripts/blog/research/edition2/in-progress.txt "$WT"/scripts/blog/research/edition2/ready.txt "$WT"/scripts/blog/research/edition2/*.sh "$WT"/scripts/blog/interactive/demo-*
+rm -f "$WT"/scripts/blog/research/edition2/in-progress.txt "$WT"/scripts/blog/research/edition2/ready.txt "$WT"/scripts/blog/research/edition2/*.sh "$WT"/scripts/blog/interactive/demo-* "$WT"/scripts/blog/books/demo-*
+rm -rf "$WT"/scripts/blog/site/assets/books/demo-*
 # downloaded data (prices, tables, pages of other sites) stays on this laptop: the scripts beside it fetch it again, and the build does not read it
 rm -f "$WT"/scripts/blog/research/edition2/reader-first/*.bak
 find "$WT/scripts/blog/research/edition2" -type f \( -size +200k -o -name '*.json' -o -name '*.csv' -o -name '*.tsv' -o -name '*.txt' -o -name '*.html' -o -name '*.htm' -o -name '*.pdf' -o -name '*.xls*' \) -delete

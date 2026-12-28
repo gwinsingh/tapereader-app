@@ -82,19 +82,26 @@ function still(s, r, H) {
   return H.tape(tape);
 }
 
+// what the browser half needs, as plain data (also used by the "trades" kind, which loads replays on demand)
+function pack(s, H) {
+  const r = solve(s, H), T = r.T, main = r.main;
+  const vol = T.panels.filter((p) => p.bars)[0], cmp = T.panels.filter((p, k) => k && !p.bars)[0];
+  const line = (l) => ({ n: l.name, k: l.c, v: l.values });
+  const data = {
+    name: main.name, x: T.x, ticks: T.ticks, ses: T.sessions || [], u: main.unit, dp: main.dp, log: !!main.log, start: r.start,
+    c: main.candles || null, px: main.candles ? null : main.lines[0].values, ln: (main.candles ? main.lines : main.lines.slice(1)).map(line),
+    v: vol ? vol.bars : null, vu: vol ? vol.unit : "", vl: vol && vol.lines ? vol.lines[0].values : null, cmp: cmp ? { n: cmp.name, v: cmp.lines[0].values } : null,
+    lv: r.lv, sp: T.spans || [], mk: r.mk.map((m) => ({ i: m.i, t: m.t, l: m.l, p: m.p, b: m.b, tip: `${m.when}: ${m.text.replace(/\*\*/g, "")}` })), tr: r.trade,
+    beats: r.beats.map((b) => { const o = { i: b.i, s: H.inl(b.say), a: b.act }; if (b.o) { o.q = H.inl(b.q); o.o = b.o.map(H.inl); } if (b.after) { o.after = 1; o.best = b.best; } if (b.end != null) o.end = b.end; return o; }),
+  };
+  return { r, T, data };
+}
+
 module.exports = {
   kind: "replay",
+  pack,
   render(s, H) {
-    const r = solve(s, H), T = r.T, main = r.main;
-    const vol = T.panels.filter((p) => p.bars)[0], cmp = T.panels.filter((p, k) => k && !p.bars)[0];
-    const line = (l) => ({ n: l.name, k: l.c, v: l.values });
-    const data = {
-      name: main.name, x: T.x, ticks: T.ticks, ses: T.sessions || [], u: main.unit, dp: main.dp, log: !!main.log, start: r.start,
-      c: main.candles || null, px: main.candles ? null : main.lines[0].values, ln: (main.candles ? main.lines : main.lines.slice(1)).map(line),
-      v: vol ? vol.bars : null, vu: vol ? vol.unit : "", vl: vol && vol.lines ? vol.lines[0].values : null, cmp: cmp ? { n: cmp.name, v: cmp.lines[0].values } : null,
-      lv: r.lv, sp: T.spans || [], mk: r.mk.map((m) => ({ i: m.i, t: m.t, l: m.l, p: m.p, b: m.b, tip: `${m.when}: ${m.text.replace(/\*\*/g, "")}` })), tr: r.trade,
-      beats: r.beats.map((b) => { const o = { i: b.i, s: H.inl(b.say), a: b.act }; if (b.o) { o.q = H.inl(b.q); o.o = b.o.map(H.inl); } if (b.after) { o.after = 1; o.best = b.best; } if (b.end != null) o.end = b.end; return o; }),
-    };
+    const p = pack(s, H), r = p.r, T = p.T, data = p.data;
     const html = still(s, r, H), cut = html.indexOf('<details class="fig-data">');
     // the price figure adds its own source line and data notes; do the same when the author gave none
     const auto = (T.note ? H.inl(s.note ? T.note.replace(s.note, "").trim() : T.note) + " " : "") + (s.source ? "" : `<span class="fsrc">Source: ${T.sourceUrl ? `<a href="${H.esc(T.sourceUrl)}" target="_blank" rel="noopener">${H.inl(T.source)}</a>` : H.inl(T.source)}</span>`);

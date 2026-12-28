@@ -60,7 +60,7 @@
     D.querySelectorAll("[data-kind]").forEach(function (el) { var f = kinds[el.getAttribute("data-kind")]; if (f) mount(el, f); });
     D.querySelectorAll("[data-custom],[data-cover]").forEach(function (el) { var f = customs[el.getAttribute("data-custom") || el.getAttribute("data-cover")]; if (f) mount(el, f); });
   }
-  W.TR = { kind: function (n, f) { kinds[n] = f; if (ready) scan(); }, custom: function (n, f) { customs[n] = f; if (ready) scan(); }, fmt: fmt, rng: rng, theme: theme };
+  W.TR = { kind: function (n, f) { kinds[n] = f; if (ready) scan(); }, custom: function (n, f) { customs[n] = f; if (ready) scan(); }, fmt: fmt, rng: rng, theme: theme, scan: function () { if (ready) scan(); } };
   function go() { ready = true; scan(); }
   if (D.readyState === "loading") D.addEventListener("DOMContentLoaded", go); else go();
 })();

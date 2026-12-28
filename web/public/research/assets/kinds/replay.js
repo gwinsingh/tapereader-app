@@ -5,7 +5,7 @@ TR.kind("replay", function (el, S, api) {
   "use strict";
   const N = S.x.length, B = S.beats, T = S.tr, clamp = (v, a, b) => (v < a ? a : v > b ? b : v), lerp = (a, b, k) => a + (b - a) * k;
   const FONT = 'system-ui, -apple-system, "Segoe UI", Roboto, sans-serif', DOWN = "#131722";
-  const BY = { w9: "ma1", w20: "ma2", w50: "ma3", w200: "ma4" }, maOf = (k) => { const p = String(k).split(" "); return MA[p[0][0] === "m" && BY[p[1]] ? BY[p[1]] : p[0]] || MA.ma2; };
+  const BY = { w9: "ma1", w10: "ma1", w20: "ma2", w21: "ma2", w50: "ma3", w150: "ma4", w200: "ma4" }, maOf = (k) => { const p = String(k).split(" "); return MA[p[0][0] === "m" && BY[p[1]] ? BY[p[1]] : p[0]] || MA.ma2; };
   const MA = { ma1: ["#111111", 1.2], ma2: ["#2962FF", 1.2], ma3: ["#6d6e76", 1.5], ma4: ["#4CAF50", 1.6], i9: ["#111111", 1.2], i20: ["#2962FF", 1.2], i50: ["#8a8b90", 1.8], i200: ["#8fa8f8", 1.8], vwap: ["#2962FF", 2.2] };
   const tr = S.log ? Math.log : (v) => v, inv = S.log ? Math.exp : (v) => v;
   const money = (v) => api.fmt(v, S.u, { dp: v >= 5000 ? 0 : S.dp, trim: false });
