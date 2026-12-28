@@ -47,6 +47,11 @@
 .bk:not(.on) .bk-head .bk-t { font-size: 15px; }
 @media (max-width: 720px) {
   .bk-card { width: 138px; padding: 10px 10px 9px; }
+  .bk-bar { flex-direction: column; flex-wrap: nowrap; gap: 8px; min-width: 0; }
+  .bk-fil { flex-wrap: nowrap; overflow-x: auto; max-width: 100%; min-width: 0; scrollbar-width: none; margin-right: -14px; padding-right: 14px; }
+  .bk-fil::-webkit-scrollbar { display: none; }
+  .bk-fil .chip, .bk-fl { flex: none; }
+  .bk-fl { min-width: 62px; }
   .bk-head { flex-direction: column; gap: 10px; }
   .bk-nav { align-self: stretch; justify-content: space-between; }
   .bk-row { grid-template-columns: minmax(0, 1fr) auto; gap: 3px 10px; padding: 9px 12px; }

@@ -1,0 +1,8 @@
+.mlm-read { min-height: 76px; } .mlm-read p { margin: 0; font: 400 16px/1.5 var(--sans); color: var(--ink); } .mlm-read b { font-weight: 650; } .mlm-read b:first-child { display: block; color: var(--ink2); font-weight: 600; font-size: 14.5px; } .mlm-read b.mlm-dn { color: var(--neg); }
+.mlm-pic { cursor: pointer; } .mlm-pic svg { display: block; overflow: visible; width: 100%; height: auto; } .mlm-pic text { font: 500 13px/1 var(--sans); fill: var(--ink2); font-variant-numeric: tabular-nums; }
+.mlm-g { stroke: var(--line); } .mlm-sel { stroke: var(--axis); stroke-dasharray: 3 4; }
+.mlm-l { fill: none; stroke-width: 2.6; stroke-linecap: round; } .mlm-l.mlm-y0 { stroke: var(--ink2); } .mlm-l.mlm-y1 { stroke: var(--note, var(--accent)); } .mlm-l.mlm-d { stroke-width: 1.6; stroke-dasharray: 2 6; }
+.mlm-p.mlm-y0 { fill: var(--ink2); } .mlm-p.mlm-y1 { fill: var(--note, var(--accent)); } .mlm-p.mlm-h { fill: var(--page); stroke: var(--note, var(--accent)); stroke-width: 1.8; } .mlm-p.mlm-on { stroke: var(--page); stroke-width: 2; } .mlm-p.mlm-h.mlm-on { stroke: var(--note, var(--accent)); }
+.mlm-pic text.mlm-m { font-weight: 600; font-size: 13.5px; } .mlm-pic text.mlm-t0 { fill: var(--ink); } .mlm-pic text.mlm-t1 { fill: var(--note, var(--accent)); }
+.mlm-dial { display: block; margin-top: 6px; font: 500 14.5px/1.4 var(--sans); color: var(--ink2); } .mlm-dial input { display: block; width: 100%; height: 36px; margin: 0; accent-color: var(--note, var(--accent)); cursor: pointer; }
+@media (max-width: 760px) { .mlm-read { min-height: 124px; } .mlm-pic text { font-size: 12.5px; } .mlm-pic text.mlm-m { font-size: 12.5px; } }

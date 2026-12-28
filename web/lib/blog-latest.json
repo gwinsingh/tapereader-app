@@ -1,6 +1,20 @@
 {
-  "count": 46,
+  "count": 47,
   "posts": [
+    {
+      "title": "Martin Luk: tiny stops, big positions, wrong three times in four",
+      "slug": "martin-luk",
+      "date": "2026-12-28",
+      "dateText": "28 Dec 2026",
+      "summary": "Buys fast stocks on pullbacks with an exit 1 to 2% away, and sizes each trade from that exit. His rules on one card, twelve trades replayed, the contest record checked.",
+      "tags": [
+        "research",
+        "profile",
+        "trader-styles",
+        "momentum",
+        "technical"
+      ]
+    },
     {
       "title": "Kristjan Kullamägi: many small losses, a few huge winners",
       "slug": "kristjan-kullamagi",
@@ -66,19 +80,6 @@
         "momentum",
         "technical"
       ]
-    },
-    {
-      "title": "Karen Bruton: closed gains, open losses and a settled SEC case",
-      "slug": "karen-bruton",
-      "date": "2026-11-29",
-      "dateText": "29 Nov 2026",
-      "summary": "Selling far-off options wins nearly every month. What one fast fall does to it, what the SEC alleged, how she settled, what she answers, and what a seller can check tonight.",
-      "tags": [
-        "research",
-        "profile",
-        "trader-styles",
-        "options"
-      ]
     }
   ],
   "collections": [
@@ -118,13 +119,18 @@
       "summary": "How famous traders work: what they look for, how much they risk, and when they get out.",
       "href": "/research/series/trader-styles",
       "series": true,
-      "count": 13,
-      "updated": "27 Dec 2026",
+      "count": 14,
+      "updated": "28 Dec 2026",
       "progress": {
-        "done": 13,
-        "total": 13
+        "done": 14,
+        "total": 14
       },
       "latest": [
+        {
+          "title": "Martin Luk",
+          "slug": "martin-luk",
+          "dateText": "28 Dec"
+        },
         {
           "title": "Kristjan Kullamägi",
           "slug": "kristjan-kullamagi",
@@ -133,11 +139,6 @@
         {
           "title": "Ed Thorp",
           "slug": "ed-thorp",
-          "dateText": "29 Nov"
-        },
-        {
-          "title": "George Soros",
-          "slug": "george-soros",
           "dateText": "29 Nov"
         }
       ]

@@ -1,6 +1,6 @@
 // A book of trades: a picker of trade cards above one replay. One trade is on the page from the start; every other one is a small
 // JSON file under site/assets/books/<book>/ that the browser fetches when its card is chosen, so a book can hold hundreds of trades.
-// { "kind": "trades", "title": "…", "sub": "…", "book": "kristjan-kullamagi-winners", "open": "<id>", "filters": ["side", "setup", "year", "outcome"], "sort": "date" }
+// { "kind": "trades", "title": "…", "sub": "…", "book": "kristjan-kullamagi-winners", "open": "<id>", "filters": ["side", "setup", "year", "month", "outcome", "tag"], "tagName": "Kind" (the name of the tag filter), "sort": "date" }
 // The book is scripts/blog/books/<book>.json: { "trades": [ { "id", "ticker", "name", "date" (entry, YYYY-MM-DD), "side": "long"/"short",
 //   "setup", "held", "result" (words), "short" (the same in a few characters for the card, e.g. "+54%"), "pct" (a number, for sorting), "sign": 1 / -1 / 0 (won, lost, flat or unknown), "lesson", "tags": [], "replay": { …a replay figure spec… } } ] }
 // Browser half: site/assets/kinds/trades.js. Without JavaScript the open trade is a still chart and the list is a table.
@@ -9,6 +9,9 @@ const replay = require("./replay");
 const ROOT = path.join(__dirname, "..", "..");
 const MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
 const when = (d) => { const m = /^(\d{4})-(\d{2})-(\d{2})/.exec(d || ""); return m ? `${+m[3]} ${MON[+m[2] - 1]} ${m[1]}` : d || ""; };
+
+// inline text with markdown links (the shared inline helper makes none)
+const link = (text, H) => String(text).split(/(\[[^\]]+\]\(https?:\/\/[^)\s]+\))/).map((p) => { const m = /^\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)$/.exec(p); return m ? `<a href="${H.esc(m[2])}" target="_blank" rel="noopener">${H.inl(m[1])}</a>` : H.inl(p); }).join("");
 
 function load(s) {
   if (!/^[a-z0-9-]+$/.test(s.book || "")) throw new Error('trades: give "book" (letters, digits, hyphens): the file books/<book>.json');
@@ -42,7 +45,7 @@ function build(s, H) {
   const cards = list.map((t) => {
     let p;
     try { p = replay.pack(Object.assign({ name: t.name || t.ticker }, t.replay), H); } catch (e) { throw new Error(`trades "${s.book}", ${t.id}: ${e.message}`); }
-    const src = t.replay.source ? H.inl(t.replay.source) : "", json = JSON.stringify(p.data);
+    const src = t.replay.source ? link(t.replay.source, H) : "", json = JSON.stringify(p.data);
     if (t.id === open) first = { t, html: replay.render(Object.assign({ name: t.name || t.ticker }, t.replay), H) };
     const f = path.join(dir, t.id + ".json"); keep[t.id + ".json"] = 1; hash.update(json);
     if (!fs.existsSync(f) || fs.readFileSync(f, "utf8") !== json) fs.writeFileSync(f, json);
@@ -61,7 +64,7 @@ module.exports = {
   uses: ["replay"],
   render(s, H) {
     const b = build(s, H), n = b.cards.length;
-    const data = { book: s.book, v: b.v, open: b.open, cards: b.cards, filters: s.filters || (n > 14 ? ["side", "outcome", "year"] : []), sort: s.sort || "date", rail: n <= (s.railMax || 14) };
+    const data = { book: s.book, v: b.v, open: b.open, cards: b.cards, filters: s.filters || (n > 14 ? ["side", "outcome", "year"] : []), sort: s.sort || "date", tagName: s.tagName || "", rail: n <= (s.railMax || 14) };
     const head = ["Trade", "Entry", "Side", "Setup", "Held", "Result", "What it shows"];
     const rows = b.list.map((t) => [`${t.ticker}${t.name ? " (" + t.name + ")" : ""}`, when(t.date), t.side, t.setup || "", t.held || "", t.result, (t.lesson || "").replace(/\*\*/g, "")]);
     const c0 = b.cards.filter((c) => c.id === b.open)[0];

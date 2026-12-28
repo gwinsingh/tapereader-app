@@ -448,7 +448,7 @@ posts.forEach((p) => {
   <h1>${esc(p.title)}</h1>
   <p class="hook">${esc(p.hook)}</p>
   ${p.fit ? `<p class="fit">${String(p.fit).split(/\s*·\s*/).map((x) => `<span>${esc(x)}</span>`).join("")}</p>` : ""}
-  <p class="cmeta2"><span>${p.minutes} min read${p.hood ? ", then the tests" : ""}</span><span>Updated ${p.updatedText}</span></p>
+  <p class="cmeta2"><span>${p.minutes} min read${p.hood ? ", " + (p.then || "then the tests") : ""}</span><span>Updated ${p.updatedText}</span></p>
 </div></div></header>
 `;
   const body = `${cover}<div class="wrap post${toc ? " has-toc" : ""}">

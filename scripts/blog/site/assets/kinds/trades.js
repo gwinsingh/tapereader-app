@@ -37,7 +37,7 @@ TR.kind("trades", function (el, S, api) {
     year: { name: "Year", of: (c) => c.d.slice(0, 4) },
     month: { name: "Month", of: (c) => c.w.replace(/^\d+ /, "") },
     setup: { name: "Setup", of: (c) => c.su || "Other" },
-    tag: { name: "Kind", of: (c) => c.tg || [] },
+    tag: { name: S.tagName || "Kind", of: (c) => c.tg || [] },
   };
   (S.filters || []).forEach((key) => {
     const F = FIL[key]; if (!F) return; const seen = {}, vals = [];
@@ -50,7 +50,7 @@ TR.kind("trades", function (el, S, api) {
   if (!rail) {
     const g = mk("div", "bk-fil"); g.appendChild(mk("span", "bk-fl", "Order"));
     [["date", "By date"], ["best", "Best first"], ["worst", "Worst first"]].forEach((o) => { const b = mk("button", "chip" + (order === o[0] ? " on" : ""), o[1]); b.type = "button"; b.addEventListener("click", () => { order = o[0]; g.querySelectorAll(".chip").forEach((x) => x.classList.toggle("on", x === b)); apply(); }); g.appendChild(b); });
-    if (C.some((c) => c.pc != null)) bar.appendChild(g);
+    if (C.filter((c) => c.pc != null).length * 2 >= C.length) bar.appendChild(g);
   }
   function apply() {
     shown = C.filter((c) => Object.keys(filt).every((k) => filt[k] == null || [].concat(FIL[k].of(c)).indexOf(filt[k]) >= 0));
