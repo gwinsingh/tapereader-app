@@ -8,7 +8,7 @@ const G=[["Markets and luck",n=>["market-studies","year-in-review","options","re
 let k=0;const order=[];
 const idx=G.map(([h,f])=>{const L=N.filter(f);return`<p><b>${h}</b>`+L.map(n=>{order.push(n);return`<a href="${n.h}" data-i="${k++}">${esc(n.n)}</a>`}).join("<i>, </i>")+"</p>"}).join("\n");
 if(order.length!==D.notes.length)throw Error("notes "+order.length);
-const KEY={"jesse-livermore":"1929 crash bear market","anatomy-of-a-drop":"crash bear market bottom low rally correction","nvda-options-500-to-1-million":"nvidia reddit calls puts","options-primer":"calls puts theta gamma delta","cathie-wood":"ark arkk etf","warren-buffett":"berkshire hathaway","masayoshi-son":"softbank","ed-thorp":"kelly position size bet","kristjan-kullamagi":"qullamaggie kullamagi swing breakout momentum","trading-styles-primer":"opening range breakout vwap stop"};
+const KEY={"jesse-livermore":"1929 crash bear market","anatomy-of-a-drop":"crash bear market bottom low rally correction","nvda-options-500-to-1-million":"nvidia reddit calls puts","options-primer":"calls puts theta gamma delta","cathie-wood":"ark arkk etf","warren-buffett":"berkshire hathaway","masayoshi-son":"softbank","ed-thorp":"kelly position size bet","kristjan-kullamagi":"qullamaggie kullamagi swing breakout momentum","martin-luk":"luk pullback tight stop championship swing momentum","trading-styles-primer":"opening range breakout vwap stop"};
 D.notes=order.map(({s,t,x,g,h,n})=>({t,x,g,h,n,k:KEY[s]||""}));
 const first=["anatomy-of-a-drop","nvda-options-500-to-1-million"].map(s=>N.find(n=>n.s===s));
 const res=first.map(n=>`<li><a href="${n.h}"><strong>${esc(n.t)}</strong><span>${esc(n.x)}</span></a></li>`).join("");
